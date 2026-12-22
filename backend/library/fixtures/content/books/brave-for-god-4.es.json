@@ -14,7 +14,32 @@
   "description": "Seis historias verdaderas más de fe, contadas con sencillez para lectores jóvenes: un hombre que enterró a su propia familia en una isla lejana y se quedó para cavar un pozo que la ganó para Dios; una niña galesa que cruzó descalza las colinas por una Biblia; un esclavo liberado que llevó el evangelio a Jamaica antes de que Carey zarpara; un famoso jugador de críquet que regaló una fortuna por los bosques de África; una artista que cambió la fama por el desierto; y una doctora que abrió las puertas del hospital a las mujeres de la India. El cuarto libro de Valientes por Dios.",
   "hook": "",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "¿Qué es Valientes por Dios: Libro cuatro?",
+    "answer": "Es el cuarto libro de Valientes por Dios, historias verdaderas de fe contadas con sencillez para lectores jóvenes. Sus seis historias tratan de John Paton, Mary Jones, George Liele, C. T. Studd, Lilias Trotter e Ida Scudder, personas que renunciaron a la comodidad, la seguridad o la fama para seguir a Dios."
+   },
+   {
+    "question": "¿Cómo ganó un pozo una isla para Dios?",
+    "answer": "John Paton creció en una familia escocesa pobre y de oración, y en 1858 zarpó hacia las Nuevas Hébridas, donde a veces se mataba a los extranjeros. Tras un gran dolor se estableció en la isla de Aniwa y cavó en busca de agua dulce, algo que la gente creía imposible. Cuando el agua brotó de la tierra, empezaron a decir que, si tenía razón sobre el agua escondida, quizá también la tenía sobre el Dios escondido."
+   },
+   {
+    "question": "¿Por qué caminó Mary Jones para conseguir una Biblia?",
+    "answer": "Mary Jones era una niña galesa que ahorró sus monedas durante años para comprar su propia Biblia. El único hombre que vendía Biblias en galés, el pastor Thomas Charles, vivía en Bala, a unos cuarenta kilómetros al otro lado de las colinas. Ella fue caminando, gran parte del trayecto descalza para no gastar los zapatos. Aunque todas las Biblias estaban comprometidas, el señor Charles se conmovió tanto con su viaje que le dio una."
+   },
+   {
+    "question": "¿Quién fue George Liele?",
+    "answer": "George Liele nació esclavo en Estados Unidos y empezó a predicar aun siendo esclavo. Su amo cristiano lo liberó para que pudiera predicar. Más tarde, para conservar su libertad, trabajó para pagar un pasaje y navegó a Jamaica, donde predicó a los esclavos de las plantaciones de caña de azúcar. Lo hizo años antes de que William Carey partiera hacia la India, lo que lo convierte en uno de los primerísimos misioneros salidos de América."
+   },
+   {
+    "question": "¿Qué regaló C. T. Studd?",
+    "answer": "C. T. Studd era un famoso jugador de críquet inglés de familia rica. Se unió al grupo de jóvenes llamados los Siete de Cambridge, que fueron a China como misioneros, y cuando heredó su gran fortuna la regaló. Años después, aunque le decían que era demasiado viejo y estaba demasiado enfermo, se adentró en las selvas del Congo para predicar donde nadie más quería ir."
+   },
+   {
+    "question": "¿Cuáles son las historias de Lilias Trotter e Ida Scudder?",
+    "answer": "Lilias Trotter era una artista talentosa a quien el famoso maestro de arte John Ruskin dijo que podía llegar a ser una de las grandes pintoras de su tiempo, pero ella eligió a Dios y fue a Argelia a vivir entre personas que rara vez oían hablar de Jesús. Ida Scudder huyó de la India de joven, pero tres llamadas a la puerta una noche, de tres hombres cuyas esposas corrían peligro en el parto y, según la costumbre, no podían ser atendidas por un médico varón, la hicieron volver para hacerse médica y abrir las puertas del hospital a las mujeres de la India."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

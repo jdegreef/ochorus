@@ -14,7 +14,32 @@
   "description": "Un diálogo entre el Discípulo y el Maestro, en el que Sadhu Sundar Singh deja por escrito las verdades que, según dice, el Maestro le reveló en oración: sobre la manifestación de la presencia de Dios, el pecado y la salvación, la oración, el servicio, la cruz y el misterio del sufrimiento, y el cielo y el infierno. «Me sería imposible exponer estas verdades que me han sido reveladas», escribe, «si no es en lenguaje de parábolas»; y así el Maestro responde con parábolas: la esponja en el agua, el carbón en el fuego y el niño que solo quiere a su madre. Traducido del urdu con la colaboración del propio Sadhu.",
   "hook": "",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "¿Qué es A los pies del Maestro?",
+    "answer": "Es un pequeño libro devocional de Sadhu Sundar Singh, el cristiano indio que recorría el país como santo errante predicando a Cristo. Escrito como un diálogo entre el Discípulo y el Maestro, recoge verdades que él creía que Cristo le había mostrado en la oración. Se publicó primero en urdu y se tradujo al inglés con la ayuda del propio Sadhu."
+   },
+   {
+    "question": "¿Por qué está escrito en parábolas?",
+    "answer": "Sundar Singh decía que le sería imposible exponer las verdades que se le habían revelado si no era en lenguaje de parábolas. Siguiendo el ejemplo de Jesús y de la enseñanza india, el Maestro responde a las preguntas del Discípulo con breves imágenes de la vida diaria, que hacen que las verdades espirituales sean fáciles de recordar y difíciles de olvidar."
+   },
+   {
+    "question": "¿Cuál es la parábola de la esponja?",
+    "answer": "El Maestro dice que, así como una esponja sumergida en el agua se llena de agua, aunque el agua no es la esponja ni la esponja es el agua, así él está presente en todo lugar y en todas las cosas, pero ellas no son él. La unión con Dios llena por completo al creyente, pero Dios y el creyente siguen siendo distintos."
+   },
+   {
+    "question": "¿Cuál es la parábola del carbón?",
+    "answer": "Un trozo de carbón sigue negro por mucho que se lave. Pero cuando el fuego entra en él, su negrura desaparece y resplandece. Así, dice el Maestro, cuando él entra en una persona en el bautismo de fuego, toda la negrura del pecado es expulsada, y esa persona se convierte en luz para el mundo. El pecado se vence por su presencia, no por el esfuerzo humano."
+   },
+   {
+    "question": "¿Qué enseña el libro sobre la oración?",
+    "answer": "La oración, dice el Maestro, es respirar el Espíritu de Dios que da vida. Así como los peces pasan toda su vida en el agua salada del mar sin volverse salados, porque tienen vida en sí, la persona de oración permanece pura aunque viva en un mundo manchado por el pecado. La oración no es sobre todo pedir cosas, sino recibir a Dios mismo."
+   },
+   {
+    "question": "¿Cuál es la historia del niño y su madre?",
+    "answer": "Una vez una madre se escondió en un jardín entre arbustos espesos, y su hijito salió a buscarla. Cuando un criado le ofreció mangos y flores bonitas, el niño lloró diciendo que quería a su madre, cuyo alimento y amor eran más dulces que todo aquello. El Maestro lo usa para mostrar que sus verdaderos hijos lo quieren a él, y no solo sus dones."
+   }
+  ],
   "publication_year": 1922,
   "source_type": "ai_translation",
   "source_url": "https://ccel.org/ccel/singh/feet",

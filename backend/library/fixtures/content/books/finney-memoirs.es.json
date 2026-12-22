@@ -14,7 +14,32 @@
   "description": "El relato del propio Charles G. Finney sobre los avivamientos que siguieron a su predicación en el norte del estado de Nueva York, en las ciudades del este y en Gran Bretaña. Lo escribió a instancias de los administradores del Oberlin College, para dar de su propia mano una exposición de las doctrinas que predicó, de los métodos que empleó y de sus resultados: desde su conversión siendo un joven estudiante de derecho en Adams, en el otoño de 1821, pasando por los despertares de Western, Rome, Utica, Rochester, Filadelfia, Nueva York y Boston, hasta sus labores en Inglaterra y Escocia y sus largos años en Oberlin. Su familia publicó el manuscrito en 1876, el año siguiente a su muerte, prácticamente tal como él lo dejó.",
   "hook": "",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "¿Qué son las Memorias de Charles G. Finney?",
+    "answer": "Son la autobiografía de Charles Finney, el predicador de avivamientos estadounidense, que describe los avivamientos que siguieron a su predicación en el norte del estado de Nueva York, en las ciudades del Este y en Gran Bretaña. Las escribió a petición de los administradores del Oberlin College, y su familia las publicó en 1876, el año siguiente a su muerte."
+   },
+   {
+    "question": "¿Por qué escribió Finney sus memorias?",
+    "answer": "Finney dice que Dios había unido su nombre a un amplio movimiento de avivamientos religiosos, que implicaba ideas doctrinales y métodos que algunos habían cuestionado. Quería dar, de su propia mano, un relato sencillo de las doctrinas que predicaba, los medios que usaba y sus resultados, para corregir malentendidos."
+   },
+   {
+    "question": "¿Cómo se convirtió Finney?",
+    "answer": "Siendo un joven estudiante de derecho en Adams, Nueva York, en 1821, se convenció de que debía resolver la cuestión de su alma. Fue a un bosque al norte del pueblo, decidido a entregar su corazón a Dios o morir en el intento. Tras horas de lucha y oración allí, encontró la paz, y esa misma noche, solo en su oficina, recibió lo que llamó un poderoso bautismo del Espíritu Santo."
+   },
+   {
+    "question": "¿Qué experimentó Finney en su conversión?",
+    "answer": "Describe al Espíritu Santo descendiendo sobre él de un modo que parecía atravesarlo en cuerpo y alma, como una ola de electricidad, en olas y olas de amor líquido. Parecía el aliento mismo de Dios. Lloró en voz alta de gozo y amor, y supo con certeza que había recibido el amor de Dios y el bautismo del Espíritu Santo."
+   },
+   {
+    "question": "¿Qué le dijo Finney a su cliente al día siguiente?",
+    "answer": "La mañana después de su conversión, un diácono vino a preguntarle si estaba listo para un pleito fijado para ese día. Finney respondió que tenía un mandato del Señor Jesucristo para defender su causa y que no podía defender la del diácono. Dejó el derecho y comenzó enseguida a hablar a otros acerca de su alma."
+   },
+   {
+    "question": "¿Cuáles eran las «nuevas medidas» de Finney?",
+    "answer": "Finney usaba métodos que sus críticos llamaban nuevas medidas, como las reuniones prolongadas, orar por personas por su nombre y el «banco de los ansiosos», un banco al que podían acercarse quienes estaban preocupados por su alma. Dice que rara vez usó ese banco hasta su obra en Rochester en 1830, que llegó a ser uno de los avivamientos más famosos de su ministerio."
+   }
+  ],
   "publication_year": 1876,
   "source_type": "ai_translation",
   "source_url": "",

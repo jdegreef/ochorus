@@ -12,7 +12,32 @@
   "cover_title": "",
   "description": "Cinco sermones sobre la sanidad divina, publicados en 1924 a instancias de los ministros y de otras personas de las ciudades donde Bosworth había celebrado campañas de avivamiento en Estados Unidos y Canadá. Escritos, como él mismo admite en su prefacio, bajo gran presión y cansancio entre un avivamiento y otro, no pretenden estilo literario alguno; su único propósito es exponer el argumento de la manera más sencilla posible: que la sanidad del cuerpo, como el perdón, fue provista en la expiación de Cristo, que es la voluntad de Dios sanar, y cómo el enfermo puede apropiarse de ella por la fe en su Palabra. Bosworth responde a las objeciones habituales, entre ellas el «aguijón» de Pablo, y cierra con treinta y una preguntas y con testimonios de personas sanadas en sus reuniones.",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "¿Qué es Cristo el Sanador?",
+    "answer": "Es un libro de sermones sobre la sanidad divina de F. F. Bosworth, publicado en 1924 a petición de pastores de ciudades donde había celebrado campañas de avivamiento en Estados Unidos y Canadá. Bosworth reconoce en el prefacio que escribió bajo presión y cansancio entre reunión y reunión, buscando solo la exposición más sencilla posible del argumento bíblico."
+   },
+   {
+    "question": "¿Cuál es el argumento principal de Cristo el Sanador?",
+    "answer": "Bosworth sostiene que la sanidad del cuerpo, como el perdón de los pecados, fue provista en la expiación de Cristo; que es voluntad de Dios sanar; y que los enfermos pueden recibirla por la fe en la palabra de Dios. Razona que, puesto que la enfermedad, a la que llama muerte incipiente, entró en el mundo por el pecado, la redención del pecado por Cristo alcanza también a la enfermedad."
+   },
+   {
+    "question": "¿Cómo usa Bosworth Isaías 53?",
+    "answer": "Entiende Isaías 53:4, «Ciertamente llevó él nuestras enfermedades, y sufrió nuestros dolores», como referido a la enfermedad y el dolor del cuerpo, y no solo a la tristeza del alma. Su prueba clave es Mateo 8:16-17, que dice que Jesús sanó a todos los enfermos para que se cumpliera lo dicho por Isaías: «Él mismo tomó nuestras enfermedades, y llevó nuestras dolencias». Lo llama un comentario inspirado de la profecía."
+   },
+   {
+    "question": "¿Qué dice Bosworth del aguijón de Pablo?",
+    "answer": "Bosworth anima a los lectores que piensan en la enfermedad como un aguijón en la carne que debe permanecer a leer primero ese sermón. Sostiene que el propio Pablo llama al aguijón un mensajero de Satanás enviado para abofetearlo, y lo entiende como la persecución y la oposición que Pablo sufría, no como una enfermedad. Por eso, dice, no puede usarse para afirmar que Dios quiere que los cristianos sigan enfermos."
+   },
+   {
+    "question": "¿Cómo viene la fe para la sanidad, según Bosworth?",
+    "answer": "Insiste en que la fe viene por el oír, y el oír por la palabra de Dios. Muchos enfermos, dice, no han recibido sanidad porque nunca han oído que es la voluntad de Dios, ya que los pastores no la habían predicado. Anima a los enfermos a llenar su mente de las promesas de Dios, actuar conforme a ellas y dar gracias a Dios antes de ver el cambio."
+   },
+   {
+    "question": "¿Qué más incluye el libro?",
+    "answer": "Además de los sermones, el libro incluye una sección de preguntas y respuestas sobre las objeciones comunes, y testimonios de personas que dijeron haber sido sanadas en las reuniones de Bosworth. Bosworth fue uno de los evangelistas de sanidad más conocidos de su época, y el libro ha seguido editándose y siendo influyente en círculos pentecostales y carismáticos."
+   }
+  ],
   "publication_year": 1924,
   "source_type": "ai_translation",
   "source_url": "https://archive.org/details/christhealerserm00bosw_0",
