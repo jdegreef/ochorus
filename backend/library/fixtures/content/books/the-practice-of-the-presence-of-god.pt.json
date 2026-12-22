@@ -13,7 +13,32 @@
   "cover_byline": "",
   "description": "O Irmão Lourenço foi um irmão leigo dos Carmelitas Descalços de Paris, antigo soldado e lacaio, que passou quinze anos como cozinheiro do mosteiro, numa cozinha pela qual sentia, como ele mesmo dizia, uma grande aversão natural. O que ali aprendeu foi a viver cada hora na companhia de Deus — “no barulho e na agitação da minha cozinha”, como ele disse — com tanta tranquilidade como se estivesse de joelhos diante do santíssimo sacramento. Aqui estão as quatro conversas que Joseph de Beaufort registrou com ele em 1666 e 1667, e quinze de suas cartas, muitas delas escritas já na velhice a amigos doentes ou aflitos: um livro pequeno, simples e sem erudição, que católicos e protestantes amam igualmente há três séculos.",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Quem foi o Irmão Lourenço?",
+    "answer": "O Irmão Lourenço da Ressurreição foi um irmão leigo dos carmelitas descalços de Paris no século XVII. Tinha sido soldado e depois lacaio antes de entrar no convento, onde por muitos anos trabalhou como cozinheiro, numa cozinha pela qual, dizia ele, tinha grande aversão natural. Ali aprendeu a viver cada hora na companhia de Deus."
+   },
+   {
+    "question": "O que é A Prática da Presença de Deus?",
+    "answer": "É um pequeno livro reunido depois da morte do Irmão Lourenço: quatro conversas que Joseph de Beaufort teve com ele em 1666 e 1667, e quinze de suas cartas, muitas escritas na velhice a amigos doentes ou aflitos. Juntas, descrevem uma única prática simples: voltar o coração para Deus continuamente, em cada tarefa, como um hábito de atenção amorosa."
+   },
+   {
+    "question": "Como o Irmão Lourenço se converteu?",
+    "answer": "Na primeira conversa, ele contou a De Beaufort que aos dezoito anos, num inverno, viu uma árvore despida de folhas. Pensando que dentro de pouco tempo as folhas se renovariam e apareceriam as flores e os frutos, recebeu uma elevada ideia da providência e do poder de Deus. Essa visão, disse ele, nunca o deixou e o desprendeu do mundo."
+   },
+   {
+    "question": "O que significa praticar a presença de Deus?",
+    "answer": "Para o Irmão Lourenço, significava uma conversa contínua e tranquila com Deus ao longo do dia, fazendo o trabalho comum por amor a ele. Dizia que possuía Deus com tanta tranquilidade no barulho e na agitação da sua cozinha, com várias pessoas pedindo coisas diferentes ao mesmo tempo, quanto de joelhos diante do Santíssimo Sacramento. Para ele, os momentos fixos de oração não eram diferentes dos outros."
+   },
+   {
+    "question": "O que o Irmão Lourenço fazia quando falhava?",
+    "answer": "Não se atormentava. Quando caía numa falta, simplesmente a confessava a Deus e lhe dizia que nunca faria outra coisa se Deus o deixasse entregue a si mesmo, e que cabia a Deus impedir suas quedas e corrigir o que estava errado. Depois voltava ao trabalho e à sua prática de amar a Deus, sem inquietação pela falha."
+   },
+   {
+    "question": "Por que o livro tem sido tão amado?",
+    "answer": "É curto, simples e nada erudito, e não exige métodos nem lugares especiais, apenas um coração voltado para Deus em qualquer trabalho que esteja à mão. Essa simplicidade o tornou o favorito de católicos e protestantes por mais de três séculos, e de pessoas ocupadas que não podem se retirar para um convento, mas querem viver na companhia de Deus na vida comum."
+   }
+  ],
   "publication_year": 1694,
   "source_type": "ai_translation",
   "source_url": "https://www.gutenberg.org/ebooks/13871",

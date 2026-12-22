@@ -14,7 +14,32 @@
   "description": "Quando os críticos de Hereges reclamaram que Chesterton havia atacado todas as filosofias modernas sem oferecer nenhuma própria, ele respondeu com este livro: não um argumento sobre se a fé cristã pode ser crida, mas o relato de como ele mesmo chegou a crer nela. Ele o conta como a história de um homem que partiu para descobrir uma verdade nova e descobriu que havia descoberto a ortodoxia. Com o louco que perdeu tudo, menos a razão, a ética do país das fadas aprendida no quarto das crianças e os paradoxos que fazem da Igreja um romance emocionante, ele mostra que o velho credo é a única resposta grande o bastante para o enigma do mundo.",
   "hook": "",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "O que é Ortodoxia, de G. K. Chesterton?",
+    "answer": "Publicado em 1908, Ortodoxia é o relato de Chesterton sobre como chegou a crer no credo cristão. Seu livro anterior, Hereges, havia criticado as filosofias da moda do seu tempo, e os críticos reclamaram que ele nunca oferecia uma própria. Ortodoxia é a sua resposta: não uma prova formal, mas a história das ideias que o levaram, passo a passo, ao Credo dos Apóstolos."
+   },
+   {
+    "question": "Por que o livro é escrito como uma autobiografia?",
+    "answer": "No prefácio, Chesterton diz que o livro é inevitavelmente afirmativo e, portanto, inevitavelmente autobiográfico. Como Newman ao escrever sua Apologia, ele precisa ser egoísta para ser sincero. Ele se imagina como um navegador que partiu para descobrir uma ilha nova e desembarcou, com grande emoção, na Inglaterra: tentou inventar uma filosofia e descobriu que havia redescoberto a ortodoxia."
+   },
+   {
+    "question": "O que Chesterton quer dizer com «o maníaco»?",
+    "answer": "No capítulo «O maníaco», ele argumenta que o louco não é quem perdeu a razão, mas quem perdeu tudo, exceto a razão. A lógica do louco é completa e irrefutável, mas gira num círculo pequeno e fechado. Chesterton vê assim o materialismo moderno e diz que o misticismo, que deixa espaço para o mistério, é o que mantém as pessoas sãs."
+   },
+   {
+    "question": "O que é a ética da terra dos elfos?",
+    "answer": "Chesterton diz que as coisas em que mais profundamente acreditava ele aprendeu nos contos de fadas da infância. Eles lhe ensinaram que o mundo é magia, e não mecanismo, que suas maravilhas comuns, como a grama verde e o sol que nasce, são presentes surpreendentes, e a doutrina da alegria condicional: que a felicidade muitas vezes depende de uma pequena ordem, como nas histórias. Esses instintos depois se encaixaram no cristianismo como uma chave na fechadura."
+   },
+   {
+    "question": "Quais são os paradoxos do cristianismo?",
+    "answer": "Chesterton notou que os críticos atacavam o cristianismo por lados opostos: sombrio demais e alegre demais, manso demais e belicoso demais. Concluiu que a fé não era um meio-termo entre extremos, mas mantinha os dois com toda a força, unindo uma coragem feroz a uma humildade profunda. Ele imagina a ortodoxia como uma carruagem celestial que atravessa os séculos com estrondo, com as heresias enfadonhas estendidas e prostradas, e a verdade indomável cambaleando, mas de pé."
+   },
+   {
+    "question": "Por que Chesterton chama a ortodoxia de aventura?",
+    "answer": "Contra a ideia de que o velho credo é monótono e seguro, Chesterton argumenta que a ortodoxia é a aventura mais emocionante que existe. Manter o equilíbrio da fé, evitando toda heresia de um lado e de outro, tem sido uma aventura vertiginosa. Ele termina sugerindo que a alegria, que era a pequena publicidade do pagão, é o gigantesco segredo do cristão."
+   }
+  ],
   "parts": [],
   "quiz": [],
   "publication_year": 1908,

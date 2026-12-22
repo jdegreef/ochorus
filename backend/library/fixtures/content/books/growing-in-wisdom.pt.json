@@ -12,7 +12,32 @@
   "description": "Um guia cristão para os estudos, a vida e o sucesso, escrito para estudantes e jovens. Seus capítulos curtos — com doze práticas de vida e dez passagens bíblicas fundamentais para memorizar — ajudam você a crescer em sabedoria, caráter e fé: a descobrir o seu propósito, estudar bem, resistir à tentação, administrar o dinheiro e as emoções, e construir um futuro que honre a Deus.",
   "hook": "Estudos, amigos, pressão, dinheiro e fracasso: um guia para crescer com sabedoria.",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "O que é Crescendo em Sabedoria?",
+    "answer": "Crescendo em Sabedoria é um guia cristão sobre estudo, vida e sucesso para estudantes e jovens, escrito primeiro pensando em leitores jovens de Uganda. Seus capítulos curtos tratam de descobrir o propósito, diligência e disciplina, estudar bem, vencer a procrastinação, integridade, amizade e pressão dos colegas, emoções e estresse, oração, dinheiro, pureza e visão de futuro, e terminam com doze práticas de vida e dez versículos-chave para memorizar."
+   },
+   {
+    "question": "O que o livro diz sobre propósito?",
+    "answer": "O livro começa dizendo aos leitores que eles nasceram por uma razão, e que Deus não errou ao colocá-los na sua família, na sua escola e neste momento da história. Cita Jeremias 29:11, que Deus tem planos para dar esperança e futuro, e usa a história de José, que passou de sonhador a escravo, a prisioneiro e a governante, para mostrar que o propósito de Deus se desenvolve com o tempo."
+   },
+   {
+    "question": "Como ajuda com a procrastinação?",
+    "answer": "Descreve duas vozes que todo estudante ouve, uma que diz «trabalhe agora» e outra que diz «mais tarde», e chama a preguiça e a procrastinação de ladrões silenciosos que roubam tempo, notas e destino. Seu conselho é começar pequeno: iniciar a tarefa, revisar uma matéria, ler um capítulo, porque o impulso vem depois que você começa, e a disciplina começa com uma pequena decisão."
+   },
+   {
+    "question": "Que exemplos de disciplina usa?",
+    "answer": "Aponta para Daniel, que permaneceu fiel e disciplinado mesmo cativo na Babilônia, e para Stephen Kiprotich, que cresceu numa pequena aldeia de Uganda, treinou correndo longas distâncias descalço e em 2012 ganhou uma medalha de ouro olímpica para Uganda. A lição é que o sucesso aparece em público, mas a preparação acontece em particular."
+   },
+   {
+    "question": "Que hábitos de estudo recomenda?",
+    "answer": "O capítulo sobre estudar com eficácia incentiva os estudantes a planejar o tempo de estudo em vez de ler só quando têm vontade, a revisar as anotações todos os dias enquanto estão frescas, porque até trinta minutos de revisão diária fazem uma grande diferença, e a fazer perguntas quando não entendem, porque os estudantes diligentes são curiosos."
+   },
+   {
+    "question": "Quais são as doze práticas de vida?",
+    "answer": "O livro termina com doze práticas para seguir em frente com maturidade em Cristo. Começam com iniciar cada dia com Deus em oração e nas Escrituras, nem que seja por cinco minutos, e manter-se constante na oração como uma amizade, não como um dever, e terminam com sonhar grande e confiar a Deus o seu futuro, sem nunca pensar que você é pequeno ou jovem demais para fazer diferença."
+   }
+  ],
   "publication_year": 2026,
   "source_type": "ai_translation",
   "source_url": "",

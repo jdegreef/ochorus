@@ -12,7 +12,32 @@
   "cover_title": "Corajosos por Deus",
   "description": "Mais seis histórias verdadeiras de fé, contadas de forma simples para os pequenos leitores: um homem que escondeu a Bíblia num travesseiro para salvá-la; uma esposa e uma irmã que foram morar no meio do próprio povo que tinha matado os homens que elas amavam; um homem santo descalço que atravessou o Himalaia por Jesus; uma senhora que conquistou as crianças da China com biscoitos; uma médica que confiou em Deus no escuro; e um homem que incendiou a África Oriental. O terceiro livro de Corajosos por Deus.",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "O que é Corajosos por Deus: Livro Três?",
+    "answer": "É o terceiro livro de Corajosos por Deus, histórias verdadeiras de fé contadas com simplicidade para leitores jovens. Suas seis histórias falam de Adoniram Judson, Jim e Elisabeth Elliot, Sundar Singh, Lottie Moon, Helen Roseveare e Simeon Nsibambi, pessoas que confiaram em Deus no perigo, na perda e na dificuldade."
+   },
+   {
+    "question": "Como um travesseiro salvou a Bíblia?",
+    "answer": "Adoniram Judson partiu dos Estados Unidos para a Birmânia em 1812 e passou anos traduzindo a Bíblia inteira para o birmanês. Quando veio a guerra, ele foi preso, e as preciosas páginas corriam perigo. Sua esposa Ann as costurou dentro de um travesseiro duro e cheio de caroços e o levou para ele. Os guardas não deram atenção àquele travesseiro feio, então ele dormiu toda noite sobre a Bíblia, e ela foi salva."
+   },
+   {
+    "question": "O que aconteceu com Jim e Elisabeth Elliot?",
+    "answer": "Jim Elliot e quatro amigos queriam que o povo waorani, nas selvas do Equador, ouvisse falar de Jesus. Em 1956 os cinco homens foram mortos a golpes de lança num banco de areia. Para o mundo pareceu um desperdício trágico, mas Elisabeth Elliot, junto com a irmã de um dos outros homens, foi depois morar entre as mesmas pessoas que os haviam matado, e muitos passaram a seguir a Jesus."
+   },
+   {
+    "question": "Quem foi Sundar Singh?",
+    "answer": "Sundar Singh foi um homem santo indiano que passou a seguir Jesus depois que Cristo lhe apareceu. Ele atravessou o Himalaia descalço até o Tibete, uma terra perigosa para um cristão, onde foi espancado e certa vez dado como morto. As pessoas o chamavam de apóstolo dos pés sangrentos. Em 1929 partiu mais uma vez para o Tibete e nunca mais foi visto."
+   },
+   {
+    "question": "Quais são as histórias de Lottie Moon e Helen Roseveare?",
+    "answer": "Lottie Moon foi para a China e conquistou o coração das crianças com pratos de biscoitos, dando tudo o que tinha pelo povo que amava; os cristãos ainda se lembram dela todo Natal. Helen Roseveare era uma brilhante médica inglesa que foi para o Congo, foi feita prisioneira e maltratada durante uma rebelião violenta e depois, já livre e recuperada, decidiu voltar para continuar curando e formar médicos africanos."
+   },
+   {
+    "question": "Quem foi Simeon Nsibambi?",
+    "answer": "Simeon Nsibambi foi um ugandense cujo fogo por Deus contagiou outros, que o receberam dele e o passaram de aldeia em aldeia e de país em país. Isso se tornou o grande Avivamento da África Oriental, que se espalhou por Uganda, Ruanda, Quênia e Tanzânia e transformou centenas de milhares de vidas."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

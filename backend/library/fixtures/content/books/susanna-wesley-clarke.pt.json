@@ -10,7 +10,40 @@
   "title": "Susanna Wesley",
   "subtitle": "Uma Biografia por Eliza Clarke",
   "description": "A biografia de Susanna Wesley, mãe de John e Charles Wesley, escrita por Eliza Clarke — cujo lar ordenado e ensino paciente em Epworth ajudaram a formar duas das grandes figuras do cristianismo inglês. Acompanha-a do nascimento à viuvez: o seu casamento, o seu método de educar os filhos, o incêndio do presbitério, e as provações e a fé constante dos seus últimos anos. Um retrato de piedade serena e perseverante em meio às dificuldades.",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Do que trata esta biografia de Susanna Wesley?",
+    "answer": "É a vida de Susanna Wesley escrita por Eliza Clarke. Susanna foi a mãe de John e Charles Wesley, e seu lar organizado e seu ensino paciente em Epworth ajudaram a formar duas das grandes figuras do cristianismo inglês. O livro a acompanha desde o nascimento, passando pelo casamento, pela criação disciplinada de uma família numerosa, pelas provações e pela fé, até sua influência duradoura sobre os filhos que lideraram o avivamento evangélico."
+   },
+   {
+    "question": "Quem foi Susanna Wesley?",
+    "answer": "Susanna Wesley (1669–1742) foi uma inglesa lembrada sobretudo como a mãe de John Wesley, fundador do metodismo, e de Charles Wesley, o grande compositor de hinos. Mulher de mente forte e profunda piedade, criou uma família numerosa em circunstâncias difíceis na casa paroquial de Epworth, e seu ensino metódico e sua influência espiritual moldaram profundamente seus filhos famosos."
+   },
+   {
+    "question": "Por que ela é chamada de «mãe do metodismo»?",
+    "answer": "Porque seu lar organizado e disciplinado e a cuidadosa formação espiritual dos filhos lançaram os alicerces de caráter e devoção sobre os quais John e Charles Wesley construíram. Sua maneira metódica de criar e ensinar a família, e sua própria fé firme, moldaram tanto os homens que lideraram o avivamento metodista que ela é muitas vezes honrada como sua mãe espiritual."
+   },
+   {
+    "question": "Como era o seu lar em Epworth?",
+    "answer": "Organizado, disciplinado e devoto, apesar da pobreza, das dificuldades e do grande número de filhos. Susanna dava a cada filho atenção cuidadosa e instrução regular, dirigia a casa por regras estabelecidas e mantinha nela uma vida espiritual séria. Esse lar disciplinado e de oração foi o terreno onde nasceram o caráter e os hábitos que marcaram seus filhos famosos."
+   },
+   {
+    "question": "Que dificuldades ela enfrentou?",
+    "answer": "Muitas: pobreza, um marido difícil e muitas vezes ausente, a morte de vários filhos, um incêndio na casa paroquial que quase levou o pequeno John, e o desgaste comum de criar uma família numerosa com poucos recursos. A biografia mostra sua fé e sua firmeza nessas provações, e é em parte por isso que sua história tem sido valorizada como exemplo de perseverança piedosa."
+   },
+   {
+    "question": "Como ela influenciou John e Charles Wesley?",
+    "answer": "De forma profunda e duradoura. O ensino metódico de Susanna, sua insistência na disciplina e na religião pessoal, e sua própria fé robusta moldaram o caráter e as convicções dos filhos desde a infância. John, em especial, se correspondia com ela sobre assuntos espirituais já adulto e valorizava seus conselhos, e o «método» disciplinado que deu nome ao metodismo devia muito ao lar que ela construiu."
+   },
+   {
+    "question": "Quem deveria ler esta biografia?",
+    "answer": "Quem se interessa pelas raízes do metodismo e do avivamento evangélico, pela história da vida familiar cristã ou pelas mulheres muitas vezes esquecidas por trás de grandes movimentos. Oferece tanto um retrato inspirador de uma mulher devota e capaz quanto uma visão do lar que ajudou a formar John e Charles Wesley."
+   },
+   {
+    "question": "Por onde começar a ler?",
+    "answer": "Pelo começo, acompanhando a vida de Susanna em ordem, desde a infância, passando pelo casamento, pela maternidade e pelos últimos anos. Como biografia contínua, foi feita para ser lida em sequência, para que o leitor veja como o caráter e a fé dela se desenvolveram e como seu lar organizado veio a moldar os filhos que transformaram o cristianismo inglês."
+   }
+  ],
   "publication_year": 1886,
   "source_type": "ai_translation",
   "source_url": "",

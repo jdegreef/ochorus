@@ -12,7 +12,32 @@
   "cover_byline": "Andrew Murray",
   "description": "Um guia conciso e fiel ao coração da mensagem de Andrew Murray — o permanecer em Cristo, a humildade como raiz de toda graça, a entrega absoluta, a espera em Deus e a escola de oração — e à única verdade que está por baixo de tudo isso: a criatura vive de receber, e a vida cristã é a própria vida de Cristo recebida momento a momento. Dezesseis capítulos breves, cada um terminando com perguntas e uma oração, escritos pela Ochorus para acompanhar as próprias obras de Murray, que estão em domínio público e às quais o leitor é calorosamente convidado a recorrer diretamente.",
   "about_html": "<p>Este não é um livro de Andrew Murray. É um guia sobre ele — uma obra independente de exposição e apreciação, escrita pela Ochorus, que reúne o coração do seu ensino em dezesseis capítulos breves para o leitor comum, com um capítulo sobre a sua vida, uma conclusão e um guia dos seus livros.</p><p>O único tema de Murray era a dependência. Um ramo não tem vida própria; recebe tudo da videira. Dessa única imagem, tirada dos lábios de Cristo em João 15, nasceu todo o seu ensino: a humildade como a criatura que toma o seu verdadeiro lugar, a entrega como o consentimento em ser sustentado, a espera em Deus como a dependência transformada em hábito, e a oração e a intercessão como a dependência que fala por nós mesmos e pelo mundo. Este volume segue esse fio desde os vinhedos do Cabo até a câmara interior, pondera com honestidade os pontos em que ele deve ser lido com cuidado — sobretudo o seu ensino sobre a cura divina — e termina cada capítulo onde ele terminava quase todos os seus: com algumas perguntas e uma oração.</p><p>Os escritos do próprio Murray estão em domínio público e disponíveis gratuitamente, e cada capítulo deste livro os menciona para que o leitor possa ir à fonte; doze deles estão na biblioteca da Ochorus. Este guia é oferecido apenas para abrir a porta. As citações bíblicas desta edição em português são da Bíblia Livre para o Mundo, e ele não tem a pretensão de substituir as páginas do próprio Murray, vagarosas e cheias de oração.</p>",
-  "qa": [],
+  "qa": [
+   {
+    "question": "O que é Os ensinamentos essenciais de Andrew Murray?",
+    "answer": "É um guia breve ao coração do ensino de Andrew Murray, escrito como complemento aos seus próprios livros. Seus capítulos tratam de permanecer em Cristo, humildade, entrega absoluta, o cristão carnal e o espiritual, o Espírito que habita em nós, santidade, amor, esperar em Deus, a escola de oração, o pecado de não orar e a intercessão; cada um termina com perguntas e uma oração."
+   },
+   {
+    "question": "Quem foi Andrew Murray?",
+    "answer": "Andrew Murray nasceu em 9 de maio de 1828 em Graaff-Reinet, na Colônia do Cabo, na África do Sul, filho de um ministro escocês da Igreja Reformada Holandesa que orava com frequência por um avivamento na África do Sul. Aos dez anos foi mandado com o irmão para a Escócia para estudar. Tornou-se ministro reformado holandês na África do Sul, e por mais de um século seus pequenos livros têm sido lidos em todos os continentes."
+   },
+   {
+    "question": "O que significa permanecer em Cristo?",
+    "answer": "O livro diz que, se Murray tivesse de resumir a vida cristã em duas palavras, usaria as que Jesus disse na noite antes de morrer: «Permanecei em mim», de João 15:4. Seu primeiro livro famoso, Permanecei em Cristo, foi escrito para jovens crentes que, depois do avivamento de Worcester, tinham começado bem e não sabiam como continuar."
+   },
+   {
+    "question": "Por que a humildade é tão central para Murray?",
+    "answer": "O livro explica que os livros mais penetrantes de Murray não começam pelo pecado, mas pela criação, pelo verdadeiro lugar da criatura diante de Deus. Em Humildade ele ensina que o orgulho é a raiz do pecado e a humildade a raiz de toda graça, e chama o leitor a olhar para Cristo, que se esvaziou a si mesmo, até que o próprio orgulho seja exposto."
+   },
+   {
+    "question": "O que Murray ensinou sobre a intercessão?",
+    "answer": "Murray acreditava que a forma mais elevada de oração é a intercessão, a oração pelos outros, e que a tarefa missionária da igreja dependia dela mais do que do dinheiro, da organização ou até dos obreiros. Partindo de Ezequiel 22:30, onde Deus buscou alguém que se colocasse na brecha, o livro mostra como seu ensino sobre o quarto secreto se estendia ao mundo inteiro."
+   },
+   {
+    "question": "Por onde começar a ler Andrew Murray?",
+    "answer": "O guia de leitura do livro recomenda começar com Com Cristo na Escola de Oração (1885), trinta e uma lições curtas sobre as palavras de Jesus a respeito da oração, uma para cada dia do mês. Depois sugere Humildade, doze capítulos breves para ler devagar, e Permanecei em Cristo, trinta e uma leituras curtas para jovens crentes."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",
