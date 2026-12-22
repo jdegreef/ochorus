@@ -28,25 +28,43 @@ describe('describeViolation', () => {
 	});
 
 	it('ignores extensions, by blocked URL or by source file', () => {
-		expect(v({ effectiveDirective: 'script-src', blockedURI: 'chrome-extension://abc/x.js' })).toBeNull();
 		expect(
-			v({ effectiveDirective: 'script-src', blockedURI: 'inline', sourceFile: 'moz-extension://x/c.js' })
+			v({ effectiveDirective: 'script-src', blockedURI: 'chrome-extension://abc/x.js' })
+		).toBeNull();
+		expect(
+			v({
+				effectiveDirective: 'script-src',
+				blockedURI: 'inline',
+				sourceFile: 'moz-extension://x/c.js'
+			})
 		).toBeNull();
 	});
 
 	it('reports inline code only when it ran from this origin', () => {
 		expect(
-			v({ effectiveDirective: 'script-src-elem', blockedURI: 'inline', sourceFile: `${ORIGIN}/books/x/` })
+			v({
+				effectiveDirective: 'script-src-elem',
+				blockedURI: 'inline',
+				sourceFile: `${ORIGIN}/books/x/`
+			})
 		).toEqual({ directive: 'script-src-elem', blocked: 'inline' });
-		expect(v({ effectiveDirective: 'script-src', blockedURI: 'inline', sourceFile: '' })).toBeNull();
+		expect(
+			v({ effectiveDirective: 'script-src', blockedURI: 'inline', sourceFile: '' })
+		).toBeNull();
 	});
 
 	it('ignores schemes with nothing to fix, and report-only policies', () => {
 		expect(v({ effectiveDirective: 'img-src', blockedURI: 'data' })).toBeNull();
-		expect(v({ effectiveDirective: 'img-src', blockedURI: 'blob:https://ochorus.com/1' })).toBeNull();
+		expect(
+			v({ effectiveDirective: 'img-src', blockedURI: 'blob:https://ochorus.com/1' })
+		).toBeNull();
 		expect(
 			describeViolation(
-				{ disposition: 'report', effectiveDirective: 'img-src', blockedURI: 'https://a.example/' } as never,
+				{
+					disposition: 'report',
+					effectiveDirective: 'img-src',
+					blockedURI: 'https://a.example/'
+				} as never,
 				ORIGIN
 			)
 		).toBeNull();
@@ -71,10 +89,14 @@ describe('armCspReports', () => {
 		t.fire({ effectiveDirective: 'connect-src', blockedURI: 'https://x.supabase.co/rest' });
 		await flush();
 		expect(sdk.captureMessage).toHaveBeenCalledTimes(1);
-		expect(sdk.captureMessage).toHaveBeenCalledWith('CSP blocked connect-src: https://x.supabase.co', {
-			level: 'warning',
-			tags: { csp_directive: 'connect-src', csp_blocked: 'https://x.supabase.co' }
-		});
+		expect(sdk.captureMessage).toHaveBeenCalledWith(
+			'CSP blocked connect-src: https://x.supabase.co',
+			{
+				level: 'warning',
+				tags: { csp_directive: 'connect-src', csp_blocked: 'https://x.supabase.co' },
+				fingerprint: ['csp', 'connect-src', 'https://x.supabase.co']
+			}
+		);
 	});
 
 	it(`stops after ${MAX_REPORTS} reports on one page`, async () => {
@@ -90,7 +112,11 @@ describe('armCspReports', () => {
 
 	it('never throws when the SDK fails to load', async () => {
 		const t = fakeTarget();
-		armCspReports({ load: () => Promise.reject(new Error('offline')), origin: ORIGIN, target: t as never });
+		armCspReports({
+			load: () => Promise.reject(new Error('offline')),
+			origin: ORIGIN,
+			target: t as never
+		});
 		t.fire({ effectiveDirective: 'img-src', blockedURI: 'https://a.example/' });
 		await flush();
 	});

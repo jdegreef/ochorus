@@ -21,7 +21,7 @@
 export interface MessageSdk {
 	captureMessage(
 		message: string,
-		context?: { level?: 'warning'; tags?: Record<string, string> }
+		context?: { level?: 'warning'; tags?: Record<string, string>; fingerprint?: string[] }
 	): unknown;
 }
 
@@ -87,7 +87,12 @@ export function armCspReports({ load, origin, target = document }: CspReportOpti
 			.then((sdk) =>
 				sdk.captureMessage(`CSP blocked ${found.directive}: ${found.blocked}`, {
 					level: 'warning',
-					tags: { csp_directive: found.directive, csp_blocked: found.blocked }
+					tags: { csp_directive: found.directive, csp_blocked: found.blocked },
+					// One issue per (directive, blocked host). Sentry would otherwise
+					// group by the stack, whose minified function name changes with
+					// every build, so each deploy opened a "new" issue for the same
+					// blocked site (OCHORUS-WEB-1A "Module.mu", then -1K "Module.su").
+					fingerprint: ['csp', found.directive, found.blocked]
 				})
 			)
 			// Offline or blocked: nothing to report to, and a reporter must never throw.
