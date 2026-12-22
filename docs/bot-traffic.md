@@ -128,8 +128,11 @@ the site's capacity. What was wrong when this was written:
    the four threads can be running requests from bulk clients (scripts,
    unknown or unverified bots, missing User-Agent). A third gets an immediate
    503 with `Retry-After: 10` instead of a thread. Browsers, verified
-   Google/Bing, the welcomed search and AI engines, the build (keyed) and the
-   health check never wait. Logged as `crawler lane shed`. 0 turns it off.
+   Google/Bing, the welcomed search and AI engines, the build (its key, or
+   until the key is set its prerender Origin), the uptime probe and the health
+   check never wait. Logged as `crawler lane shed`. 0 turns it off. A scraper
+   that dresses as a browser or as a search engine we don't verify yet gets
+   past it; that is the edge's job (step A–D below).
 4. **robots.txt that never fails:** both hosts' robots.txt now say
    `stale-if-error=2592000` (30 days) with no `s-maxage`, so Cloudflare answers
    with its last good copy while the origin errors. A build test reads the
