@@ -1,8 +1,10 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import {
 	armStaleBuildCheck,
+	failedFile,
 	isHeldForStaleCheck,
 	probeBuild,
+	probeFile,
 	type StaleBuildOptions
 } from './staleBuild';
 
@@ -123,6 +125,38 @@ describe('armStaleBuildCheck', () => {
 		expect(reporterSees(error)).toBe(true);
 	});
 
+	it('keeps a current build’s failure held when the file loads on a second try', async () => {
+		for (const there of [true, null]) {
+			const refetch = vi.fn(async () => there);
+			const { target, report } = arm({ check: async () => false, refetch });
+			const { error } = preloadError(target);
+			reporterSees(error);
+			await settle();
+			// The reader's connection dropped one request (or is down): not ours.
+			expect(refetch).toHaveBeenCalledExactlyOnceWith(error);
+			expect(report).not.toHaveBeenCalled();
+			expect(reporterSees(error)).toBe(false);
+			disarm?.();
+		}
+	});
+
+	it('reports a file the current build really lacks', async () => {
+		const { target, report } = arm({ check: async () => false, refetch: async () => false });
+		const { error } = preloadError(target);
+		reporterSees(error);
+		await settle();
+		expect(report).toHaveBeenCalledExactlyOnceWith(error);
+		expect(reporterSees(error)).toBe(true);
+	});
+
+	it('never refetches for a stale build', async () => {
+		const refetch = vi.fn(async () => false);
+		const { target } = arm({ refetch });
+		preloadError(target);
+		await settle();
+		expect(refetch).not.toHaveBeenCalled();
+	});
+
 	it('holds nothing it was not handed', () => {
 		expect(isHeldForStaleCheck(new Error('unrelated'))).toBe(false);
 		expect(isHeldForStaleCheck(null)).toBe(false);
@@ -152,5 +186,71 @@ describe('probeBuild', () => {
 		const fetcher = vi.fn(respond({ version: 'a' }));
 		await probeBuild('/_app/version.json', 'a', fetcher);
 		expect(fetcher).toHaveBeenCalledWith('/_app/version.json', { cache: 'no-store' });
+	});
+});
+
+describe('failedFile', () => {
+	const ORIGIN = 'https://ochorus.com';
+
+	it('reads the file from Chrome’s import failure and Vite’s CSS one', () => {
+		const js = `${ORIGIN}/_app/immutable/chunks/dSTyPwLr.js`;
+		const css = `${ORIGIN}/_app/immutable/assets/EmptyArt.WJY3VlZi.css`;
+		const imp = new TypeError(`Failed to fetch dynamically imported module: ${js}`);
+		expect(failedFile(imp, ORIGIN)).toBe(js);
+		expect(failedFile(new Error(`Unable to preload CSS for ${css}`), ORIGIN)).toBe(css);
+	});
+
+	it('names nothing it should not fetch', () => {
+		expect(failedFile(new TypeError('Importing a module script failed.'), ORIGIN)).toBeNull();
+		const elsewhere = new TypeError(
+			'Failed to fetch dynamically imported module: https://x.io/_app/a.js'
+		);
+		expect(failedFile(elsewhere, ORIGIN)).toBeNull();
+		const notBuild = new TypeError(`Failed to fetch dynamically imported module: ${ORIGIN}/api/x`);
+		expect(failedFile(notBuild, ORIGIN)).toBeNull();
+		expect(failedFile('a string', ORIGIN)).toBeNull();
+	});
+});
+
+describe('probeFile', () => {
+	const ORIGIN = 'https://ochorus.com/_app/immutable';
+	/** A server holding `files` ({url: body}); anything else is a 404. */
+	const serve = (files: Record<string, string>, type = 'text/javascript') =>
+		vi.fn(async (url: string) =>
+			url in files
+				? new Response(files[url], { headers: { 'content-type': type } })
+				: new Response('', { status: 404 })
+		) as unknown as typeof fetch & ReturnType<typeof vi.fn>;
+
+	it('loads the file and every file it imports, as the browser would', async () => {
+		const fetcher = serve({
+			[`${ORIGIN}/nodes/7.js`]: 'import{a as e}from"../chunks/A.js";import"../chunks/B.js";',
+			[`${ORIGIN}/chunks/A.js`]: 'export{x}from"./B.js";const l=()=>import("./Lazy.js");',
+			[`${ORIGIN}/chunks/B.js`]: 'export const b=1;'
+		});
+		expect(await probeFile(`${ORIGIN}/nodes/7.js`, fetcher)).toBe(true);
+		// Each once, never the lazy one, with the normal cache (no init).
+		expect(fetcher.mock.calls).toEqual([
+			[`${ORIGIN}/nodes/7.js`],
+			[`${ORIGIN}/chunks/A.js`],
+			[`${ORIGIN}/chunks/B.js`]
+		]);
+	});
+
+	it('finds a missing file under the one the error names', async () => {
+		const fetcher = serve({ [`${ORIGIN}/nodes/7.js`]: 'import"../chunks/Gone.js";' });
+		expect(await probeFile(`${ORIGIN}/nodes/7.js`, fetcher)).toBe(false);
+	});
+
+	it('calls a page in a file’s place missing', async () => {
+		const fetcher = serve({ [`${ORIGIN}/a.css`]: '<html>' }, 'text/html; charset=utf-8');
+		expect(await probeFile(`${ORIGIN}/a.css`, fetcher)).toBe(false);
+	});
+
+	it('says null when the server cannot be reached', async () => {
+		const offline = (async () => {
+			throw new TypeError('Failed to fetch');
+		}) as unknown as typeof fetch;
+		expect(await probeFile(`${ORIGIN}/a.js`, offline)).toBeNull();
 	});
 });
