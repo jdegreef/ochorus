@@ -77,22 +77,54 @@ export function failedFile(error: unknown, origin: string): string | null {
 	}
 }
 
+/** A JS module's static imports (`import"./a.js"`, `from"./b.js"`), as Vite
+ *  writes them; `import("./c.js")` is lazy, not part of this load. */
+const STATIC_IMPORT = /\b(?:import|from)\s*["']([^"']+\.js)["']/g;
+
+/** Files one probe may fetch: a route's graph is a few dozen at most. */
+export const PROBE_LIMIT = 60;
+
 /**
- * Fetch a build file again: `true` when it is there now (the first attempt was
- * the reader's connection failing), `false` when the server says it is not (a
- * real gap in the live build: no route serves HTML in its place, so a 404 or an
- * HTML answer is a missing file), `null` when the server cannot be reached.
+ * Load a build file again, and every file it statically imports, as the
+ * browser would: a GET with the normal cache, through the service worker.
+ * The import's error names only the module it started from, though the request
+ * that failed may have been any file under it. `true` when they all load now
+ * (the first attempt was the reader's connection failing), `false` when the
+ * server says one is not there (a real gap in the live build: no route serves
+ * HTML in a file's place, so a 404 or an HTML answer is a missing file), `null`
+ * when the server cannot be reached or the graph is too big to walk.
  */
 export async function probeFile(
 	url: string,
 	fetcher: typeof fetch = fetch
 ): Promise<boolean | null> {
-	try {
-		const res = await fetcher(url, { method: 'HEAD', cache: 'no-store' });
-		return res.ok && !(res.headers.get('content-type') ?? '').includes('text/html');
-	} catch {
-		return null;
+	const seen = new Set<string>([url]);
+	const queue = [url];
+	while (queue.length) {
+		const next = queue.shift()!;
+		let res: Response;
+		try {
+			res = await fetcher(next);
+		} catch {
+			return null;
+		}
+		if (!res.ok || (res.headers.get('content-type') ?? '').includes('text/html')) return false;
+		if (!next.endsWith('.js')) continue;
+		let text: string;
+		try {
+			text = await res.text();
+		} catch {
+			return null;
+		}
+		for (const [, spec] of text.matchAll(STATIC_IMPORT)) {
+			const dep = new URL(spec, next).href;
+			if (seen.has(dep)) continue;
+			if (seen.size >= PROBE_LIMIT) return null;
+			seen.add(dep);
+			queue.push(dep);
+		}
 	}
+	return true;
 }
 
 const held = new WeakSet<object>();

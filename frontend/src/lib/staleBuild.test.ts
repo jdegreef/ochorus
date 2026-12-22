@@ -213,26 +213,44 @@ describe('failedFile', () => {
 });
 
 describe('probeFile', () => {
-	const respond = (ok: boolean, type = 'text/javascript') =>
-		(async () => ({
-			ok,
-			headers: new Headers({ 'content-type': type })
-		})) as unknown as typeof fetch;
+	const ORIGIN = 'https://ochorus.com/_app/immutable';
+	/** A server holding `files` ({url: body}); anything else is a 404. */
+	const serve = (files: Record<string, string>, type = 'text/javascript') =>
+		vi.fn(async (url: string) =>
+			url in files
+				? new Response(files[url], { headers: { 'content-type': type } })
+				: new Response('', { status: 404 })
+		) as unknown as typeof fetch & ReturnType<typeof vi.fn>;
 
-	it('tells a file that is there from one that is not', async () => {
-		expect(await probeFile('/_app/a.js', respond(true))).toBe(true);
-		expect(await probeFile('/_app/a.js', respond(false))).toBe(false);
-		// A page in its place is not the file.
-		expect(await probeFile('/_app/a.js', respond(true, 'text/html; charset=utf-8'))).toBe(false);
+	it('loads the file and every file it imports, as the browser would', async () => {
+		const fetcher = serve({
+			[`${ORIGIN}/nodes/7.js`]: 'import{a as e}from"../chunks/A.js";import"../chunks/B.js";',
+			[`${ORIGIN}/chunks/A.js`]: 'export{x}from"./B.js";const l=()=>import("./Lazy.js");',
+			[`${ORIGIN}/chunks/B.js`]: 'export const b=1;'
+		});
+		expect(await probeFile(`${ORIGIN}/nodes/7.js`, fetcher)).toBe(true);
+		// Each once, never the lazy one, with the normal cache (no init).
+		expect(fetcher.mock.calls).toEqual([
+			[`${ORIGIN}/nodes/7.js`],
+			[`${ORIGIN}/chunks/A.js`],
+			[`${ORIGIN}/chunks/B.js`]
+		]);
 	});
 
-	it('says null when the server cannot be reached, and never uses a cached copy', async () => {
+	it('finds a missing file under the one the error names', async () => {
+		const fetcher = serve({ [`${ORIGIN}/nodes/7.js`]: 'import"../chunks/Gone.js";' });
+		expect(await probeFile(`${ORIGIN}/nodes/7.js`, fetcher)).toBe(false);
+	});
+
+	it('calls a page in a file’s place missing', async () => {
+		const fetcher = serve({ [`${ORIGIN}/a.css`]: '<html>' }, 'text/html; charset=utf-8');
+		expect(await probeFile(`${ORIGIN}/a.css`, fetcher)).toBe(false);
+	});
+
+	it('says null when the server cannot be reached', async () => {
 		const offline = (async () => {
 			throw new TypeError('Failed to fetch');
 		}) as unknown as typeof fetch;
-		expect(await probeFile('/_app/a.js', offline)).toBeNull();
-		const fetcher = vi.fn(respond(true));
-		await probeFile('/_app/a.js', fetcher);
-		expect(fetcher).toHaveBeenCalledWith('/_app/a.js', { method: 'HEAD', cache: 'no-store' });
+		expect(await probeFile(`${ORIGIN}/a.js`, offline)).toBeNull();
 	});
 });
