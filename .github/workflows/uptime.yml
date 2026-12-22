@@ -51,6 +51,11 @@ jobs:
             "Books shelf|${SITE%/}/books/|Ochorus"
             "API health (database reachable)|${API}|\"status\":\"ok\""
             "API book record|${API%/api/health/}/api/library/books/genesis/?language=en|\"slug\":\"genesis\""
+            # robots.txt on both hosts: while one answers 5xx, Google stops
+            # crawling that host. The text proves it is the real file, not an
+            # error page or a challenge.
+            "Site robots.txt|${SITE%/}/robots.txt|Sitemap: "
+            "API robots.txt|${API%/api/health/}/robots.txt|Allow: /api/library/"
           )
           failed=(); slow=()
           for c in "${checks[@]}"; do

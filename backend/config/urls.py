@@ -27,9 +27,17 @@ def robots_txt(_request):
     # were reported "Excluded by 'noindex' tag". Everything else (admin, auth,
     # reading) stays disallowed. Bad bots ignore this either way — that's the
     # CDN's job (docs/egress-cloudflare.md).
-    return HttpResponse(
+    # Cacheable, with stale-if-error: the API restarts on every deploy and has
+    # answered 502 for a minute or so then, and Google stops fetching from a
+    # host whose robots.txt answers 5xx. Cloudflare serves the copy it holds
+    # through that (docs/bot-traffic.md, "robots.txt that never fails").
+    res = HttpResponse(
         "User-agent: *\nAllow: /api/library/\nDisallow: /\n", content_type="text/plain"
     )
+    res["Cache-Control"] = (
+        "public, max-age=3600, stale-while-revalidate=86400, stale-if-error=2592000"
+    )
+    return res
 
 
 urlpatterns = [

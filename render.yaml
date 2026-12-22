@@ -598,6 +598,17 @@ services:
       - path: /_app/immutable/*
         name: Cache-Control
         value: "public, max-age=31536000, immutable"
+      # robots.txt must never fail. Google stops crawling the WHOLE site while
+      # robots.txt answers 5xx (12 h, then its last good copy for up to 30
+      # days), so a few minutes of origin trouble can cost a day of crawling.
+      # `stale-if-error` lets Cloudflare answer with the copy it holds while
+      # Render errors. No `s-maxage` here: on Cloudflare an s-maxage switches
+      # BOTH stale directives off (developers.cloudflare.com/cache/concepts/
+      # cache-control), so max-age=300 is the edge's TTL as well — a changed
+      # robots.txt still reaches Google within five minutes of its deploy.
+      - path: /robots.txt
+        name: Cache-Control
+        value: "public, max-age=300, stale-while-revalidate=86400, stale-if-error=2592000"
       - path: /covers/*
         name: Cache-Control
         value: "public, max-age=3600, s-maxage=300, stale-while-revalidate=2592000"

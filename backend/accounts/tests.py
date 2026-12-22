@@ -379,6 +379,12 @@ class RobotsTxtTests(TestCase):
         lines = res.content.decode().splitlines()
         self.assertEqual(lines, ["User-agent: *", "Allow: /api/library/", "Disallow: /"])
 
+    def test_the_edge_may_serve_a_stale_copy_while_the_api_errors(self):
+        # A 5xx robots.txt stops Google fetching from this host at all.
+        cache = APIClient().get("/robots.txt")["Cache-Control"]
+        self.assertIn("stale-if-error=", cache)
+        self.assertNotIn("s-maxage", cache)  # on Cloudflare it disables stale-if-error
+
 
 class HealthEndpointTests(TestCase):
     """/api/health/ is Render's liveness probe AND the content fingerprint the

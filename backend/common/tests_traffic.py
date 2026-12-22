@@ -6,11 +6,13 @@ from unittest import mock
 
 from django.test import RequestFactory, SimpleTestCase, override_settings
 
-from common import traffic
+from common import crawlers, traffic
 
 LIBRARY = "/api/library/languages/"
 KEY = "k" * 64
 GOOGLEBOT = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+GOOGLE_IP = "66.249.66.1"  # Googlebot's classic range, in the snapshot
+CLOUDFLARE_EDGE = "172.68.175.124"  # an edge the census logged as a "caller"
 
 
 class ClassifyTests(SimpleTestCase):
@@ -92,9 +94,16 @@ class CapTests(SimpleTestCase):
         for _ in range(5):
             self.assertNotEqual(self.get(**{"x-ochorus-key": KEY}).status_code, 429)
             self.assertNotEqual(self.get("/api/health/").status_code, 429)
-            for ua in [GOOGLEBOT, "Mozilla/5.0 (compatible; OAI-SearchBot/1.0)"]:
-                res = self.get(**{"user-agent": ua})
-                self.assertNotEqual(res.status_code, 429, ua)
+            res = self.get(addr=GOOGLE_IP, **{"user-agent": GOOGLEBOT})
+            self.assertNotEqual(res.status_code, 429)
+            res = self.get(
+                **{"user-agent": "Mozilla/5.0 (compatible; OAI-SearchBot/1.0)"}
+            )
+            self.assertNotEqual(res.status_code, 429)
+
+    def test_a_googlebot_from_outside_googles_ranges_is_capped(self):
+        codes = [self.get(**{"user-agent": GOOGLEBOT}).status_code for _ in range(4)]
+        self.assertEqual(codes[-1], 429)
 
     def test_behind_cloudflare_two_proxies_key_on_the_entry_before_the_edge(self):
         req = RequestFactory().get(
@@ -119,3 +128,93 @@ class CapTests(SimpleTestCase):
         with override_settings(API_RATE_LIMIT=0):
             for _ in range(5):
                 self.assertNotEqual(self.get().status_code, 429)
+
+
+class AddressTests(SimpleTestCase):
+    def req(self, **meta):
+        return RequestFactory().get(LIBRARY, **meta)
+
+    def test_behind_a_cloudflare_edge_reads_the_caller_cloudflare_names(self):
+        req = self.req(
+            HTTP_X_FORWARDED_FOR=f"6.6.6.6, {CLOUDFLARE_EDGE}",
+            HTTP_CF_CONNECTING_IP="1.2.3.4",
+        )
+        self.assertEqual(traffic.client_address(req), "1.2.3.4")
+
+    def test_ignores_cf_connecting_ip_unless_the_hop_is_cloudflare(self):
+        req = self.req(
+            HTTP_X_FORWARDED_FOR="9.9.9.9, 5.6.7.8", HTTP_CF_CONNECTING_IP=GOOGLE_IP
+        )
+        self.assertEqual(traffic.client_address(req), "5.6.7.8")
+
+    def test_googlebot_and_bingbot_are_verified_by_address(self):
+        self.assertEqual(traffic.verified_family(GOOGLEBOT, GOOGLE_IP), "googlebot")
+        self.assertEqual(
+            traffic.verified_family(GOOGLEBOT, "1.2.3.4"), "googlebot:unverified"
+        )
+        self.assertEqual(
+            traffic.verified_family("Mozilla/5.0 (compatible; bingbot/2.0)", "1.2.3.4"),
+            "bingbot:unverified",
+        )
+        # Families we don't verify pass through unchanged.
+        self.assertEqual(traffic.verified_family("curl/8", GOOGLE_IP), "script:curl")
+
+
+class SnapshotTests(SimpleTestCase):
+    def test_the_bundled_ranges_hold_every_provider(self):
+        ranges = crawlers._Ranges()
+        self.assertGreater(len(ranges.providers["google"]), 50)
+        self.assertGreater(len(ranges.providers["bing"]), 5)
+        self.assertTrue(crawlers.is_cloudflare(CLOUDFLARE_EDGE))
+        self.assertFalse(crawlers.is_cloudflare("not an address"))
+
+    def test_tests_never_fetch(self):
+        with mock.patch.object(crawlers, "_get") as get:
+            crawlers.is_verified("googlebot", "8.8.8.8")
+        get.assert_not_called()
+
+
+@override_settings(CRAWLER_LANE_BULK_SLOTS=1, API_GUARD_MODE="off")
+class LaneTests(SimpleTestCase):
+    databases = "__all__"
+
+    def setUp(self):
+        self.lane = traffic._Lane()
+        patcher = mock.patch.object(traffic, "_lane", self.lane)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def get(self, ua, path=LIBRARY, addr="1.2.3.4", **headers):
+        return self.client.get(
+            path, headers={"user-agent": ua, **headers}, REMOTE_ADDR=addr
+        )
+
+    def test_a_bulk_request_past_the_slots_gets_503_with_retry_after(self):
+        self.lane.running = 1  # one scraper request already in flight
+        with self.assertLogs("ochorus.traffic", "WARNING") as logs:
+            res = self.get("python-requests/2.32")
+            self.get("python-requests/2.32")
+        self.assertEqual(res.status_code, 503)
+        self.assertEqual(res["Retry-After"], "10")
+        self.assertEqual(len(logs.output), 1)  # once a minute per family
+        self.assertIn("crawler lane shed script:python", logs.output[0])
+        self.assertEqual(self.get(GOOGLEBOT).status_code, 503)  # a fake one
+
+    def test_readers_googlebot_the_build_and_the_health_check_never_wait(self):
+        self.lane.running = 1
+        browser = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1) Safari/604.1"
+        self.assertNotEqual(self.get(browser).status_code, 503)
+        self.assertNotEqual(self.get(GOOGLEBOT, addr=GOOGLE_IP).status_code, 503)
+        with override_settings(API_SERVICE_KEYS=[KEY]):
+            res = self.get("node", **{"x-ochorus-key": KEY})
+        self.assertNotEqual(res.status_code, 503)
+        self.assertNotEqual(self.get("", path="/api/health/").status_code, 503)
+
+    def test_a_slot_is_given_back_when_the_request_ends(self):
+        self.assertNotEqual(self.get("python-requests/2.32").status_code, 503)
+        self.assertEqual(self.lane.running, 0)
+
+    def test_zero_turns_the_lane_off(self):
+        self.lane.running = 5
+        with override_settings(CRAWLER_LANE_BULK_SLOTS=0):
+            self.assertNotEqual(self.get("python-requests/2.32").status_code, 503)

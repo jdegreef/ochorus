@@ -80,10 +80,9 @@ The census added in this change (below) fills the gap from now on.
 8. **Put api.ochorus.com behind the same zone** (docs/egress-cloudflare.md):
    the cache rule makes the bot reads that remain edge hits, and the rate-limit
    rule is checked against the real client address before Render sees it.
-   Remember the build carve-out in that doc, or deploys fail, and change
-   `NUM_PROXIES` from 1 to 2 in `backend/config/settings.py` first (ask a
-   thread to do it): otherwise the API's cap and throttles see every reader as
-   Cloudflare's address.
+   Remember the build carve-out in that doc, or deploys fail. (Done by
+   2026-12-22. `NUM_PROXIES` stays 1: the API now reads the caller from
+   `CF-Connecting-IP` when the hop is a Cloudflare edge — see below.)
 9. **Check Google's crawl stats** (Search Console → Settings → Crawl stats):
    if "Image" is a large share, covers are the bandwidth, and step 7's cache
    rule is the fix, not blocking Googlebot-Image (cover thumbnails in image
@@ -92,3 +91,73 @@ The census added in this change (below) fills the gap from now on.
 **Not recommended:** blocking or slowing Googlebot, Bingbot, Yandex, Baidu,
 Naver or the AI answer engines; the SEO and AEO work depends on them. A
 `Crawl-delay` is ignored by Google and only slows Bing's pickup of new pages.
+
+## Googlebot's own lane, and a robots.txt that never fails (2026-12-22)
+
+Google recovery is the top priority, so Google's crawler gets first claim on
+the site's capacity. What was wrong when this was written:
+
+- **The API couldn't tell callers apart.** api.ochorus.com went behind
+  Cloudflare, so the address the API saw was a Cloudflare edge: the census's
+  "top addresses" were 172.68.x / 104.22.x edges, and the per-address cap and
+  every DRF throttle (search, chapter batches…) counted all the readers near
+  one edge as ONE caller. Enforcing the guard would have 429'd real readers.
+- **"Googlebot" was taken on its word.** Any scraper writing that User-Agent
+  was uncapped.
+- **Nothing reserved capacity.** The API is one worker with four threads; four
+  slow scraper requests in flight made Googlebot's render wait behind them.
+- **robots.txt could fail with its host.** Its Cache-Control carried
+  `s-maxage`, and on Cloudflare `s-maxage` turns `stale-if-error` and
+  `stale-while-revalidate` off, so an origin 5xx went straight to Google. While
+  robots.txt answers 5xx (or 429) Google stops crawling the whole host for 12
+  hours, then falls back to its last good copy for up to 30 days. The API
+  restarts on every deploy (502s for about a minute).
+
+**Done in code:**
+
+1. **The real caller's address** (`common/traffic.client_address`): when the
+   hop in front of Render is in Cloudflare's published ranges, the caller is
+   `CF-Connecting-IP` (Cloudflare overwrites any value a client sends). DRF's
+   throttles use the same address (`common/throttling.py`).
+2. **Verified Googlebot and Bingbot** (`common/crawlers.py`): a Google or Bing
+   User-Agent counts only from that engine's published address ranges. The
+   ranges ship as `common/crawler_ranges.json` and the API refreshes them from
+   Google and Bing once a day. A fake one is `googlebot:unverified` in the
+   census, and capped like any other caller.
+3. **The crawler lane** (`CRAWLER_LANE_BULK_SLOTS`, default 2): at most two of
+   the four threads can be running requests from bulk clients (scripts,
+   unknown or unverified bots, missing User-Agent). A third gets an immediate
+   503 with `Retry-After: 10` instead of a thread. Browsers, verified
+   Google/Bing, the welcomed search and AI engines, the build (keyed) and the
+   health check never wait. Logged as `crawler lane shed`. 0 turns it off.
+4. **robots.txt that never fails:** both hosts' robots.txt now say
+   `stale-if-error=2592000` (30 days) with no `s-maxage`, so Cloudflare answers
+   with its last good copy while the origin errors. A build test reads the
+   shipped file the way Google does (`routes/robots.txt/robots.test.ts`):
+   Googlebot must reach every content page and the file must stay small. The
+   uptime check now fetches both robots.txt files every 15 minutes and opens an
+   issue if either fails.
+
+**For James, in Cloudflare (about 10 minutes, both hosts are in the ochorus.com zone):**
+
+A. **Let verified crawlers past every rule.** Security → WAF → Custom rules →
+   Create, name it "Verified crawlers first", expression `(cf.client.bot)`,
+   action **Skip**: tick all remaining custom rules and rate limiting rules
+   (and Super Bot Fight Mode / managed rules where your plan shows them).
+   Drag it to the TOP of the list. Googlebot then can't be challenged or
+   rate-limited by any rule we add later.
+B. **Cache robots.txt so the stale copy exists.** Caching → Cache Rules →
+   Create, expression `(http.request.uri.path eq "/robots.txt")`, Cache
+   eligibility **Eligible for cache**, Edge TTL **Use cache-control header if
+   present**, Browser TTL **Respect origin**. Also turn on Caching →
+   Configuration → **Serve stale content while revalidating**.
+C. **Turn Always Online OFF** (Caching → Configuration). When it is on,
+   Cloudflare ignores `stale-if-error`, which is what keeps robots.txt up.
+D. Optional, after a week of A: a Block rule for fakes,
+   `(http.user_agent contains "Googlebot" and not cf.client.bot)`. The API
+   already treats them as ordinary bots, so this only saves bandwidth; check
+   Security → Events first that real Googlebot shows as a verified bot.
+E. **Check it worked** in Search Console → Settings → Crawl stats → Host
+   status: robots.txt fetch and server connectivity both green, and in Render's
+   API logs the `traffic census` lines should now show real addresses and
+   `googlebot=` (verified) rather than `googlebot:unverified=`.
