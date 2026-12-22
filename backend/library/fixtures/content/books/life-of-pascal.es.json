@@ -12,7 +12,32 @@
   "cover_title": "",
   "description": "Gilberte Périer, hermana mayor de Pascal, escribió esta vida poco después de su muerte. Habla del niño que descubrió por sí solo la geometría de Euclides, del inventor de la máquina de calcular, de la conversión de la familia en Ruán y del retiro del mundo de su hermano; luego se detiene en su amor por la pobreza, su caridad con los pobres, su paciencia en la enfermedad y los últimos días, cuando pidió que trajeran a casa a un pobre enfermo para morir en su compañía.",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "¿Quién escribió La vida de Blaise Pascal?",
+    "answer": "La escribió Gilberte Périer, hermana mayor de Pascal, poco después de su muerte en 1662. Lo conocía íntimamente desde la infancia, lo cuidó en su última enfermedad y escribió para conservar la memoria de su genio y, sobre todo, de su santidad. Más tarde se publicó junto con ediciones de los Pensamientos."
+   },
+   {
+    "question": "¿Qué dice el libro sobre el genio de Pascal en su infancia?",
+    "answer": "Gilberte cuenta que su padre, que quería que aprendiera primero las lenguas, le ocultaba las matemáticas. Pero el niño descubrió la geometría por sí mismo, dibujando figuras e inventando sus propios nombres para ellas, hasta llegar a la proposición trigésima segunda del primer libro de Euclides. Su padre, asombrado, lo encontró allí y desde entonces le permitió estudiar matemáticas."
+   },
+   {
+    "question": "¿Qué inventó Pascal?",
+    "answer": "A los dieciocho años, escribe Gilberte, Pascal inventó la máquina aritmética, un aparato de cálculo que podía hacer toda clase de operaciones sin pluma ni fichas, y sin conocer las reglas de la aritmética. Se consideró algo nuevo en la naturaleza haber reducido a una máquina una ciencia que reside enteramente en la mente."
+   },
+   {
+    "question": "¿Cómo se convirtió Pascal?",
+    "answer": "Gilberte describe la conversión de la familia en Ruan, cuando quedaron bajo la influencia de maestros piadosos y Pascal empezó a entregarse por completo a Dios. En años posteriores se retiró de la sociedad mundana, abrazó una vida de sencillez y oración y se dedicó a la defensa de la fe cristiana."
+   },
+   {
+    "question": "¿Cómo vivió Pascal después de su conversión?",
+    "answer": "Gilberte se detiene en su amor a la pobreza, su generosidad con los pobres, su rechazo de todo lo que alimentara la vanidad y su paciencia en un dolor constante. Cuando la conversación amenazaba con volverlo orgulloso, dice, llevaba junto a la piel un cinturón de hierro lleno de puntas como recordatorio, y lo apretaba cada vez que surgían pensamientos vanos."
+   },
+   {
+    "question": "¿Cómo murió Pascal?",
+    "answer": "En su última enfermedad, cuando no podía recibir la comunión, pidió que trajeran a la casa a un pobre enfermo y que lo atendieran igual que a él, para comulgar con Cristo en sus miembros si no podía en la Cabeza. Gilberte describe su paciencia y su paz, y cómo, cuando el cura lo bendijo con el sacramento, dijo: «¡Que Dios no me abandone jamás!». Fueron casi sus últimas palabras; murió poco después, a los treinta y nueve años."
+   }
+  ],
   "publication_year": 1684,
   "source_type": "ai_translation",
   "source_url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Blaise_Pascal_(Hachette,_1871)/Vie_de_Blaise_Pascal",

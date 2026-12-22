@@ -12,7 +12,32 @@
   "cover_title": "",
   "description": "El libro que está detrás del lema del Movimiento de Estudiantes Voluntarios. En 1900, cuando miles de universitarios, hombres y mujeres, se habían comprometido con las misiones extranjeras, John R. Mott expone qué significa «la evangelización del mundo en esta generación»: no la conversión del mundo, sino dar a toda persona que vive hoy una oportunidad adecuada de conocer a Jesucristo como Salvador y de llegar a ser su verdadero discípulo. Funda la obligación en la necesidad de los hombres y en el mandato de Cristo, pesa con honradez las dificultades y defiende su posibilidad a partir de la primera generación de cristianos, de los logros misioneros modernos, de los recursos de la Iglesia y del testimonio de los dirigentes misioneros, antes de nombrar lo que hará falta: una Iglesia que ore, que se sacrifique y que sea misionera.",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "¿Qué es La evangelización del mundo en esta generación?",
+    "answer": "Es un libro de John R. Mott, publicado en 1900, que explica el lema del Movimiento de Estudiantes Voluntarios para las Misiones Extranjeras. El movimiento comenzó en una conferencia estudiantil en 1886 y se extendió por todo el mundo protestante, mientras miles de universitarios se comprometían a servir como misioneros en el extranjero. Mott fue uno de sus líderes."
+   },
+   {
+    "question": "¿Qué significa «la evangelización del mundo en esta generación»?",
+    "answer": "Mott la define como dar a todas las personas una oportunidad adecuada de conocer a Jesucristo como su Salvador y de llegar a ser sus verdaderos discípulos. No significa, subraya, la conversión del mundo en una generación. La parte de la Iglesia es hacer llegar el evangelio a todos los que viven; los resultados pertenecen a Dios."
+   },
+   {
+    "question": "¿Por qué dice Mott que debe hacerse en esta generación?",
+    "answer": "Cada generación de cristianos solo puede alcanzar a quienes viven al mismo tiempo que ella. La gente del mundo está muriendo sin Cristo ahora, y solo los que viven pueden predicarles. El mandato de hacer discípulos a todas las naciones, sostiene, fue dirigido a todos los cristianos de todo lugar y de toda generación, incluida la suya."
+   },
+   {
+    "question": "¿Es posible la meta, según Mott?",
+    "answer": "Sostiene que sí. La primera generación de cristianos extendió el evangelio por el mundo romano con muchos menos recursos. Las misiones modernas ya habían logrado cosas notables, y la Iglesia de su tiempo tenía oportunidades sin precedentes: dinero, viajes, imprenta y personas. También cita a muchos líderes misioneros que creían que la tarea podía cumplirse."
+   },
+   {
+    "question": "¿Qué dijo Mott que haría falta?",
+    "answer": "Mott nombra los factores esenciales para la tarea: una Iglesia que ora, envía y da con sacrificio, con líderes dispuestos a dejarse mover, estudiantes dispuestos a ir y un énfasis en formar líderes nativos en cada campo misionero. Sobre todo, insiste, hará falta depender del Espíritu Santo, sin el cual ningún plan puede tener éxito."
+   },
+   {
+    "question": "¿Qué influencia tuvo el libro?",
+    "answer": "El libro y su lema formaron a una generación de nuevos misioneros y contribuyeron a la gran expansión de las misiones protestantes a principios del siglo XX. Mott presidió después la Conferencia Misionera Mundial de Edimburgo en 1910 y más tarde recibió el Premio Nobel de la Paz. Su definición de la tarea sigue dando forma a los debates sobre la misión."
+   }
+  ],
   "publication_year": 1900,
   "source_type": "ai_translation",
   "source_url": "https://archive.org/details/evangelizationof00mottuoft",

@@ -10,6 +10,40 @@
   "title": "El progreso del peregrino",
   "subtitle": "De este mundo al venidero",
   "description": "El viaje de Cristiano desde la Ciudad de Destrucción hasta la Ciudad Celestial, atravesando el Pantano del Desaliento, la Feria de la Vanidad y el Valle de Sombra de Muerte. Comenzada en la cárcel —Bunyan pasó doce años en la prisión de Bedford por predicar sin licencia— y publicada en 1678, no ha dejado de imprimirse desde entonces.",
+  "qa": [
+   {
+    "question": "¿De qué trata El progreso del peregrino?",
+    "answer": "Sigue a un hombre llamado Cristiano que huye de la Ciudad de Destrucción con una gran carga a la espalda y un libro en la mano, de camino a la Ciudad Celestial. Cada lugar por el que pasa es a la vez un paisaje y una experiencia del alma: el Pantano del Desaliento, el Collado Dificultad, la Feria de la Vanidad, el Castillo de la Duda, el Valle de Sombra de Muerte. Así, toda la vida cristiana se cuenta como un largo camino de vuelta a casa, peligroso y lleno de esperanza."
+   },
+   {
+    "question": "¿Quién lo escribió y en qué circunstancias?",
+    "answer": "John Bunyan, un calderero de Bedford con poca instrucción formal, que pasó doce años en la cárcel antes que prometer dejar de predicar sin licencia. Comenzó el libro en prisión, y su mundo es inglés y cotidiano: el barro, los atajos, las ferias. Por eso nunca se ha sentido como un clásico lejano, sino como un mapa de la propia experiencia."
+   },
+   {
+    "question": "¿Por qué se le llama alegoría? ¿Es difícil de seguir?",
+    "answer": "Es una alegoría porque cada personaje y cada lugar representa algo del viaje interior del cristiano, pero el genio de Bunyan está en que la historia nunca se lee como un código que hay que descifrar. El Gigante Desesperación simplemente da miedo; la Feria de la Vanidad simplemente seduce; la carga simplemente pesa. El significado llega a través de la historia y no al margen de ella, y por eso ha cautivado tanto a niños como a eruditos."
+   },
+   {
+    "question": "¿Cuándo se escribió y cuánto se ha leído?",
+    "answer": "Se publicó en 1678 y nunca ha dejado de imprimirse. Durante mucho tiempo fue el libro más leído en inglés después de la Biblia, y se ha traducido a más de doscientos idiomas. Sus imágenes pasaron al habla común del cristianismo, de modo que expresiones como el Pantano del Desaliento o la Feria de la Vanidad las usan personas que nunca lo han abierto."
+   },
+   {
+    "question": "¿Qué pasa con la carga de Cristiano?",
+    "answer": "La lleva desde la Ciudad de Destrucción y no logra quitársela con su propio esfuerzo: ni en casa del hombre bueno ni a fuerza de voluntad. Solo cae de su espalda al ver la Cruz, rodando hasta un sepulcro vacío, y él da tres saltos de alegría y sigue su camino cantando. Es la imagen del libro de lo que hace el evangelio y que la superación personal no puede hacer."
+   },
+   {
+    "question": "¿Qué personajes encuentra Cristiano?",
+    "answer": "Evangelista, que lo pone en el camino; Fiel y Esperanza, sus compañeros; el señor Sabio-según-el-mundo, que quiere enviarlo a la ley en lugar de a la Cruz; el Gigante Desesperación, que encierra a los peregrinos en el Castillo de la Duda hasta que Cristiano recuerda la llave llamada Promesa. Cada uno es una tentación, una ayuda o un peligro dibujado con tanta viveza que los lectores reconocen a personas que han conocido y estados de ánimo que han vivido."
+   },
+   {
+    "question": "¿Se incluye la segunda parte, sobre la esposa de Cristiano?",
+    "answer": "Bunyan escribió después una segunda parte que sigue a Cristiana, la esposa de Cristiano, y a sus hijos mientras hacen el mismo viaje con Gran-corazón como guía: una peregrinación más suave y más acompañada que la de Cristiano, que viajó solo. Juntas, las dos partes muestran el camino recorrido tanto en soledad como en la comunión de una familia y una iglesia."
+   },
+   {
+    "question": "¿Por dónde debe empezar quien lo lee por primera vez?",
+    "answer": "Simplemente por el principio, leyéndolo como la aventura que es en vez de ir a la caza de significados, que llegan por sí solos. La huida de Cristiano, la pérdida de su carga ante la Cruz, la lucha con Apolión y el cruce del último río hacia la Ciudad Celestial son las grandes escenas. Leído despacio, se convierte en un espejo; leído deprisa, sigue siendo una de las mejores historias jamás contadas."
+   }
+  ],
   "publication_year": 1678,
   "source_type": "ai_translation",
   "source_url": "",

@@ -14,7 +14,32 @@
   "description": "La guía de Philip Doddridge para el lector en cada etapa de la vida cristiana: el pecador descuidado despertado, el camino de la salvación por medio de Cristo, el primer acto de consagración de uno mismo a Dios, y luego consejos para la comunión diaria con Dios, para los tiempos de decaimiento y de aflicción, y para afrontar la muerte. Wilberforce fue uno de los que llegaron a la fe por medio de este libro.",
   "hook": "",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "¿Qué es Nacimiento y progreso de la religión en el alma?",
+    "answer": "Es la guía de Philip Doddridge, publicada en 1745, para el lector en cada etapa de la vida cristiana. Comienza con el pecador despreocupado que es despertado y convencido, explica el camino de salvación por medio de Cristo, conduce a un acto solemne de consagración a Dios y luego ofrece consejos para la comunión diaria con Dios, para los tiempos de decaimiento y aflicción, y para afrontar la muerte."
+   },
+   {
+    "question": "¿Cómo llegó a escribirse el libro?",
+    "answer": "En el prefacio, Doddridge explica que su honrado amigo el doctor Isaac Watts había trazado el plan, sobre todo de la primera parte. Cuando la enfermedad impidió a Watts escribirlo él mismo, instó a Doddridge de manera afectuosa e insistente a emprenderlo, y Doddridge bendice a Dios por haberlo sostenido en lo que llama una tarea deliciosa."
+   },
+   {
+    "question": "¿Cómo hace avanzar el libro al lector?",
+    "answer": "Doddridge dispone los capítulos como un viaje. El pecador es despertado e instado a no demorarse, luego acusado, convencido y despojado de vanas excusas, y se le muestra su estado de impotencia. Después llega la noticia de la salvación por Cristo, una explicación cuidadosa de cómo se recibe y un llamado ferviente a aceptarla. Los capítulos posteriores guían el crecimiento del creyente."
+   },
+   {
+    "question": "¿Qué es el acto de consagración?",
+    "answer": "Doddridge insta al lector que ha venido a Cristo a hacer un pacto solemne y deliberado de entregarse a Dios. Ofrece un ejemplo escrito de consagración, que comienza «Eterno e inmutable Jehová», que el lector puede adaptar y hacer suyo, como recordatorio duradero de su compromiso."
+   },
+   {
+    "question": "¿Qué dice Doddridge sobre el decaimiento espiritual?",
+    "answer": "Doddridge advierte que cuando falla el amor a Dios y a Cristo, el amor a los demás creyentes decae con él, y se apaga el deseo de ser útil. Insta a un examen regular de uno mismo, reflexionando si la religión avanza o retrocede en el alma, y ofrece consejos para recuperarse de la frialdad y para sobrellevar la aflicción."
+   },
+   {
+    "question": "¿Quién debería leer este libro?",
+    "answer": "Es adecuado para quienes buscan entender cómo acercarse a Dios, para nuevos creyentes que quieren orientación para crecer y para cristianos que sienten que se han enfriado. Muchos capítulos terminan con una oración, así que el libro puede leerse de forma devocional además de estudiarse."
+   }
+  ],
   "publication_year": 1745,
   "source_type": "ai_translation",
   "source_url": "https://ccel.org/ccel/doddridge/rise",

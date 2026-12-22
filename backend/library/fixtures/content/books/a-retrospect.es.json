@@ -10,6 +10,40 @@
   "title": "Una Retrospectiva",
   "subtitle": "",
   "description": "El propio relato de Hudson Taylor de los años que condujeron a la Misión al Interior de la China: su conversión y su llamado, el viaje a China, y las oraciones respondidas y las duras providencias por medio de las cuales tomó forma la obra. Escrito cerca del final de su vida, es la fuente de muchas de las palabras por las que se recuerda al fundador de la misión.",
+  "qa": [
+   {
+    "question": "¿De qué trata Una Retrospectiva?",
+    "answer": "Es el relato que Hudson Taylor hace de los años que llevaron a la fundación de la Misión al Interior de China: su conversión y su llamado, el largo viaje a China, y las oraciones contestadas y duras providencias a través de las cuales tomó forma la obra. Escrito cerca del final de su vida, mira atrás sobre el camino por el que Dios lo condujo a una misión que llevaría el evangelio al interior de China."
+   },
+   {
+    "question": "¿Quién fue Hudson Taylor?",
+    "answer": "James Hudson Taylor fue un misionero inglés del siglo XIX y fundador de la Misión al Interior de China, una de las figuras misioneras más influyentes de su época. Dedicó su vida a alcanzar el interior no evangelizado de China, adoptando la vestimenta y las costumbres chinas y confiando en Dios para toda necesidad, y este libro cuenta la primera parte de esa historia con sus propias palabras."
+   },
+   {
+    "question": "¿Cómo surgió la Misión al Interior de China?",
+    "answer": "De los años que Taylor relata aquí: su creciente carga por los millones del interior de China a quienes no había llegado el evangelio, su experiencia de la provisión de Dios y su convicción de que una misión podía fundarse solo en la fe y la oración. Una Retrospectiva recorre la preparación y las oraciones contestadas que llevaron a su comienzo, y muestra la misión como fruto de una vida que aprendía a confiar en Dios."
+   },
+   {
+    "question": "¿Qué enseña el libro sobre la fe y la oración?",
+    "answer": "Que se puede confiar en Dios para necesidades concretas, y que una obra emprendida en obediencia será provista. Taylor cuenta tanto respuestas concretas a la oración como providencias duras, mostrando cómo aprendió, a menudo en medio de la prueba, a depender de Dios para la guía, el dinero y las fuerzas. El libro es en realidad un testimonio de que Dios provee para quienes confían en él y le obedecen."
+   },
+   {
+    "question": "¿Por qué adoptó Taylor la vestimenta y las costumbres chinas?",
+    "answer": "Porque quería alcanzar al pueblo chino en sus propios términos y quitar barreras innecesarias al evangelio, una decisión polémica en su tiempo. Taylor creía que el misionero debía identificarse con aquellos a quienes servía en lugar de imponer modales extranjeros, y esta convicción, que su historia relata, llegó a ser un rasgo distintivo de la Misión al Interior de China."
+   },
+   {
+    "question": "¿Qué relación tiene Una Retrospectiva con los libros devocionales de Taylor?",
+    "answer": "Es la contraparte narrativa de libros como Unión y comunión y Separación y servicio. Esos libros despliegan la vida interior de comunión y consagración que lo sostenía; Una Retrospectiva cuenta la historia exterior de cómo Dios lo condujo a la misión. Juntos muestran tanto la devoción privada como el camino público de una vida entregada por completo a Dios."
+   },
+   {
+    "question": "¿Quién debería leer este libro?",
+    "answer": "Quien se interese por las misiones, por la historia de la Misión al Interior de China o por la vida de fe y oración. El relato de Taylor ha inspirado a generaciones de misioneros y creyentes comunes a confiar en Dios con más audacia, y sigue siendo un testimonio conmovedor e instructivo de cómo un hombre fue guiado, paso a paso, a una gran obra para Dios."
+   },
+   {
+    "question": "¿Por dónde empezar a leer?",
+    "answer": "Por el principio, con la conversión y el primer llamado de Taylor, y siguiendo con el viaje y la fundación de la obra. Es una retrospectiva continua en primera persona, pensada para leerse en orden, de modo que el lector siga el camino de la guía de Dios tal como Taylor mismo lo contempló cerca del final de su vida."
+   }
+  ],
   "hook": "Hudson Taylor lo cuenta él mismo: la última moneda, el viaje y las oraciones que abrieron China.",
   "publication_year": 1894,
   "source_type": "ai_translation",
