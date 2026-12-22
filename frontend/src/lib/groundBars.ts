@@ -10,6 +10,7 @@
 
 export const GROUND_BARS: Record<string, number> = {
 	'a-hidden-fire': 0.110,
+	'a-lamp-for-the-road': 0.060,
 	'abide-in-christ': 0.040,
 	'after-his-heart': 0.110,
 	'against-the-arians': 0.025,

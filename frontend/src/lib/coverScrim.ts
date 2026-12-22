@@ -12,6 +12,7 @@
 export const COVER_SCRIM: Record<string, number> = {
 	'a-brand-plucked-from-the-fire': 0.75,
 	'a-hidden-fire': 0.75,
+	'a-lamp-for-the-road': 0.75,
 	'a-practical-view-of-christianity': 0.50,
 	'a-retrospect-children': 0.15,
 	'a-serious-call': 0.55,
