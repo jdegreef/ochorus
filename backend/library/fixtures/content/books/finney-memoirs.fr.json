@@ -14,7 +14,32 @@
   "description": "Le récit que Charles G. Finney fit lui-même des réveils qui suivirent sa prédication dans le nord de l’État de New York, dans les grandes villes de l’Est et en Grande-Bretagne. Il l’écrivit à la demande des administrateurs du collège d’Oberlin, pour donner de sa propre main un exposé des doctrines qu’il prêchait, des mesures qu’il employait et de leurs résultats : depuis sa conversion, alors jeune étudiant en droit à Adams, à l’automne 1821, à travers les réveils de Western, Rome, Utica, Rochester, Philadelphie, New York et Boston, jusqu’à ses travaux en Angleterre et en Écosse et ses longues années à Oberlin. Sa famille publia le manuscrit en 1876, l’année qui suivit sa mort, pour l’essentiel tel qu’il l’avait laissé.",
   "hook": "",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Que sont les Mémoires de Charles G. Finney ?",
+    "answer": "C’est l’autobiographie de Charles Finney, le prédicateur de réveil américain, qui décrit les réveils qui suivirent sa prédication dans le nord de l’État de New York, dans les villes de l’Est et en Grande-Bretagne. Il les écrivit à la demande des administrateurs de l’Oberlin College, et sa famille les publia en 1876, l’année suivant sa mort."
+   },
+   {
+    "question": "Pourquoi Finney a-t-il écrit ses mémoires ?",
+    "answer": "Finney explique que Dieu avait lié son nom à un vaste mouvement de réveils religieux, qui impliquait des vues doctrinales et des méthodes que certains avaient contestées. Il voulait donner, de sa propre main, un récit simple des doctrines qu’il prêchait, des moyens qu’il employait et de leurs résultats, pour corriger les malentendus."
+   },
+   {
+    "question": "Comment Finney s’est-il converti ?",
+    "answer": "Jeune étudiant en droit à Adams, dans l’État de New York, en 1821, il fut convaincu qu’il devait régler la question de son âme. Il se rendit dans un bois au nord du village, résolu à donner son cœur à Dieu ou à mourir en essayant. Après des heures de lutte et de prière, il y trouva la paix, et le soir même, seul dans son bureau, il reçut ce qu’il appela un puissant baptême du Saint-Esprit."
+   },
+   {
+    "question": "Qu’a vécu Finney lors de sa conversion ?",
+    "answer": "Il décrit le Saint-Esprit descendant sur lui d’une manière qui semblait le traverser corps et âme, comme une onde électrique, en vagues et vagues d’amour liquide. Cela semblait le souffle même de Dieu. Il pleura tout haut de joie et d’amour, et sut avec certitude qu’il avait reçu l’amour de Dieu et le baptême du Saint-Esprit."
+   },
+   {
+    "question": "Qu’a dit Finney à son client le lendemain ?",
+    "answer": "Le matin qui suivit sa conversion, un diacre vint lui demander s’il était prêt pour un procès fixé ce jour-là. Finney répondit qu’il avait reçu une provision du Seigneur Jésus-Christ pour plaider sa cause et qu’il ne pouvait plaider celle du diacre. Il abandonna le droit et se mit aussitôt à parler aux autres de leur âme."
+   },
+   {
+    "question": "Quelles étaient les « nouvelles mesures » de Finney ?",
+    "answer": "Finney employait des méthodes que ses critiques appelaient les nouvelles mesures, comme les réunions prolongées, la prière pour des personnes nommément et le « banc des anxieux », où ceux qui se souciaient de leur âme pouvaient s’avancer. Il dit avoir rarement utilisé ce banc avant son œuvre à Rochester en 1830, qui devint l’un des réveils les plus célèbres de son ministère."
+   }
+  ],
   "publication_year": 1876,
   "source_type": "ai_translation",
   "source_url": "",

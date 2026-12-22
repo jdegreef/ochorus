@@ -13,7 +13,32 @@
   "cover_byline": "",
   "description": "Quand les critiques d’Hérétiques reprochèrent à Chesterton d’avoir attaqué toutes les philosophies modernes sans en proposer une à lui, il leur répondit par ce livre : non pas une démonstration que la foi chrétienne peut être crue, mais le récit de la manière dont lui-même en est venu à y croire. Il le raconte comme l’histoire d’un homme parti découvrir une vérité nouvelle et qui s’aperçoit qu’il a découvert l’orthodoxie. Avec le fou qui a tout perdu sauf sa raison, l’éthique du pays des elfes apprise dans la chambre d’enfant et les paradoxes qui font de l’Église un roman palpitant, il montre que le vieux credo est la seule réponse assez vaste pour l’énigme du monde.",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Qu’est-ce qu’Orthodoxie de G. K. Chesterton ?",
+    "answer": "Publié en 1908, Orthodoxie est le récit par Chesterton de la manière dont il en est venu à croire le credo chrétien. Son livre précédent, Hérétiques, critiquait les philosophies à la mode, et des critiques lui reprochèrent de ne jamais proposer la sienne. Orthodoxie est sa réponse : non une démonstration formelle, mais l’histoire des idées qui l’ont conduit, pas à pas, au Symbole des apôtres."
+   },
+   {
+    "question": "Pourquoi le livre est-il écrit comme une autobiographie ?",
+    "answer": "Dans la préface, Chesterton dit que le livre est inévitablement affirmatif, et donc inévitablement autobiographique. Comme Newman écrivant son Apologia, il doit être égotiste pour être sincère. Il se compare à un navigateur parti découvrir une île nouvelle et qui débarque, dans une grande excitation, en Angleterre : il avait voulu inventer une philosophie et s’aperçut qu’il avait redécouvert l’orthodoxie."
+   },
+   {
+    "question": "Qu’entend Chesterton par le fou ?",
+    "answer": "Dans le chapitre Le fou, il soutient que le fou n’est pas celui qui a perdu la raison, mais celui qui a tout perdu sauf la raison. La logique du fou est complète et sans réplique, mais elle tourne dans un cercle petit et serré. Chesterton voit le matérialisme moderne de la même façon, et dit que le mysticisme, qui laisse place au mystère, est ce qui garde les hommes sains d’esprit."
+   },
+   {
+    "question": "Qu’est-ce que l’éthique du pays des fées ?",
+    "answer": "Chesterton dit que ce qu’il croyait le plus profondément, il l’avait appris des contes de fées de la nursery. Ils lui avaient appris que le monde est magie plutôt que mécanisme, que ses merveilles ordinaires, l’herbe verte et le soleil qui se lève, sont des cadeaux surprenants, et la doctrine de la joie conditionnelle : le bonheur tient souvent à un petit commandement, comme dans les contes. Ces instincts s’ajustèrent plus tard au christianisme comme une clé à une serrure."
+   },
+   {
+    "question": "Quels sont les paradoxes du christianisme ?",
+    "answer": "Chesterton remarqua que les critiques attaquaient le christianisme de côtés opposés : trop sombre et trop gai, trop doux et trop guerrier. Il en conclut que la foi n’était pas un compromis entre les extrêmes, mais les tenait tous deux à pleine force, unissant un courage farouche à une profonde humilité. Il représente l’orthodoxie comme un char céleste qui traverse les siècles dans un bruit de tonnerre, les hérésies ternes vautrées à terre, la vérité sauvage chancelante mais debout."
+   },
+   {
+    "question": "Pourquoi Chesterton appelle-t-il l’orthodoxie une aventure ?",
+    "answer": "Contre l’idée que l’ancien credo est terne et sans risque, Chesterton soutient que l’orthodoxie est la plus passionnante des aventures. Garder l’équilibre de la foi, en évitant toute hérésie de part et d’autre, a été une aventure tourbillonnante. Il conclut en suggérant que la joie, qui était la petite publicité du païen, est le gigantesque secret du chrétien."
+   }
+  ],
   "publication_year": 1908,
   "source_type": "ai_translation",
   "source_url": "https://standardebooks.org/ebooks/g-k-chesterton/orthodoxy",

@@ -11,7 +11,32 @@
   "subtitle": "Un guide d’Ochorus sur sa vie et son enseignement",
   "description": "Un guide concis et fidèle au cœur du ministère de Watchman Nee — la vie chrétienne normale comme Christ vivant dans le croyant, l’œuvre achevée de la croix, et le chemin des vainqueurs. Dix-neuf courts chapitres, chacun s’achevant par des questions et une prière, écrits par Ochorus pour accompagner de manière indépendante le ministère de Nee, et qui nomment ses livres afin que le lecteur poursuive lui-même son étude.",
   "about_html": "<p>Ce livre accompagne Watchman Nee ; il n’est pas de lui. Écrit par Ochorus, il expose en dix-neuf courts chapitres l’enseignement pour lequel on se souvient principalement de Nee — la vie chrétienne normale comme Christ vivant dans le croyant, l’œuvre achevée de la croix, la libération de l’esprit par le brisement de l’homme extérieur, et le chemin des vainqueurs.</p><p>Il importe de dire clairement ce que ce livre est et ce qu’il n’est pas. C’est une œuvre indépendante d’exposition, de résumé et d’appréciation. Il n’est ni publié par une organisation détenant des droits sur les écrits de Watchman Nee, ni affilié à elle, ni approuvé par elle. Toutes les descriptions de son enseignement sont les résumés propres du présent auteur ; ses livres et son ministère oral ne sont nommés que pour permettre au lecteur d’aller plus loin, et le lecteur est chaleureusement encouragé à se procurer ces œuvres auprès de leurs éditeurs légitimes. Rien du texte de Nee lui-même n’est reproduit ici — seulement l’Écriture, citée dans cette édition française d’après la version Louis Segond (1910), et le compte rendu qu’Ochorus fait de son enseignement.</p><p>Nee a enseigné, avec plus d’insistance que presque personne, qu’on ne doit regarder à aucun serviteur de Dieu. La juste réponse à son ministère n’est pas l’admiration, mais l’obéissance — non pas à lui, mais au Seigneur qu’il a passé sa vie à tenter de décrire.</p>",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Qu’est-ce que Les enseignements clés de Watchman Nee ?",
+    "answer": "C’est un court guide au cœur du ministère de Watchman Nee, écrit comme compagnon indépendant qui décrit son enseignement avec ses propres mots et indique ses livres pour aller plus loin. Après un chapitre sur sa vie, il expose la vie chrétienne normale comme Christ vivant dans le croyant, le sang et la croix, les étapes savoir, compter et se donner, les mots s’asseoir, marcher et tenir ferme tirés d’Éphésiens, le brisement de l’homme extérieur, le corps de Christ et les vainqueurs."
+   },
+   {
+    "question": "Qui était Watchman Nee ?",
+    "answer": "Watchman Nee, de son nom de naissance Ni Shu-tsu, naquit le 4 novembre 1903 à Swatow, dans le sud de la Chine, dans une famille chrétienne ; sa mère avait fait le vœu de rendre un fils à Dieu. Influencé par la missionnaire Margaret Barber, il devint prédicateur et écrivain, et les assemblées locales qu’il contribua à fonder se répandirent à travers la Chine. Arrêté par le gouvernement communiste le 10 avril 1952, il passa vingt ans en détention et mourut dans une ferme de travail de l’Anhui le 30 mai 1972."
+   },
+   {
+    "question": "Qu’est-ce que la vie chrétienne normale ?",
+    "answer": "C’est le titre du livre le plus connu de Watchman Nee, tiré de messages donnés en Europe en 1938 et 1939. En expliquant l’épître aux Romains, il soutenait que la vie chrétienne normale n’est pas celle de quelques saints exceptionnels, mais la vie de Galates 2.20, qui n’est plus vécue par le croyant mais par Christ en lui. Le compagnon suit son ordre tiré de Romains 6, savoir, compter, se donner et obéir, et avertit qu’inverser cet ordre ruine beaucoup de croyants sincères."
+   },
+   {
+    "question": "Que signifie S’asseoir, marcher, tenir ferme ?",
+    "answer": "C’est une courte explication de l’épître aux Éphésiens, que le compagnon considère comme peut-être son œuvre la mieux construite. Nee trouva trois mots qui marquent les trois mouvements de la lettre : s’asseoir, pour notre position devant Dieu, assis avec Christ par grâce ; marcher, pour notre vie dans le monde ; et tenir ferme, pour notre attitude face à l’ennemi. Il voulait montrer que la conduite et le combat du chrétien reposent d’abord sur le repos dans ce que Christ a fait."
+   },
+   {
+    "question": "Le livre dit-il que Watchman Nee doit être lu avec prudence ?",
+    "answer": "Oui. Il dit que l’histoire de sa vie comprend des épisodes douloureux et contestés, dont une controverse parmi ses collaborateurs et les accusations morales et financières de son procès de 1956, que ses défenseurs ont toujours dites inventées par un gouvernement hostile. Dans son enseignement, il examine sa distinction entre le salut et la récompense, empruntée à des auteurs comme Robert Govett et D. M. Panton, et la présente comme sa vue la plus controversée sur les choses dernières."
+   },
+   {
+    "question": "Par où commencer pour lire Watchman Nee ?",
+    "answer": "Le guide de lecture du livre recommande de commencer par La vie chrétienne normale, son livre le plus connu, compilé par Angus Kinnear à partir de ses messages. Puis lire S’asseoir, marcher, tenir ferme, très court ; si vous avez une heure, dit-il, passez-la là. La libération de l’Esprit, aussi publié sous le titre Le brisement de l’homme extérieur et la libération de l’Esprit, est bref et pénétrant. Ses livres sont encore protégés par le droit d’auteur ; le compagnon les décrit donc plutôt que de les citer."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

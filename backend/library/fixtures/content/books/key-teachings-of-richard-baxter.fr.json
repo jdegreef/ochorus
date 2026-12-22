@@ -12,7 +12,32 @@
   "cover_byline": "Richard Baxter",
   "description": "Un guide concis et fidèle au cœur pastoral de Richard Baxter — le repos éternel des saints, l’appel aux inconvertis, et la charge du pasteur de prendre garde à lui-même et à tout le troupeau. Quinze courts chapitres, chacun s’achevant par des questions et une prière, écrits par Ochorus pour accompagner les œuvres de Baxter, qui sont du domaine public et vers lesquelles le lecteur est chaleureusement invité à se tourner directement.",
   "about_html": "<p>Ce livre accompagne Richard Baxter ; il n’est pas de lui. Écrit par Ochorus, il rend la sagesse pastorale du grand puritain de Kidderminster en quinze courts chapitres, dans un français simple et moderne.</p><p>Baxter écrivait, selon ses propres termes, en mourant à des mourants, et cette urgence ne le quitta jamais. D’une vie entière de maladie et de labeur sont nés des livres que l’Église n’a jamais laissés de côté : « Le repos éternel des saints », sur le ciel vers lequel marchent ceux qui sont las ; « Appel aux inconvertis », adressé avec larmes aux insouciants ; et « Le pasteur réformé », qui reste le livre le plus pénétrant qu’un pasteur puisse lire sur sa propre âme. Ce volume suit ces thèmes et d’autres encore — la conversion, la religion en famille, le monde crucifié, les conseils aux mélancoliques, la paix entre chrétiens — et termine chaque chapitre, comme Baxter l’aurait fait, par l’examen de soi et la prière.</p><p>Les écrits de Baxter sont du domaine public et librement accessibles. Comme son anglais du dix-septième siècle peut être ardu, ce guide rend sa pensée en prose moderne plutôt que de la citer, et nomme ses œuvres tout au long du livre afin que le lecteur puisse remonter à la source. Les citations bibliques de cette édition française sont tirées de la version Louis Segond (1910).</p>",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Qu’est-ce que Les enseignements clés de Richard Baxter ?",
+    "answer": "C’est un court guide au cœur pastoral de Richard Baxter, écrit comme compagnon de ses propres œuvres et non par lui. Après un chapitre sur sa vie, il expose son appel à être un simple chrétien, le repos éternel des saints, l’appel aux inconvertis, la foi et la justification, l’œuvre du pasteur et du catéchisme, la religion en famille, la vie de foi, le bon usage du temps, des conseils pour les mélancoliques, la paix entre chrétiens, la souffrance et ses pensées à l’approche de la mort."
+   },
+   {
+    "question": "Qui était Richard Baxter ?",
+    "answer": "Richard Baxter naquit le 12 novembre 1615 à Rowton, dans le Shropshire. Il n’alla jamais à l’université, mais à force de lectures devint l’un des hommes les plus savants d’Angleterre. En 1641, il arriva à Kidderminster, une rude ville de tisserands, où son patient travail pastoral transforma la paroisse en une vingtaine d’années. Après 1662, il fut exclu de l’Église d’Angleterre, prêcha quand on le lui permettait et écrivit quelque 140 ouvrages. Il mourut à Londres le 8 décembre 1691, à soixante-seize ans."
+   },
+   {
+    "question": "Qu’entendait Baxter par « simple chrétien » ?",
+    "answer": "Las qu’on lui demande à quel parti il appartenait, Baxter disait être chrétien, un simple chrétien, sans autre religion, et refusait toute étiquette plus étroite. Le compagnon y consacre un chapitre et note que, près de trois siècles plus tard, C. S. Lewis reprit l’expression pour un livre. Elle façonne aussi le chapitre suivant sur la paix entre chrétiens, pour laquelle Baxter travailla toute sa vie."
+   },
+   {
+    "question": "De quoi parle Le pasteur réformé ?",
+    "answer": "C’est l’exhortation de Baxter aux pasteurs, sur la parole de Paul : prenez garde à vous-mêmes et à tout le troupeau. Il appelait les pasteurs à veiller d’abord sur leur propre âme, puis à prendre soin de chaque personne de la paroisse, surtout en visitant les familles et en les enseignant une à une. À Kidderminster, il se consacra à catéchiser les foyers de sa paroisse. Le compagnon consacre des chapitres au pasteur et au catéchisme, avec une mise en garde sur l’application de sa méthode aujourd’hui."
+   },
+   {
+    "question": "Le livre dit-il que Baxter doit être lu avec prudence ?",
+    "answer": "Oui. Il cite son enseignement sur la justification, où son souci de protéger la sainteté le conduisit à un remède qui, au jugement de la plupart des théologiens réformés de son temps et d’après, compromettait la gratuité de la justification. Ses disciples poussèrent ses vues plus loin que lui, et la controverse sur ce qu’on appela le néonomianisme divisa les non-conformistes anglais pendant des générations. Le compagnon expose les deux positions, puis dit clairement qu’il partage ce jugement majoritaire."
+   },
+   {
+    "question": "Par où commencer pour lire Richard Baxter ?",
+    "answer": "Le guide de lecture du livre recommande de commencer par Le pasteur réformé (1656), son livre le plus utile et celui qu’on lit encore, que tout pasteur, ancien et moniteur d’école du dimanche devrait lire une fois. Puis lire Appel aux inconvertis (1658), court, simple et encore utilisable comme cadeau d’évangélisation. Le repos éternel des saints (1650) se lit au mieux dans une version abrégée, qui garde la description du ciel et les conseils de méditation céleste."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

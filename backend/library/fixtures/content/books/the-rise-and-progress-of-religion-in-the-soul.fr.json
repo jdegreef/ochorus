@@ -14,7 +14,32 @@
   "description": "Le guide de Philip Doddridge pour le lecteur à chaque étape de la vie chrétienne : le pécheur insouciant réveillé, le chemin du salut par Christ, le premier acte de consécration de soi, puis des conseils pour la communion quotidienne avec Dieu, pour les temps de déclin et d’affliction, et pour l’approche de la mort. Wilberforce fut de ceux qu’il amena à la foi.",
   "hook": "",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Qu’est-ce que Naissance et progrès de la religion dans l’âme ?",
+    "answer": "C’est le guide de Philip Doddridge, publié en 1745, pour un lecteur à toutes les étapes de la vie chrétienne. Il commence par le pécheur insouciant réveillé et convaincu, explique le chemin du salut par Christ, conduit à un acte solennel de consécration à Dieu, puis donne des conseils pour la communion quotidienne avec Dieu, pour les temps de déclin et d’affliction, et pour affronter la mort."
+   },
+   {
+    "question": "Comment le livre a-t-il été écrit ?",
+    "answer": "Dans la préface, Doddridge explique que son ami honoré, le Dr Isaac Watts, en avait tracé le plan, surtout de la première partie. Quand la maladie empêcha Watts de l’écrire lui-même, il pressa Doddridge, de façon affectueuse et insistante, de s’en charger, et Doddridge bénit Dieu de l’avoir mené au bout de ce qu’il appelle une tâche délicieuse."
+   },
+   {
+    "question": "Comment le livre fait-il avancer le lecteur ?",
+    "answer": "Doddridge dispose les chapitres comme un voyage. Le pécheur est réveillé et pressé de ne pas tarder, puis mis en accusation, convaincu, dépouillé de ses vaines excuses, et mis face à son impuissance. Viennent ensuite la nouvelle du salut par Christ, un exposé soigneux de la manière de le recevoir, et un appel pressant à l’accepter. Les derniers chapitres guident la croissance du croyant."
+   },
+   {
+    "question": "Qu’est-ce que l’acte de consécration ?",
+    "answer": "Doddridge presse le lecteur venu à Christ de conclure une alliance solennelle et réfléchie par laquelle il se donne à Dieu. Il fournit un modèle écrit de consécration, commençant par « Éternel et immuable Jéhovah », que le lecteur peut adapter et faire sien, comme rappel durable de son engagement."
+   },
+   {
+    "question": "Que dit Doddridge du déclin spirituel ?",
+    "answer": "Doddridge avertit que, lorsque l’amour pour Dieu et pour Christ faiblit, l’amour pour les autres croyants décline avec lui, et le souci d’être utile s’éteint. Il recommande un examen de soi régulier, pour voir si la religion avance ou recule dans l’âme, et donne des conseils pour sortir de la froideur et supporter l’affliction."
+   },
+   {
+    "question": "Qui devrait lire ce livre ?",
+    "answer": "Il convient aux chercheurs qui veulent comprendre comment venir à Dieu, aux nouveaux croyants qui veulent être guidés dans leur croissance, et aux chrétiens qui sentent qu’ils se sont refroidis. Beaucoup de chapitres se terminent par une prière ; le livre peut donc se lire dans la méditation autant qu’à l’étude."
+   }
+  ],
   "publication_year": 1745,
   "source_type": "ai_translation",
   "source_url": "https://ccel.org/ccel/doddridge/rise",

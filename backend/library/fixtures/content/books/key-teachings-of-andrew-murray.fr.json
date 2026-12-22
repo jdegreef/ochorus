@@ -12,7 +12,32 @@
   "cover_byline": "Andrew Murray",
   "description": "Un guide concis et fidèle au cœur du message d’Andrew Murray — demeurer en Christ, l’humilité racine de toute grâce, l’abandon absolu, s’attendre à Dieu et l’école de la prière — et à l’unique vérité qui les porte tous : une créature vit de ce qu’elle reçoit, et la vie chrétienne est la vie même de Christ reçue d’instant en instant. Seize courts chapitres, chacun s’achevant par des questions et une prière, écrits par Ochorus pour accompagner les œuvres de Murray, qui sont du domaine public et que le lecteur est chaleureusement invité à lire directement.",
   "about_html": "<p>Ce livre n’est pas d’Andrew Murray. Il l’accompagne — une œuvre indépendante d’exposition et d’appréciation, écrite par Ochorus, qui rassemble le cœur de son enseignement en seize courts chapitres pour le lecteur ordinaire, avec un chapitre sur sa vie, une conclusion et un guide de ses livres.</p><p>Murray n’avait qu’un thème : la dépendance. Un sarment n’a pas de vie propre ; il reçoit tout du cep. De cette seule image, tirée des lèvres de Christ en Jean 15, est né tout son enseignement : l’humilité comme la créature prenant sa vraie place, l’abandon comme le consentement à être tenu, l’attente de Dieu comme la dépendance devenue habitude, la prière et l’intercession comme la dépendance qui parle pour nous-mêmes et pour le monde. Ce volume suit ce fil des vignobles du Cap jusqu’à la chambre intérieure, pèse honnêtement les points où il faut le lire avec prudence — avant tout son enseignement sur la guérison divine — et termine chaque chapitre là où il terminait presque tous les siens : par quelques questions et une prière.</p><p>Les écrits de Murray sont du domaine public et librement accessibles, et chaque chapitre les nomme afin que le lecteur puisse remonter à la source ; douze d’entre eux se trouvent dans la bibliothèque Ochorus. Ce guide n’est offert que pour ouvrir la porte. Les citations bibliques de cette édition française sont tirées de la version Louis Segond (1910), et ce livre ne prétend pas remplacer les pages paisibles et pleines de prière de l’homme lui-même.</p>",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Qu’est-ce que Les enseignements clés d’Andrew Murray ?",
+    "answer": "C’est un court guide au cœur de l’enseignement d’Andrew Murray, écrit comme compagnon de ses propres livres. Ses chapitres traitent de demeurer en Christ, de l’humilité, de l’abandon absolu, du chrétien charnel et du chrétien spirituel, de l’Esprit qui habite en nous, de la sainteté, de l’amour, de l’attente de Dieu, de l’école de la prière, du péché du manque de prière et de l’intercession ; chacun se termine par des questions et une prière."
+   },
+   {
+    "question": "Qui était Andrew Murray ?",
+    "answer": "Andrew Murray naquit le 9 mai 1828 à Graaff-Reinet, dans la colonie du Cap, en Afrique du Sud, fils d’un pasteur écossais de l’Église réformée néerlandaise qui priait souvent pour un réveil en Afrique du Sud. À dix ans, il fut envoyé avec son frère en Écosse pour ses études. Il devint pasteur réformé en Afrique du Sud, et depuis plus d’un siècle ses petits livres sont lus sur tous les continents."
+   },
+   {
+    "question": "Que signifie demeurer en Christ ?",
+    "answer": "Le livre dit que si Murray devait résumer la vie chrétienne en deux mots, il prendrait ceux que Jésus prononça la veille de sa mort : « Demeurez en moi », de Jean 15.4. Son premier livre célèbre, Demeurez en Christ, fut écrit pour de jeunes croyants qui, après le réveil de Worcester, avaient bien commencé et ne savaient pas comment continuer."
+   },
+   {
+    "question": "Pourquoi l’humilité est-elle si centrale pour Murray ?",
+    "answer": "Le livre explique que les livres les plus pénétrants de Murray commencent non par le péché, mais par la création, par la vraie place de la créature devant Dieu. Dans L’humilité, il enseigne que l’orgueil est la racine du péché et l’humilité la racine de toute grâce, et il appelle le lecteur à regarder Christ, qui s’est dépouillé lui-même, jusqu’à ce que son propre orgueil soit mis à nu."
+   },
+   {
+    "question": "Qu’enseignait Murray sur l’intercession ?",
+    "answer": "Murray croyait que la forme la plus haute de la prière est l’intercession, la prière pour les autres, et que la mission de l’Église en dépendait plus que de l’argent, de l’organisation ou même des ouvriers. En s’appuyant sur Ézéchiel 22.30, où Dieu cherche un homme pour se tenir à la brèche, le livre montre comment son enseignement sur la chambre intérieure s’étendait au monde entier."
+   },
+   {
+    "question": "Par où commencer avec Andrew Murray ?",
+    "answer": "Le guide de lecture du livre recommande de commencer par À l’école de la prière avec Christ (1885), trente et une courtes leçons sur les paroles de Jésus au sujet de la prière, une pour chaque jour du mois. Il suggère ensuite L’humilité, douze brefs chapitres à lire lentement, et Demeurez en Christ, trente et une courtes lectures pour les jeunes croyants."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

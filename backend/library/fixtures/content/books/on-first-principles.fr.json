@@ -14,7 +14,32 @@
   "description": "La première œuvre systématique de théologie chrétienne : Origène traite de Dieu, du Christ et du Saint-Esprit, des êtres raisonnables, de leur chute et de leur rétablissement, du monde et de l’âme, du libre arbitre, et de la manière dont les Écritures sont inspirées et doivent être lues.",
   "hook": "",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "De quoi parle le Traité des principes ?",
+    "answer": "C’est la tentative d’Origène d’exposer de façon ordonnée les fondements de l’enseignement chrétien. Il traite de Dieu, du Fils et du Saint-Esprit, des créatures raisonnables et des anges, du monde et de sa fin, du libre arbitre, et enfin de la manière de lire l’Écriture. On l’appelle souvent la première théologie systématique de l’Église, écrite quand bien des questions n’étaient pas encore tranchées et qu’Origène les explorait ouvertement."
+   },
+   {
+    "question": "Comment Origène commence-t-il l’ouvrage ?",
+    "answer": "Origène commence par énumérer les points clairement transmis par l’enseignement des apôtres : un seul Dieu qui a tout créé, Jésus-Christ né du Père avant toute créature, le Saint-Esprit associé à eux en honneur, la récompense ou la punition future de l’âme, et l’inspiration de l’Écriture. Il tient que l’enseignement de l’Église, transmis de génération en génération depuis les apôtres, doit être reçu, puis il explore ce que les apôtres ont laissé inexpliqué."
+   },
+   {
+    "question": "Qu’enseigne le Traité des principes sur l’Écriture ?",
+    "answer": "Le quatrième livre soutient que les Écritures ont été écrites par l’Esprit de Dieu et ont un sens au-delà de ce qui paraît à la surface. Origène compare l’Écriture à une personne faite d’un corps, d’une âme et d’un esprit, et enseigne que le lecteur doit chercher le sens spirituel, surtout là où le sens littéral seul serait impossible ou indigne de Dieu. Cette approche a façonné l’interprétation chrétienne pendant des siècles."
+   },
+   {
+    "question": "Que dit Origène de la fin de toutes choses ?",
+    "answer": "Origène avance l’idée que la fin ressemblera au commencement, et discute d’une restauration où les êtres raisonnables seraient ramenés à une même fin sous Dieu, afin que Dieu soit tout en tous. Il présente ces idées comme une recherche plutôt que comme un enseignement établi, et des conciles ultérieurs en ont rejeté certaines. Le lecteur doit prendre ces passages comme les questions audacieuses d’un penseur ancien, non comme la doctrine de l’Église."
+   },
+   {
+    "question": "Pourquoi la traduction compare-t-elle deux textes ?",
+    "answer": "L’original grec du Traité des principes ne survit en grande partie qu’en fragments, et l’œuvre complète nous est parvenue surtout dans une version latine de Rufin, qui adoucit les passages qu’il jugeait trompeurs. Cette édition place une traduction plus littérale à côté de la paraphrase de Rufin quand les sources le permettent, afin que le lecteur voie où le traducteur latin a lissé ou ajusté la pensée d’Origène."
+   },
+   {
+    "question": "Qui devrait lire le Traité des principes ?",
+    "answer": "Il récompense les lecteurs qui s’intéressent à la théologie chrétienne ancienne et à l’histoire de la doctrine. Il montre comment le premier grand savant de l’Église raisonnait sur Dieu, la liberté et l’Écriture avant que soient rédigés les credo des conciles. Comme certaines de ses spéculations ont été rejetées plus tard, il se lit au mieux avec d’autres Pères, comme une fenêtre sur les questions que l’Église ancienne travaillait."
+   }
+  ],
   "publication_year": 225,
   "source_type": "ai_translation",
   "source_url": "https://ccel.org/ccel/schaff/anf04.vi.v.html",

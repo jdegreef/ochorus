@@ -12,7 +12,32 @@
   "cover_title": "",
   "description": "Quand Pascal mourut en 1662, à trente-neuf ans, il laissait des centaines de notes pour une grande apologie de la religion chrétienne qu’il n’acheva jamais. Ses amis de Port-Royal les publièrent en 1670 sous le titre de Pensées. Pascal ne commence pas par les preuves tirées de la nature, mais par l’homme : sa grandeur et sa misère, son inquiétude, le divertissement par lequel il fuit la seule question qui compte. On y trouve le roseau pensant, le pari, « le cœur a ses raisons que la raison ne connaît point », et le « Mystère de Jésus ».",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Que sont les Pensées de Pascal ?",
+    "answer": "À sa mort en 1662, à trente-neuf ans, Blaise Pascal laissa des centaines de notes pour une grande apologie de la foi chrétienne qu’il ne termina jamais. Ses amis de Port-Royal les publièrent en 1670 sous le titre de Pensées. Certaines sont des paragraphes achevés, d’autres une seule ligne, mais ensemble elles forment l’un des livres les plus pénétrants jamais écrits sur la foi et la condition humaine."
+   },
+   {
+    "question": "Pourquoi Pascal commence-t-il par la nature humaine plutôt que par des preuves ?",
+    "answer": "Pascal pensait que les arguments tirés de la nature convertissent rarement quelqu’un. Il commence donc par l’homme lui-même : sa grandeur et sa misère, son inquiétude et ses contradictions. Seul le christianisme, soutient-il, explique les deux à la fois, en enseignant que nous avons été faits pour Dieu et que nous sommes déchus de lui. Celui qui voit cette énigme en lui-même est prêt à en chercher la réponse."
+   },
+   {
+    "question": "Qu’est-ce que le roseau pensant ?",
+    "answer": "Pascal écrit : « L’homme n’est qu’un roseau, le plus faible de la nature ; mais c’est un roseau pensant. » Une vapeur, une goutte d’eau suffit pour le tuer. Mais quand l’univers l’écraserait, l’homme serait encore plus noble que ce qui le tue, parce qu’il sait qu’il meurt, et l’univers n’en sait rien. Toute notre dignité, dit-il, consiste dans la pensée."
+   },
+   {
+    "question": "Que dit Pascal du divertissement ?",
+    "answer": "Pascal observe que tout le malheur des hommes vient d’une seule chose, qui est de ne savoir pas demeurer en repos dans une chambre. On court au jeu, à la chasse, à la guerre et aux affaires non pour le gain mais pour la distraction, car laissés au repos nous sentirions notre néant, notre faiblesse et notre vide. Le divertissement nous empêche de penser à la mort et à Dieu, et c’est justement pourquoi nous le recherchons."
+   },
+   {
+    "question": "Que voulait dire Pascal par « le cœur a ses raisons » ?",
+    "answer": "Sa phrase complète est : « Le cœur a ses raisons que la raison ne connaît point. » Pascal ne méprisait pas la raison, mais il tenait que les vérités les plus profondes, Dieu lui-même compris, sont perçues par le cœur et ne s’atteignent pas par le seul raisonnement. « C’est le cœur qui sent Dieu, et non la raison », écrit-il ailleurs ; voilà ce qu’est la foi."
+   },
+   {
+    "question": "Qu’est-ce que le Mystère de Jésus ?",
+    "answer": "C’est une méditation que Pascal écrivit comme s’il veillait avec Christ à Gethsémané. Il réfléchit que « Jésus sera en agonie jusqu’à la fin du monde : il ne faut pas dormir pendant ce temps-là ». Puis il entend Christ lui parler : « Console-toi, tu ne me chercherais pas, si tu ne m’avais trouvé », et « Je pensais à toi dans mon agonie »."
+   }
+  ],
   "publication_year": 1670,
   "source_type": "public_domain",
   "source_url": "https://fr.wikisource.org/wiki/Pens%C3%A9es_(Pascal,_%C3%A9d._Brunschvicg)",

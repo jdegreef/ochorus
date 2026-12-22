@@ -12,7 +12,32 @@
   "cover_byline": "R. A. Torrey",
   "description": "Un guide concis et fidèle au cœur du message de R. A. Torrey — le Saint-Esprit, une Personne à connaître, le baptême du Saint-Esprit comme puissance pour le service, la prière, l’étude de la Bible, l’évangélisation personnelle et les vérités fondamentales de la foi — et à l’unique conviction qui les porte toutes : Dieu pense exactement ce qu’il dit. Dix-huit courts chapitres, chacun s’achevant par des questions et une prière, écrits par Ochorus pour accompagner les œuvres de Torrey, qui sont du domaine public et vers lesquelles le lecteur est chaleureusement invité à se tourner directement.",
   "about_html": "<p>Ce livre n’est pas de R. A. Torrey. Il l’accompagne — une œuvre indépendante d’exposition et d’appréciation, écrite par Ochorus, qui rassemble le cœur de son enseignement en dix-huit courts chapitres pour le lecteur ordinaire, avec un chapitre sur sa vie, une conclusion et un guide de ses livres.</p><p>Torrey n’avait qu’une conviction : Dieu a parlé clairement et il pense ce qu’il dit. Le sceptique qui avait autrefois mis la Bible en pièces à Yale passa cinquante ans à la prendre au mot : sur le Saint-Esprit, qui est une Personne et non une influence ; sur la puissance pour le service que le Père promet à ceux qui la lui demandent ; sur la prière, sur les Écritures, sur la divinité et l’expiation de Christ, sur l’assurance du salut, sur le gain des âmes, et sur les réalités solennelles du jugement et du retour du Seigneur. Ce volume suit ce fil, pèse honnêtement les points où il faut le lire avec prudence — avant tout son enseignement sur le baptême du Saint-Esprit comme expérience distincte, postérieure à la conversion, et la certitude abrupte de sa manière — et termine chaque chapitre comme il l’aurait souhaité : par quelque chose à faire et une prière.</p><p>Les écrits de Torrey lui-même sont du domaine public et librement accessibles, et chaque chapitre les nomme afin que le lecteur puisse remonter à la source ; plusieurs de ses livres et de ses sermons se trouvent dans la bibliothèque Ochorus. Ce guide n’est offert que pour ouvrir la porte. Les citations bibliques de cette édition française sont tirées de la version Louis Segond (1910), et ce livre ne prétend pas tenir lieu des pages simples, directes et pressantes de l’homme lui-même.</p>",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Qu’est-ce que Les enseignements clés de R. A. Torrey ?",
+    "answer": "C’est un court guide au cœur du message de R. A. Torrey, écrit comme compagnon de ses propres œuvres et non par lui. Après un chapitre sur sa vie, il expose le Saint-Esprit comme une personne à connaître, le baptême de l’Esprit comme puissance pour le service, la prière, l’étude de la Bible, la divinité de Christ, l’expiation, l’assurance, la réussite dans la vie chrétienne, le gain personnel des âmes et le retour de Christ, sous la conviction que Dieu veut dire exactement ce qu’il dit."
+   },
+   {
+    "question": "Qui était R. A. Torrey ?",
+    "answer": "Reuben Archer Torrey naquit le 28 janvier 1856 à Hoboken, dans le New Jersey, dans une famille aisée. À Yale, il vivait pour le plaisir et la discussion, jusqu’à ce qu’en 1875 une nuit de désespoir le mette à genoux. En 1889, D. L. Moody l’appela à Chicago pour diriger l’école qui devint le Moody Bible Institute. À partir de 1902, il voyagea avec le chanteur Charles M. Alexander pour des missions dans le monde entier. Il écrivit plus de quarante livres et mourut à Asheville, en Caroline du Nord, le 26 octobre 1928."
+   },
+   {
+    "question": "Qu’enseigne Torrey sur le Saint-Esprit ?",
+    "answer": "Il insistait sur le fait que le Saint-Esprit est une personne et non une influence, à connaître, aimer et à qui obéir plutôt qu’à utiliser. Il enseignait aussi que le baptême du Saint-Esprit est une expérience précise, donnée comme puissance pour le service, et que les croyants peuvent avoir besoin de nouveaux remplissages. Le compagnon expose les deux, et note que sa vision du baptême comme distinct de la conversion et postérieur à elle est contestée par beaucoup de lecteurs attentifs des mêmes Écritures."
+   },
+   {
+    "question": "Qu’enseigne Torrey sur la prière ?",
+    "answer": "Son livre le plus connu, How to Pray (« Comment prier »), contient de courts chapitres pratiques sur l’importance de la prière, la prière adressée à Dieu, la prière au nom de Christ et selon sa volonté, la prière dans l’Esprit, la persévérance et les obstacles à la prière. Le compagnon consacre des chapitres à la manière de prier et à la prière dans le Saint-Esprit. Ceux qui le connaissaient le mieux se souvenaient de lui pour sa prière régulière et sans hâte et son étude quotidienne de la Bible, plus que pour les foules."
+   },
+   {
+    "question": "Que voulait dire Torrey par « parce que Dieu le dit » ?",
+    "answer": "Torrey était un ancien sceptique qui avait lu à Yale les critiques de la Bible, et il en vint à faire reposer toute sa foi sur la simple parole de Dieu. Pour lui, l’assurance du salut, la prière exaucée et toute la vie chrétienne dépendent du fait de prendre Dieu au mot, de croire une chose simplement parce que Dieu le dit. Le compagnon y voit la conviction unique qui sous-tend tout son enseignement."
+   },
+   {
+    "question": "Par où commencer pour lire R. A. Torrey ?",
+    "answer": "Le guide de lecture du livre recommande de commencer par How to Pray, son livre le plus connu, court et pratique. Puis lire How to Succeed in the Christian Life, un manuel pour nouveaux chrétiens sur le bon départ, la confession de Christ, l’assurance, l’étude de la Bible, la prière et la direction divine, qu’il présente comme la meilleure introduction à son enseignement pratique. La personne et l’œuvre du Saint-Esprit est son traitement le plus complet de l’Esprit."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",
