@@ -12,7 +12,32 @@
   "cover_byline": "Jonathan Edwards",
   "description": "Un guide concis et fidèle à l’esprit et au cœur de Jonathan Edwards — la souveraineté et la beauté de Dieu, la vraie religion comme affections saintes, et la fin pour laquelle Dieu a créé le monde : sa propre gloire, dans laquelle ses créatures trouvent leur joie. Vingt courts chapitres, chacun s’achevant par des questions et une prière, écrits par Ochorus pour accompagner les œuvres d’Edwards, qui sont du domaine public et vers lesquelles le lecteur est chaleureusement invité à se tourner directement.",
   "about_html": "<p>Ce livre accompagne Jonathan Edwards ; il n’est pas de lui. Écrit par Ochorus, il rassemble la pensée du plus grand théologien d’Amérique en vingt courts chapitres qu’un lecteur ordinaire peut emporter avec lui.</p><p>Edwards a vu plus loin dans la grandeur et la beauté de Dieu que presque tous ceux qui ont écrit en anglais, et il a mis toute la force d’un esprit redoutable au service d’un seul but : que Dieu soit vu comme suprêmement glorieux et goûté comme suprêmement bon. Ce volume suit cette vision à travers ses œuvres les plus importantes — la souveraineté de Dieu, la beauté de la sainteté, la vraie religion comme affections saintes, la fin pour laquelle Dieu a créé le monde — et à travers les textes plus sévères, comme le sermon sur les pécheurs entre les mains d’un Dieu irrité, dont on se souvient et dont on se souvient mal. Chaque chapitre se termine par des questions et une prière, car Edwards tenait qu’une vérité qui n’est ni ressentie ni obéie n’a pas encore été vraiment connue.</p><p>Les écrits d’Edwards sont du domaine public et librement accessibles, et ce guide les nomme tout au long du livre afin que le lecteur puisse remonter à la source. Les citations bibliques de cette édition française sont tirées de la version Louis Segond (1910), et ce livre n’est offert que pour ouvrir la porte aux pages mêmes de l’homme.</p>",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Qu’est-ce que Les enseignements clés de Jonathan Edwards ?",
+    "answer": "C’est un court guide à la pensée et au cœur de Jonathan Edwards, écrit comme compagnon de ses propres œuvres et non par lui. Après un chapitre sur sa vie, il expose la fin pour laquelle Dieu a créé le monde, la dépendance absolue envers Dieu, la lumière divine et surnaturelle, l’excellence de Christ, le péché originel et la volonté, la justification, son célèbre sermon sur les pécheurs, la vraie religion comme affections saintes, la vraie vertu, le ciel comme monde d’amour, et ses Résolutions."
+   },
+   {
+    "question": "Qui était Jonathan Edwards ?",
+    "answer": "Jonathan Edwards naquit le 5 octobre 1703 à East Windsor, dans le Connecticut, seul fils parmi onze enfants. Il entra en 1716 au collège qui devint Yale, et en 1727 il épousa Sarah Pierpont et devint pasteur à Northampton. Il fut l’une des grandes voix du Grand Réveil. Son assemblée le renvoya après vingt-trois ans, et il partit pour la mission de frontière de Stockbridge. En 1758, il devint président du College of New Jersey, plus tard Princeton, et y mourut le 22 mars après une inoculation contre la variole qui tourna mal."
+   },
+   {
+    "question": "Qu’enseigne Edwards sur la fin pour laquelle Dieu a créé le monde ?",
+    "answer": "Edwards répondait que la fin ultime de Dieu en créant le monde était sa propre gloire : sa plénitude connue, communiquée, estimée et goûtée. Cela peut sembler de la vanité, mais il soutenait que, si Dieu est le bien suprême, qu’il estime quoi que ce soit au-dessus de lui-même serait un mensonge. Le souci de Dieu pour sa gloire n’est donc pas de l’égocentrisme. Le livre place ce thème en premier, car rien chez Edwards ne se comprend sans lui."
+   },
+   {
+    "question": "Que sont les affections saintes ?",
+    "answer": "Dans son Traité des affections religieuses (1746), Edwards soutenait que la vraie religion consiste en grande partie dans les affections saintes, les inclinations du cœur vers Dieu, et pas seulement dans des opinions justes ou des devoirs extérieurs. Écrivant après les réveils, il distinguait des signes qui ne prouvent rien quant à la grâce, comme une émotion forte, et des signes qui la prouvent, surtout un amour de la sainteté de Dieu qui porte du fruit dans la pratique chrétienne. Le compagnon y consacre quatre chapitres."
+   },
+   {
+    "question": "Edwards n’est-il que le prédicateur de « Pécheurs entre les mains d’un Dieu en colère » ?",
+    "answer": "Non. Le compagnon consacre un chapitre à ce sermon, mais soutient que sa réputation mérite d’être corrigée. Le même homme a écrit L’excellence de Christ et le sermon Le ciel est un monde d’amour, et a écrit sur la beauté de la sainteté. Le livre dit aussi clairement que le travail de personnes réduites en esclavage a contribué à rendre possibles son foyer et ses heures d’étude, et il ne le cache pas."
+   },
+   {
+    "question": "Par où commencer pour lire Jonathan Edwards ?",
+    "answer": "Le guide de lecture du livre recommande de commencer par Une lumière divine et surnaturelle (1734), court et clé de tout le reste. Puis lire L’excellence de Christ, le plus beau de ses sermons, et Le ciel est un monde d’amour, sermon final de La charité et ses fruits, qu’il présente comme le meilleur correctif à sa réputation. Son Récit personnel et ses Résolutions montrent l’homme derrière les arguments."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

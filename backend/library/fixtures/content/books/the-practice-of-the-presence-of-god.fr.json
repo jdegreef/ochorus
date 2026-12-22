@@ -13,7 +13,32 @@
   "cover_byline": "",
   "description": "Frère Laurent était frère convers chez les Carmes déchaussés de Paris, un ancien soldat et laquais qui passa quinze ans comme cuisinier du couvent, dans une cuisine pour laquelle il avait, disait-il, une grande aversion naturelle. Ce qu’il y apprit, c’est à vivre chaque heure en la compagnie de Dieu — « dans le bruit et le fracas de ma cuisine », selon ses propres mots, aussi paisiblement qu’à genoux devant le saint sacrement. Voici les quatre conversations que Joseph de Beaufort recueillit de sa bouche en 1666 et 1667, et quinze de ses lettres, dont beaucoup furent écrites dans sa vieillesse à des amis malades ou éprouvés : un petit livre, sans science et tout simple, que catholiques et protestants aiment également depuis trois siècles.",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Qui était frère Laurent ?",
+    "answer": "Frère Laurent de la Résurrection était un frère convers des Carmes déchaux de Paris au XVIIe siècle. Il avait été soldat, puis laquais, avant d’entrer au couvent, où il fut pendant de nombreuses années cuisinier, dans une cuisine pour laquelle, disait-il, il avait une grande aversion naturelle. C’est là qu’il apprit à vivre chaque heure en compagnie de Dieu."
+   },
+   {
+    "question": "Qu’est-ce que La Pratique de la présence de Dieu ?",
+    "answer": "C’est un petit livre rassemblé après la mort de frère Laurent : quatre entretiens que Joseph de Beaufort eut avec lui en 1666 et 1667, et quinze de ses lettres, dont beaucoup écrites dans sa vieillesse à des amis malades ou éprouvés. Ensemble, ils décrivent une seule pratique simple : tourner continuellement son cœur vers Dieu, dans chaque tâche, comme une habitude d’attention aimante."
+   },
+   {
+    "question": "Comment frère Laurent s’est-il converti ?",
+    "answer": "Dans le premier entretien, il raconta à de Beaufort qu’à dix-huit ans, un hiver, il vit un arbre dépouillé de ses feuilles. En considérant que, peu de temps après, les feuilles reviendraient et que les fleurs et les fruits paraîtraient, il reçut une haute vue de la providence et de la puissance de Dieu. Cette vue, dit-il, ne le quitta jamais et le détacha du monde."
+   },
+   {
+    "question": "Que signifie pratiquer la présence de Dieu ?",
+    "answer": "Pour frère Laurent, c’était une conversation continuelle et tranquille avec Dieu tout au long du jour, en faisant le travail ordinaire par amour pour lui. Il disait posséder Dieu aussi tranquillement dans le bruit et le tracas de sa cuisine, quand plusieurs personnes lui demandaient en même temps des choses différentes, qu’à genoux devant le saint sacrement. Les temps de prière fixés n’étaient pas différents pour lui des autres temps."
+   },
+   {
+    "question": "Que faisait frère Laurent quand il tombait ?",
+    "answer": "Il ne se tourmentait pas. Quand il tombait dans une faute, il la confessait simplement à Dieu et lui disait qu’il ne ferait jamais autrement si Dieu le laissait à lui-même, et que c’était à Dieu de l’empêcher de tomber et de corriger ce qui n’allait pas. Puis il reprenait son travail et sa pratique d’aimer Dieu, sans inquiétude pour sa chute."
+   },
+   {
+    "question": "Pourquoi le livre est-il aimé depuis si longtemps ?",
+    "answer": "Il est court, simple et sans érudition, et ne demande ni méthodes ni cadres particuliers, seulement un cœur tourné vers Dieu dans le travail du moment. Cette simplicité en a fait un livre de chevet pour les catholiques comme pour les protestants depuis plus de trois siècles, et pour les gens occupés qui ne peuvent se retirer dans un couvent mais veulent vivre en compagnie de Dieu dans la vie ordinaire."
+   }
+  ],
   "publication_year": 1694,
   "source_type": "ai_translation",
   "source_url": "https://www.gutenberg.org/ebooks/13871",

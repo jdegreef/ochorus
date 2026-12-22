@@ -12,7 +12,32 @@
   "cover_byline": "A. B. Simpson",
   "description": "Un guide concis et fidèle au cœur du message d’A. B. Simpson — l’Évangile quadruple du Christ notre Sauveur, notre Sanctificateur, notre Guérisseur et notre Roi qui vient, et le thème unique qui le sous-tend : non pas la bénédiction, mais Celui qui bénit, Christ lui-même. Seize courts chapitres, chacun s’achevant par des questions et une prière, écrits par Ochorus pour accompagner les œuvres de Simpson, qui sont du domaine public et vers lesquelles le lecteur est chaleureusement invité à se tourner directement.",
   "about_html": "<p>Ce livre n’est pas d’A. B. Simpson. Il l’accompagne — une œuvre indépendante d’exposition et d’appréciation, écrite par Ochorus, qui rassemble le cœur de son enseignement en seize courts chapitres pour le lecteur ordinaire.</p><p>Simpson n’avait qu’un seul thème : Christ lui-même. Derrière l’Évangile quadruple — Christ notre Sauveur, notre Sanctificateur, notre Guérisseur et notre Roi qui vient — se trouvait une seule découverte, sur laquelle il ne se lassa jamais d’insister : la vie chrétienne n’est pas la poursuite d’une bénédiction, d’une expérience ou d’un don, mais la possession d’une Personne. Autrefois c’était la bénédiction, chantait-il, maintenant c’est le Seigneur. Ce volume suit ce fil à travers sa vie, son enseignement sur la vie plus profonde et sa compréhension de la foi, de la prière et de la mission, et il termine chaque chapitre là où Simpson aurait voulu qu’il se termine : par quelques questions et une prière.</p><p>Les écrits de Simpson lui-même sont du domaine public et librement accessibles, et chaque chapitre les nomme afin que le lecteur puisse remonter à la source. Ce guide n’est offert que pour ouvrir la porte. Les citations bibliques de cette édition française sont tirées de la version Louis Segond (1910), et il ne prétend pas tenir lieu des pages paisibles et remplies de Christ de Simpson lui-même.</p>",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Qu’est-ce que Les enseignements clés d’A. B. Simpson ?",
+    "answer": "C’est un court guide au cœur du message d’A. B. Simpson, écrit comme compagnon de ses propres œuvres et non par lui. Ses chapitres exposent son Évangile quadruple, Christ Sauveur, Sanctificateur, Guérisseur et Roi qui vient, la vie du moi et la vie de Christ, la vie de foi et de prière, et le cœur missionnaire ; chacun se termine par des questions et une prière, suivis d’un guide de ses livres."
+   },
+   {
+    "question": "Qui était A. B. Simpson ?",
+    "answer": "Albert Benjamin Simpson naquit le 15 décembre 1843 sur l’Île-du-Prince-Édouard, au Canada, dans une famille presbytérienne écossaise stricte. Enfant, sa religion le rendait anxieux et malheureux, jusqu’à ce qu’il trouve la paix vers l’âge de quinze ans. Il devint pasteur presbytérien, fonda une école de formation qui s’installa plus tard à Nyack, et dirigea le mouvement qui devint en 1897 l’Alliance chrétienne et missionnaire. Il mourut à Nyack en 1919."
+   },
+   {
+    "question": "Qu’est-ce que l’Évangile quadruple ?",
+    "answer": "Simpson résumait tout son message en quatre expressions, qu’il prêcha pendant quarante ans : Christ notre Sauveur, Christ notre Sanctificateur, Christ notre Guérisseur et Christ notre Roi qui vient. Il les comparait aux quatre roues d’un char. Le livre consacre un chapitre à chacune, en montrant que toutes quatre sont centrées sur Christ lui-même plutôt que sur des bénédictions séparées de lui."
+   },
+   {
+    "question": "Pourquoi le livre a-t-il un chapitre intitulé Lui-même ?",
+    "answer": "Simpson écrivit un cantique intitulé Himself (« Lui-même »), dont les strophes décrivent quelqu’un qui cherchait autrefois la bénédiction et cherche maintenant le Seigneur, qui vivait de sentiments et se repose maintenant sur la Parole, qui voulait les dons et veut maintenant le Donateur. Le livre fait de ce passage des dons au Donateur la clé de tout l’enseignement de Simpson."
+   },
+   {
+    "question": "Comment Simpson en vint-il à voir en Christ son Sanctificateur ?",
+    "answer": "En 1874, pasteur d’une grande église presbytérienne de Louisville, Simpson était orthodoxe et admiré, mais en privé épuisé et sec, travaillant par ses propres forces. En lisant The Higher Christian Life de W. E. Boardman, il entra dans ce qu’il appela la réception de Christ comme son sanctificateur, apprenant que la sainteté est Christ vivant dans le croyant plutôt que l’effort du croyant lui-même."
+   },
+   {
+    "question": "Par où commencer avec A. B. Simpson ?",
+    "answer": "Le guide de lecture du livre conseille de commencer par L’Évangile quadruple, un court livre qui expose tout son cadre. The Self Life and the Christ Life est son livre pratique le plus pénétrant, et Days of Heaven upon Earth, un livre de méditations quotidiennes toujours édité après plus d’un siècle, est présenté comme l’introduction la plus douce à son œuvre."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

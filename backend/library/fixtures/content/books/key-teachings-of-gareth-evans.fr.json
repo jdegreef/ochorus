@@ -12,7 +12,32 @@
   "cover_byline": "Gareth Evans",
   "description": "Un guide concis et fidèle au cœur de l’enseignement de Gareth Evans — la foi comme œuvre de Dieu à laquelle répond l’obéissance, l’espérance comme attente certaine, demeurer en Christ, l’alliance de la chambre haute, la guérison par le pardon et la libération, chaque croyant libéré pour prendre son envol, et le désir ardent de la présence manifeste de Dieu. Quatorze courts chapitres, chacun s’achevant par des questions et une prière, écrits par Ochorus pour accompagner de façon indépendante le ministère de Gareth Evans, et qui nomment ses livres pour que le lecteur poursuive lui-même l’étude.",
   "about_html": "<p>Ce livre accompagne Gareth Evans ; il n’est pas de lui. Écrit par Ochorus, il expose en quatorze courts chapitres l’enseignement d’un professeur de physique gallois devenu pasteur, aumônier de navire et enseignant itinérant de la Bible, avec un chapitre sur sa vie, une conclusion et un guide de ses livres. Son fil unique est la conviction que, dans chaque domaine de la vie chrétienne, Dieu agit le premier, et que la part du croyant est de prendre sa main et de marcher avec lui ; il pèse aussi avec douceur les quelques points où un lecteur réfléchi voudra le lire avec prudence.</p><p>Il importe de dire clairement ce qu’est ce livre et ce qu’il n’est pas. C’est une œuvre indépendante d’exposition, de résumé et d’appréciation. Il n’est ni écrit, ni relu, ni approuvé par Gareth Evans, et il n’est ni publié, ni affilié, ni approuvé par aucune organisation détenant des droits sur ses écrits. Toutes les descriptions de son enseignement sont les résumés de l’auteur du présent ouvrage ; ses livres et son ministère oral ne sont nommés que pour permettre au lecteur de poursuivre l’étude, et le lecteur est chaleureusement invité à lire ces œuvres lui-même. Rien du texte de Gareth Evans n’est reproduit ici — seulement l’Écriture, citée dans cette édition française d’après la version Louis Segond (1910) (l’édition anglaise cite la version autorisée du roi Jacques), et le récit qu’Ochorus fait de son enseignement.</p><p>Ses cinq livres sont protégés par son propre droit d’auteur et sont partagés gratuitement dans la bibliothèque Ochorus avec sa permission, et onze de ses sermons, transcrits de ses enregistrements, y figurent également avec sa permission. C’est là le meilleur endroit pour le rencontrer.</p>",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Qu’est-ce que Les enseignements clés de Gareth Evans ?",
+    "answer": "C’est un court guide au cœur de l’enseignement de Gareth Evans, écrit comme compagnon indépendant de son ministère et non par lui. Après un chapitre sur sa vie, il expose la foi comme œuvre de Dieu à laquelle répond l’obéissance, l’espérance comme attente certaine, l’écoute de la voix de Dieu, le fait de demeurer en Christ, l’alliance de la chambre haute, la guérison par le pardon et la libération, chaque croyant libéré pour s’élever, et le désir de la présence manifeste de Dieu, avec un guide de ses livres."
+   },
+   {
+    "question": "Qui est Gareth Evans ?",
+    "answer": "Gareth Evans naquit en 1938 à Merthyr Tydfil, dans les vallées minières du sud du pays de Galles. Sa mère mourut quand il avait treize ans. Il vint à la foi à seize ans après qu’on lui eut demandé ce qu’il ferait du Seigneur Jésus-Christ, trouva sa famille spirituelle dans l’église pentecôtiste Elim de Bridgend, et obtint une licence de physique à Swansea. Il enseigna la physique pendant vingt ans avant d’entrer dans le ministère pastoral, et de 1991 à 1994 il servit avec sa femme Anne comme aumônier à bord du navire-hôpital Anastasis en Afrique de l’Ouest."
+   },
+   {
+    "question": "Quelles sont les trois sortes de foi dans l’enseignement de Gareth Evans ?",
+    "answer": "Dans son livre sur la foi, Il tient mes lendemains, il distingue la foi qui sauve, par laquelle on se confie d’abord à Christ ; la foi qui grandit comme fruit de l’Esprit dans la marche avec Dieu ; et le don de la foi, accordé pour des moments particuliers de besoin ou de ministère. Le compagnon leur consacre un chapitre après avoir d’abord écarté ce que la foi n’est pas, puis les suit à travers les personnages d’Hébreux 11."
+   },
+   {
+    "question": "Quelle est la devise de la vie de Gareth Evans ?",
+    "answer": "Étudiant, il entendit un chrétien plus âgé, Aubrey Evans, lui dire que ceux qui suivent le Seigneur de loin peuvent encore le voir, mais que ceux qui courent un pas devant la Lumière du monde se retrouvent à marcher dans leur propre ombre. De ce conseil naquit sa résolution de marcher avec Jésus, ni devant lui ni derrière. Le livre raconte l’histoire dans le chapitre sur sa vie et y revient dans l’enseignement sur la direction divine."
+   },
+   {
+    "question": "De quoi parle La clé dans ma main ?",
+    "answer": "C’est le livre le plus connu de Gareth Evans, sur l’alliance de la chambre haute, le corps de Christ, l’offense, l’âme blessée et la guérison par le pardon et la libération. Le compagnon s’en inspire dans ses derniers chapitres, dont l’un s’intitule Le rocher de l’offense. Il contient aussi un chapitre de mises en garde, et son guide de lecture conseille de lire le livre lentement en les gardant à l’esprit, et de se faire accompagner par quelqu’un s’il rouvre d’anciennes blessures."
+   },
+   {
+    "question": "Par où commencer pour lire Gareth Evans ?",
+    "answer": "Le guide de lecture du livre recommande de commencer par Il tient mes lendemains, son livre sur la foi, dont s’inspirent plusieurs chapitres du compagnon. Puis lire La clé dans ma main, lentement et avec les mises en garde du compagnon. Les pierres de gué, son autobiographie, raconte toute sa vie comme une suite de pierres de gué posées par Dieu. S’élever comme l’aigle et Le festin à la table, une courte étude d’Éphésiens, complètent ses cinq livres."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

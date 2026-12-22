@@ -12,7 +12,32 @@
   "cover_title": "",
   "description": "En janvier 1656, la Sorbonne s’apprêtait à condamner Antoine Arnauld, l’ami de Pascal à Port-Royal. Pascal prit sa défense dans une lettre anonyme « à un provincial de ses amis ». Dix-sept autres suivirent en quatorze mois, passées de main en main dans Paris tandis que la police cherchait les imprimeurs. Elles commencent en comédie et deviennent une attaque sérieuse et ardente contre une morale qui avait appris à tout excuser. Elles ont fixé la prose française moderne.",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Que sont Les Provinciales ?",
+    "answer": "Ce sont dix-huit lettres, avec le fragment d’une dix-neuvième, que Blaise Pascal publia anonymement en 1656 et 1657. Elles commencèrent comme une défense de son ami Antoine Arnauld, que la Sorbonne s’apprêtait à condamner, sous la forme de lettres écrites à un ami de province. Elles devinrent une attaque acérée contre la morale des casuistes jésuites, et contribuèrent à fixer le style de la prose française moderne."
+   },
+   {
+    "question": "Comment les lettres commencent-elles ?",
+    "answer": "La première lettre, datée de Paris, le 23 janvier 1656, s’ouvre sur ces mots : « Nous étions bien abusés. » Le narrateur de Pascal, un étranger perplexe, croyait les disputes de la Sorbonne d’une importance extrême, et va trouver des théologiens pour apprendre l’objet de la querelle. Il découvre qu’ils s’accordent sur l’expression « pouvoir prochain », mais non sur ce qu’elle signifie. Les premières lettres usent de cette comédie pour dénoncer des disputes de mots sans contenu."
+   },
+   {
+    "question": "Qu’est-ce que la dispute sur la grâce suffisante ?",
+    "answer": "Dans la deuxième lettre, Pascal explique que les jésuites tenaient qu’une grâce est donnée à tous, que le libre arbitre rend efficace ou non, tandis que d’autres acceptaient d’appeler cette grâce suffisante, bien qu’elle ne suffise pas par elle-même. Pascal se moque d’une grâce suffisante qui ne suffit pas, et soutient que les théologiens s’étaient unis sur un mot pour condamner Arnauld tout en divergeant sur la chose même."
+   },
+   {
+    "question": "Que reproche Pascal à la morale des jésuites ?",
+    "answer": "À partir de la cinquième lettre, un père jésuite montre gaiement au narrateur les livres de son ordre, surtout la Théologie morale d’Escobar. Pascal dénonce la doctrine des opinions probables, selon laquelle une action est permise si quelque docteur la juge licite, et la méthode de diriger l’intention, par laquelle on excuse une mauvaise action en fixant l’esprit sur un autre but. Il accuse ces méthodes d’avoir rendu l’Évangile facile en le vidant."
+   },
+   {
+    "question": "Pourquoi Pascal devient-il plus grave dans les dernières lettres ?",
+    "answer": "À partir de la onzième lettre, Pascal s’adresse directement aux pères jésuites, défend son usage de la raillerie contre des opinions absurdes, puis traite de leur enseignement sur l’aumône, la simonie, l’homicide et la calomnie. Le ton devient grave et personnel. Il défend Port-Royal contre les accusations d’hérésie et affirme que c’est l’amour de Dieu, et non la seule crainte du châtiment, que l’Évangile exige."
+   },
+   {
+    "question": "Quelle est la phrase célèbre sur une longue lettre ?",
+    "answer": "Dans la seizième lettre, Pascal s’excuse de sa longueur : « Je n’ai fait celle-ci plus longue que parce que je n’ai pas eu le loisir de la faire plus courte. » Cette remarque, souvent citée, reflète la hâte avec laquelle les lettres étaient écrites et imprimées pendant que les autorités traquaient les presses."
+   }
+  ],
   "publication_year": 1657,
   "source_type": "public_domain",
   "source_url": "https://fr.wikisource.org/wiki/Les_Provinciales_(Vall%C3%A9e)",

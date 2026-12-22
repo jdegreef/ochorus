@@ -11,7 +11,32 @@
   "subtitle": "Et son témoignage à un Dieu qui exauce la prière",
   "description": "Le mémoire autorisé de George Müller, écrit peu après sa mort par son ami Arthur T. Pierson et recommandé, dans son introduction, par le gendre et exécuteur testamentaire de Müller, James Wright. S’appuyant sur le Récit de Müller lui-même et sur les rapports annuels de son œuvre, Pierson suit l’étudiant dévoyé de Halle jusqu’à sa conversion, à son appel à Bristol et aux cinq grandes maisons d’orphelins d’Ashley Down, où plus de dix mille orphelins furent recueillis sans aucun appel aux hommes et dans la seule dépendance de Dieu. Il raconte cette histoire moins pour sa chronologie que pour ses leçons de sainteté dans la vie et dans le service, avec un seul but : étendre le témoignage de George Müller rendu à un Dieu qui exauce la prière, et répondre ainsi à la question : « Où est l’Éternel, le Dieu d’Élie ? » Une annexe rassemble les passages de l’Écriture qui façonnèrent Müller et un trésor de ses sages paroles.",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Qu’est-ce que George Müller de Bristol ?",
+    "answer": "C’est la biographie autorisée de George Müller, écrite par son ami Arthur T. Pierson peu après la mort de Müller en 1898, et présentée par le gendre de Müller, James Wright. S’appuyant sur le propre Récit de Müller et sur les rapports annuels de son œuvre, elle raconte l’histoire des orphelinats de Bristol et la vie de prière qui les portait."
+   },
+   {
+    "question": "Qui était George Müller ?",
+    "answer": "Müller naquit en Prusse et fut, de son propre aveu, un jeune homme dévoyé et malhonnête, qui fabriqua à un moment ce qu’il appela toute une chaîne de mensonges. Converti étudiant, il vint en Angleterre comme missionnaire, devint pasteur à Bristol et y fonda les orphelinats d’Ashley Down, qui accueillirent des milliers d’enfants."
+   },
+   {
+    "question": "Comment les orphelinats étaient-ils financés ?",
+    "answer": "Müller résolut de ne jamais demander d’argent à personne ni de s’endetter, mais de faire connaître ses besoins à Dieu seul dans la prière. Au fil des années, lui et ses collaborateurs firent confiance à Dieu pour la nourriture quotidienne, les bâtiments et le personnel. Pierson raconte beaucoup d’histoires de besoins comblés au dernier moment, sans aucun appel aux hommes."
+   },
+   {
+    "question": "Pourquoi Müller a-t-il commencé l’œuvre des orphelins ?",
+    "answer": "Pierson explique que Müller voulait avant tout donner une preuve visible que Dieu entend et exauce encore la prière. Les orphelinats devaient être une réponse vivante à la question : « Où est l’Éternel, le Dieu d’Élie ? » Prendre soin des orphelins était l’œuvre, mais le but plus profond était de fortifier la foi des croyants partout."
+   },
+   {
+    "question": "Combien de prières exaucées Müller a-t-il notées ?",
+    "answer": "Selon Pierson, Müller calcula qu’il pouvait retrouver des réponses distinctes à des prières précises dans cinquante mille cas. À mesure que sa foi s’exerçait, elle se fortifiait, jusqu’à ce qu’il lui devienne aussi naturel de demander avec confiance à Dieu cent, mille ou dix mille livres qu’il l’avait été autrefois de demander une livre ou un penny."
+   },
+   {
+    "question": "Qu’a fait Müller dans ses dernières années ?",
+    "answer": "À partir de soixante-dix ans, Müller voyagea beaucoup, prêchant dans de nombreux pays pendant ce que Pierson appelle la période du témoignage mondial. Il parlait de la foi, de la prière et de la Bible devant de grands auditoires. L’annexe du livre rassemble les passages de l’Écriture qui ont façonné Müller et un recueil de ses paroles de sagesse."
+   }
+  ],
   "publication_year": 1899,
   "source_type": "ai_translation",
   "source_url": "",
