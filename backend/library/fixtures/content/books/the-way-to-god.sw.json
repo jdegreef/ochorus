@@ -10,6 +10,40 @@
   "title": "Njia ya Kumwendea Mungu",
   "subtitle": "Na Jinsi ya Kuipata",
   "description": "Maelezo ya D. L. Moody yaliyo rahisi na ya dhati kuhusu njia ya wokovu. Akianza na upendo wa Mungu upitao ufahamu, ampitisha msomaji katika lango la kuzaliwa mara ya pili, toba, na uhakika wa wokovu, akitoa maneno ya shauri kwa waamini wachanga na onyo dhidi ya kurudi nyuma. Kwa unyoofu na bila kujipamba, kinasisitiza swali moja: je, umeingia ndani?",
+  "qa": [
+   {
+    "question": "Kitabu Njia ya Kumwendea Mungu kinahusu nini?",
+    "answer": "Ni maelezo rahisi na ya dhati ya D. L. Moody kuhusu njia ya wokovu. Akianza na upendo wa Mungu unaopita ufahamu, anamwongoza msomaji kupitia kuzaliwa upya, toba na uhakika wa wokovu, kwa lugha rahisi na ya moja kwa moja ambayo mahubiri yake yalijulikana nayo. Ni kitabu cha msingi cha Injili kutoka kwa mmoja wa wainjilisti wakuu wa karne ya kumi na tisa."
+   },
+   {
+    "question": "D. L. Moody alikuwa nani?",
+    "answer": "Dwight Lyman Moody alikuwa mwinjilisti wa Marekani wa mwishoni mwa karne ya kumi na tisa, aliyekuwa muuzaji wa viatu mwenye elimu ndogo rasmi, ambaye alikuja kuwa mmoja wa wahubiri wenye ushawishi mkubwa zaidi wa wakati wake, akiongoza mikutano mikubwa ya injili Marekani na Uingereza. Nguvu yake ilikuwa urahisi na bidii, na kitabu hiki kinaleta unyoofu ule ule kwenye ukurasa."
+   },
+   {
+    "question": "Kitabu kinaanzia wapi?",
+    "answer": "Kwenye upendo wa Mungu. Moody kwa makusudi haanzi na dhambi au hofu, bali na upendo ambao Mungu anao kwa wenye dhambi, anaouita upendo unaopita ufahamu. Aliamini kwamba watu huvutwa kwa Mungu na upendo wake zaidi kuliko kusukumwa na ghadhabu yake, na anajenga maelezo yake yote ya wokovu juu ya msingi huo."
+   },
+   {
+    "question": "Moody anafundisha nini kuhusu kuzaliwa upya?",
+    "answer": "Kwamba ni jambo la lazima na la binafsi: kwamba mtu lazima azaliwe upya, azaliwe kutoka juu kwa Roho wa Mungu, na kwamba hakuna kitu chini ya kufanywa upya huku kwa ndani kinachomfanya mtu kuwa Mkristo. Moody anasisitiza kwamba kuzaliwa upya si kujirekebisha, kuwa mshirika wa kanisa au maazimio mazuri, bali ni uzima mpya unaotolewa na Mungu, na anakueleza kwa maneno ambayo msomaji wa kawaida anaweza kuyaelewa."
+   },
+   {
+    "question": "Je, kitabu kinazungumzia uhakika wa wokovu?",
+    "answer": "Ndiyo; Moody anatoa nafasi kubwa kwa jinsi muumini anavyoweza kujua kwamba ameokolewa, akiujenga uhakika huo si juu ya hisia bali juu ya ahadi za neno la Mungu. Alihofia kwamba wengi walimtumaini Kristo lakini waliishi bila uhakika thabiti, na alitaka wasomaji wake wapate uhakika wazi ambao Maandiko yanawapa wanaoamini."
+   },
+   {
+    "question": "Kitabu kimeandikwa kwa ajili ya nani?",
+    "answer": "Hasa kwa wanaotafuta na waumini wapya: yeyote anayetaka kuelewa, kwa urahisi na kwa uwazi, jinsi ya kuokolewa na jinsi ya kuwa na uhakika wa wokovu huo. Moody alimwandikia mtu wa kawaida, si msomi, na kitabu hiki kwa muda mrefu kimetumiwa na wanaokuja kwenye imani na pia na Wakristo wanaowasaidia wengine kuifikia."
+   },
+   {
+    "question": "Moody ana mtindo gani?",
+    "answer": "Wa moja kwa moja, wa upole na uliojaa mifano. Moody alihubiri kwa hadithi na mifano ya maisha ya kawaida, na kitabu kinasomeka vivyo hivyo: nadharia kidogo, matumizi ya wazi mengi, daima kikimsukuma msomaji kufanya uamuzi. Hakilengi kuelimisha tu, bali kumleta msomaji kwa Kristo."
+   },
+   {
+    "question": "Nianzie wapi kusoma?",
+    "answer": "Kwenye sura ya kwanza kuhusu upendo wa Mungu, na moja kwa moja kupitia kuzaliwa upya, toba na uhakika. Kitabu ni kifupi na kimepangwa kama njia, kimekusudiwa kufuatwa kutoka upendo wa Mungu hadi hatua ya msomaji mwenyewe ya imani na uhakika thabiti; kinamfaa sana anayetafuta au muumini kijana."
+   }
+  ],
   "hook": "D. L. Moody, muuza viatu aliyegeuka mhubiri, juu ya jinsi ya kumpata Mungu kweli.",
   "publication_year": 1884,
   "source_type": "ai_translation",

@@ -10,6 +10,40 @@
   "title": "Mtakatifu katika Kristo",
   "subtitle": "Tafakari juu ya Wito wa Watoto wa Mungu Kuwa Watakatifu kama Yeye alivyo Mtakatifu",
   "description": "Tafakari za kila siku za mwezi mzima za Andrew Murray juu ya utakatifu — si kilele ambacho mwamini hukipanda, bali kipawa alicho nacho tayari ndani ya Kristo, “mtakatifu katika Yeye.” Masomo thelathini na moja yafuatilia utakatifu wa Mungu katika Maandiko — uumbaji, ukombozi, Mtakatifu wa Israeli, Roho, na njia ya kuingia Patakatifu pa Patakatifu.",
+  "qa": [
+   {
+    "question": "Kitabu Mtakatifu katika Kristo kinahusu nini?",
+    "answer": "Ni mwezi mzima wa tafakari za kila siku za Andrew Murray kuhusu utakatifu, si kama kilele ambacho muumini lazima akipande, bali kama zawadi ambayo tayari ni yake ndani ya Kristo, «watakatifu ndani yake». Katika masomo thelathini na moja anafuatilia utakatifu wa Mungu katika Maandiko, kuanzia uumbaji na ukombozi, akionyesha kwamba muumini amefanywa mtakatifu ndani ya Kristo na kumwita kuishi kile ambacho tayari yuko ndani yake."
+   },
+   {
+    "question": "Andrew Murray alikuwa nani?",
+    "answer": "Mchungaji wa Afrika Kusini na mmoja wa waandishi wa ibada wanaopendwa zaidi kuhusu maisha ya ndani ya Kikristo, aliyeandika vitabu vingi vifupi kuhusu maombi, unyenyekevu na kukaa ndani ya Kristo. Mtakatifu katika Kristo, kilichochapishwa mwaka 1887, ni tafakari yake ndefu kuhusu utakatifu, iliyopangwa kama mwezi wa masomo ya kila siku kwa mtindo wake wa upole unaochunguza moyo."
+   },
+   {
+    "question": "Ni ufahamu gani mkuu wa kitabu kuhusu utakatifu?",
+    "answer": "Kwamba utakatifu kwanza ni zawadi kabla ya kuwa kazi: kwamba muumini tayari ni «mtakatifu katika Kristo», ametengwa na kufanywa mtakatifu kwa muungano naye, na anaitwa kuishi uhalisi huo badala ya kujitengenezea utakatifu kwa juhudi. Murray anamgeuza msomaji kutoka kwa kujitahidi kwa wasiwasi kuelekea kupumzika katika utakatifu ambao tayari ni wake ndani ya Kristo na kuuchota."
+   },
+   {
+    "question": "Kwa nini kimepangwa kama masomo ya kila siku?",
+    "answer": "Kwa sababu Murray anakusudia kweli ya utakatifu iingie ndani kwa kurudiwa na kwa maombi, si kueleweka kwa kusoma mara moja. Sura thelathini na moja fupi, moja kwa kila siku ya mwezi, zinamwongoza msomaji hatua kwa hatua katika mafundisho ya Maandiko kuhusu utakatifu, ili kuitafakari kila siku kuunde si wazo tu, bali njia thabiti ya kujiona ndani ya Kristo."
+   },
+   {
+    "question": "Je, «mtakatifu katika Kristo» inamaanisha muumini hahitaji kutafuta utakatifu?",
+    "answer": "Hapana; Murray anashika zawadi na mwito pamoja. Kwa sababu muumini tayari ni mtakatifu ndani ya Kristo, anaitwa kuishi maisha matakatifu; kile kilicho kweli ndicho msingi wa kile kinachoagizwa. Hoja ya Murray si kuhalalisha kutojitahidi, bali kuipa juhudi chanzo na pumziko sahihi: utakatifu hutafutwa kutokana na kile ambacho mtu tayari yuko ndani ya Kristo, na kwa kuchota uzima wake, si kwa kujikaza ili akubalike."
+   },
+   {
+    "question": "Murray anafuatiliaje utakatifu katika Maandiko?",
+    "answer": "Anafuata mada ya utakatifu wa Mungu katika hadithi ya Biblia, uumbaji, ukombozi, hema la kukutania na sheria, manabii, na kutimizwa kwake ndani ya Kristo na muumini, akionyesha jinsi Mungu mtakatifu anavyowafanya watu wake watakatifu ndani ya Mwanawe. Kila somo linachukua upande mmoja wa jambo hili, likijenga picha tajiri ya Kimaandiko ya maana ya kuwa mtakatifu ndani ya Kristo."
+   },
+   {
+    "question": "Kitabu hiki ni kwa ajili ya nani?",
+    "answer": "Kwa Mkristo yeyote anayetamani utakatifu lakini anaona kuutafuta kunachosha na hakufikiki, na kwa yeyote anayevutiwa na ibada ya Murray inayomlenga Kristo. Kinamsaidia hasa muumini aliyekata tamaa kwa kujikaza, kwa kuuweka utakatifu kwanza ndani ya Kristo, na kimewalisha vizazi vinavyotafuta njia ya kina zaidi na ya pumziko zaidi ya kuishi maisha matakatifu."
+   },
+   {
+    "question": "Nianzie wapi kusoma?",
+    "answer": "Kwenye somo la siku ya kwanza, kisha moja kila siku kwa mwezi mmoja, bila haraka. Kama vitabu vingine vya kila siku vya Murray, kimekusudiwa kutumiwa polepole na kwa maombi badala ya kusomwa chote mara moja, ili kweli ya kuwa mtakatifu ndani ya Kristo itafakariwe siku kwa siku hadi iwe uhakika thabiti na mwito wa msomaji."
+   }
+  ],
   "about_html": "",
   "publication_year": 1887,
   "source_type": "ai_translation",

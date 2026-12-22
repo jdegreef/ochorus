@@ -10,6 +10,40 @@
   "title": "Nguvu Kupitia Maombi",
   "subtitle": "Watu Ndio Njia ya Mungu",
   "description": "E. M. Bounds aliandika kwa ajili ya wahubiri, na hoja yake ni moja: Kanisa linatafuta mbinu bora, bali Mungu anatafuta watu bora. Katika sura ishirini fupi, kila moja ikifunguliwa kwa maneno ya mtu wa maombi wa zamani, anasisitiza kwamba nguvu ya hubiri hutengenezwa chumbani cha faragha kabla ya kutengenezwa chumbani cha kujifunza, na kwamba upako — ambao elimu, akili wala ufasaha hauwezi kuupata — hununuliwa kwa maombi mengi au haupatikani kamwe. Chenye kuchochea, na kigumu kukisoma kwa raha.",
+  "qa": [
+   {
+    "question": "Kitabu Nguvu Kupitia Maombi kinahusu nini?",
+    "answer": "Ni ombi la dhati la E. M. Bounds kwa wahubiri kwamba nguvu ya huduma yao haiko katika mbinu wala mipango, bali katika maombi. Hoja yake ni moja na haikomi: Kanisa linatafuta mbinu bora zaidi, lakini Mungu anatafuta watu bora zaidi, watu ambao Roho Mtakatifu anaweza kuwatumia kwa sababu wamejitoa kwa maombi. Katika sura ishirini fupi anasisitiza kwamba kazi halisi ya mhubiri hufanyika akiwa amepiga magoti."
+   },
+   {
+    "question": "E. M. Bounds alikuwa nani?",
+    "answer": "Edward McKendree Bounds alikuwa mchungaji wa Kimethodisti wa Marekani, na katika miaka yake ya mwisho alikuwa mtu aliyeamka saa kumi alfajiri kila siku kuomba. Aliandika mfululizo wa vitabu kuhusu maombi ambavyo vingi vilichapishwa baada ya kifo chake; Nguvu Kupitia Maombi, kinachoitwa pia Mhubiri na Maombi, ndicho kinachojulikana zaidi, na kimekuwa mwito maarufu kwa huduma ya maombezi."
+   },
+   {
+    "question": "Kitabu kimeandikwa kwa ajili ya nani?",
+    "answer": "Hasa kwa wahubiri; Bounds anamwandikia na kumzungumzia mtu aliye mimbarini. Lakini ujumbe wake unamfikia kila Mkristo, kwa sababu mada yake ni kwamba Mungu hufanya kazi kupitia watu badala ya mipango, na kwamba matokeo ya kiroho hutoka kwa nguvu ya kiroho peke yake. Msomaji yeyote aliyetegemea uwezo au mpangilio badala ya maombi atahisi ukali wake."
+   },
+   {
+    "question": "Tofauti kuu ya kitabu ni ipi?",
+    "answer": "Watu dhidi ya mbinu. Bounds anahoji kwamba Kanisa daima linatafuta mbinu, mifumo na mipango bora zaidi, wakati Mungu anatafuta watu wanaoomba ili afanye kazi kupitia kwao. Injili, anasisitiza, haitegemei mitambo bali tabia na maombi ya wale wanaoibeba: watu ambao Mungu huwatumia ni watu wa maombi, na hakuna kinachoweza kuchukua nafasi ya hilo."
+   },
+   {
+    "question": "Kwa nini Bounds anaunganisha kuhubiri na maombi kwa karibu hivyo?",
+    "answer": "Kwa sababu anaamini kwamba hotuba hutengenezwa katika chumba cha siri kabla haijahubiriwa, na kwamba maisha ya maombi ya siri ya mhubiri ndiyo chanzo kilichofichika cha nguvu zake zote za hadharani. Mhubiri asiyeomba, hata akiwa na vipawa kiasi gani, hufanya kazi kwa nguvu zake mwenyewe; anayeomba anakuwa mfereji wa nguvu za Mungu. Bounds hamruhusu msomaji kutenganisha ujumbe na mtu, wala mtu na maombi yake."
+   },
+   {
+    "question": "Kitabu kina sauti gani?",
+    "answer": "Ya haraka, ya moja kwa moja na isiyo na huruma kwa uvivu. Kila sura fupi inaanza na maneno ya mtu wa maombi wa zamani, mtakatifu au mmisionari ambaye maisha yake yalithibitisha hoja, kisha Bounds anaipigilia hoja bila kuilainisha. Anakusudia kumsumbua mchungaji aliyetulia na kuiweka huduma yote magotini, na bidii ya kitabu ni sehemu ya nguvu yake inayodumu."
+   },
+   {
+    "question": "Je, Nguvu Kupitia Maombi kinahusu kuhubiri peke yake?",
+    "answer": "Mada yake ya moja kwa moja ni mhubiri, lakini mada yake ya ndani ni ukuu wa maombi katika kazi yote ya kiroho. Kwa kweli Bounds anapigania kwamba ufalme wa Mungu husonga mbele kupitia watu waliojitoa wanaoomba, si kupitia ufanisi, na somo hilo linamhusu kila mtumishi wa Kristo, awe mimbarini au nje yake."
+   },
+   {
+    "question": "Nianzie wapi kusoma?",
+    "answer": "Mwanzoni na moja kwa moja hadi mwisho; sura ni fupi sana na zinajengana, kila moja ikipigilia mada ile moja kwa upande mpya. Ni kitabu cha kusoma sura moja kwa wakati na kuiombea, si cha kujifunza kwa nadharia; wengi wamekitumia kama mwito unaorudiwa wa kurudi kwenye chumba cha siri na kazi iliyofichika ya maombezi."
+   }
+  ],
   "about_html": "",
   "publication_year": 1907,
   "source_type": "ai_translation",

@@ -10,6 +10,40 @@
   "title": "Majibu ya Maombi",
   "subtitle": "Kutoka katika Masimulizi ya George Müller",
   "description": "George Müller, aliyewahudumia maelfu ya yatima huko Bristol bila kumwomba mtu ye yote isipokuwa Mungu ampe riziki, hapa anaandika majibu mahususi ya maombi yaliyotoka katika masimulizi yake mwenyewe. Tangu mwanzo wa kazi ya yatima hadi nyumba kubwa za Ashley Down, aonyesha jinsi hitaji baada ya hitaji lilivyotimizwa kwa kuitikia maombi ya imani. Ni ushuhuda wa kimya, wa kweli, kwamba Mungu bado asikia na kuruzuku.",
+  "qa": [
+   {
+    "question": "Kitabu Majibu ya Maombi kinahusu nini?",
+    "answer": "Ni kumbukumbu ya George Müller ya majibu mahususi ya maombi, iliyotolewa katika shajara zake. Müller, aliyewatunza maelfu ya yatima huko Bristol bila kumwomba mtu yeyote msaada isipokuwa Mungu, anaandika hapa mahitaji fulani na njia fulani ambazo Mungu aliyatimiza, kuanzia mwanzo wa kazi ya yatima hadi nyumba kubwa za yatima, kama ushahidi wazi kwamba Mungu bado husikia na kujibu maombi."
+   },
+   {
+    "question": "George Müller alikuwa nani?",
+    "answer": "Mkristo mzaliwa wa Ujerumani aliyehamia Uingereza na kutumia maisha yake marefu kuwatunza yatima huko Bristol. Akiwa ameokolewa kutoka ujana wa udanganyifu na wa kidunia, akawa mtu wa imani ya ajabu, akitegemeza malezi ya watoto zaidi ya elfu kumi katika maisha yake yote kwa maombi peke yake, bila kuomba fedha kwa watu, ili uaminifu wa Mungu uonekane waziwazi."
+   },
+   {
+    "question": "Kitabu hiki kinatofautianaje na Maisha ya Kumtumaini Mungu?",
+    "answer": "Maisha ya Kumtumaini Mungu ni wasifu kamili zaidi wa Müller na shajara yake inayoendelea; Majibu ya Maombi ni mkusanyiko mfupi zaidi unaolenga hasa matukio yaliyoandikwa ya maombi yaliyojibiwa. Unakusanya visa halisi, mahitaji yaliyotajwa na kutimizwa, katika kitabu kifupi zaidi kinachojenga imani, kinachokusudiwa kuonyesha uhalisi wa maombi yanayojibiwa."
+   },
+   {
+    "question": "Kwa nini Müller aliweka kumbukumbu za namna hii?",
+    "answer": "Kwa makusudi, kama ushuhuda. Müller alitaka kuuthibitishia kizazi chenye mashaka kwamba Mungu bado anajibu maombi, kwa hiyo aliandika mahitaji na majibu yake kwa uangalifu, pamoja na tarehe na maelezo. Kumbukumbu hizo hazikuwa kwa ajili ya kumbukumbu yake peke yake bali kwa ajili ya wengine: ushahidi, ulioelezwa waziwazi, kwamba Mungu anayeahidi kusikia anaweza kutumainiwa kufanya hivyo."
+   },
+   {
+    "question": "Kitabu kinaandika majibu ya maombi ya aina gani?",
+    "answer": "Ya kweli kabisa: fedha zikifika kwa wakati wa kununua chakula cha siku kwa mamia ya watoto, kiasi kilichohitajika kwa ujenzi kikitolewa na wafadhili wasiojulikana, mahitaji yaliyoelezwa kwa Mungu peke yake na kutimizwa siku ile ile. Kumbukumbu ya Müller kwa makusudi ni rahisi na mahususi, daftari la kuomba na kupokea linaloacha ukweli wenyewe kuthibitisha thamani ya maombi."
+   },
+   {
+    "question": "Je, Müller aliwahi kuwaomba watu fedha?",
+    "answer": "Hapana, na hilo ndilo lililokuwa kusudi la kazi yake yote. Aliweka kanuni thabiti ya kutomwomba binadamu yeyote fedha na kutoingia katika madeni kamwe, ili kila riziki ionekane waziwazi kuwa jibu la maombi na si la maombi ya msaada kwa watu. Kitabu hiki kinaandika matokeo ya kanuni hiyo: Mungu akitoa, tena na tena, kwa kujibu maombi peke yake."
+   },
+   {
+    "question": "Msomaji anaweza kujifunza nini kutoka kwa kitabu hiki?",
+    "answer": "Kwamba maombi ni halisi na kwamba Mungu ni mwaminifu katika mambo ya kila siku yanayoonekana, si katika mambo ya kiroho peke yake. Kumbukumbu rahisi ya Müller inamhimiza msomaji kuomba kwa uaminifu zaidi na kumtumaini Mungu kwa mahitaji halisi. Imeimarisha imani ya Wakristo wasiohesabika na kuunda vuguvugu la kisasa la misheni za imani zilizojengwa juu ya imani ile ile."
+   },
+   {
+    "question": "Nianzie wapi kusoma?",
+    "answer": "Mwanzoni, ukiendelea mbele katika kumbukumbu, kwa kuwa inafuata kwa jumla ukuaji wa kazi ya yatima. Maandiko yake yanaweza pia kusomwa machache kwa wakati kama somo la ibada linalojenga imani; kwa pamoja yanaunda mojawapo ya kumbukumbu za kushangaza zaidi za maombi yaliyojibiwa zilizowahi kuandikwa, zikikusudiwa kumpeleka msomaji kwenye maombi akiwa na ujasiri mpya."
+   }
+  ],
   "publication_year": 1896,
   "source_type": "ai_translation",
   "source_url": "",

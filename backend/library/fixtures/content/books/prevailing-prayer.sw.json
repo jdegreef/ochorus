@@ -10,6 +10,40 @@
   "title": "Maombi Yenye Kushinda",
   "subtitle": "Ni Nini Kinachoyazuia?",
   "description": "D. L. Moody achunguza kile kinachofanya maombi yashinde mbele za Mungu, akipitia vipengele vyake vikuu kimoja baada ya kingine: kuabudu, kuungama, kurudisha, shukrani, kusamehe, umoja, imani, ombi, na kujitiisha. Kikiwa kimeonyeshwa kila mahali kwa maombi ya Biblia na kwa majibu ya ajabu ya maombi, ni wito wa vitendo wa kuomba kwa bidii na kwa matarajio.",
+  "qa": [
+   {
+    "question": "Kitabu Maombi Yenye Kushinda kinahusu nini?",
+    "answer": "Ni somo la D. L. Moody kuhusu kinachofanya maombi yashinde mbele za Mungu. Moody anapitia sehemu kuu za maombi yenye kushinda moja baada ya nyingine, kuabudu, kuungama, kurudisha, shukrani, msamaha, umoja, imani, kuomba na kujisalimisha, akizieleza kwa maombi ya Biblia na kwa visa vya kuvutia, ili kuonyesha ni maombi ya aina gani ambayo Mungu hujibu."
+   },
+   {
+    "question": "D. L. Moody alikuwa nani?",
+    "answer": "Dwight Lyman Moody alikuwa mmoja wa wainjilisti wa Marekani wenye ushawishi mkubwa zaidi wa karne ya kumi na tisa, mtu wa maneno rahisi aliyekuwa muuzaji wa viatu, ambaye aliongoza mikutano mikubwa ya injili Marekani na Uingereza. Akiwa mtu wa imani ya vitendo, aliandika kitabu hiki kuwasaidia Wakristo wa kawaida kuomba kwa namna ambayo Maandiko yanaonyesha kwamba Mungu huiheshimu."
+   },
+   {
+    "question": "Moody anataja «sehemu» gani za maombi yenye kushinda?",
+    "answer": "Anazichukua moja moja: kuabudu, kuungama, kurudisha, shukrani, msamaha, umoja, imani, kuomba na kujisalimisha. Badala ya kutoa mbinu, Moody anaonyesha kwamba maombi yenye kushinda yanakusanya viungo hivi, kumkaribia Mungu ipasavyo, moyo safi, roho ya kusamehe, imani halisi na nia iliyoinamishwa kwa mapenzi ya Mungu, kama aina ya maombi ambayo Maandiko huyatuza."
+   },
+   {
+    "question": "Kwa nini Moody anaweka kurudisha miongoni mwake?",
+    "answer": "Kwa sababu aliamini kwamba maombi huzuiliwa na makosa yasiyoungamwa na yasiyorekebishwa. Pale muumini amemdanganya au kumdhuru mwingine, Moody anafundisha kwamba kurekebisha jambo hilo kunafungua njia ili maombi yashinde. Ni alama ya mtazamo wake wa vitendo unaochunguza dhamiri: maombi yenye kushinda yanafungamana na uadilifu katika mambo, si na kuomba kwa bidii peke yake."
+   },
+   {
+    "question": "Moody anaitumiaje Biblia katika kitabu?",
+    "answer": "Daima; anaeleza kila sehemu kwa maombi ya Maandiko, kutoka kwa waombezi wakuu na maombi yao yaliyojibiwa. Moody anafundisha maombi hasa kwa mfano, akiwaonyesha wanaume na wanawake wa Biblia walioshinda mbele za Mungu, ili msomaji asijifunze nadharia tupu, bali kielelezo kilichochukuliwa kutoka kwa wale walioomba kweli na wakasikiwa."
+   },
+   {
+    "question": "Moody anamaanisha nini kwa «kujisalimisha» katika maombi?",
+    "answer": "Kwamba maombi yenye kushinda humalizika kwa nia iliyoinamishwa mbele ya mapenzi ya Mungu, kama Kristo alivyoomba huko Gethsemane kwamba mapenzi ya Baba yatendeke, si yake. Badala ya kudhoofisha maombi, Moody anafundisha kwamba kujisalimisha kunayakamilisha: maombi ambayo Mungu hujibu ni yale yanayotolewa kwa imani lakini yakiwa yamejisalimisha kwa hekima yake, yakimtumaini kutoa kilicho bora badala ya kile kilichoombwa tu."
+   },
+   {
+    "question": "Kitabu hiki ni kwa ajili ya nani?",
+    "answer": "Kwa Mkristo yeyote anayetaka kujifunza kuomba kwa nguvu na kuelewa kwa nini maombi mengine hushinda na mengine hayashindi. Kikiwa kimeandikwa kwa urahisi na kimejaa mifano, kinamfaa anayeanza kujifunza kuomba na muumini anayetaka kuongeza kina cha maisha yake ya maombi, kikiwasukuma wote kuelekea aina ya maombi yanayomshika Mungu."
+   },
+   {
+    "question": "Nianzie wapi kusoma?",
+    "answer": "Mwanzoni na kupitia sehemu hizo kwa mpangilio wake, kwa kuwa kwa pamoja zinajenga picha ya Moody ya maombi yenye kushinda. Sura ni fupi na zimejaa mifano, zimekusudiwa kusomwa na kutekelezwa, ili msomaji asielewe tu maombi yenye kushinda ni nini, bali aanze kuomba kwa namna hiyo."
+   }
+  ],
   "publication_year": 1884,
   "source_type": "ai_translation",
   "source_url": "",

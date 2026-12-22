@@ -10,6 +10,40 @@
   "title": "Karibu na Lango Jembamba",
   "subtitle": "Maongezi ya Kirafiki na Watafutao",
   "description": "Charles Spurgeon aliandika kitabu hiki kidogo kwa ajili ya wale wanaokawia nje ya lango la wokovu—walioamshwa, wenye wasiwasi, waliokaribia kushawishika, lakini bado hawaamini. Kwa uchangamfu na bidii yake ya kawaida, aondoa vizuizi vinavyowazuia watafutao wasimwendee Kristo, akionyesha jinsi imani ilivyo rahisi kweli na kwa nini hakuna sababu ya kuiahirisha.",
+  "qa": [
+   {
+    "question": "Kitabu Karibu na Lango Jembamba kinahusu nini?",
+    "answer": "Ni mwito mfupi na wa dhati wa Charles Spurgeon kwa wale wanaosita nje kidogo ya lango la wokovu: walioamshwa, wenye wasiwasi, karibu kushawishika, lakini bado hawajaamini. Kwa upole na uharaka wake wa kawaida anaondoa magumu na ucheleweshaji unaowaweka wanaotafuta wakisimama mlangoni, na anawahimiza waingie tu kwa kumtumaini Kristo."
+   },
+   {
+    "question": "«Lango jembamba» katika jina ni nini?",
+    "answer": "Picha hii inatoka katika kitabu cha Bunyan, Safari ya Msafiri, ambapo lango jembamba ni mlango mwembamba wa kuingia katika njia ya uzima ambao Mkristo lazima aupite. Spurgeon anaichukua kama picha ya wakati wa imani, mlango mdogo na rahisi wa kumtumaini Kristo, na anawaandikia wote waliokaribia lakini bado hawajapita."
+   },
+   {
+    "question": "Kitabu kimeandikwa kwa ajili ya nani?",
+    "answer": "Kwa wale walio karibu kushawishika: waliosadikishwa juu ya hitaji lao, wenye wasiwasi juu ya nafsi zao na wanaovutwa kwa Kristo, lakini wanaozuiwa na kusita, kuchelewa au kutoelewa. Spurgeon haandiki kuwashawishi wasiojali wawe na wasiwasi, bali kuwasaidia wenye wasiwasi kuvuka hatua ya mwisho kuingia katika imani."
+   },
+   {
+    "question": "Spurgeon anashughulikia vizuizi vya aina gani?",
+    "answer": "Vile vinavyojulikana vinavyowafanya wanaotafuta waendelee kungoja: kuahirisha na kusubiri «wakati unaofaa zaidi»; kutegemea hisia au kungoja kujisikia anastahili; hofu kwamba mtu amefanya dhambi kubwa mno; kutoelewa imani ni nini hasa; na tabia ya kupumzika katika kusadikishwa badala ya kuja kwa Kristo. Anavichukua kimoja kimoja na kukiondoa kwa upole katika njia ya anayetafuta."
+   },
+   {
+    "question": "Spurgeon anamhimiza anayetafuta afanye nini?",
+    "answer": "Amwamini Kristo sasa: aache kungoja hali bora ya moyo au hisia yenye nguvu zaidi, na amtumaini tu Mwokozi ambaye tayari anamkaribisha. Kiitikio chake cha kudumu ni kwamba imani si kazi ya kufanikisha bali ni kumtegemea, na kwamba lango liko wazi kwa yeyote atakayekuja jinsi alivyo."
+   },
+   {
+    "question": "Kitabu hiki kinafananaje na Yote kwa Neema?",
+    "answer": "Ni mwenzi wake wa karibu: kitabu kingine kifupi cha Spurgeon cha kiinjilisti, kilichoandikwa kwa sauti ile ile ya upole, ya moja kwa moja na ya kichungaji. Wakati Yote kwa Neema kinaeleza Injili kwa mwenye dhambi mwenye wasiwasi, Karibu na Lango Jembamba ni hasa kwa yule aliyeisikia na anasitasita palepale pa kufanya uamuzi, na vitabu hivi viwili mara nyingi husomwa na kutolewa zawadi pamoja."
+   },
+   {
+    "question": "Spurgeon ana sauti gani?",
+    "answer": "Ya upole na ya kuhimiza kwa wakati mmoja. Anaandika kama tabibu wa nafsi aliyeshughulika na wanaotafuta wengi wenye wasiwasi, mvumilivu kwa hofu zao lakini asiye tayari kuwaacha wachelewe, kwa sababu anaamini hatari ya kusitasita ni halisi na mwaliko wa Kristo ni wa hakika. Uharaka huo ni wa upendo, si wa kukemea."
+   },
+   {
+    "question": "Nianzie wapi kusoma?",
+    "answer": "Mwanzoni, ukikisoma kama mwito binafsi ambao kimekusudiwa kuwa. Ni kifupi sana, na kinasomwa vizuri zaidi polepole na yeyote anayetafuta, au kinatolewa na Mkristo kwa rafiki aliyesimama karibu na lango; lengo lake lote ni kumsaidia mtu kama huyo kuchukua hatua moja ya kumtumaini Kristo."
+   }
+  ],
   "hook": "Unakaribia kuamini, lakini bado? Mazungumzo ya kirafiki kwa aliyesimama mlangoni.",
   "publication_year": 1890,
   "source_type": "ai_translation",

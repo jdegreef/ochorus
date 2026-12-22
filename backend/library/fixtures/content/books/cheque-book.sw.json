@@ -10,6 +10,40 @@
   "title": "Kitabu cha Hundi cha Benki ya Imani",
   "subtitle": "Masomo ya Kila Siku juu ya Ahadi za Mungu",
   "description": "Katika kitabu hiki kipendwacho cha ibada za kila siku, Charles Spurgeon anaichukulia kila ahadi ya Maandiko kama hundi iliyoandikwa juu ya Benki ya Imani—ya kutiwa sahihi kwa imani ya binafsi na kuletwa mbele za Mungu ili itimizwe. Kama utangulizi wake unavyoeleza, kiliandikwa wakati wa jaribu kuu la binafsi; masomo haya kwa kila siku ya mwaka ni mafupi, matajiri, na yaliyojaa faraja kwa waaminio wenye uhitaji.",
+  "qa": [
+   {
+    "question": "Kitabu cha Hundi cha Benki ya Imani kinahusu nini?",
+    "answer": "Ni kitabu cha ibada cha kila siku cha Charles Spurgeon kilichojengwa kabisa juu ya ahadi za Maandiko. Spurgeon anaichukua kila ahadi kama hundi iliyoandikwa kwenye Benki ya Imani, inayopaswa kutiwa sahihi na imani ya muumini mwenyewe na kuwasilishwa kwa Mungu ili ilipwe. Kikiwa na ahadi na tafakari fupi kwa kila siku ya mwaka, kinamfundisha msomaji kulidai neno la Mungu na kutarajia kwamba atalitimiza."
+   },
+   {
+    "question": "Picha ya «Benki ya Imani» ni ipi?",
+    "answer": "Ni mfano mkuu wa Spurgeon: kwamba ahadi za Mungu ni kama hundi zilizoandikwa kwenye benki isiyoisha, na imani ndiyo sahihi inayoziwasilisha ili zilipwe. Ahadi isiyodaiwa, anapendekeza, ni kama hundi iliyobaki kwenye kitabu; imani inaichukua, inaitia sahihi kwa kutumaini, na inapokea kile ambacho Mungu ameahidi. Kitabu chote kinamfundisha msomaji kutegemea neno la Mungu kama mtu anavyotegemea akiba yake benki."
+   },
+   {
+    "question": "Charles Spurgeon alikuwa nani?",
+    "answer": "Charles Haddon Spurgeon alikuwa mhubiri maarufu zaidi wa Uingereza wa karne ya kumi na tisa, «mkuu wa wahubiri», aliyehutubia maelfu kila wiki huko London na kuandika kwa wingi. Alikikusanya kitabu hiki karibu na mwisho wa maisha yake, kutokana na uzoefu mrefu wa kuthibitisha kwamba ahadi za Mungu ni za kweli, na kina uhakika thabiti wa mtu aliyezitegemea kwa miongo mingi."
+   },
+   {
+    "question": "Kitabu kimepangwaje?",
+    "answer": "Kama somo moja kwa kila siku ya mwaka. Kila somo linaweka ahadi ya Maandiko na kuifuata kwa tafakari fupi na ya upole inayomhimiza msomaji kumwamini Mungu kwa neno lake na kudai kile alichoahidi. Kimekusudiwa kutumiwa siku moja baada ya nyingine, kujenga tabia ya kupumzika kila siku juu ya ahadi mahususi ya Mungu."
+   },
+   {
+    "question": "Spurgeon alikusudia kitabu kiwafanyie wasomaji nini?",
+    "answer": "Kujenga imani yenye ujasiri inayodai ahadi. Spurgeon alikiandika kuwasaidia waumini kuacha kuzistaajabia tu ahadi za Mungu na kuanza kuzitegemea: kuchukua hakikisho za Biblia kama za kweli na za binafsi, zilizokusudiwa kutumiwa katika mahitaji ya kila siku. Kitabu kinalenga kumpeleka msomaji kwa Mungu kila siku akitarajia kwamba atakuwa mwaminifu kwa neno lake."
+   },
+   {
+    "question": "Spurgeon alikiandika lini na kwa nini?",
+    "answer": "Alikiandika karibu na mwisho wa maisha yake, na kama dibaji yake inavyoeleza, wakati wa majaribu na udhaifu wake mwenyewe, jambo linalokipa uzito wa pekee. Ni ushuhuda wa mtu aliyezitegemea sana ahadi za Mungu katikati ya mateso na akazikuta za hakika, akiwapa wengine ujasiri ambao yeye mwenyewe alikuwa ameuthibitisha."
+   },
+   {
+    "question": "Kitabu hiki cha ibada ni kwa ajili ya nani?",
+    "answer": "Kwa Mkristo yeyote anayetaka kujifunza kuzitumaini ahadi za Mungu kwa njia ya vitendo, kila siku, hasa wenye wasiwasi au walio katika majaribu, wanaohitaji kitu imara cha kupumzikia. Kikiwa kifupi vya kutosha kwa asubuhi yoyote na kimejaa Maandiko, kimehudumia vizazi kama shule ya imani, kikiwafundisha kulitegemea neno la Mungu kila siku."
+   },
+   {
+    "question": "Nianzie wapi kusoma?",
+    "answer": "Kwenye tarehe ya leo, kisha ahadi moja kila siku. Kama vitabu vingine vya kila siku vya Spurgeon, kimekusudiwa kuishi nacho kwa mwaka mzima badala ya kukisoma chote mara moja, ahadi moja ikidaiwa na kupumzikiwa kila siku, kwa hiyo njia bora ya kuanza ni kuchukua tu hundi ya leo na kuiwasilisha kwa Mungu kwa imani."
+   }
+  ],
   "about_html": "",
   "publication_year": 1888,
   "source_type": "ai_translation",

@@ -10,6 +10,40 @@
   "title": "Injili Nne",
   "subtitle": "Kristo Mwokozi wetu, Mtakasaji, Mponyaji, na Mfalme Ajaye",
   "description": "Tamko la kitamaduni la A. B. Simpson kuhusu injili nne: Kristo Mwokozi wetu, Kristo Mtakasaji wetu, Kristo Mponyaji wetu, na Kristo Bwana wetu Ajaye. Katika sura hizi fupi Simpson humwonyesha Kristo mkamilifu kwa ajili ya mtu mzima, akiwaita waamini wapite msamaha waingie katika utakaso, uponyaji, na tumaini lenye baraka la kurudi kwake.",
+  "qa": [
+   {
+    "question": "Kitabu Injili Nne kinahusu nini?",
+    "answer": "Ni maelezo maarufu ya A. B. Simpson ya kile alichokiita injili ya pande nne: Kristo Mwokozi wetu, Kristo Mtakasaji wetu, Kristo Mponyaji wetu na Kristo Bwana wetu Ajaye. Katika sura fupi Simpson anaeleza Kristo kamili kwa ajili ya mtu mzima, akiwaita waumini kuvuka msamaha hadi utakaso, uponyaji wa kimungu na tumaini la kurudi kwa Kristo."
+   },
+   {
+    "question": "A. B. Simpson alikuwa nani?",
+    "answer": "Albert Benjamin Simpson alikuwa mhubiri aliyezaliwa Kanada mwishoni mwa karne ya kumi na tisa, mwanzilishi wa Christian and Missionary Alliance, na sauti kuu ya vuguvugu za maisha ya ndani ya Kikristo na uponyaji wa kimungu. Injili ya pande nne ikawa muhtasari unaotambulisha mafundisho yake, na kitabu hiki ndicho maelezo yake mafupi."
+   },
+   {
+    "question": "«Pande nne» za Injili ni zipi?",
+    "answer": "Ni pande nne za kile ambacho Kristo yuko kwa muumini: Mwokozi, anayesamehe na kuhesabia haki; Mtakasaji, anayesafisha na kukaa ndani kwa ajili ya maisha matakatifu; Mponyaji, anayegusa mwili pamoja na nafsi; na Mfalme Ajaye, ambaye kurudi kwake ndilo tumaini la kanisa. Simpson hazioni kama mafundisho yaliyotengana, bali kama Kristo mmoja kamili anayekidhi hitaji lote la mtu mzima."
+   },
+   {
+    "question": "Simpson anamaanisha nini kwa «Kristo Mtakasaji wetu»?",
+    "answer": "Kwamba utakatifu si mapambano ya muumini peke yake, bali ni uzima wa Kristo mwenyewe unaotolewa: kwamba Yesu si tu husamehe dhambi bali huja kukaa ndani na kuwa utakaso wetu. Simpson anawasukuma waumini kuvuka kupumzika katika msamaha hadi muungano wa kina zaidi ambamo Kristo mwenyewe anakuwa chanzo cha maisha matakatifu, yanayopokelewa kwa imani badala ya kupatikana kwa juhudi."
+   },
+   {
+    "question": "Simpson anafundisha nini kuhusu «Kristo Mponyaji wetu»?",
+    "answer": "Kwamba uponyaji wa kimungu ni sehemu ya riziki ya Injili: kwamba Kristo, aliyebeba magonjwa yetu, bado huponya mwili kwa kujibu imani. Huu ulikuwa msisitizo wa pekee na, katika wakati wake, wenye utata; Simpson aliufundisha kwa utulivu, akiunganisha uponyaji na kazi ya upatanisho ya Kristo na imani katika ahadi zake, kama upande mmoja wa Injili kamili badala ya jambo jipya la ajabu."
+   },
+   {
+    "question": "Kurudi kwa Kristo kuna nafasi gani katika injili ya pande nne?",
+    "answer": "Upande wa nne, Kristo Bwana wetu Ajaye, unaweka yote katika nuru ya tumaini. Simpson alifundisha kurudi binafsi kwa Kristo kama tumaini lenye baraka la kanisa na kichocheo cha utakatifu na misheni. Matarajio ya Mfalme Ajaye yanavitia taji vile vitatu vingine, yakiyapa maisha ya Kikristo uharaka na furaha inayotazama mbele."
+   },
+   {
+    "question": "Kitabu hiki ni kwa ajili ya nani?",
+    "answer": "Kwa muumini yeyote anayetaka kuelewa utimilifu wa kile ambacho Kristo anatoa: si msamaha tu bali utakaso, uponyaji na tumaini. Simpson aliandika kuwainua Wakristo kutoka kwa injili ya sehemu hadi riziki yote ya Kristo, na kitabu hiki kwa muda mrefu kimetumika kama utangulizi mfupi wa mafundisho ya maisha ya ndani ya Kikristo aliyoyatetea."
+   },
+   {
+    "question": "Nianzie wapi kusoma?",
+    "answer": "Mwanzoni, ukichukua pande nne kwa mpangilio wa Simpson: Mwokozi, Mtakasaji, Mponyaji, Bwana Ajaye. Kwa kuwa kila upande unajengwa juu ya ule uliotangulia na kuwa picha moja ya Kristo, kitabu kinafaa zaidi kusomwa mfululizo, ili msomaji amwone Kristo mmoja kamili ambaye Simpson anakusudia kumwonyesha."
+   }
+  ],
   "about_html": "",
   "publication_year": 1890,
   "source_type": "ai_translation",

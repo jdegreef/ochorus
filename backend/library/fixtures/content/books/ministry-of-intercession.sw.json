@@ -10,6 +10,40 @@
   "title": "Huduma ya Maombezi",
   "subtitle": "Wito wa Kuomba Zaidi",
   "description": "Wito wa Andrew Murray kwa maisha ya maombezi — kitabu kiandamanacho na Bwana, Tufundishe Kuomba, kilichoandikwa kwa huzuni juu ya upungufu wa maombi kanisani. Sura kumi na tano zinasonga kutoka upungufu huo, kupitia maombi ya Kristo mwenyewe na Roho wa dua, hadi Mungu anavyowatafuta waombezi na uamsho anaosubiri kuutoa kwa kuitikia maombi.",
+  "qa": [
+   {
+    "question": "Kitabu Huduma ya Maombezi kinahusu nini?",
+    "answer": "Ni mwito wa Andrew Murray kwa maisha ya maombezi, yaani kuwaombea wengine, ulioandikwa kutokana na huzuni juu ya ukosefu wa maombi katika kanisa. Kikiwa mwenzi wa kitabu chake Pamoja na Kristo katika Shule ya Maombi, sura zake zinasonga kutoka kwa ukosefu huo, kupitia maombi ya Kristo mwenyewe na mwito wa muumini wa kuomba kwa ajili ya wengine, hadi mwito wa vitendo wa kuchukua maombezi kama huduma halisi na muhimu."
+   },
+   {
+    "question": "Andrew Murray alikuwa nani?",
+    "answer": "Mchungaji wa Afrika Kusini na mmoja wa waandishi wa ibada wanaopendwa zaidi kuhusu maisha ya ndani ya Kikristo, aliyeandika vitabu vingi vifupi kuhusu maombi na kukaa ndani ya Kristo. Huduma ya Maombezi, kilichochapishwa mwaka 1897, ni mojawapo ya kazi zake kuu kuhusu maombi, kinacholenga hasa mwito wa kila muumini wa kuwaombea wengine."
+   },
+   {
+    "question": "Murray anamaanisha nini kwa maombezi?",
+    "answer": "Maombi yanayotolewa kwa niaba ya wengine: kusimama mbele za Mungu kwa ajili ya mahitaji ya watu, kanisa na ulimwengu. Murray hayaoni maombezi kama nyongeza ya hiari, bali kama sehemu kuu ya mwito wa kikuhani wa muumini ndani ya Kristo, huduma halisi ambayo kwayo Mungu huleta baraka katika maisha ya wengine kupitia maombi ya watu wake."
+   },
+   {
+    "question": "Kwa nini Murray alikiandika?",
+    "answer": "Kwa huzuni juu ya jinsi kanisa linavyoomba kidogo. Murray aliumia kwamba maombezi yalipuuzwa sana, na akaandika ili kuwaamsha waumini kwa mwito wao na kuwasha upya maisha ya kuwaombea wengine. Kitabu ni maombolezo juu ya kukosa maombi na pia mwito wa dhati na wenye tumaini wa kuichukua huduma ya maombezi kwa bidii."
+   },
+   {
+    "question": "Kitabu hiki kinahusianaje na Pamoja na Kristo katika Shule ya Maombi?",
+    "answer": "Ni kitabu chake mwenzi. Wakati kitabu cha awali kinamfundisha muumini jinsi ya kuomba, Kristo akiwa mwalimu, Huduma ya Maombezi kinalenga kuwaombea wengine kama mwito wa pekee na muhimu. Kwa pamoja vinaunda mafundisho kamili zaidi ya Murray kuhusu maombi: kimoja kikimfundisha msomaji maombi yenyewe, kingine kikisisitiza wajibu na fursa ya kuwaombea wengine."
+   },
+   {
+    "question": "Je, kitabu kina msaada wa vitendo?",
+    "answer": "Ndiyo. Murray hataki tu kushawishi bali kumsukuma msomaji aombe kwa ajili ya wengine kweli. Anashughulikia sababu za kukosa maombi, faraja ya maombezi ya Kristo mwenyewe, na ujasiri ambao ahadi za Mungu zinaalika, na anasukuma kuelekea desturi halisi na ya kudumu ya kuwaombea wengine, ikiwemo mwito wa kujitoa upya kwa maisha ya maombezi."
+   },
+   {
+    "question": "Kitabu hiki ni kwa ajili ya nani?",
+    "answer": "Kwa Mkristo yeyote anayehisi kwamba maisha yake ya maombi ni dhaifu, hasa katika kuwaombea wengine, na anayetaka kuyachukua maombezi kwa uzito. Murray anamwandikia muumini wa kawaida, na kitabu hiki kimewaamsha wengi kutoka kwa kukosa maombi hadi huduma kamili zaidi ya kuliombea kanisa na ulimwengu."
+   },
+   {
+    "question": "Nianzie wapi kusoma?",
+    "answer": "Mwanzoni, ukimwacha Murray ataje ukosefu wa maombi katika kanisa, kabla hajamwongoza msomaji kupitia maombezi ya Kristo hadi mwito wa kuomba kwa ajili ya wengine. Sura zinajengwa kuelekea mwito wa vitendo, kwa hiyo kitabu kinafaa zaidi kusomwa kwa mpangilio wake na kwa maombi, kama mwaliko wa kuichukua kweli huduma ya maombezi kinachoieleza."
+   }
+  ],
   "about_html": "",
   "publication_year": 1897,
   "source_type": "ai_translation",

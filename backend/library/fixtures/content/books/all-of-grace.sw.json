@@ -10,6 +10,40 @@
   "title": "Yote kwa Neema",
   "subtitle": "Neno la Dhati kwa Wanaotafuta Wokovu",
   "description": "Yote kwa Neema ni maelezo ya wazi na ya dhati ya Charles Spurgeon kuhusu injili, yaliyoandikwa kwa ajili ya msomaji anayetamani kuokoka lakini hajui pa kuanzia. Hatua kwa hatua anaonyesha kwamba Mungu humhesabia haki asiyemcha Mungu, kwamba wokovu ni kwa neema kwa njia ya imani wala si kwa matendo, na kwamba toba na imani zenyewe ni zawadi za Mungu. Kwa uchangamfu, unyoofu, na mifano mingi ya kawaida, kinasisitiza mwaliko mmoja: mjie Kristo kama ulivyo.",
+  "qa": [
+   {
+    "question": "Kitabu Yote kwa Neema kimeandikwa kwa ajili ya nani?",
+    "answer": "Charles Spurgeon alikiandika kwa ajili ya mtu ambaye bado si Mkristo na anadhani ameshapotea mno asiweze kuwa mmoja. Kote kinamzungumzia msomaji kama «wewe», na kinasema moja kwa moja na msomaji anayetamani kuokolewa lakini hajui aanzie wapi: kiko wazi hadi kufikia ukali, na hakiko tayari kumwacha msomaji huyo bila njia wazi ya kusonga mbele."
+   },
+   {
+    "question": "Ujumbe mkuu wa kitabu ni upi?",
+    "answer": "Hatua kwa hatua Spurgeon anaonyesha kwamba Mungu huwahesabia haki wasiomcha Mungu, kwamba wokovu ni kwa neema kupitia imani na si kwa matendo, na kwamba hata toba na imani zenyewe ni zawadi za Mungu. Jina la kitabu ndiyo hoja yenyewe: kama sehemu yoyote ya wokovu ingetegemea kujirekebisha kwa msomaji, msomaji angepotea, na ndiyo sababu hajapotea."
+   },
+   {
+    "question": "Spurgeon anajibu pingamizi gani?",
+    "answer": "Anapitia pingamizi kwa mpangilio ambao watu huziibua kweli: mimi si mwema vya kutosha, sihisi kitu chochote, nimeshajaribu kabla, na sijui jinsi ya kuamini. Badala ya kuzipuuza, anazichukua moja moja na kuzijibu waziwazi, na hiyo ndiyo sababu kubwa kitabu hiki kimekuwa na manufaa kwa wasomaji wenye wasiwasi kwa zaidi ya karne moja."
+   },
+   {
+    "question": "Kitabu kimejengwa juu ya Maandiko gani?",
+    "answer": "Fungu lililo chini ya yote ni Waefeso 2:8, linalosema kwamba tumeokolewa kwa neema kupitia imani, na hilo halitokani na sisi wenyewe bali ni zawadi ya Mungu. Spurgeon anajenga mwito wake wote juu ya mstari huo, akiurudia kuonyesha kwamba neema inayotegemea hata kwa sehemu ustahili wa msomaji isingekuwa neema hata kidogo."
+   },
+   {
+    "question": "Je, wokovu kwa imani peke yake si «rahisi mno»?",
+    "answer": "Spurgeon analitarajia pingamizi hilo hasa na kulijibu kwa kirefu. Hoja yake si kwamba dhambi ni ndogo, bali kwamba imani si tendo: msomaji haombwi kujipatia chochote kwa kazi, bali kutumaini. Kuufanya wokovu utegemee ubora wa hisia au juhudi za mtu, anahoji, ni kutoelewa kile kinachotolewa."
+   },
+   {
+    "question": "Spurgeon anamaanisha nini anaposema imani si tendo?",
+    "answer": "Anamaanisha kwamba mtu anayesema hawezi kuamini vizuri vya kutosha hajaelewa anachoombwa. Imani si mafanikio mengine ya kupimwa na kuonekana pungufu; ni kumtegemea Kristo tu. Kinachodaiwa si imani yenye nguvu ya kutosha, bali kumtegemea kweli Yule anayewaokoa wasiomcha Mungu."
+   },
+   {
+    "question": "Kitabu kina mtindo gani?",
+    "answer": "Kina mazoea ya mhubiri kuliko ya mwandishi: aya fupi, mifano ya maisha ya kawaida, na kukataa kuiacha hoja hadi imefika. Spurgeon alikiandika mwaka 1886, karibu na mwisho wa huduma aliyoitumia kuwahubiria maelfu huko London, na upole na unyoofu wa mimbari vinaonekana katika kila ukurasa."
+   },
+   {
+    "question": "Kwa nini Yote kwa Neema kinapendekezwa mara nyingi hivyo?",
+    "answer": "Ndicho kitabu kifupi zaidi cha Spurgeon kwenye rafu hii na kinachotolewa zawadi mara nyingi zaidi. Kikiwa kimeandikwa kama neno la dhati kwa wanaotafuta wokovu, kinafaa kama mahali pa kuanza kusoma na pia kama kitu cha kumpa mtu mwingine: maelezo rahisi na ya upole ya Injili yanayosisitiza mwaliko mmoja: njoo kwa Kristo jinsi ulivyo."
+   }
+  ],
   "hook": "Kitabu kamili cha asili: neno wazi la Spurgeon kwa yeyote anayejiona amepotea mno.",
   "about_html": "",
   "publication_year": 1886,
