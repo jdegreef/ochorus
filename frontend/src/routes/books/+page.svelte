@@ -6,6 +6,7 @@
 	import { i18n } from '$lib/i18n.svelte';
 	import { localizeHref } from '$lib/href';
 	import BooksShelf from '$lib/components/BooksShelf.svelte';
+	import AzIndex from '$lib/components/AzIndex.svelte';
 	import Seo from '$lib/components/Seo.svelte';
 	import { shelfSplit } from '$lib/bible';
 	import { getLang } from '$lib/lang.svelte';
@@ -39,6 +40,16 @@
 	// the site's most-crawled pages.
 	const hreflang = hreflangAll('/books');
 
+	// Every listed book as a plain link, so the hub reaches the whole library
+	// and not only the shelf's first page (AzIndex).
+	const azItems = $derived(
+		listed.map((b) => ({
+			href: localizeHref(`/books/${b.slug}`),
+			title: b.title,
+			byline: b.author.name
+		}))
+	);
+
 	let shelf = $state<BooksShelf>();
 	export const snapshot = pagedSnapshot(() => shelf?.pages);
 </script>
@@ -53,3 +64,7 @@
 />
 
 <BooksShelf bind:this={shelf} books={data.books} series={data.series} loadError={data.loadError} />
+
+<div class="page-col px-5">
+	<AzIndex items={azItems} label={t('books.azIndex')} lang={getLang()} />
+</div>

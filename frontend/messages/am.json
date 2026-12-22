@@ -733,6 +733,8 @@
   "common_topics": "ርዕሶች",
   "sermons_jump_preacher": "ወደ ሰባኪ ይሂዱ",
   "books_jump_author": "ወደ ደራሲ ይሂዱ",
+  "books_az_index": "ሁሉም መጻሕፍት በፊደል ቅደም ተከተል",
+  "sermons_az_index": "ሁሉም ስብከቶች በፊደል ቅደም ተከተል",
   "bios_jump_az": "ወደ ፊደል ይሂዱ",
   "bios_more_books": "በዚህ ጸሐፊ ተጨማሪ መጻሕፍት",
   "bios_show_more": "ተጨማሪ %n% ያሳዩ",

@@ -22,6 +22,7 @@
 	import { SITE_URL } from '$lib/config';
 	import { collectionPage, breadcrumbLd, hreflangAll } from '$lib/seo';
 	import ForPromo from '$lib/components/ForPromo.svelte';
+	import AzIndex from '$lib/components/AzIndex.svelte';
 	import Seo from '$lib/components/Seo.svelte';
 	import { localizeHref } from '$lib/href';
 	import { i18n } from '$lib/i18n.svelte';
@@ -1073,6 +1074,17 @@
 			{#if !loadError && sorted.length}
 				<ForPromo place="sermons-shelf" class="mt-8" />
 			{/if}
+			<!-- Every sermon as a plain link: the shelf pages its cards, so without
+			     this the hub reached only its first page (AzIndex). -->
+			<AzIndex
+				items={sermons.map((s) => ({
+					href: localizeHref(`/sermons/${s.slug}`),
+					title: s.title,
+					byline: s.author.name
+				}))}
+				label={t('sermons.azIndex')}
+				lang={getLang()}
+			/>
 		</div>
 	</div>
 </div>
