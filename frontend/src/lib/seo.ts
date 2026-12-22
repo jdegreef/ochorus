@@ -1,6 +1,7 @@
 import { SITE_URL } from './config';
 import { localizeHref, withTrailingSlash } from '$lib/href';
 import { ADVERTISED_LOCALES } from '$lib/advertised-locales';
+import { TEAM } from '$lib/team';
 
 /**
  * The publisher's node in every page's structured data. One `@id` for the one
@@ -42,6 +43,13 @@ export const ORG_SAME_AS: string[] = [];
  * home and About pages only; every other page names it by `@id` through
  * `publisherLd()`, which stays light because it rides on every page.
  */
+const personLd = (p: (typeof TEAM)[number]) => ({
+	'@type': 'Person',
+	name: p.name,
+	jobTitle: p.jobTitle,
+	url: `${absUrl('/about')}#team`
+});
+
 export const organizationLd = (description: string, contactEmail: string) => ({
 	...publisherLd(),
 	description,
@@ -60,6 +68,9 @@ export const organizationLd = (description: string, contactEmail: string) => ({
 	email: contactEmail,
 	// How Ochorus sources, edits and translates what it publishes (/editorial).
 	publishingPrinciples: absUrl('/editorial'),
+	// The team the About page names (src/lib/team.ts).
+	founder: TEAM.filter((p) => p.role === 'founder').map(personLd),
+	employee: TEAM.filter((p) => p.role !== 'founder').map(personLd),
 	...(ORG_SAME_AS.length ? { sameAs: ORG_SAME_AS } : {})
 });
 

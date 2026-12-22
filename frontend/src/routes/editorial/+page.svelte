@@ -5,6 +5,7 @@
 	import { i18n } from '$lib/i18n.svelte';
 	import { localizeHref } from '$lib/href';
 	import Seo from '$lib/components/Seo.svelte';
+	import { TEAM, roleKey } from '$lib/team';
 
 	const t = i18n.t;
 
@@ -19,8 +20,10 @@
 		'sources',
 		'editing',
 		'translating',
+		'helps',
 		'scripture',
-		'originals'
+		'originals',
+		'team'
 	] as const;
 
 	const pageLd = $derived(
@@ -58,6 +61,14 @@
 		{#each sections as s (s)}
 			<h2 id={s} class="text-h2 text-text pt-2 scroll-mt-24">{t(`editorial.${s}Heading`)}</h2>
 			<p>{t(`editorial.${s}P`)}</p>
+			{#if s === 'team'}
+				<!-- The people, by name ($lib/team: as the founder gave them). -->
+				<ul class="list-none space-y-1 ps-0">
+					{#each TEAM as person (person.name)}
+						<li><span class="text-text">{person.name}</span>, {t(roleKey(person.role))}</li>
+					{/each}
+				</ul>
+			{/if}
 		{/each}
 
 		<h2 id="corrections" class="text-h2 text-text pt-2 scroll-mt-24">
