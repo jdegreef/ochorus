@@ -11,6 +11,32 @@
   "subtitle": "Wengine sita waliomfuata Yesu hadi katika ulimwengu mpana",
   "cover_title": "Jasiri kwa ajili ya Mungu",
   "description": "Hadithi nyingine sita za kweli za imani, zilizosimuliwa kwa urahisi kwa ajili ya wasomaji wachanga: mtu aliyeificha Biblia ndani ya mto ili kuiokoa; mke mmoja na dada mmoja walioenda kuishi miongoni mwa wale watu waliokuwa wamewaua wanaume waliowapenda; mtu mtakatifu aliyetembea peku aliyevuka milima ya Himalaya kwa ajili ya Yesu; mama aliyewavuta watoto wa Uchina kwa biskuti; daktari aliyemtumaini Mungu gizani; na mtu aliyeiwasha moto Afrika Mashariki. Kitabu cha tatu cha Jasiri kwa ajili ya Mungu.",
+  "qa": [
+   {
+    "question": "Jasiri kwa ajili ya Mungu: Kitabu cha Tatu ni nini?",
+    "answer": "Ni kitabu cha tatu cha mfululizo wa Jasiri kwa ajili ya Mungu, hadithi za kweli za imani zilizosimuliwa kwa urahisi kwa ajili ya wasomaji wachanga. Hadithi zake sita zinawahusu Adoniram Judson, Jim na Elisabeth Elliot, Sundar Singh, Lottie Moon, Helen Roseveare na Simeon Nsibambi, watu waliomtumaini Mungu katika hatari, msiba na shida."
+   },
+   {
+    "question": "Mto wa kulalia uliokoaje Biblia?",
+    "answer": "Adoniram Judson alisafiri kwa meli kutoka Marekani kwenda Burma mwaka 1812, na alitumia miaka mingi kutafsiri Biblia nzima katika lugha ya Kiburma. Vita vilipozuka alifungwa gerezani, na kurasa zile za thamani zilikuwa hatarini. Mke wake Ann alizishona ndani ya mto mgumu wenye mabonge na kumpelekea. Walinzi hawakujali mto ule mbaya, kwa hiyo alilala juu ya Biblia kila usiku na ikaokolewa."
+   },
+   {
+    "question": "Nini kiliwapata Jim na Elisabeth Elliot?",
+    "answer": "Jim Elliot na marafiki zake wanne walitaka watu wa kabila la Waorani, katika misitu ya Ekwado, wasikie habari za Yesu. Mwaka 1956 wanaume wale watano waliuawa kwa mikuki kwenye ukingo wa mchanga wa mto. Kwa ulimwengu ilionekana kama hasara ya kusikitisha, lakini baadaye Elisabeth Elliot, pamoja na dada wa mmoja wa wanaume wale, alienda kuishi kati ya watu wale wale waliowaua, na wengi wao wakaanza kumfuata Yesu."
+   },
+   {
+    "question": "Sundar Singh alikuwa nani?",
+    "answer": "Sundar Singh alikuwa mtu mtakatifu wa India aliyeanza kumfuata Yesu baada ya Kristo kumtokea. Alivuka milima ya Himalaya bila viatu hadi Tibet, nchi yenye hatari kwa Mkristo, ambako alipigwa na mara moja akadhaniwa amekufa. Watu walimwita mtume wa miguu inayotoka damu. Mwaka 1929 aliondoka tena kwenda Tibet na hakuonekana tena."
+   },
+   {
+    "question": "Hadithi za Lottie Moon na Helen Roseveare ni zipi?",
+    "answer": "Lottie Moon alienda China na akaivuta mioyo ya watoto kwa sahani za biskuti, akitoa kila kitu alichokuwa nacho kwa ajili ya watu aliowapenda; Wakristo bado wanamkumbuka kila Krismasi. Helen Roseveare alikuwa daktari hodari wa Kiingereza aliyekwenda Kongo, akashikwa mateka na kuteswa wakati wa uasi mkali, kisha, alipoachiliwa na kupona, aliamua kurudi ili kuendelea kuponya na kuwafundisha madaktari wa Kiafrika."
+   },
+   {
+    "question": "Simeon Nsibambi alikuwa nani?",
+    "answer": "Simeon Nsibambi alikuwa Mganda ambaye moto wake kwa ajili ya Mungu uliwashika wengine, waliopokea kutoka kwake na kuupeleka kijiji kwa kijiji na nchi kwa nchi. Ukawa Uamsho mkubwa wa Afrika Mashariki, ulioenea Uganda, Rwanda, Kenya na Tanzania na kubadilisha maisha ya mamia ya maelfu ya watu."
+   }
+  ],
   "about_html": "",
   "publication_year": null,
   "source_type": "ai_translation",

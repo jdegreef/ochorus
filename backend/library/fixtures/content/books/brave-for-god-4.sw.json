@@ -11,6 +11,32 @@
   "subtitle": "Watu wengine sita waliomfuata Yesu hadi ulimwenguni kote",
   "cover_title": "Jasiri kwa ajili ya Mungu",
   "description": "Hadithi nyingine sita za kweli za imani, zilizosimuliwa kwa urahisi kwa ajili ya wasomaji wachanga: mwanamume aliyewazika watu wake mwenyewe katika kisiwa cha mbali kisha akabaki kuchimba kisima kilichokishinda kisiwa kwa ajili ya Mungu; msichana wa Kiwelisi aliyetembea peku juu ya vilima ili apate Biblia; mtumwa aliyeachwa huru aliyeubeba Injili hadi Jamaika kabla hata Carey hajasafiri; mchezaji maarufu wa kriketi aliyetoa mali kubwa kwa ajili ya misitu ya Afrika; msanii aliyebadilisha umaarufu kwa jangwa; na daktari aliyefungua milango ya hospitali kwa ajili ya wanawake wa India. Kitabu cha nne cha Jasiri kwa ajili ya Mungu.",
+  "qa": [
+   {
+    "question": "Jasiri kwa ajili ya Mungu: Kitabu cha Nne ni nini?",
+    "answer": "Ni kitabu cha nne cha mfululizo wa Jasiri kwa ajili ya Mungu, hadithi za kweli za imani zilizosimuliwa kwa urahisi kwa ajili ya wasomaji wachanga. Hadithi zake sita zinawahusu John Paton, Mary Jones, George Liele, C. T. Studd, Lilias Trotter na Ida Scudder, watu walioacha starehe, usalama au umaarufu ili kumfuata Mungu."
+   },
+   {
+    "question": "Kisima kiliupataje kisiwa kwa ajili ya Mungu?",
+    "answer": "John Paton alikulia katika familia maskini ya Kiskoti iliyokuwa ya maombi, na mwaka 1858 alisafiri kwenda New Hebrides, ambako wageni wakati mwingine waliuawa. Baada ya huzuni kubwa alikaa katika kisiwa cha Aniwa na kuchimba akitafuta maji safi, jambo ambalo watu waliamini haliwezekani. Maji yalipobubujika kutoka ardhini, walianza kusema kwamba kama alikuwa sahihi kuhusu maji yaliyofichika, huenda alikuwa sahihi pia kuhusu Mungu aliyefichika."
+   },
+   {
+    "question": "Kwa nini Mary Jones alitembea ili kupata Biblia?",
+    "answer": "Mary Jones alikuwa msichana wa Wales aliyekusanya sarafu zake kwa miaka mingi ili kununua Biblia yake mwenyewe. Mtu pekee aliyeuza Biblia za Kiwelisi, mchungaji Thomas Charles, aliishi Bala, karibu kilomita arobaini ng'ambo ya milima. Alienda kwa miguu, sehemu kubwa ya njia bila viatu ili asivichakaze. Ingawa Biblia zote zilikuwa zimeshaagizwa, Bwana Charles aliguswa sana na safari yake hivi kwamba alimpa moja."
+   },
+   {
+    "question": "George Liele alikuwa nani?",
+    "answer": "George Liele alizaliwa mtumwa huko Marekani na akaanza kuhubiri akiwa bado mtumwa. Bwana wake Mkristo alimwachia huru ili aweze kuhubiri. Baadaye, ili kulinda uhuru wake, alifanya kazi kulipia nauli na kusafiri hadi Jamaica, ambako aliwahubiria watumwa katika mashamba ya miwa. Alifanya hivyo miaka kadhaa kabla William Carey hajaenda India, jambo linalomfanya kuwa mmoja wa wamisionari wa kwanza kabisa kutoka Amerika."
+   },
+   {
+    "question": "C. T. Studd alitoa nini?",
+    "answer": "C. T. Studd alikuwa mchezaji maarufu wa kriketi wa Uingereza kutoka familia tajiri. Alijiunga na kundi la vijana walioitwa Saba wa Cambridge, waliokwenda China kama wamisionari, na alipourithi utajiri wake mkubwa, aliutoa wote. Miaka mingi baadaye, ingawa aliambiwa kwamba alikuwa mzee na mgonjwa mno, aliingia ndani ya misitu ya Kongo kuhubiri mahali ambapo hakuna mwingine aliyetaka kwenda."
+   },
+   {
+    "question": "Hadithi za Lilias Trotter na Ida Scudder ni zipi?",
+    "answer": "Lilias Trotter alikuwa msanii mwenye kipaji ambaye mwalimu maarufu wa sanaa John Ruskin alimwambia angeweza kuwa mmoja wa wachoraji wakubwa wa wakati wake, lakini alimchagua Mungu na akaenda Algeria kuishi kati ya watu ambao mara chache walisikia habari za Yesu. Ida Scudder alikimbia India alipokuwa msichana, lakini usiku mmoja hodi tatu mlangoni, za wanaume watatu ambao wake zao walikuwa hatarini wakati wa kujifungua na, kwa desturi, hawangeweza kuhudumiwa na daktari wa kiume, zilimfanya arudi kuwa daktari na kufungua milango ya hospitali kwa wanawake wa India."
+   }
+  ],
   "about_html": "",
   "publication_year": null,
   "source_type": "ai_translation",

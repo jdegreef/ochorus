@@ -11,7 +11,32 @@
   "subtitle": "Mwongozo wa Ochorus kuhusu maisha yake na mafundisho yake",
   "description": "Mwongozo mfupi na mwaminifu wa moyo wa kichungaji wa Richard Baxter — raha ya milele ya watakatifu, wito kwa wasioongoka, na agizo kwa mchungaji ajitunze nafsi yake na kundi lote. Sura kumi na tano fupi, kila moja ikimalizika kwa maswali na sala, zilizoandikwa na Ochorus kama mwongozo wa kazi za Baxter mwenyewe zilizo huru kwa umma — ambazo wasomaji wanahimizwa kwa moyo wote kuzisoma moja kwa moja.",
   "about_html": "<p>Hiki ni mwongozo kumhusu Richard Baxter, si kitabu alichokiandika yeye. Kimeandikwa na Ochorus, na kinaileta hekima ya kichungaji ya Mpuriti mkuu wa Kidderminster katika sura kumi na tano fupi kwa lugha rahisi ya leo.</p><p>Baxter aliandika, kwa maneno yake mwenyewe, kama mtu anayekufa akiwaandikia watu wanaokufa, na uharaka huo haukumwacha kamwe. Kutoka katika maisha yote ya ugonjwa na kazi ngumu vilitoka vitabu ambavyo kanisa halijawahi kuviacha: The Saints’ Everlasting Rest, juu ya mbingu ambayo waliochoka wanaiendea; Wito kwa Wasioongoka, uliowasihi wazembe kwa machozi; na The Reformed Pastor, ambacho bado ndicho kitabu kinachochunguza moyo kuliko vyote ambacho mchungaji anaweza kusoma kuhusu nafsi yake mwenyewe. Kitabu hiki kinafuata mada hizo na zaidi — kuongoka, dini ya familia, kusulibiwa kwa ulimwengu, ushauri kwa wenye huzuni nzito, amani kati ya Wakristo — na kinamaliza kila sura, kama Baxter angefanya, kwa kujichunguza na sala.</p><p>Maandiko ya Baxter mwenyewe ni huru kwa umma na yanapatikana bila malipo. Kwa kuwa Kiingereza chake cha karne ya kumi na saba kinaweza kuwa kizito kusoma, mwongozo huu unaileta fikra yake kwa lugha ya kisasa badala ya kuinukuu, na unazitaja kazi zake kote ili msomaji aweze kwenda kwenye chanzo. Kwa Kiingereza unanukuu Maandiko kutoka Toleo Lililoidhinishwa (King James); toleo hili la Kiswahili linanukuu Maandiko kwa lugha ya mapokeo ya Biblia ya Union ya Kiswahili.</p>",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Mafundisho Makuu ya Richard Baxter ni nini?",
+    "answer": "Ni mwongozo mfupi wa moyo wa kichungaji wa Richard Baxter, ulioandikwa kama msaidizi wa kazi zake, wala si na yeye mwenyewe. Baada ya sura kuhusu maisha yake, unaeleza mwito wake wa kuwa Mkristo tu, pumziko la milele la watakatifu, mwito kwa wasiookoka, imani na kuhesabiwa haki, kazi ya mchungaji na ya kufundisha katekisimu, dini ya nyumbani, maisha ya imani, kuukomboa wakati, shauri kwa walio na huzuni nzito, amani kati ya Wakristo, mateso na mawazo ya mtu anayekaribia kufa."
+   },
+   {
+    "question": "Richard Baxter alikuwa nani?",
+    "answer": "Richard Baxter alizaliwa tarehe 12 Novemba 1615 huko Rowton, Shropshire. Hakuwahi kwenda chuo kikuu, lakini kwa kusoma kwa bidii akawa mmoja wa watu wasomi zaidi nchini Uingereza. Mwaka 1641 alienda Kidderminster, mji mgumu wa wafumaji, ambako kazi yake ya uchungaji yenye uvumilivu iliibadilisha parokia katika muda wa miaka ishirini hivi. Baada ya 1662 aliondolewa katika Kanisa la Uingereza, akahubiri alipoachiwa, na akaandika kazi zipatazo 140. Alifariki London tarehe 8 Desemba 1691, akiwa na miaka sabini na sita."
+   },
+   {
+    "question": "Baxter alimaanisha nini kwa «Mkristo tu»?",
+    "answer": "Akiwa amechoka kuulizwa yeye ni wa chama gani, Baxter alisema yeye ni Mkristo, Mkristo tu, asiye na dini nyingine, na hangekubali kupewa jina lolote jembamba zaidi. Msaidizi huu unalipa jambo hili sura moja na unaeleza kwamba karibu karne tatu baadaye C. S. Lewis aliazima msemo huo kwa ajili ya kitabu chake. Pia unaiunda sura ya baadaye kuhusu amani kati ya Wakristo, ambayo Baxter aliifanyia kazi maisha yake yote."
+   },
+   {
+    "question": "Mchungaji Aliyefanywa Upya kinahusu nini?",
+    "answer": "Ni agizo la Baxter kwa wachungaji, juu ya maneno ya Paulo ya kujitunza nafsi zao na kulitunza kundi lote. Aliwaita wachungaji kwanza waziangalie nafsi zao wenyewe, kisha wamjali kila mtu katika parokia, hasa kwa kuzitembelea familia na kuzifundisha moja moja. Huko Kidderminster alijitoa kufundisha katekisimu kwa nyumba za parokia yake. Msaidizi huu unatoa sura kwa mchungaji na kwa kufundisha katekisimu, pamoja na tahadhari kuhusu kutumia mbinu yake leo."
+   },
+   {
+    "question": "Je, kitabu kinasema Baxter anapaswa kusomwa kwa uangalifu?",
+    "answer": "Ndiyo. Kinataja mafundisho yake kuhusu kuhesabiwa haki, ambapo hamu yake ya kulinda utakatifu ilimpeleka kwenye suluhisho ambalo, kwa maoni ya wanatheolojia wengi wa Kimatengenezo wa wakati ule na baadaye, lilidhoofisha upeanaji wa bure wa kuhesabiwa haki. Wafuasi wake wa baadaye walisukuma maoni yake mbali kuliko yeye, na mabishano juu ya kile kilichokuja kuitwa neonomianism yaligawa makanisa yasiyofuata Kanisa la Uingereza kwa vizazi kadhaa. Msaidizi huu unaeleza pande zote mbili kisha unasema waziwazi kwamba unakubaliana na maoni hayo ya wengi."
+   },
+   {
+    "question": "Nianzie wapi kumsoma Richard Baxter?",
+    "answer": "Mwongozo wa wasomaji wa kitabu unapendekeza kuanza na Mchungaji Aliyefanywa Upya (1656), kitabu chake chenye manufaa zaidi na ambacho bado kinasomwa, ambacho kila mchungaji, mzee wa kanisa na mwalimu wa shule ya Jumapili anapaswa kukisoma angalau mara moja. Kisha soma Mwito kwa Wasiookoka (1658), kifupi, rahisi na bado kinafaa kama zawadi ya kiinjilisti. Pumziko la Milele la Watakatifu (1650) linasomwa vizuri zaidi katika toleo lililofupishwa, linalohifadhi maelezo ya mbinguni na maelekezo ya kutafakari mambo ya mbinguni."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

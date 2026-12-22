@@ -11,7 +11,32 @@
   "subtitle": "",
   "description": "Masomo yaliyojengwa juu ya maneno ya Yesu kuhusu maombi, yaliyoandikwa na Andrew Murray kwa hakika ya kwamba nafasi na nguvu ya maombi katika maisha ya Mkristo hazieleweki vya kutosha. Anafuata mafundisho ya Bwana hatua kwa hatua — kuanzia “Bwana, utufundishe kuomba” hadi ahadi za usiku ule wa mwisho — akisisitiza ukweli mmoja ulio wazi: kwamba Mungu amekusudia maombi yapate jibu. Mwisho wake ni maombezi, kazi iliyo kuu kuliko zote ya Kanisa, na Kristo mwenyewe, Mwombezi aishiye milele, kuwa uhai wa maombi yetu. Neno la kufunga kuhusu George Müller laonyesha masomo haya yakiishi.",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Pamoja na Kristo katika Shule ya Maombi ni nini?",
+    "answer": "Ni kozi ya Andrew Murray ya masomo thelathini na moja kuhusu maombi, kila somo likianza na neno la Yesu. Akianzia na ombi la wanafunzi, «Bwana, tufundishe jinsi ya kuomba», Murray anafuata hatua kwa hatua mafundisho ya Bwana katika Injili hadi ahadi za usiku wa mwisho kabla ya msalaba, akimwona Kristo mwenyewe kama Mwalimu pekee anayeweza kumfanya mtu aombe."
+   },
+   {
+    "question": "Ujumbe mkuu wa kitabu ni upi?",
+    "answer": "Kwamba Mungu anakusudia maombi yajibiwe. Murray aliamini kwamba nafasi na nguvu ya maombi katika maisha ya Kikristo vinaeleweka kidogo mno, na kwamba waumini wengi huomba bila kutarajia kitu chochote kweli. Tena na tena anarudi kwenye ahadi wazi za Kristo, kama ile ya kuomba na kupewa, na anamhimiza msomaji kuzichukua kama zilivyo."
+   },
+   {
+    "question": "Murray anaeleza masharti gani ya maombi yanayojibiwa?",
+    "answer": "Masomo yake yanakusanya masharti ambayo Yesu aliyataja: kukaa ndani ya Kristo na maneno yake, kuomba kwa jina la Kristo, utii, upendo na msamaha kwa wengine, maombi mahususi, imani inayopokea kile ambacho Mungu anatoa, kudumu katika kuomba, na kukubaliana na waumini wengine. Hakuna kati ya haya, anasema, ni vikwazo vya kupata jibu; yanaeleza aina ya maisha ambamo maombi hushinda kwa kawaida."
+   },
+   {
+    "question": "Kwa nini Murray anaita maombezi kazi kuu ya Kanisa?",
+    "answer": "Kwa sababu ndiyo kazi anayoifanya Kristo mwenyewe sasa. Dibaji inasema kwamba kati ya alama zote za maisha yanayofanana na ya Kristo, hakuna iliyo juu kuliko kushiriki maombezi yake yasiyokoma mbele za Baba. Masomo ya mwisho, kuhusu Kristo kama Mwombezi, Kuhani Mkuu na Dhabihu, yanaeleza kuwaombea wengine kama kuungana na Kristo aliye hai milele katika kile ambacho tayari anakifanya."
+   },
+   {
+    "question": "Kwa nini kitabu kinamalizika na George Müller?",
+    "answer": "Murray anaongeza maelezo ya mwisho kuhusu George Müller wa Bristol, anayejulikana zaidi kwa nyumba za yatima alizoanzisha huko, zilizotegemezwa kwa maombi na imani kwa Mungu peke yake. Müller ni mfano hai wa masomo haya: mtu aliyejilisha Neno, aliyetafuta mapenzi ya Mungu katika kila jambo, na aliyeamini kwamba Mungu atajibu, na akaona kwamba alijibu."
+   },
+   {
+    "question": "Kitabu kinapaswa kutumiwaje?",
+    "answer": "Kila somo ni fupi na linamalizika kwa sala ya kumwomba Kristo afundishe kile ambacho sura imeonyesha. Masomo thelathini na moja yanatosha mwezi mmoja wa kusoma kila siku, na Murray alitumaini kwamba wasomaji hawatajifunza tu kuhusu maombi, bali watafundishwa kweli kuomba, wakimwendea Bwana mwenyewe kama wanafunzi wa kwanza walivyofanya, na kusema: «Bwana, tufundishe jinsi ya kuomba»."
+   }
+  ],
   "publication_year": 1885,
   "source_type": "ai_translation",
   "source_url": "",

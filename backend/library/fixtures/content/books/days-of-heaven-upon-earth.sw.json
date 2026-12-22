@@ -10,6 +10,40 @@
   "title": "Siku za Mbinguni Hapa Duniani",
   "subtitle": "Mwaka wa Ibada za Kila Siku",
   "description": "Kitabu cha ibada za kila siku kutoka kwa A. B. Simpson, kikitoa andiko fupi la Maandiko na tafakari kwa kila siku ya mwaka. Masomo haya huwaita waaminio kutembea katika utimilifu wa Kristo kila dakika, hata siku za kawaida ziwe siku za mbinguni hapa duniani.",
+  "qa": [
+   {
+    "question": "Kitabu Siku za Mbinguni Hapa Duniani kinahusu nini?",
+    "answer": "Ni kitabu cha ibada cha kila siku cha A. B. Simpson: fungu fupi la Maandiko na tafakari kwa kila siku ya mwaka. Masomo yake yanawaita waumini kutembea katika utimilifu wa Kristo kila wakati, ili siku za kawaida ziwe, kama jina linavyosema, siku za mbinguni hapa duniani: maisha ya pumziko, tumaini na furaha ndani ya Mungu sasa, wala si tumaini la mbali lililowekwa kwa ajili ya siku zijazo."
+   },
+   {
+    "question": "A. B. Simpson alikuwa nani?",
+    "answer": "Albert Benjamin Simpson alikuwa mhubiri aliyezaliwa Kanada mwishoni mwa karne ya kumi na tisa, mwanzilishi wa Christian and Missionary Alliance na sauti kubwa ya vuguvugu za maisha ya ndani ya Kikristo na uponyaji wa kimungu. Alijulikana kwa «Injili Nne», yaani Kristo kama Mwokozi, Mtakasaji, Mponyaji na Mfalme Ajaye, na alileta msisitizo huo huo juu ya utimilifu wa Kristo katika masomo haya ya kila siku."
+   },
+   {
+    "question": "Jina la kitabu lina maana gani?",
+    "answer": "Linatoka kwenye ahadi kwamba watu wa Mungu wanaweza kufurahia siku za mbinguni juu ya nchi: kwamba maisha ya mbinguni yanaweza kuanza sasa, katika ushirika wa kila siku na Kristo. Simpson analichukua neno hilo kihalisi kama tumaini kwa muumini: kwamba kila siku ya kawaida, ikiishiwa katika utimilifu wa Kristo, inaweza kuleta sehemu ya pumziko na furaha ya mbinguni katika maisha ya sasa."
+   },
+   {
+    "question": "Kitabu kimepangwaje?",
+    "answer": "Kama somo moja kwa kila siku ya mwaka, kila somo likiunganisha mstari wa Maandiko na tafakari fupi. Kimekusudiwa kutumiwa siku moja baada ya nyingine, kujenga tabia ya kuchota kila siku kutoka kwa utimilifu wa Kristo, ili msomaji apate kila asubuhi, kwa mwaka mzima, sehemu fupi na yenye lengo ya kweli na kutiwa moyo."
+   },
+   {
+    "question": "Masomo haya yana msisitizo gani wa pekee?",
+    "answer": "Utimilifu wa Kristo kwa kila sehemu ya maisha, mada ya maisha yote ya Simpson. Kitabu kinamhimiza muumini si tu kusamehewa, bali kumtegemea Kristo kama utakaso wake, nguvu zake, uponyaji wake na tumaini lake, kila wakati. Msisitizo wake mkuu ni kufurahia sasa, kwa uzoefu halisi, yote ambayo Kristo yuko, badala ya imani ya mafundisho tu au inayotazama siku zijazo peke yake."
+   },
+   {
+    "question": "Kitabu hiki cha ibada ni kwa ajili ya nani?",
+    "answer": "Kwa Mkristo yeyote anayetaka somo fupi la kila siku linalomwinua kufurahia Kristo kwa ukamilifu zaidi. Kinawafaa hasa wanaovutiwa na mapokeo ya maisha ya ndani ya Kikristo, lakini upole na ufupi wake vinakifanya kiwafae waumini wote wanaotafuta kukutana na Mungu kwa uaminifu kila siku kupitia Maandiko na tafakari za Simpson zinazomlenga Kristo."
+   },
+   {
+    "question": "Kina uhusiano gani na Injili Nne ya Simpson?",
+    "answer": "Vitabu hivi viwili vina moyo mmoja. Injili Nne inaeleza mafundisho ya Simpson kwamba Kristo ni Mwokozi, Mtakasaji, Mponyaji na Mfalme Ajaye; Siku za Mbinguni Hapa Duniani inageuza maono hayo hayo kuwa chakula cha kiroho cha kila siku, ikitumia utimilifu wa Kristo katika maisha ya kawaida ya msomaji, siku moja baada ya nyingine."
+   },
+   {
+    "question": "Nianzie wapi kusoma?",
+    "answer": "Kwenye tarehe ya leo, kisha somo moja kila asubuhi. Kama vitabu vingine vya ibada vya mwaka mzima, kimekusudiwa kuishi nacho kwa mwaka mzima badala ya kukisoma chote mara moja, kwa hiyo njia bora ya kuanza ni kuchukua tu somo la leo na kuliacha liielekeze siku yako kwenye utimilifu wa Kristo."
+   }
+  ],
   "about_html": "",
   "publication_year": 1897,
   "source_type": "ai_translation",

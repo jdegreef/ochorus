@@ -11,6 +11,32 @@
   "subtitle": "Watu wengine sita waliomfuata Yesu katika ulimwengu mpana",
   "cover_title": "Jasiri kwa ajili ya Mungu",
   "description": "Hadithi nyingine sita za kweli za imani, zilizosimuliwa kwa urahisi kwa ajili ya wasomaji wachanga: fundi maskini wa viatu aliyeipa India Biblia; mvulana wa kiwandani aliyetembea kuvuka Afrika na kupambana na biashara ya utumwa; askofu wa Uganda aliyempenda hata mtawala katili; msomi hodari wa Kihindi aliyewaokoa wajane na yatima ambao hakuna mtu mwingine aliyetaka kuwasaidia; fundi wa saa aliyewaficha waliowindwa; na mkimbiaji aliyeacha mbio. Watu wa kawaida waliofanywa kuwa jasiri na Mungu — kitabu cha pili cha Jasiri kwa ajili ya Mungu.",
+  "qa": [
+   {
+    "question": "Jasiri kwa ajili ya Mungu: Kitabu cha Pili ni nini?",
+    "answer": "Ni kitabu cha pili cha mfululizo wa Jasiri kwa ajili ya Mungu, hadithi za kweli za imani zilizosimuliwa kwa urahisi kwa ajili ya wasomaji wachanga. Kina hadithi sita: William Carey, David Livingstone, Festo Kivengere, Pandita Ramabai, Corrie ten Boom na Eric Liddell, watu wa kawaida ambao Mungu aliwafanya jasiri."
+   },
+   {
+    "question": "William Carey alikuwa nani?",
+    "answer": "William Carey alikuwa fundi viatu maskini wa kijiji kimoja huko Uingereza aliyejifunza lugha mwenyewe kwa vitabu alivyoviegemeza kwenye meza yake ya kazi, akiwa na ramani ya dunia aliyoichora kwa mkono ukutani. Aliwaambia Wakristo wengine: «Tarajia mambo makuu kutoka kwa Mungu; jaribu mambo makuu kwa ajili ya Mungu», kisha yeye mwenyewe akaenda India, ambako alifanya kazi ili watu wapate Biblia katika lugha zao."
+   },
+   {
+    "question": "David Livingstone alifanya nini?",
+    "answer": "David Livingstone alivuka Afrika kwa miguu, mbali zaidi kuliko karibu msafiri yeyote kabla yake. Kila alikokwenda aliona wafanyabiashara wa watumwa wakiwang'oa watu kutoka nyumbani kwao na kuwachukua wakiwa wamefungwa minyororo. Aliita biashara ya watumwa jeraha lililo wazi la dunia, na akaifanya kazi ya maisha yake kuikomesha."
+   },
+   {
+    "question": "Festo Kivengere alimpendaje adui yake?",
+    "answer": "Festo Kivengere alikuwa mhubiri na askofu wa Uganda aliyependwa sana. Mtawala katili Idi Amin alipochukua mamlaka na kuua watu wengi, Festo alilazimika kukimbia ili kuokoa maisha yake. Hata hivyo aliamua kutochukia, akikumbuka kwamba Yesu aliomba msalabani awasamehe waliomsulubisha. Aliandika hata kitabu kiitwacho I Love Idi Amin («Nampenda Idi Amin») ili kuonyesha kwamba msamaha una nguvu kuliko chuki."
+   },
+   {
+    "question": "Pandita Ramabai alikuwa nani?",
+    "answer": "Pandita Ramabai alikuwa msomi mahiri wa India aliyewatunza wajane na yatima ambao hakuna mwingine aliyetaka kuwasaidia. Wakati wa njaa kuu aliwakusanya mamia ya wasichana wenye njaa na yatima na kuwajengea makao karibu na mji wa Pune. Aliyaita Mukti, maana yake Wokovu, na huko maelfu ya wanawake na watoto waliookolewa walilishwa, walielimishwa na walipendwa."
+   },
+   {
+    "question": "Hadithi za Corrie ten Boom na Eric Liddell ni zipi?",
+    "answer": "Corrie ten Boom alikuwa mtengeneza saa wa Uholanzi ambaye familia yake iliwaficha Wayahudi waliokuwa wakiteswa katika chumba cha siri nyuma ya ukuta wa chumba chake cha kulala. Walipogunduliwa, yeye na dada yake Betsie walipelekwa kwenye kambi ya wafungwa, ambako Betsie alisema hakuna shimo lenye kina kirefu kiasi kwamba upendo wa Mungu si wenye kina zaidi. Eric Liddell alikuwa mwanariadha aliyekataa kukimbia mbio za mita mia moja za Olimpiki kwa sababu zilifanyika Jumapili."
+   }
+  ],
   "about_html": "",
   "publication_year": null,
   "source_type": "ai_translation",

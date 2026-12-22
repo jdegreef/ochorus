@@ -10,6 +10,40 @@
   "title": "Amevaa Nguvu na Heshima",
   "subtitle": "",
   "description": "Amevaa Nguvu na Heshima ni mwongozo wenye moyo kwa wanawake Wakristo popote pale wanaotamani kutembea karibu na Mungu. Ukiwa na msingi katika Maandiko na uliojaa hekima, maombi, na kutiwa moyo kwa vitendo, kitabu hiki huchunguza utambulisho ndani ya Kristo, maombi, ndoa, umama, huduma, na maisha ya utauwa.",
+  "qa": [
+   {
+    "question": "Kitabu Amevaa Nguvu na Heshima kinahusu nini?",
+    "answer": "Ni mwongozo wa dhati kwa wanawake Wakristo wanaotamani kutembea karibu na Mungu. Kimejikita katika Maandiko na kimejaa hekima, maombi na kutia moyo kwa vitendo; kinachunguza utambulisho wa mwanamke ndani ya Kristo, maisha yake ya maombi na maisha ya utauwa katika kila eneo, ndoa, umama, huduma na mengine, kikimwita kwenye maisha yaliyo na alama ya nguvu na heshima ndani ya Mungu."
+   },
+   {
+    "question": "Jina la kitabu linatoka wapi?",
+    "answer": "Linarudia Mithali 31:25, inayomweleza mwanamke mcha Mungu aliyevikwa nguvu na heshima, anayeweza kucheka siku zijazo bila hofu kwa sababu tumaini lake liko kwa Mungu. Kitabu kinachukua picha hiyo kuwa kiini chake, na kinaeleza nguvu na heshima zisizotokana na vipimo vya ulimwengu, bali utambulisho wa mwanamke ndani ya Kristo na kutembea kwake pamoja naye."
+   },
+   {
+    "question": "Kitabu kinagusia mambo gani?",
+    "answer": "Sehemu nyingi za maisha ya mwanamke Mkristo: utambulisho ndani ya Kristo, maombi, ndoa, umama, huduma na maisha ya utauwa. Kinapitia maeneo haya kwa Maandiko, hekima na kutia moyo kwa vitendo, ili kumsaidia mwanamke kutembea karibu na Mungu katika kila sehemu ya maisha yake badala ya kuitenga imani yake na majukumu na mahusiano yake ya kila siku."
+   },
+   {
+    "question": "Kinafundisha nini kuhusu utambulisho ndani ya Kristo?",
+    "answer": "Kwamba thamani na ujasiri wa kweli wa mwanamke vinategemea yeye ni nani ndani ya Kristo, mpendwa, aliyekombolewa na aliye salama, wala si sura yake, mafanikio yake au kibali cha watu wengine. Kitabu kinajenga «nguvu na heshima» ya jina lake juu ya utambulisho huo, ili kila kinachosema kuhusu maombi, ndoa na huduma kitokane na uhakika thabiti wa kuwa mali ya Mungu."
+   },
+   {
+    "question": "Je, kitabu hiki ni kwa ajili ya wake na mama peke yao?",
+    "answer": "Hapana. Ingawa kinagusia ndoa na umama kati ya mambo mengine, kinamhusu mwanamke yeyote Mkristo anayetaka kutembea karibu na Mungu. Mada zake, utambulisho ndani ya Kristo, maombi, huduma na maisha ya utauwa, zinafaa kwa kila hatua na hali ya maisha, kwa hiyo kinazungumza na wanawake wa hali mbalimbali, si wake na mama peke yao."
+   },
+   {
+    "question": "Kitabu kinatoa kutia moyo kwa namna gani?",
+    "answer": "Kutia moyo kwa vitendo kunakojikita katika Maandiko kwa ajili ya maisha ya kila siku: hekima kwa hali halisi, msaada kwa maisha ya maombi yaliyo imara zaidi, na faraja inayotegemea neno la Mungu. Sauti yake ni ya upole na ya dhati badala ya nadharia, kwa lengo la kumtia nguvu na kumthibitisha mwanamke katika kutembea kwake na Mungu katikati ya shughuli za kawaida za maisha."
+   },
+   {
+    "question": "Kitabu kimeandikwa kwa ajili ya nani?",
+    "answer": "Kwa wanawake Wakristo wanaotaka kutembea karibu zaidi na Mungu na kuishi imani yao kwa nguvu na heshima katika kila eneo la maisha. Kinawafaa wanaotafuta uhakika thabiti zaidi wa utambulisho wao ndani ya Kristo, na wale wanaotamani kutiwa moyo kwa vitendo na kwa maombi katika ndoa, umama, huduma na maisha ya utauwa."
+   },
+   {
+    "question": "Nianzie wapi kusoma?",
+    "answer": "Mwanzoni, kwenye msingi wa utambulisho ndani ya Kristo, kabla ya kuendelea na maeneo ya vitendo ya maombi, mahusiano na huduma. Kwa kuwa kinasonga kutoka kwa mwanamke ni nani ndani ya Kristo hadi jinsi anavyoishi, kitabu kinafaa zaidi kusomwa kwa mpangilio wake na kutumiwa kwa maombi katika maisha na hatua yako mwenyewe."
+   }
+  ],
   "hook": "Wewe ni nani ndani ya Kristo, na mwanamke hodari na mcha Mungu anafananaje.",
   "publication_year": null,
   "source_type": "ai_translation",
