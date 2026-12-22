@@ -33,3 +33,10 @@ class ScopedCacheThrottle(UserRateThrottle):
     """
 
     cache = caches["throttle"]
+
+    def get_ident(self, request):
+        # DRF's own reading stops at the hop in front of Render, which on
+        # api.ochorus.com is a Cloudflare edge shared by every reader near it.
+        from common.traffic import client_address
+
+        return client_address(request)

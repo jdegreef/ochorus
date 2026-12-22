@@ -505,6 +505,20 @@ if API_RATE_LIMIT < 0:
         f"API_RATE_LIMIT must be 0 (off) or a positive number, not {API_RATE_LIMIT}"
     )
 
+# The crawler lane (common/traffic.py): at most this many requests from
+# unverified bots, scripts and unknown clients run at once; one more answers
+# 503 + Retry-After at once instead of taking a worker thread from readers and
+# from verified Googlebot/Bingbot. gunicorn runs 4 threads, so 2 keeps at least
+# half of them for the requests that matter. 0 = off. Not tied to
+# API_GUARD_MODE: it never touches a browser, a verified crawler or a keyed
+# caller, so there is nothing to watch for first.
+CRAWLER_LANE_BULK_SLOTS = int(os.getenv("CRAWLER_LANE_BULK_SLOTS", "2") or 0)
+if CRAWLER_LANE_BULK_SLOTS < 0:
+    raise ImproperlyConfigured("CRAWLER_LANE_BULK_SLOTS must be 0 (off) or more")
+# Refresh Google's and Bing's published crawler ranges once a day
+# (common/crawlers.py). Off in tests and DEBUG, which use the bundled snapshot.
+CRAWLER_RANGES_REFRESH = not (DEBUG or (len(sys.argv) > 1 and sys.argv[1] == "test"))
+
 
 # --- Internationalization -----------------------------------------------------
 

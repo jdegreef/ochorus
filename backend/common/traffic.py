@@ -28,9 +28,23 @@ first request over the cap in each minute (``rate cap would refuse``),
 callers sending a valid ``X-Ochorus-Key`` (the web build's prerender crawl
 comes from ONE address and makes thousands of reads, which is why the cap
 waits for the guard's switch-over), and the named search engines and AI answer
-engines, which must never be slowed while they render the reader. That last exemption
-trusts the User-Agent, which anyone can write; checking it (reverse DNS,
-Cloudflare's verified-bots list) is the edge's job — docs/bot-traffic.md.
+engines, which must never be slowed while they render the reader. Google and
+Bing are checked, not trusted: a "Googlebot" whose address is not in Google's
+published ranges (common/crawlers.py) is counted and capped as
+``googlebot:unverified``. The other engines still pass on their User-Agent.
+
+The crawler lane
+----------------
+The API runs ONE gunicorn worker with four threads, so a scraper holding all
+four makes Googlebot's render wait (or time out) behind it. The lane keeps
+those threads for the traffic that matters: at most ``CRAWLER_LANE_BULK_SLOTS``
+(default 2) requests from bulk clients — unverified bots, scripts, unknown or
+missing User-Agents, crawlers that only take — run at once; one more is
+answered 503 with ``Retry-After`` straight away, which every polite crawler
+reads as "come back later". Browsers, verified Google/Bing, the welcomed
+search and AI answer engines, keyed callers (the build) and the guard's exempt
+paths never wait in it. Sheds are logged as ``crawler lane shed`` (at most
+once a minute per family). docs/bot-traffic.md has the edge half of the lane.
 """
 
 from __future__ import annotations
@@ -44,7 +58,7 @@ from collections import Counter
 from django.conf import settings
 from django.http import JsonResponse
 
-from common import api_guard
+from common import api_guard, crawlers
 
 logger = logging.getLogger("ochorus.traffic")
 
@@ -102,16 +116,33 @@ def classify(user_agent: str) -> str:
 
 
 def client_address(request) -> str:
-    """The caller's address, read the way DRF's throttles read it: each of the
-    ``NUM_PROXIES`` proxies in front (Render's; Cloudflare's too once it fronts
-    the API, when NUM_PROXIES goes to 2) appends one X-Forwarded-For entry, so
-    the client's is that many from the end — the one it cannot forge."""
+    """The caller's address. Each of the ``NUM_PROXIES`` proxies in front
+    (Render's) appends one X-Forwarded-For entry, so that many from the end is
+    the hop that connected to Render — the one a client cannot forge. When that
+    hop is a Cloudflare edge (api.ochorus.com is proxied), the caller is in
+    ``CF-Connecting-IP``, which Cloudflare sets itself (common/crawlers.py)."""
     forwarded = request.META.get("HTTP_X_FORWARDED_FOR", "")
     proxies = settings.REST_FRAMEWORK.get("NUM_PROXIES") or 0
     if forwarded and proxies:
         entries = [e.strip() for e in forwarded.split(",")]
-        return entries[-min(proxies, len(entries))]
-    return request.META.get("REMOTE_ADDR", "")
+        hop = entries[-min(proxies, len(entries))]
+    else:
+        hop = request.META.get("REMOTE_ADDR", "")
+    caller = request.META.get("HTTP_CF_CONNECTING_IP", "").strip()
+    if caller and crawlers.is_cloudflare(hop):
+        return caller
+    return hop
+
+
+def verified_family(user_agent: str, address: str) -> str:
+    """``classify``, except a Google or Bing User-Agent from outside that
+    engine's published ranges becomes ``<family>:unverified``."""
+    family = classify(user_agent)
+    if family in crawlers.PROVIDER_OF_FAMILY and not crawlers.is_verified(
+        family, address
+    ):
+        return f"{family}:unverified"
+    return family
 
 
 class _Census:
@@ -169,17 +200,69 @@ class _Cap:
             return self.counts[address]
 
 
+# Never wait in the crawler lane: readers, and the crawlers that bring them.
+PRIORITY_FAMILIES = UNCAPPED_FAMILIES | {"browser", "lighthouse"}
+
+
+class _Lane:
+    """How many bulk requests are running in this process right now."""
+
+    def __init__(self) -> None:
+        self.lock = threading.Lock()
+        self.running = 0
+        self.logged: dict[str, float] = {}
+
+    def enter(self, slots: int) -> bool:
+        with self.lock:
+            if self.running >= slots:
+                return False
+            self.running += 1
+            return True
+
+    def leave(self) -> None:
+        with self.lock:
+            self.running -= 1
+
+    def should_log(self, family: str, now: float) -> bool:
+        with self.lock:
+            if now - self.logged.get(family, -60.0) < 60:
+                return False
+            self.logged[family] = now
+            return True
+
+
 _census = _Census()
 _cap = _Cap()
+_lane = _Lane()
 
 
-def _cappable(request, family: str) -> bool:
+def _limitable(request) -> bool:
+    """Neither the cap nor the lane touches the guard's exempt paths, CORS
+    preflights or a caller holding the service key (the build)."""
     path = request.path
     if not path.startswith("/api/") or api_guard.EXEMPT.match(path):
         return False
-    if request.method == "OPTIONS" or family in UNCAPPED_FAMILIES:
+    if request.method == "OPTIONS":
         return False
     return not api_guard._has_service_key(request)
+
+
+def _cappable(request, family: str) -> bool:
+    return family not in UNCAPPED_FAMILIES and _limitable(request)
+
+
+# Our own non-browser callers, which the lane must never shed: the build's
+# prerender (SvelteKit fetches with this Origin, ~8 requests a second in
+# parallel, and sends no key until OCHORUS_API_KEY is set on ochorus-web) and
+# the uptime probe. Both can be imitated; the lane only has to hold back the
+# bulk traffic that doesn't pretend, and the key replaces the Origin test once set.
+PRERENDER_ORIGIN = "http://sveltekit-prerender"
+
+
+def _own_caller(request) -> bool:
+    return request.headers.get("Origin") == PRERENDER_ORIGIN or request.headers.get(
+        "User-Agent", ""
+    ).startswith("ochorus-uptime/")
 
 
 class TrafficMiddleware:
@@ -193,8 +276,8 @@ class TrafficMiddleware:
         if not request.path.startswith("/api/"):
             return self.get_response(request)
         now = time.monotonic()
-        family = classify(request.META.get("HTTP_USER_AGENT", ""))
         address = client_address(request)
+        family = verified_family(request.META.get("HTTP_USER_AGENT", ""), address)
         line = _census.add(family, address, now)
         if line:
             logger.info(line)
@@ -219,4 +302,30 @@ class TrafficMiddleware:
                     )
                     res["Retry-After"] = str(60 - int(time.time()) % 60)
                     return res
-        return self.get_response(request)
+
+        slots = settings.CRAWLER_LANE_BULK_SLOTS
+        if (
+            not slots
+            or family in PRIORITY_FAMILIES
+            or not _limitable(request)
+            or _own_caller(request)
+        ):
+            return self.get_response(request)
+        if not _lane.enter(slots):
+            if _lane.should_log(family, now):
+                logger.warning(
+                    "crawler lane shed %s %s %s (%d bulk slots busy)",
+                    family,
+                    address,
+                    request.path,
+                    slots,
+                )
+            res = JsonResponse(
+                {"detail": "Busy serving readers. Please retry shortly."}, status=503
+            )
+            res["Retry-After"] = "10"
+            return res
+        try:
+            return self.get_response(request)
+        finally:
+            _lane.leave()
