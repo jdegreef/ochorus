@@ -3,6 +3,7 @@
 	import { hydrateSrc } from '$lib/hydrateSrc';
 	import { CONTACT_EMAIL, SITE_URL } from '$lib/config';
 	import { hreflangAll, jsonLd, organizationLd } from '$lib/seo';
+	import { TEAM, roleKey } from '$lib/team';
 	import { i18n } from '$lib/i18n.svelte';
 	import { localizeHref } from '$lib/href';
 	import { LIVE_LOCALES } from '$lib/live-locales.generated';
@@ -348,6 +349,31 @@
 	</div>
 </section>
 
+<!-- ============================ TEAM =============================
+     The people who run Ochorus, by name ($lib/team: real people only, as the
+     founder gave them). Before the partner, whom the intro line introduces. -->
+<section id="team" class="scroll-mt-24 bg-surface-2">
+	<div class="mx-auto max-w-5xl px-5 py-16 sm:py-20">
+		<p class="eyebrow mb-3 text-accent">{t('about.teamEyebrow')}</p>
+		<h2 class="mb-4 max-w-[22ch] text-h2 text-text">{t('about.teamHeading')}</h2>
+		<p class="mb-8 max-w-prose text-body text-muted">{t('about.teamIntro')}</p>
+		<ul class="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
+			{#each TEAM as person (person.name)}
+				<li class="flex flex-col items-center gap-3 rounded-card border border-border bg-surface p-5 text-center">
+					<span
+						class="font-display grid h-14 w-14 place-items-center rounded-full bg-bg text-h3 text-gold-ink"
+						aria-hidden="true">{person.name[0]}</span
+					>
+					<span>
+						<span class="block font-display text-h3 text-text">{person.name}</span>
+						<span class="block text-small text-muted">{t(roleKey(person.role))}</span>
+					</span>
+				</li>
+			{/each}
+		</ul>
+	</div>
+</section>
+
 <!-- =========================== PARTNER =========================== -->
 <section class="border-y border-border bg-surface">
 	<div class="mx-auto max-w-5xl px-5 py-16 sm:py-20">
@@ -361,6 +387,7 @@
 			<div>
 				<h3 class="text-h3 font-display text-text">{t('about.partnerName')}</h3>
 				<p class="mt-2 text-body text-muted">{t('about.partnerBody')}</p>
+				<p class="mt-2 text-small text-muted">{t('about.partnerStatus')}</p>
 				<p class="mt-3">
 					<a
 						href="https://ugandapartnership.com"
