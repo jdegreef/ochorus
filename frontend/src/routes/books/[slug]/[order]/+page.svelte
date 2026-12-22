@@ -1,8 +1,9 @@
 <script lang="ts">
+	import { scriptureLinkHref } from '$lib/scriptureLink';
 	import { isCrawler } from '$lib/crawler';
 	import EndOrnament from '$lib/components/EndOrnament.svelte';
 	import BrandGlyph from '$lib/components/BrandGlyph.svelte';
-	import { glossaryHref, glossaryTermsIn, titleCase } from '$lib/glossary';
+	import { glossaryLinkHref, glossaryTermsIn, titleCase } from '$lib/glossary';
 	import { assetHtml } from '$lib/assetUrl';
 	import { hasVerseNumbers, markVerse } from '$lib/verse';
 	import { markTitleEcho } from '$lib/titleEcho';
@@ -2650,8 +2651,7 @@
 					{#each chapter.scripture_refs as entry (entry.ref)}
 						<a
 							href={entry.page
-								? `/scripture/${entry.page.book}/${entry.page.chapter}/` +
-									(entry.page.verse ? `${entry.page.verse}/` : '')
+								? scriptureLinkHref(entry.page)
 								: localizeHref(`/search?q=${encodeURIComponent(entry.ref)}`)}
 							class="tag"
 						>
@@ -2795,7 +2795,7 @@
 					<div class="flex flex-wrap items-center gap-2">
 						<span class="eyebrow text-muted" aria-hidden="true">{t('reader.glossaryWords')}</span>
 						{#each glossaryWords as term (term)}
-							<a href={glossaryHref(term)} class="tag" lang="en">{titleCase(term)}</a>
+							<a href={glossaryLinkHref(term)} class="tag" lang="en">{titleCase(term)}</a>
 						{/each}
 					</div>
 				</section>

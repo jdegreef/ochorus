@@ -41,6 +41,8 @@ from .scripture import reader_verse, reference_verse_ids
 #: many verses and stays substantial under a strict floor, a verse page does not.
 CHAPTER_FLOOR = 3
 VERSE_FLOOR = 5
+# `link_url` sends a verse reference to its CHAPTER page, which must then exist.
+assert VERSE_FLOOR >= CHAPTER_FLOOR
 
 #: How many citing passages one page lists. Past this the page stops being a
 #: reading list and becomes a wall; the rest stay reachable through search.
@@ -377,7 +379,26 @@ def scripture_links(candidates: list[str]) -> dict[str, str]:
     ``/scripture/<book>/<chapter>/`` with a trailing ``<verse>/`` for a verse
     page.
     """
-    return {ref: page_url(page) for ref, page in pages_for(candidates).items() if page}
+    return {ref: link_url(page) for ref, page in pages_for(candidates).items() if page}
+
+
+def link_url(page: dict) -> str:
+    """Where a reference in running text links: the Bible-CHAPTER page, with the
+    verse as an anchor (``/scripture/john/3/#v16``) when it names one.
+
+    Verse pages are noindexed (``$lib/thinPages`` ``scriptureIndexable``: a verse
+    and a handful of excerpts is too thin to rank), so a link from every chapter,
+    sermon and article to one spent the site's most numerous internal links on
+    pages Google is told to drop. The chapter page lists the same verse (its
+    ``<li id="v16">``) among the rest of the chapter's citations, and is indexed.
+    A verse page implies its chapter page: `bucket` counts every verse row into
+    its chapter too, and ``VERSE_FLOOR`` >= ``CHAPTER_FLOOR``. The verse pages
+    stay reachable from the chapter page's own verse list.
+    """
+    url = f"/scripture/{page['book']}/{page['chapter']}/"
+    if page.get("verse"):
+        url += f"#v{page['verse']}"
+    return url
 
 
 def page_url(page: dict) -> str:

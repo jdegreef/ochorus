@@ -188,7 +188,8 @@
 			<h2 id={`h-${g.letter}`} class="section-label">{g.letter}</h2>
 			<dl class="terms">
 				{#each g.terms as term (term)}
-					<div class="term">
+					<!-- The anchor a chapter's glossary chip lands on (glossaryEntryHref). -->
+					<div class="term" id="term-{term}">
 						<dt><a class="font-display text-h3" href={glossaryHref(term)} lang="en">{term}</a></dt>
 						<dd class="text-small text-muted" lang="en">{definitionOf(term)}</dd>
 					</div>
@@ -326,6 +327,10 @@
 		.terms {
 			grid-template-columns: repeat(2, minmax(0, 1fr));
 		}
+	}
+	/* Clear the sticky app bar when a chapter's chip lands on this entry. */
+	.term {
+		scroll-margin-top: 6rem;
 	}
 	.term dd {
 		margin: 0.15rem 0 0;

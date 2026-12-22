@@ -1,5 +1,6 @@
 import glossaryData from './glossary.json';
 import headsData from './glossaryHeads.json';
+import { GLOSSARY_TERMS_INDEXED } from './thinPages';
 
 /**
  * The Ochorus glossary — archaic and theological words from the classics, each
@@ -30,6 +31,18 @@ export const definitionOf = (term: string): string => (isGlossaryTerm(term) ? ra
 
 /** The term's own page. Slashed: it prerenders to glossary/<term>/index.html. */
 export const glossaryHref = (term: string): string => `/glossary/${term}/`;
+
+/** The term's entry in the /glossary/ A–Z, where the hub gives it `id="term-<term>"`. */
+export const glossaryEntryHref = (term: string): string => `/glossary/#term-${term}`;
+
+/**
+ * Where a link from the TEXT (a chapter's glossary chips) should point. While
+ * the one-word pages are noindexed (`GLOSSARY_TERMS_INDEXED`), a link to one
+ * spends a crawl on a page Google is told to drop — on every chapter. The A–Z
+ * hub carries the same definition and is indexed, so the text links there.
+ */
+export const glossaryLinkHref = (term: string): string =>
+	GLOSSARY_TERMS_INDEXED ? glossaryHref(term) : glossaryEntryHref(term);
 
 /**
  * The glossary entry a word from the text belongs to — itself, or with a light

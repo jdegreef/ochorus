@@ -105,7 +105,9 @@
 			<h2 class="section-label">{t('scripture.versesHeading')}</h2>
 			<ul class="verses">
 				{#each page.verses as v (v.number)}
-					<li class="verse">
+					<!-- id: the anchor a verse reference in a book, chapter or sermon
+					     lands on (scripture_graph.link_url / $lib/scriptureLink). -->
+					<li class="verse" id="v{v.number}">
 						<!-- Linked only when the verse cleared the verse floor and has a
 						     page. Linking every cited verse killed the build on
 						     /scripture/genesis/1/27/ — cited, but under the floor, so the
@@ -184,6 +186,7 @@
 		gap: 0.4rem;
 	}
 	.verse {
+		scroll-margin-top: 6rem;
 		display: flex;
 		align-items: baseline;
 		gap: 0.75rem;

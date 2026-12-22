@@ -66,7 +66,8 @@ class ScriptureLinksTests(SimpleTestCase):
 
     def test_verse_page_url(self):
         got = self._run({"John 3:16": {"book": "john", "chapter": 3, "verse": 16}})
-        self.assertEqual(got, {"John 3:16": "/scripture/john/3/16/"})
+        # A verse links to its chapter page's anchor: verse pages are noindexed.
+        self.assertEqual(got, {"John 3:16": "/scripture/john/3/#v16"})
 
     def test_unbuilt_page_is_omitted(self):
         got = self._run({"Obadiah 1:1": None})
@@ -87,7 +88,7 @@ class LinkScriptureWiringTests(SimpleTestCase):
         }
         with mock.patch.object(scripture_graph, "pages_for", return_value=pages):
             out = _link_scripture(html)
-        self.assertIn('href="/scripture/john/3/16/" data-ref="John 3:16"', out)
+        self.assertIn('href="/scripture/john/3/#v16" data-ref="John 3:16"', out)
         self.assertIn('data-ref="Obadiah 1:1"', out)
         self.assertNotIn("scripture/obadiah", out)
 
@@ -182,5 +183,5 @@ class BioLinkTests(SimpleTestCase):
         }
         with mock.patch.object(scripture_graph, "pages_for", return_value=pages):
             out = _link_scripture(html)
-        self.assertIn('href="/scripture/john/3/16/"', out)
+        self.assertIn('href="/scripture/john/3/#v16"', out)
         self.assertIn('<a class="scripture-ref" data-ref="Obadiah 1:1">', out)
