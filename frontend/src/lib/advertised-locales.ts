@@ -34,7 +34,20 @@ import { LIVE_LOCALES } from '$lib/live-locales.generated';
  * So: being a UI locale means a reader can use the app in that language. Being
  * ADVERTISED means someone decided there is something in it worth ranking.
  */
-export const ADVERTISED_LOCALES = LIVE_LOCALES;
+/**
+ * Live languages held OUT of search for now, while the site recovers from the
+ * December 2026 core-update demotion (recovery plan, phase 1, James 2026-12-19).
+ * Persian and Tagalog went live Dec 14-16, in the middle of the drop, adding
+ * ~650 machine-translated URLs to the sitemap. Held here they stay fully
+ * readable and listed in the footer ($lib/footerLocales), but leave the sitemap and
+ * hreflang and prerender with `noindex, follow` (markUnadvertisedNoindex).
+ * Empty this list to put them back; review at the end-of-January checkpoint.
+ */
+export const SEARCH_HOLD_LOCALES: readonly string[] = ['fa', 'tl'];
+
+export const ADVERTISED_LOCALES: readonly (typeof LIVE_LOCALES)[number][] = LIVE_LOCALES.filter(
+	(l) => !SEARCH_HOLD_LOCALES.includes(l)
+);
 
 export type AdvertisedLocale = (typeof ADVERTISED_LOCALES)[number];
 

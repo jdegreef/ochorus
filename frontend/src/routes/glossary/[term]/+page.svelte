@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { GLOSSARY_TERMS_INDEXED } from '$lib/thinPages';
 	import { SITE_URL } from '$lib/config';
 	import { jsonLd, breadcrumbLd, hreflangFor, absUrl } from '$lib/seo';
 	import Arrow from '$lib/components/Arrow.svelte';
@@ -66,6 +67,7 @@
 	{hreflang}
 	ogImage={absUrl('/og/default.png')}
 	structuredData={[crumbsLd, termLd]}
+	noindex={!GLOSSARY_TERMS_INDEXED}
 />
 
 <div class="page-col px-5 py-10">

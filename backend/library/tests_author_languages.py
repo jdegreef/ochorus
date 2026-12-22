@@ -4,7 +4,8 @@ An author page is prerendered in every locale but noindexed where it has
 nothing of the writer's own (frontend `hasOwnContent`), and the sitemap lists
 only the rest. The hreflang set has to match, or every indexed author page
 points crawlers at noindexed siblings. So a language counts when it has a bio,
-a published book or a published sermon — and nothing else.
+or at least two published books and sermons (2026-12-18: one work alone is a
+thin page, `$lib/thinPages`) — and nothing else.
 """
 
 from __future__ import annotations
@@ -36,14 +37,25 @@ class AuthorAvailableLanguagesTests(TestCase):
         AuthorTranslation.objects.create(author=self.author, language="es")
         self.assertEqual(self._langs(), ["sw"])
 
-    def test_published_books_and_sermons_count_unpublished_and_modern_do_not(self):
+    def test_two_published_works_count_unpublished_and_modern_do_not(self):
         Book.objects.create(author=self.author, slug="b", language="es", title="B", is_published=True)
+        Sermon.objects.create(author=self.author, slug="s", language="es", title="S", is_published=True)
         Book.objects.create(author=self.author, slug="b", language="pt", title="B", is_published=False)
-        Book.objects.create(
-            author=self.author, slug="b", language=MODERN_LANGUAGE, title="B", is_published=True
-        )
+        Book.objects.create(author=self.author, slug="c", language="pt", title="C", is_published=True)
+        for slug in ("b", "c"):
+            Book.objects.create(
+                author=self.author, slug=slug, language=MODERN_LANGUAGE, title="B", is_published=True
+            )
+        Book.objects.create(author=self.author, slug="b", language="fr", title="B", is_published=True)
+        Book.objects.create(author=self.author, slug="c", language="fr", title="C", is_published=True)
         Sermon.objects.create(author=self.author, slug="s", language="lg", title="S", is_published=True)
-        self.assertEqual(self._langs(), ["es", "lg"])
+        # es: a book and a sermon; fr: two books; pt: one published; lg: one sermon.
+        self.assertEqual(self._langs(), ["es", "fr"])
+
+    def test_a_bio_needs_no_works(self):
+        AuthorTranslation.objects.create(author=self.author, language="lg", bio="Obulamu.")
+        Sermon.objects.create(author=self.author, slug="s", language="lg", title="S", is_published=True)
+        self.assertEqual(self._langs(), ["lg"])
 
     def test_a_translation_in_the_source_language_does_not_count(self):
         # Never served: `_localized` reads the source fields for that language.

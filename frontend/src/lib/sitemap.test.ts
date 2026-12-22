@@ -64,11 +64,10 @@ vi.mock('$lib/library-public', () => {
 				: l === 'sw'
 					? [{ slug: 'how-to-pray', updated_at: '2026-09-15T00:00:00Z', topics: [] }]
 					: [],
-		// A writer on the English shelf only, and one whose sole Swahili presence
-		// is a book (no bio there) — enough to tell "every locale" from "where
-		// they have something".
+		// Two writers with an English bio; Murray's Swahili presence is two
+		// books (no bio there), enough to index his page there ($lib/thinPages).
 		listAuthors: async (l = 'en') =>
-			l === 'en' ? [author('andrew-murray'), author('e-m-bounds')] : [],
+			l === 'en' ? [{ ...author('andrew-murray'), bio: 'A life.' }, { ...author('e-m-bounds'), bio: 'A life.' }] : [],
 		// Two Modern English editions — never listed while MODERN_EDITIONS_INDEXED is off.
 		listBooks: async (l = 'en') =>
 			l === 'en-modern'

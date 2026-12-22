@@ -1,5 +1,6 @@
 import { building } from '$app/environment';
 import { apiFetch, ApiError, type Fetch } from './api';
+import { authorIndexable } from './thinPages';
 import type { ScriptureResult } from './scripture.svelte';
 import { SITE_URL } from './config';
 import { absUrl } from './seo';
@@ -191,6 +192,9 @@ export interface ChapterToc {
 	order: number;
 	title: string;
 	word_count: number;
+	/** 2-3 sentences on the chapter ("" when unwritten) — the book page's
+	 *  "Chapter by chapter" guide. Optional: an API behind this build omits it. */
+	summary?: string;
 }
 
 /**
@@ -1137,13 +1141,14 @@ export const getAuthor = (slug: string, language = 'en') =>
 	localized<AuthorDetail>((l) => `/api/library/authors/${slug}/?language=${l}`, language);
 
 /** An author plus the language their biography is actually in — see getChapterWithLang. */
-/** Whether an author page has anything of the writer's OWN in its language —
- * a bio (it no longer falls back to English), a book or a sermon. Without one
- * the page is a name and dates, and is kept out of the index; the sitemap's
- * author entries apply the same rule from the per-locale lists. */
+/** Whether an author page has enough of the writer's OWN in its language to
+ * be indexed — a bio (it no longer falls back to English), or at least
+ * `AUTHOR_MIN_WORKS` books and sermons (`authorIndexable`, $lib/thinPages).
+ * Without it the page is a name, dates and a card or two, and is kept out of
+ * the index; the sitemap's author entries apply the same rule. */
 export const hasOwnContent = (
 	a: Pick<AuthorDetail, 'bio' | 'bio_html' | 'books' | 'sermons'>
-): boolean => !!(a.bio_html || a.bio) || a.books.length > 0 || a.sermons.length > 0;
+): boolean => authorIndexable(!!(a.bio_html || a.bio), a.books.length + a.sermons.length);
 
 export const getAuthorWithLang = (slug: string, language = 'en', f?: Fetch) =>
 	localizedWithLang<AuthorDetail>(

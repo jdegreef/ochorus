@@ -324,6 +324,23 @@ def _published_languages(model, **filters):
     )
 
 
+def _published_rows(model, **filters):
+    """The language of every published ``model`` row matching ``filters``, one
+    per row (no DISTINCT) — ``_published_languages`` for a caller that counts."""
+    return (
+        model.objects.filter(is_published=True, **filters)
+        .exclude(language=MODERN_LANGUAGE)
+        .order_by()
+        .values_list("language", flat=True)
+    )
+
+
+#: Works an author needs in a language with no biography of them there before
+#: that language's page is indexed and named in hreflang. The frontend twin is
+#: ``AUTHOR_MIN_WORKS`` in ``$lib/thinPages``: keep the two equal.
+AUTHOR_MIN_WORKS = 2
+
+
 def _available_languages(model, slug: str) -> list[str]:
     """Sorted content locales this work is published in — for hreflang.
 
@@ -1837,13 +1854,18 @@ class AuthorDetailSerializer(LocalizedNameMixin, serializers.ModelSerializer):
             )
             if obj.bio or obj.bio_html:
                 langs.add(obj.original_language)
-        # ONE query for both kinds: the page is walked once per author per
-        # locale on every prerender.
-        langs.update(
-            _published_languages(Book, author=obj).union(
-                _published_languages(Sermon, author=obj)
+        # Without a bio there, a language counts once it has AUTHOR_MIN_WORKS
+        # works: one work makes the page a name and a single card, which the
+        # frontend noindexes ($lib/thinPages authorIndexable), so hreflang must
+        # not name it either. ONE query for both kinds (UNION ALL, counted
+        # here): the page is walked once per author per locale on every
+        # prerender.
+        works = Counter(
+            _published_rows(Book, author=obj).union(
+                _published_rows(Sermon, author=obj), all=True
             )
         )
+        langs.update(lang for lang, n in works.items() if n >= AUTHOR_MIN_WORKS)
         return sorted(langs)
 
     def _cached(self, key, obj, build):
@@ -2030,11 +2052,13 @@ class AuthorDetailSerializer(LocalizedNameMixin, serializers.ModelSerializer):
 
 
 class ChapterTocSerializer(serializers.ModelSerializer):
-    """A chapter's metadata for the table of contents (no body)."""
+    """A chapter's metadata for the table of contents (no body). ``summary``
+    (2-3 sentences, "" when unwritten) is the book page's "Chapter by chapter"
+    guide: the part of a classic's page only Ochorus has (SEO 2026-12-18)."""
 
     class Meta:
         model = Chapter
-        fields = ["order", "title", "word_count"]
+        fields = ["order", "title", "word_count", "summary"]
 
 
 class BookDetailSerializer(BookListSerializer):

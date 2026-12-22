@@ -25,7 +25,7 @@ from rest_framework.views import APIView
 from common.params import clamp_int
 from common.throttling import ScopedCacheThrottle
 
-from . import book_export, daily_readings
+from . import book_export, daily_readings, shelf_pack
 from . import languages as languages_module
 from .contemporize import MODERN_LANGUAGE
 from .export_policy import EXPORT_EDITIONS, is_exportable
@@ -372,6 +372,14 @@ class BookListView(PublicContentCacheMixin, generics.ListAPIView):
         """``?fields=index``: only what the A–Z draws (BookIndexSerializer)."""
         return self.request.query_params.get("fields") == "index"
 
+    def list(self, request, *args, **kwargs):
+        """``?fields=shelf``: the packed shelf the /books hub inlines
+        (``shelf_pack``). Unpaged, like the plain list."""
+        if request.query_params.get("fields") != "shelf":
+            return super().list(request, *args, **kwargs)
+        rows = self.get_serializer(self.get_queryset(), many=True).data
+        return Response(shelf_pack.pack(rows))
+
     def get_serializer_class(self):
         return BookIndexSerializer if self._index_only() else BookListSerializer
 
@@ -411,7 +419,7 @@ class BookDetailView(PublicContentCacheMixin, generics.RetrieveAPIView):
                 Prefetch(
                     "chapters",
                     queryset=Chapter.objects.only(
-                        "order", "title", "word_count", "book_id"
+                        "order", "title", "word_count", "summary", "book_id"
                     ),
                 ),
                 card_author_translations(_language(self.request)),
@@ -598,6 +606,14 @@ class SermonListView(PublicContentCacheMixin, generics.ListAPIView):
     def _pick_only(self) -> bool:
         """``?fields=pick``: only what the "Sermon of the day" card draws."""
         return self.request.query_params.get("fields") == "pick"
+
+    def list(self, request, *args, **kwargs):
+        """``?fields=shelf``: the packed shelf the /sermons hub inlines
+        (``shelf_pack``), its briefs clipped to what a row shows."""
+        if request.query_params.get("fields") != "shelf":
+            return super().list(request, *args, **kwargs)
+        rows = self.get_serializer(self.get_queryset(), many=True).data
+        return Response(shelf_pack.pack(rows, clip_fields=("summary",)))
 
     def get_serializer_class(self):
         return SermonPickSerializer if self._pick_only() else SermonListSerializer

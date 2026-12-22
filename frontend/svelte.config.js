@@ -93,6 +93,17 @@ const config = {
 			? adapter({ pages: 'build-app', assets: 'build-app', fallback: 'index.html' })
 			: adapter({ fallback: '200.html' }),
 		paths: { relative: false },
+		// Inline every stylesheet under 1 KB into the page's <head> (mobile speed,
+		// 2026-12-20). SvelteKit links the CSS of a page's lazy components too (so
+		// they never flash unstyled), which left ~35 separate render-blocking
+		// stylesheets in front of first paint on a phone, most of them tiny. 1 KB
+		// takes ~9 of them off a typical page for ~3 KB more HTML. 4 KB took ~15
+		// but added ~14 KB (up to 34 KB) to every one of ~60k prerendered pages,
+		// roughly doubling the HTML the deploy uploads and href.test.ts scans
+		// (11.7 s -> 34 s in CI, past its timeout). The bigger sheets stay
+		// external and cached. style-src already allows 'unsafe-inline'
+		// (csp.config.js), so SvelteKit adds no hashes for these.
+		inlineStyleThreshold: 1024,
 		// The app reads its settings from app-env/ alone (see app-env/.env).
 		...(APP ? { env: { dir: 'app-env' } } : {}),
 		// Content-Security-Policy in `hash` mode: SvelteKit computes the hash of

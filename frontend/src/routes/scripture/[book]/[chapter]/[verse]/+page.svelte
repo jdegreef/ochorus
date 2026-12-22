@@ -65,6 +65,7 @@
 	);
 </script>
 
+<!-- noindex: a verse page is a thin page ($lib/thinPages scriptureIndexable). -->
 <Seo
 	{title}
 	{description}
@@ -75,6 +76,7 @@
 	ogImageHeight={LANDSCAPE_HEIGHT}
 	ogImageAlt="{page.reference}: {page.text ?? ''}"
 	structuredData={[crumbsLd, quotesLd]}
+	noindex
 />
 
 <div class="page-col px-5 py-10">

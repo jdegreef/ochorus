@@ -1,4 +1,4 @@
-import { ADVERTISED_LOCALES } from './advertised-locales';
+import { LIVE_LOCALES } from './live-locales.generated';
 import { localeName } from './lang.svelte';
 
 /**
@@ -7,16 +7,14 @@ import { localeName } from './lang.svelte';
  * answered on the page itself and mirrored into FAQPage JSON-LD. The first
  * answer is the site's one-sentence definition — the line AI answers quote.
  *
- * The languages answer is built from the advertised locales, so it can never
- * name a language the site does not serve.
+ * The languages answer is built from the live locales, so it can never name a
+ * language the site does not serve, and still names one held out of search
+ * (SEARCH_HOLD_LOCALES): the hold is for search engines, not readers.
  */
 export const HOME_QA_KEYS = ['what', 'free', 'lang', 'pd', 'start'] as const;
 
 /** "English, Español and Kiswahili", in the reader's own language's list style. */
-export function languageList(
-	uiLocale: string,
-	codes: readonly string[] = ADVERTISED_LOCALES
-): string {
+export function languageList(uiLocale: string, codes: readonly string[] = LIVE_LOCALES): string {
 	const names = codes.map(localeName);
 	try {
 		return new Intl.ListFormat(uiLocale, {

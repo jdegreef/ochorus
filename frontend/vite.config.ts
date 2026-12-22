@@ -72,6 +72,53 @@ const appSkipsEntries = (): Plugin => ({
 	}
 });
 
+/**
+ * One `boot` chunk for every module the first paint of ANY page loads: the
+ * static closure of SvelteKit's two client entries (`app.js`, `start`) and the
+ * root layout (`nodes/0.js`). Left to automatic splitting, rolldown cut that closure into
+ * ~68 files (~53 under 4 KB), because the route nodes are all entries and each
+ * module lands in a chunk per distinct set of entries using it — and every page
+ * then modulepreloads all of them. On a phone on a slow network that queue of
+ * small requests stood in front of the cover image (book page LCP ~7 s in the
+ * lab, 2026-12-20). It takes only modules ALREADY in that closure, so no page
+ * loads code it didn't before: ~68 requests become 4, and the closure shrinks
+ * (app build 144.3 -> 126.6 KB gz, fewer chunk seams to keep apart).
+ */
+function bootChunkGroup() {
+	let closure: Set<string> | null = null;
+	return {
+		name(
+			id: string,
+			ctx: { getModuleInfo(id: string): { importedIds: readonly string[] } | null }
+		) {
+			if (!closure) {
+				closure = new Set();
+				const roots = [
+					...['app.js', 'nodes/0.js'].map((f) =>
+						path.resolve(import.meta.dirname, '.svelte-kit/generated/client-optimized', f)
+					),
+					// SvelteKit's `start` entry, which the page's boot script imports too.
+					fs.realpathSync(
+						path.resolve(
+							import.meta.dirname,
+							'node_modules/@sveltejs/kit/src/runtime/client/entry.js'
+						)
+					)
+				];
+				const stack = [...roots];
+				while (stack.length) {
+					const m = stack.pop()!;
+					if (closure.has(m)) continue;
+					closure.add(m);
+					stack.push(...(ctx.getModuleInfo(m)?.importedIds ?? []));
+				}
+				for (const r of roots) closure.delete(r);
+			}
+			return closure.has(id) ? 'boot' : null;
+		}
+	};
+}
+
 export default defineConfig(({ isSsrBuild }) => ({
 	plugins: [
 		tailwindcss(),
@@ -94,7 +141,8 @@ export default defineConfig(({ isSsrBuild }) => ({
 		// scripts/sentry-sourcemaps.mjs uploads them and deletes them from build/.
 		// Client build only: the server/prerender build never ships, and its maps
 		// would only add time to a deploy.
-		sourcemap: process.env.SENTRY_AUTH_TOKEN && !isSsrBuild ? 'hidden' : false
+		sourcemap: process.env.SENTRY_AUTH_TOKEN && !isSsrBuild ? 'hidden' : false,
+		rolldownOptions: isSsrBuild ? {} : { output: { codeSplitting: { groups: [bootChunkGroup()] } } }
 	},
 	define: {
 		/**

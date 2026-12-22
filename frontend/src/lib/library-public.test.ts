@@ -123,10 +123,14 @@ describe('hasOwnContent', () => {
 	it('is false for a name and dates alone, so the page is noindexed', () => {
 		expect(hasOwnContent(none)).toBe(false);
 	});
-	it('counts a short bio, a long bio, a book or a sermon in this language', () => {
+	it('counts a short bio, a long bio, or two works in this language', () => {
 		expect(hasOwnContent({ ...none, bio: 'A life.' })).toBe(true);
 		expect(hasOwnContent({ ...none, bio_html: '<p>A life.</p>' })).toBe(true);
-		expect(hasOwnContent({ ...none, books: [{}] as never })).toBe(true);
-		expect(hasOwnContent({ ...none, sermons: [{}] as never })).toBe(true);
+		expect(hasOwnContent({ ...none, books: [{}, {}] as never })).toBe(true);
+		expect(hasOwnContent({ ...none, books: [{}] as never, sermons: [{}] as never })).toBe(true);
+	});
+	it('is false for one work and no bio: a name and a single card', () => {
+		expect(hasOwnContent({ ...none, books: [{}] as never })).toBe(false);
+		expect(hasOwnContent({ ...none, sermons: [{}] as never })).toBe(false);
 	});
 });
