@@ -17,7 +17,9 @@ vi.mock('./platform', () => platform);
 vi.mock('./config', () => ({
 	SITE_URL: 'https://ochorus.com',
 	API_BASE_URL: '',
-	GOOGLE_CLIENT_ID: 'web.apps.googleusercontent.com'
+	GOOGLE_CLIENT_ID: 'web.apps.googleusercontent.com',
+	GOOGLE_IOS_CLIENT_ID: '',
+	APPLE_SIGN_IN: true
 }));
 
 const sb = vi.hoisted(() => ({ signInWithIdToken: vi.fn(), signInWithOAuth: vi.fn() }));
@@ -34,15 +36,16 @@ beforeEach(() => {
 });
 
 describe('Google sign-in in the Android app', () => {
-	it('is offered on Android when the build has the web client ID', () => {
+	it('is offered on Android when the build has the web client ID, and Apple never is', () => {
 		expect(auth.googleEnabled).toBe(true);
+		expect(auth.appleEnabled).toBe(false);
 	});
 
 	it('trades the phone’s ID token for a session, with the raw nonce Google was given the hash of', async () => {
 		expect(await auth.signInWithGoogle('/books/humility/')).toBeNull();
 		expect(sb.signInWithOAuth).not.toHaveBeenCalled();
-		const [clientId, hashed] = platform.googleIdToken.mock.calls[0];
-		expect(clientId).toBe('web.apps.googleusercontent.com');
+		const [clientId, hashed, iOSClientId] = platform.googleIdToken.mock.calls[0];
+		expect([clientId, iOSClientId]).toEqual(['web.apps.googleusercontent.com', '']);
 		const { provider, token, nonce } = sb.signInWithIdToken.mock.calls[0][0];
 		expect([provider, token]).toEqual(['google', 'id-token']);
 		expect(hashed).toBe(sha256(nonce));

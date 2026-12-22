@@ -5,7 +5,13 @@ from django.contrib import admin
 from django.http import HttpResponse
 from django.urls import include, path
 
-from accounts.views import MeView, PromptEventView, SignupSourceView, health
+from accounts.views import (
+    AppleRevokeView,
+    MeView,
+    PromptEventView,
+    SignupSourceView,
+    health,
+)
 from config.lazy_views import lazy_view
 from library.build_facts_view import build_facts
 
@@ -34,6 +40,7 @@ urlpatterns = [
     path("api/auth/me/", MeView.as_view(), name="me"),
     path("api/auth/signup-source/", SignupSourceView.as_view(), name="signup-source"),
     path("api/auth/prompt-event/", PromptEventView.as_view(), name="prompt-event"),
+    path("api/auth/apple/revoke/", AppleRevokeView.as_view(), name="apple-revoke"),
     # The admin dashboard's views (and the email / import / jobs stacks behind
     # them) load on first use, not at startup: importing them eagerly was ~38 MB
     # of the worker's baseline, paid on every recycle, for routes reader traffic

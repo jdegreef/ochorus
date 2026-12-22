@@ -962,6 +962,26 @@ class ReadingSync {
 	}
 
 	/**
+	 * This device's reading, to put back after a sign-out wipe (`putBack`):
+	 * for undoing a sign-in that only just merged it into an account about to
+	 * be deleted (auth.undoAppleSignup), so the reading isn't lost with it.
+	 */
+	takeDeviceData(): Record<string, string> {
+		const data: Record<string, string> = {};
+		if (!browser) return data;
+		for (const key of SIGN_OUT_DATA_KEYS) {
+			const v = localStorage.getItem(key);
+			if (v !== null) data[key] = v;
+		}
+		return data;
+	}
+
+	putBack(data: Record<string, string>) {
+		if (!browser) return;
+		for (const [key, value] of Object.entries(data)) localStorage.setItem(key, value);
+	}
+
+	/**
 	 * A session ended WITHOUT the reader choosing to — token expiry or
 	 * revocation, a sign-out in another tab. Nobody can be asked, so anything
 	 * the account doesn't have yet is set aside for that same account before the
@@ -969,13 +989,7 @@ class ReadingSync {
 	 * merged into anyone else's: a different account signing in discards it.
 	 */
 	endSession(email: string) {
-		const data: Record<string, string> = {};
-		if (browser && email && this.hasUnsynced()) {
-			for (const key of SIGN_OUT_DATA_KEYS) {
-				const v = localStorage.getItem(key);
-				if (v !== null) data[key] = v;
-			}
-		}
+		const data = email && this.hasUnsynced() ? this.takeDeviceData() : {};
 		this.clearOnSignOut();
 		// After the wipe, so the stash has the room the data had. writeJSON
 		// warns the reader if even that fails.

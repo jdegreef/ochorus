@@ -9,7 +9,7 @@
 	import { authErrorKey } from '$lib/authErrors';
 	import { safeRedirect } from '$lib/safeRedirect';
 	import BrandMark from '$lib/components/BrandMark.svelte';
-	import GoogleButton from '$lib/components/GoogleButton.svelte';
+	import SocialButtons from '$lib/components/SocialButtons.svelte';
 	import EmailCodeForm from '$lib/components/EmailCodeForm.svelte';
 	import LoginPitch, { type PitchKind } from '$lib/components/LoginPitch.svelte';
 	import { isSignupSource, noteSignupSource, promptSeen, signupStarted } from '$lib/signupSource';
@@ -183,13 +183,13 @@
 		else sent = 'magic';
 	}
 
-	async function google() {
+	async function social(provider: 'apple' | 'google') {
 		busy = true;
 		error = null;
 		if (mode === 'signup') signupStarted();
-		const err = await auth.signInWithGoogle();
+		const err = provider === 'apple' ? await auth.signInWithApple() : await auth.signInWithGoogle();
 		// On the website success navigates to Google; in the app the session
-		// arrives and the page moves on (null too for a closed Google sheet).
+		// arrives and the page moves on (null too for a closed Apple/Google sheet).
 		busy = false;
 		if (err) error = t(authErrorKey(err));
 	}
@@ -241,8 +241,11 @@
 	<meta name="robots" content="noindex" />
 </svelte:head>
 
-{#snippet googleButton()}
-	<GoogleButton onclick={google} disabled={busy || !auth.enabled} />
+{#snippet socialButtons()}
+	<SocialButtons
+		onsignin={social}
+		disabled={busy || !auth.enabled}
+	/>
 {/snippet}
 
 <div class="px-5 py-12 {pitch && !sent ? 'pitch-layout mx-auto max-w-5xl' : 'page-col page-col--narrow'}">
@@ -288,10 +291,10 @@
 					<p class="mt-1 mb-4 text-small text-muted">
 						{mode === 'signup' ? t('login.pitchFree') : t('login.syncNote')}
 					</p>
-					{#if mode !== 'reset' && auth.googleEnabled}
-						<!-- Google first here: one tap is the shortest way from "that sounds
-						     good" to an account, which is this layout's whole job. -->
-						{@render googleButton()}
+					{#if mode !== 'reset' && auth.socialEnabled}
+						<!-- Apple / Google first here: one tap is the shortest way from "that
+						     sounds good" to an account, which is this layout's whole job. -->
+						{@render socialButtons()}
 						<div class="or-divider text-small text-muted" aria-hidden="true">{t('login.or')}</div>
 					{/if}
 				{/if}
@@ -374,9 +377,9 @@
 						{auth.emailCodes ? t('login.emailMeCode') : t('login.magicLink')}
 					</button>
 
-					{#if !pitch && auth.googleEnabled}
+					{#if !pitch && auth.socialEnabled}
 						<div class="or-divider text-small text-muted" aria-hidden="true">{t('login.or')}</div>
-						{@render googleButton()}
+						{@render socialButtons()}
 					{/if}
 				{/if}
 

@@ -237,10 +237,30 @@ one:
   Supabase's Google provider already lists, and the audience of the token
   Android returns). `capacitor.config.ts` keeps the plugin's other providers
   out of the build (Facebook's SDK would add the AD_ID permission).
-- **No Google on iOS.** Offering it there obliges Sign in with Apple too (App
-  Store guideline 4.8): see the roadmap.
+- **Apple and Google on iOS.** Offering Google there obliges an equivalent
+  login (App Store guideline 4.8), so iOS gets **Sign in with Apple** first
+  and Google beside it, never Google alone: `auth.appleEnabled` needs
+  `PUBLIC_APPLE_SIGN_IN=true` in `app-env/.env` (iOS only; not on Android or
+  the website, founder decision 2026-12-16), and `auth.googleEnabled` on iOS
+  needs `PUBLIC_GOOGLE_IOS_CLIENT_ID` (an **iOS** OAuth client) *and* Apple on.
+  `appleSignIn` in `$lib/platform` opens Apple's sheet through the same
+  plugin; `auth.signInWithApple` trades its ID token with `signInWithIdToken`
+  and a nonce, as for Google. Apple shares the reader's name on the first
+  sign-in only: it becomes the display name if the profile has none.
+  `SocialButtons` draws the buttons (Apple first, in Apple's style) and a
+  line steering website readers to the way they signed up there.
+- **Hide My Email.** Supabase links a sign-in to an existing account by email
+  only, so a website reader who hides their email from Apple gets a new,
+  empty account. Right after such a sign-up (a `privaterelay.appleid.com`
+  address on a new account) `AppleRelayPrompt` asks once; "I already have an
+  account" deletes the new account and returns to sign-in.
 - **Account deletion** (App Store 5.1.1(v)) is Settings → Account → Delete my
-  account, the same API call and sign-out as on the website.
+  account, the same API call and sign-out as on the website; it removes the
+  Supabase sign-in too. For an Apple account in the iPhone app, Apple asks the
+  reader to confirm first, and its fresh authorization code goes to
+  `POST /api/auth/apple/revoke/` (`accounts.apple`), which revokes the app's
+  access (Apple's TN3194); a closed sheet keeps the account, a failed revoke
+  still deletes it.
 
 Founder setup (Supabase email templates must carry `{{ .Token }}`, the
 redirect allow-list, the anon key in `app-env/.env`):
@@ -254,6 +274,19 @@ fails with `[28444] Developer console is not set up correctly`. Then set
 `PUBLIC_GOOGLE_CLIENT_ID` in `app-env/.env`. The Android APK workflow's
 builds cannot sign in with Google yet: each run signs with a fresh debug key,
 so no SHA-1 registered in advance matches it.
+
+Apple and Google on iOS need, before `PUBLIC_APPLE_SIGN_IN` /
+`PUBLIC_GOOGLE_IOS_CLIENT_ID` are set, the setup in
+`docs/launch-checklist.md` §2.6 step 6 (Apple Developer, Supabase, Google
+Cloud, Render) and two changes in Xcode on a Mac (`npm run app:ios`), with the
+**App** target selected:
+
+1. **Signing & Capabilities → + Capability → Sign in with Apple.** Xcode adds
+   `App.entitlements`; commit it.
+2. **Info → URL Types → +**: URL Schemes = the iOS Google client's
+   **reversed** client ID (`com.googleusercontent.apps.…`, shown on that
+   client in Google Cloud). Without it Google's sheet cannot return to the
+   app.
 
 ## Home-screen widgets
 

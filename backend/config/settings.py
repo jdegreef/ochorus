@@ -215,6 +215,9 @@ REST_FRAMEWORK = {
         # So this is sized for a busy shared network, while still bounding a
         # script trying to skew a prompt's numbers.
         "prompt-event": "300/min",
+        # Sign in with Apple revoke (accounts.views.AppleRevokeView): needed
+        # once per deleted Apple account, and each call reaches Apple twice.
+        "apple-revoke": "10/hour",
         # Search is a read that writes: every unscoped query logs a row, and a
         # miss runs the fuzzy-suggestion scan. Sized far above a reader (the
         # page debounces at 250ms, so even continuous typing settles well below
@@ -276,6 +279,15 @@ SUPABASE_JWT_AUDIENCE = os.getenv("SUPABASE_JWT_AUDIENCE", "authenticated")
 # resolve every authenticated request to anonymous.
 SUPABASE_JWT_ISSUER = os.getenv("SUPABASE_JWT_ISSUER", "")
 SUPABASE_SERVICE_ROLE_KEY = os.getenv("SUPABASE_SERVICE_ROLE_KEY", "")
+
+# Sign in with Apple (the iPhone app): only for revoking the app's access when
+# a reader deletes their account (accounts.apple). From Apple Developer: the
+# Team ID, a Sign in with Apple key's ID and its .p8 contents (a secret), and
+# the app's bundle id. Any empty = no revoke; deletion still works.
+APPLE_TEAM_ID = os.getenv("APPLE_TEAM_ID", "")
+APPLE_KEY_ID = os.getenv("APPLE_KEY_ID", "")
+APPLE_PRIVATE_KEY = os.getenv("APPLE_PRIVATE_KEY", "")
+APPLE_CLIENT_ID = os.getenv("APPLE_CLIENT_ID", "com.ochorus.app")
 
 
 # --- Admin dashboard ----------------------------------------------------------

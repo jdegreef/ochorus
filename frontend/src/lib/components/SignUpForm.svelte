@@ -4,7 +4,7 @@
 	import { i18n } from '$lib/i18n.svelte';
 	import { authErrorKey } from '$lib/authErrors';
 	import { signupStarted } from '$lib/signupSource';
-	import GoogleButton from '$lib/components/GoogleButton.svelte';
+	import SocialButtons from '$lib/components/SocialButtons.svelte';
 	import EmailCodeForm from '$lib/components/EmailCodeForm.svelte';
 
 	/**
@@ -80,14 +80,15 @@
 		resent = err ? t(authErrorKey(err)) : t('login.sentAgain');
 	}
 
-	async function google() {
+	async function social(provider: 'apple' | 'google') {
 		busy = true;
 		error = null;
 		if (!started) signupStarted();
 		started = true;
-		const err = await auth.signInWithGoogle(returnTo);
+		const err =
+			provider === 'apple' ? await auth.signInWithApple() : await auth.signInWithGoogle(returnTo);
 		// On the website success navigates to Google; in the app the session
-		// arrives and the page moves on (null too for a closed Google sheet).
+		// arrives and the page moves on (null too for a closed Apple/Google sheet).
 		busy = false;
 		if (err) error = t(authErrorKey(err));
 	}
@@ -111,8 +112,11 @@
 	</div>
 {:else}
 	<form class="suf" onsubmit={submit}>
-		{#if auth.googleEnabled}
-			<GoogleButton onclick={google} disabled={busy || !auth.enabled} />
+		{#if auth.socialEnabled}
+			<SocialButtons
+				onsignin={social}
+				disabled={busy || !auth.enabled}
+			/>
 			<div class="or-divider text-small text-muted" aria-hidden="true">{t('login.or')}</div>
 		{/if}
 		<label class="text-small font-medium text-muted" for="{uid}-email">{t('login.email')}</label>

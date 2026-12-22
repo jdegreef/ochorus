@@ -101,10 +101,18 @@ let googleSetup: Promise<void> | null = null;
  * (`skipAuthOnlyAuthorizationAfterSignIn`): it is the step that can hang on a
  * stock BridgeActivity, and nothing here calls a Google API.
  */
-export async function googleIdToken(webClientId: string, hashedNonce: string): Promise<GoogleIdTokenResult> {
+export async function googleIdToken(
+	webClientId: string,
+	hashedNonce: string,
+	iOSClientId = ''
+): Promise<GoogleIdTokenResult> {
 	try {
+		// iOS signs in with its own iOS client (Google's iOS SDK); Android with
+		// the web client, whose ID is the audience of the token it returns.
 		googleSetup ??= SocialLogin.initialize({
-			google: { webClientId, skipAuthOnlyAuthorizationAfterSignIn: true }
+			google: iOSClientId
+				? { iOSClientId }
+				: { webClientId, skipAuthOnlyAuthorizationAfterSignIn: true }
 		}).catch((err: unknown) => {
 			googleSetup = null;
 			throw err;
@@ -118,6 +126,52 @@ export async function googleIdToken(webClientId: string, hashedNonce: string): P
 		// Shows in logcat: a [28444] here means the Android OAuth client (package
 		// + signing SHA-1) is missing or wrong (MOBILE.md, "Sign-in in the app").
 		console.warn('Google sign-in failed:', err);
+		return 'failed';
+	}
+}
+
+/** A native Sign in with Apple's outcome: Apple's ID token, the one-time
+ *  authorization code (good for about five minutes: the API trades it to
+ *  revoke the app's access, $lib/auth), and the name Apple shares on the first
+ *  sign-in only (the plugin keeps it for later ones); or why there is none. */
+export type AppleSignInResult =
+	| { idToken: string; authorizationCode: string; givenName: string; familyName: string }
+	| 'cancelled'
+	| 'failed';
+
+let appleSetup: Promise<void> | null = null;
+
+/**
+ * Apple's own sign-in sheet (iOS), through @capgo/capacitor-social-login.
+ * `useProperTokenExchange` makes the plugin hand back the authorization code
+ * as such (not dressed up as an access token), and the plugin is given no
+ * redirect URL, so nothing is sent anywhere but back here.
+ */
+export async function appleSignIn(hashedNonce: string): Promise<AppleSignInResult> {
+	try {
+		appleSetup ??= SocialLogin.initialize({ apple: { useProperTokenExchange: true } }).catch(
+			(err: unknown) => {
+				appleSetup = null;
+				throw err;
+			}
+		);
+		await appleSetup;
+		const { result } = await SocialLogin.login({
+			provider: 'apple',
+			// No `scopes`: the plugin casts them straight to ASAuthorization.Scope
+			// (raw "full_name"), and its default is already [.fullName, .email].
+			options: { nonce: hashedNonce }
+		});
+		if (!result.idToken) return 'failed';
+		return {
+			idToken: result.idToken,
+			authorizationCode: result.authorizationCode ?? '',
+			givenName: result.profile.givenName ?? '',
+			familyName: result.profile.familyName ?? ''
+		};
+	} catch (err) {
+		if ((err as { code?: string })?.code === 'USER_CANCELLED') return 'cancelled';
+		console.warn('Apple sign-in failed:', err);
 		return 'failed';
 	}
 }
