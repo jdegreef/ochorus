@@ -12,7 +12,32 @@
   "cover_byline": "R. A. Torrey",
   "description": "Um guia conciso e fiel ao coração da mensagem de R. A. Torrey — o Espírito Santo como uma Pessoa a ser conhecida, o batismo com o Espírito como poder para o serviço, a oração, o estudo da Bíblia, o trabalho pessoal de ganhar almas e as doutrinas fundamentais da fé — e a convicção única que está por baixo de tudo isso: que Deus quer dizer exatamente o que diz. Dezoito capítulos breves, cada um terminando com perguntas e uma oração, escritos pela Ochorus para acompanhar as próprias obras de Torrey, que estão em domínio público e às quais o leitor é calorosamente convidado a recorrer diretamente.",
   "about_html": "<p>Este livro não é de R. A. Torrey. É um guia sobre ele — uma obra independente de exposição e apreciação, escrita pela Ochorus, que reúne o coração do seu ensino em dezoito capítulos breves para o leitor comum, com um capítulo sobre a sua vida, uma conclusão e um guia dos seus livros.</p><p>A única convicção de Torrey era que Deus falou com clareza e quer dizer o que diz. O cético que um dia desmontara a Bíblia em Yale passou cinquenta anos tomando-a ao pé da letra: quanto ao Espírito Santo, que é uma Pessoa e não uma influência; quanto ao poder para o serviço que o Pai promete aos que pedem; quanto à oração, às Escrituras, à divindade e à expiação de Cristo, à certeza da salvação, ao ganhar almas e às realidades solenes do juízo e da volta do Senhor. Este volume segue esse fio, pondera com honestidade onde ele deve ser lido com cuidado — sobretudo o seu ensino sobre o batismo com o Espírito como uma experiência distinta, posterior à conversão, e a certeza contundente do seu estilo — e termina cada capítulo como ele teria desejado, com algo a fazer e uma oração.</p><p>Os escritos de Torrey estão em domínio público e disponíveis gratuitamente, e cada capítulo deste guia os menciona para que o leitor possa ir à fonte; vários dos seus livros e sermões estão na biblioteca da Ochorus. Este guia é oferecido apenas para abrir a porta. As citações bíblicas desta edição em português são da Bíblia Livre para o Mundo, e o guia não tem a pretensão de substituir as páginas claras, diretas e urgentes do próprio Torrey.</p>",
-  "qa": [],
+  "qa": [
+   {
+    "question": "O que é Os ensinamentos essenciais de R. A. Torrey?",
+    "answer": "É um guia breve ao coração da mensagem de R. A. Torrey, escrito como complemento às suas próprias obras e não por ele. Depois de um capítulo sobre sua vida, apresenta o Espírito Santo como uma pessoa a ser conhecida, o batismo com o Espírito como poder para o serviço, a oração, o estudo da Bíblia, a divindade de Cristo, a expiação, a certeza da salvação, o sucesso na vida cristã, ganhar almas pessoalmente e a volta de Cristo, sob a convicção de que Deus quer dizer exatamente o que diz."
+   },
+   {
+    "question": "Quem foi R. A. Torrey?",
+    "answer": "Reuben Archer Torrey nasceu em 28 de janeiro de 1856 em Hoboken, Nova Jersey, numa família rica. Em Yale vivia para o prazer e a discussão, até que em 1875 uma noite de desespero o pôs de joelhos. Em 1889 D. L. Moody o chamou a Chicago para dirigir a escola que se tornou o Instituto Bíblico Moody. A partir de 1902 viajou com o cantor Charles M. Alexander em campanhas pelo mundo. Escreveu mais de quarenta livros e morreu em Asheville, Carolina do Norte, em 26 de outubro de 1928."
+   },
+   {
+    "question": "O que Torrey ensina sobre o Espírito Santo?",
+    "answer": "Ele insistia que o Espírito Santo é uma pessoa, não uma influência, a ser conhecida, amada e obedecida, e não usada. Também ensinava que o batismo com o Espírito Santo é uma experiência definida, dada como poder para o serviço, e que os crentes podem precisar de novos enchimentos. O complemento expõe as duas coisas e observa que sua visão do batismo como distinto da conversão e posterior a ela é contestada por muitos estudiosos cuidadosos das mesmas Escrituras."
+   },
+   {
+    "question": "O que Torrey ensina sobre a oração?",
+    "answer": "Seu livro mais conhecido, Como Orar, tem capítulos curtos e práticos sobre a importância da oração, orar a Deus, orar em nome de Cristo e segundo a sua vontade, orar no Espírito, perseverar e os obstáculos à oração. O complemento dedica capítulos a como orar e a orar no Espírito Santo. Quem melhor o conheceu se lembrava dele mais pela oração regular e sem pressa e pelo estudo diário da Bíblia do que pelas multidões."
+   },
+   {
+    "question": "O que Torrey queria dizer com «porque Deus o diz»?",
+    "answer": "Torrey tinha sido um cético que leu os críticos da Bíblia em Yale, e passou a apoiar toda a sua fé na palavra clara de Deus. Para ele, a certeza da salvação, a oração respondida e a vida cristã dependem de tomar Deus pela sua palavra, crendo em algo simplesmente porque Deus o diz. O complemento chama isso de a convicção única por trás de todo o seu ensino."
+   },
+   {
+    "question": "Por onde começar a ler R. A. Torrey?",
+    "answer": "O guia de leitura do livro recomenda começar com Como Orar, seu livro mais conhecido, curto e prático. Depois, ler Como Ter Sucesso na Vida Cristã, um manual para novos crentes sobre começar bem, confessar a Cristo, a certeza, o estudo bíblico, a oração e a orientação, que ele chama de a melhor introdução ao seu ensino prático. A Pessoa e Obra do Espírito Santo é seu tratamento mais completo do Espírito."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

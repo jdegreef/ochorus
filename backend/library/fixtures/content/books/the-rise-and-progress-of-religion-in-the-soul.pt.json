@@ -14,7 +14,32 @@
   "description": "O guia de Philip Doddridge para o leitor em cada etapa da vida cristã: o pecador descuidado despertado, o caminho da salvação por meio de Cristo, o primeiro ato de consagração de si mesmo e, depois, conselhos para a comunhão diária com Deus, para os tempos de declínio e de aflição, e para o encontro com a morte. Wilberforce esteve entre aqueles que ele conduziu à fé.",
   "hook": "",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "O que é A Origem e o Progresso da Religião na Alma?",
+    "answer": "É o guia de Philip Doddridge, publicado em 1745, para o leitor em cada fase da vida cristã. Começa com o pecador descuidado que é despertado e convencido, explica o caminho da salvação por meio de Cristo, conduz a um ato solene de consagração a Deus e depois oferece conselhos para a comunhão diária com Deus, para os tempos de declínio e aflição e para enfrentar a morte."
+   },
+   {
+    "question": "Como o livro veio a ser escrito?",
+    "answer": "No prefácio, Doddridge explica que seu honrado amigo, o doutor Isaac Watts, havia traçado o plano, sobretudo da primeira parte. Quando a doença impediu Watts de escrevê-lo, ele insistiu com Doddridge de maneira afetuosa e persistente para que o empreendesse, e Doddridge bendiz a Deus por tê-lo sustentado no que chama de uma tarefa deliciosa."
+   },
+   {
+    "question": "Como o livro conduz o leitor?",
+    "answer": "Doddridge organiza os capítulos como uma jornada. O pecador é despertado e instado a não adiar, depois acusado, convencido e despojado de desculpas vãs, e vê o seu estado de impotência. Em seguida vem a notícia da salvação por Cristo, uma explicação cuidadosa de como ela é recebida e um apelo fervoroso para aceitá-la. Os capítulos posteriores guiam o crescimento do crente."
+   },
+   {
+    "question": "O que é o ato de consagração?",
+    "answer": "Doddridge insta o leitor que veio a Cristo a fazer uma aliança solene e deliberada de entregar-se a Deus. Ele oferece um exemplo escrito de consagração, que começa com «Eterno e imutável Jeová», que o leitor pode adaptar e tornar seu, como lembrete duradouro do seu compromisso."
+   },
+   {
+    "question": "O que Doddridge diz sobre o declínio espiritual?",
+    "answer": "Doddridge adverte que, quando o amor a Deus e a Cristo falha, o amor aos outros crentes declina junto, e o desejo de ser útil se apaga. Ele insiste num autoexame regular, refletindo se a religião está avançando ou recuando na alma, e dá conselhos para se recuperar da frieza e suportar a aflição."
+   },
+   {
+    "question": "Quem deveria ler este livro?",
+    "answer": "Ele serve a quem busca entender como se aproximar de Deus, a novos crentes que querem orientação para crescer e a cristãos que sentem que esfriaram. Muitos capítulos terminam com uma oração, então o livro pode ser lido de forma devocional, além de estudado."
+   }
+  ],
   "publication_year": 1745,
   "source_type": "ai_translation",
   "source_url": "https://ccel.org/ccel/doddridge/rise",

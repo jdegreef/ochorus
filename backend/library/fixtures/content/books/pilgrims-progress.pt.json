@@ -10,6 +10,40 @@
   "title": "O Peregrino",
   "subtitle": "Deste Mundo para Aquele que Há de Vir",
   "description": "A jornada de Cristão desde a Cidade da Destruição até a Cidade Celestial, atravessando o Pântano do Desânimo, a Feira da Vaidade e o Vale da Sombra da Morte. Começada na prisão — Bunyan passou doze anos no cárcere de Bedford por pregar sem licença — e publicada em 1678, nunca mais saiu de circulação.",
+  "qa": [
+   {
+    "question": "Do que trata O Peregrino?",
+    "answer": "Acompanha um homem chamado Cristão, que foge da Cidade da Destruição com um grande fardo nas costas e um livro na mão, a caminho da Cidade Celestial. Cada lugar por onde passa é ao mesmo tempo uma paisagem e uma experiência da alma: o Pântano do Desânimo, o Monte Dificuldade, a Feira da Vaidade, o Castelo da Dúvida, o Vale da Sombra da Morte. Assim, toda a vida cristã é contada como uma longa estrada de volta para casa, perigosa e cheia de esperança."
+   },
+   {
+    "question": "Quem o escreveu, e em que circunstâncias?",
+    "answer": "John Bunyan, um funileiro de Bedford com pouca instrução formal, que passou doze anos na prisão para não prometer deixar de pregar sem licença. Ele começou o livro na prisão, e seu mundo é inglês e cotidiano: a lama, os atalhos, as feiras. Por isso o livro nunca pareceu um clássico distante, mas um mapa da própria experiência."
+   },
+   {
+    "question": "Por que é chamado de alegoria? É difícil de acompanhar?",
+    "answer": "É uma alegoria porque cada personagem e cada lugar representa algo da jornada interior do cristão, mas o gênio de Bunyan está em que a história nunca se lê como um código a decifrar. O Gigante Desespero simplesmente assusta; a Feira da Vaidade simplesmente seduz; o fardo simplesmente pesa. O significado vem por meio da história, e não ao lado dela, e por isso tem cativado tanto crianças quanto estudiosos."
+   },
+   {
+    "question": "Quando foi escrito, e quanto foi lido?",
+    "answer": "Foi publicado em 1678 e nunca deixou de ser impresso. Por muito tempo foi o livro mais lido em inglês depois da Bíblia, e foi traduzido para mais de duzentas línguas. Suas imagens entraram na fala comum do cristianismo, de modo que expressões como o Pântano do Desânimo e a Feira da Vaidade são usadas por pessoas que nunca o abriram."
+   },
+   {
+    "question": "O que acontece com o fardo de Cristão?",
+    "answer": "Ele o carrega desde a Cidade da Destruição, e o fardo não sai pelo próprio esforço dele: nem na casa do homem bom, nem pela força de vontade. Só cai das suas costas diante da Cruz, rolando para dentro de um sepulcro vazio, e ele dá três saltos de alegria e segue o caminho cantando. É a imagem do livro daquilo que o evangelho faz e que o aperfeiçoamento pessoal não consegue fazer."
+   },
+   {
+    "question": "Quem são alguns dos personagens que Cristão encontra?",
+    "answer": "Evangelista, que o coloca no caminho; Fiel e Esperançoso, seus companheiros; o Senhor Sábio-Segundo-o-Mundo, que quer mandá-lo para a lei em vez da Cruz; o Gigante Desespero, que prende os peregrinos no Castelo da Dúvida até Cristão se lembrar da chave chamada Promessa. Cada um é uma tentação, uma ajuda ou um perigo desenhado com tanta vida que os leitores reconhecem pessoas que conheceram e estados de ânimo que viveram."
+   },
+   {
+    "question": "A segunda parte, sobre a esposa de Cristão, está incluída?",
+    "answer": "Bunyan escreveu depois uma segunda parte, que acompanha Cristã, a esposa de Cristão, e os filhos enquanto fazem a mesma jornada, com Grande-Coração como guia: uma peregrinação mais suave e mais acompanhada do que a de Cristão, que viajou sozinho. Juntas, as duas partes mostram o caminho percorrido tanto na solidão quanto na comunhão de uma família e de uma igreja."
+   },
+   {
+    "question": "Por onde deve começar quem lê pela primeira vez?",
+    "answer": "Simplesmente pelo começo, lendo-o como a aventura que é, em vez de ficar caçando significados, que chegam por si mesmos. A fuga de Cristão, a perda do fardo diante da Cruz, a luta com Apoliom e a travessia do último rio rumo à Cidade Celestial são as grandes cenas. Lido devagar, torna-se um espelho; lido depressa, continua sendo uma das melhores histórias já contadas."
+   }
+  ],
   "publication_year": 1678,
   "source_type": "ai_translation",
   "source_url": "",

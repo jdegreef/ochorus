@@ -14,7 +14,32 @@
   "description": "Um diálogo entre o Discípulo e o Mestre, em que Sadhu Sundar Singh registra as verdades que, segundo ele, o Mestre lhe revelou em oração: sobre a manifestação da presença de Deus, o pecado e a salvação, a oração, o serviço, a cruz e o mistério do sofrimento, e o céu e o inferno. “Ser-me-ia impossível expor estas verdades que me foram reveladas”, escreve ele, “a não ser em linguagem de parábolas” — e assim o Mestre responde com as parábolas da esponja na água, do carvão no fogo e da criança que só quer a mãe. Traduzido do urdu com a colaboração do próprio Sadhu.",
   "hook": "",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "O que é Aos Pés do Mestre?",
+    "answer": "É um pequeno livro devocional de Sadhu Sundar Singh, o cristão indiano que percorria o país como um santo errante pregando a Cristo. Escrito como um diálogo entre o Discípulo e o Mestre, reúne verdades que ele acreditava que Cristo lhe havia mostrado na oração. Foi publicado primeiro em urdu e traduzido para o inglês com a ajuda do próprio Sadhu."
+   },
+   {
+    "question": "Por que o livro é escrito em parábolas?",
+    "answer": "Sundar Singh dizia que lhe seria impossível expor as verdades que lhe tinham sido reveladas a não ser em linguagem de parábolas. Seguindo o exemplo de Jesus e do ensino indiano, o Mestre responde às perguntas do Discípulo com breves imagens da vida diária, que tornam as verdades espirituais fáceis de lembrar e difíceis de esquecer."
+   },
+   {
+    "question": "Qual é a parábola da esponja?",
+    "answer": "O Mestre diz que, assim como uma esponja mergulhada na água fica cheia de água, embora a água não seja a esponja nem a esponja seja a água, assim ele está presente em todo lugar e em todas as coisas, mas elas não são ele. A união com Deus enche completamente o crente, mas Deus e o crente continuam distintos."
+   },
+   {
+    "question": "Qual é a parábola do carvão?",
+    "answer": "Um pedaço de carvão continua preto por mais que seja lavado. Mas quando o fogo entra nele, a negrura desaparece e ele brilha. Assim, diz o Mestre, quando ele entra numa pessoa no batismo de fogo, toda a negrura do pecado é expulsa, e essa pessoa se torna luz para o mundo. O pecado é vencido pela presença dele, não pelo esforço humano."
+   },
+   {
+    "question": "O que o livro ensina sobre a oração?",
+    "answer": "A oração, diz o Mestre, é respirar o Espírito de Deus que dá vida. Assim como os peixes passam a vida inteira na água salgada do mar sem se tornarem salgados, porque têm vida em si mesmos, a pessoa de oração permanece pura mesmo vivendo num mundo manchado pelo pecado. A oração não é principalmente pedir coisas, mas receber o próprio Deus."
+   },
+   {
+    "question": "Qual é a história do menino e da mãe?",
+    "answer": "Certa vez uma mãe se escondeu num jardim, entre arbustos espessos, e seu filhinho saiu à procura dela. Quando um criado lhe ofereceu mangas e flores bonitas, o menino chorou, dizendo que queria a mãe, cujo alimento e amor eram mais doces do que tudo aquilo. O Mestre usa a história para mostrar que seus verdadeiros filhos querem a ele, e não apenas os seus dons."
+   }
+  ],
   "publication_year": 1922,
   "source_type": "ai_translation",
   "source_url": "https://ccel.org/ccel/singh/feet",

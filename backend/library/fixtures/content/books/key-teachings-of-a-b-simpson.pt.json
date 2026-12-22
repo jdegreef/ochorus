@@ -12,7 +12,32 @@
   "cover_byline": "A. B. Simpson",
   "description": "Um guia conciso e fiel ao coração da mensagem de A. B. Simpson — o Evangelho Quádruplo de Cristo, nosso Salvador, Santificador, Curador e Rei que há de vir, e o tema único que está por baixo de tudo: não a bênção, mas Aquele que abençoa, o próprio Cristo. Dezesseis capítulos breves, cada um terminando com perguntas e uma oração, escritos pela Ochorus para acompanhar as obras de Simpson, que estão em domínio público — e às quais o leitor é calorosamente incentivado a recorrer diretamente.",
   "about_html": "<p>Este não é um livro de A. B. Simpson. É um guia sobre ele — uma obra independente de exposição e apreciação, escrita pela Ochorus, que reúne o coração do seu ensino em dezesseis capítulos breves para o leitor comum.</p><p>O único tema de Simpson era o próprio Cristo. Por trás do Evangelho Quádruplo — Cristo, nosso Salvador, Santificador, Curador e Rei que há de vir — havia uma única descoberta que ele nunca se cansou de proclamar: a vida cristã não é a busca de uma bênção, de uma experiência ou de um dom, mas a posse de uma Pessoa. Antes era a bênção, cantava ele, agora é o Senhor. Este volume segue esse fio através da sua vida, do seu ensino sobre a vida mais profunda e da sua compreensão da fé, da oração e da missão, e termina cada capítulo onde ele gostaria que terminasse: com algumas perguntas e uma oração.</p><p>Os escritos do próprio Simpson estão em domínio público e disponíveis gratuitamente, e cada capítulo aqui os menciona para que o leitor possa ir à fonte. Este guia é oferecido apenas para abrir a porta. As citações bíblicas desta edição em português são da Bíblia Livre para o Mundo, e ele não pretende ocupar o lugar das páginas serenas e cheias de Cristo do próprio Simpson.</p>",
-  "qa": [],
+  "qa": [
+   {
+    "question": "O que é Os ensinamentos essenciais de A. B. Simpson?",
+    "answer": "É um guia breve ao coração da mensagem de A. B. Simpson, escrito como complemento às suas obras e não por ele. Seus capítulos apresentam o Evangelho Quádruplo de Cristo como Salvador, Santificador, Curador e Rei que vem, a vida do eu e a vida de Cristo, a vida de fé e oração e o coração missionário; cada um termina com perguntas e uma oração, seguidos de um guia para os seus livros."
+   },
+   {
+    "question": "Quem foi A. B. Simpson?",
+    "answer": "Albert Benjamin Simpson nasceu em 15 de dezembro de 1843 na Ilha do Príncipe Eduardo, no Canadá, numa rígida família presbiteriana escocesa. Na infância, a religião o deixava ansioso e infeliz, até que encontrou a paz na metade da adolescência. Tornou-se ministro presbiteriano, fundou uma escola de formação que depois se mudou para Nyack e liderou o movimento que em 1897 se tornou a Aliança Cristã e Missionária. Morreu em Nyack em 1919."
+   },
+   {
+    "question": "O que é o Evangelho Quádruplo?",
+    "answer": "Simpson resumiu toda a sua mensagem em quatro expressões, que pregou durante quarenta anos: Cristo nosso Salvador, Cristo nosso Santificador, Cristo nosso Curador e Cristo nosso Rei que vem. Ele as imaginava como as quatro rodas de uma carruagem. O livro dedica um capítulo a cada uma, mostrando que as quatro se centram no próprio Cristo, e não em bênçãos separadas dele."
+   },
+   {
+    "question": "Por que o livro tem um capítulo chamado «Ele mesmo»?",
+    "answer": "Simpson escreveu um hino chamado «Ele mesmo», cujas estrofes descrevem alguém que antes buscava a bênção e agora busca o Senhor, que antes vivia de sentimentos e agora descansa na Palavra, que antes queria os dons e agora quer o Doador. O livro trata essa passagem dos dons para o Doador como a chave de todo o ensino de Simpson."
+   },
+   {
+    "question": "Como Simpson chegou a ver Cristo como seu Santificador?",
+    "answer": "Em 1874, pastoreando uma importante igreja presbiteriana em Louisville, Simpson era ortodoxo e admirado, mas em particular estava exausto e seco, trabalhando com as próprias forças. Lendo A Vida Cristã Superior, de W. E. Boardman, chegou ao que chamou de receber Cristo como seu santificador, aprendendo que a santidade é Cristo vivendo no crente, e não o esforço próprio do crente."
+   },
+   {
+    "question": "Por onde começar a ler A. B. Simpson?",
+    "answer": "O guia de leitura do livro sugere começar com O Evangelho Quádruplo, um livro curto que expõe toda a sua estrutura. A Vida do Eu e a Vida de Cristo é seu livro prático mais penetrante, e Dias de Céu na Terra, um devocional diário ainda impresso depois de mais de um século, é descrito como a introdução mais suave à sua obra."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

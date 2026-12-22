@@ -10,7 +10,40 @@
   "title": "Dias de Céu na Terra",
   "subtitle": "Um Ano de Devoções Diárias",
   "description": "Um devocional diário de A. B. Simpson, com um breve texto bíblico e uma meditação para cada dia do ano. Estas leituras convidam o crente a andar na plenitude de Cristo momento a momento, para que os dias comuns se tornem dias de céu na terra.",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Do que trata Dias de Céu na Terra?",
+    "answer": "É o devocional diário de A. B. Simpson: um breve texto bíblico e uma meditação para cada dia do ano. As leituras chamam os crentes a andar na plenitude de Cristo a cada momento, para que os dias comuns se tornem, como diz o título, dias de céu na terra: uma vida de descanso, confiança e alegria presentes em Deus, e não uma esperança distante reservada para o futuro."
+   },
+   {
+    "question": "Quem foi A. B. Simpson?",
+    "answer": "Albert Benjamin Simpson foi um pregador nascido no Canadá, do final do século XIX, fundador da Aliança Cristã e Missionária e uma voz destacada dos movimentos da vida cristã profunda e da cura divina. Conhecido pelo seu «evangelho quádruplo», de Cristo como Salvador, Santificador, Curador e Rei que vem, ele levou essa mesma ênfase na plenitude de Cristo para estas leituras diárias."
+   },
+   {
+    "question": "Qual é o significado do título?",
+    "answer": "Vem da promessa de que o povo de Deus pode desfrutar «dias do céu sobre a terra»: que a vida do céu pode começar agora, na comunhão diária com Cristo. Simpson entende a expressão literalmente, como uma esperança para o crente: que cada dia comum, vivido na plenitude de Cristo, pode trazer algo do descanso e da alegria do céu para a experiência presente."
+   },
+   {
+    "question": "Como o livro está organizado?",
+    "answer": "Como uma leitura para cada dia do ano, cada uma unindo um versículo das Escrituras a uma breve meditação. Foi pensado para ser usado um dia de cada vez, formando o hábito de buscar diariamente a plenitude de Cristo, para que o leitor receba toda manhã, ao longo de um ano, uma porção curta e focada de verdade e encorajamento."
+   },
+   {
+    "question": "Qual é a ênfase característica destas leituras?",
+    "answer": "A plenitude de Cristo para cada parte da vida, o tema de toda a vida de Simpson. O devocional insiste que o crente não apenas seja perdoado, mas busque em Cristo a sua santificação, força, cura e esperança, momento a momento. Sua nota principal é desfrutar, de forma presente e vivida, tudo o que Cristo é, e não uma fé apenas doutrinária ou voltada para o futuro."
+   },
+   {
+    "question": "Para quem é este devocional?",
+    "answer": "Para todo cristão que queira uma leitura diária curta que o eleve a desfrutar mais plenamente de Cristo. Ele agrada especialmente a quem se sente atraído pela tradição da vida cristã profunda, mas seu calor e sua brevidade o tornam acessível a qualquer crente que busque um encontro diário fiel com Deus por meio das Escrituras e das meditações de Simpson centradas em Cristo."
+   },
+   {
+    "question": "Qual é a relação com O Evangelho Quádruplo, de Simpson?",
+    "answer": "Os dois compartilham o mesmo coração. O Evangelho Quádruplo expõe o ensino de Simpson de que Cristo é Salvador, Santificador, Curador e Rei que vem; Dias de Céu na Terra transforma essa mesma visão em alimento devocional diário, aplicando a plenitude de Cristo à experiência comum do leitor, um dia de cada vez."
+   },
+   {
+    "question": "Por onde começar a ler?",
+    "answer": "Pela data de hoje, e depois uma leitura a cada manhã. Como outros devocionais anuais, foi feito para acompanhar o leitor ao longo de um ano, e não para ser lido de uma vez, então a melhor maneira de começar é simplesmente pegar a leitura de hoje e deixar que ela volte o dia para a plenitude de Cristo."
+   }
+  ],
   "publication_year": 1897,
   "source_type": "ai_translation",
   "source_url": "",

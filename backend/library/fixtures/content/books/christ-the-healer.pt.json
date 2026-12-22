@@ -12,7 +12,32 @@
   "cover_title": "",
   "description": "Cinco sermões sobre a cura divina, publicados em 1924 a pedido dos ministros e de outras pessoas das cidades onde Bosworth havia realizado campanhas de avivamento pelos Estados Unidos e pelo Canadá. Escritos, como admite o seu prefácio, sob grande pressão e cansaço entre um avivamento e outro, não têm pretensão alguma de estilo literário; seu único objetivo é a exposição mais simples possível do argumento — que a cura do corpo, assim como o perdão, foi provida na expiação de Cristo, que é vontade de Deus curar, e como os enfermos podem se apropriar dela pela fé na sua palavra. Bosworth responde às objeções comuns, entre elas o “espinho” de Paulo, e encerra com trinta e uma perguntas e testemunhos de pessoas curadas em suas reuniões.",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "O que é Cristo, o Curador?",
+    "answer": "É um livro de sermões sobre a cura divina de F. F. Bosworth, publicado em 1924 a pedido de pastores das cidades onde ele havia realizado campanhas de avivamento nos Estados Unidos e no Canadá. Bosworth reconhece no prefácio que escreveu sob pressão e cansaço, entre uma reunião e outra, buscando apenas a exposição mais simples possível do argumento bíblico."
+   },
+   {
+    "question": "Qual é o argumento principal de Cristo, o Curador?",
+    "answer": "Bosworth sustenta que a cura do corpo, assim como o perdão dos pecados, foi providenciada na expiação de Cristo; que é vontade de Deus curar; e que os doentes podem recebê-la pela fé na palavra de Deus. Ele raciocina que, como a doença, que ele chama de morte incipiente, entrou no mundo pelo pecado, a redenção do pecado por Cristo alcança também a doença."
+   },
+   {
+    "question": "Como Bosworth usa Isaías 53?",
+    "answer": "Ele entende Isaías 53:4, «Verdadeiramente ele tomou sobre si as nossas enfermidades e as nossas dores levou sobre si», como referente à doença e à dor do corpo, e não apenas à tristeza da alma. Sua prova principal é Mateus 8:16-17, que diz que Jesus curou todos os doentes para que se cumprisse o que foi dito por Isaías: «Ele mesmo tomou as nossas enfermidades e levou as nossas doenças». Ele chama isso de comentário inspirado da profecia."
+   },
+   {
+    "question": "O que Bosworth diz sobre o espinho de Paulo?",
+    "answer": "Bosworth incentiva os leitores que pensam na doença como um espinho na carne que deve permanecer a ler primeiro esse sermão. Ele argumenta que o próprio Paulo chama o espinho de mensageiro de Satanás enviado para esbofeteá-lo, e o entende como a perseguição e a oposição que Paulo sofria, não como uma doença. Por isso, diz ele, o texto não pode ser usado para afirmar que Deus quer que os cristãos continuem doentes."
+   },
+   {
+    "question": "Como vem a fé para a cura, segundo Bosworth?",
+    "answer": "Ele insiste que a fé vem pelo ouvir, e o ouvir pela palavra de Deus. Muitos doentes, diz ele, não receberam cura porque nunca ouviram que essa é a vontade de Deus, já que os pastores não a pregavam. Ele incentiva os doentes a encher a mente com as promessas de Deus, agir de acordo com elas e agradecer a Deus antes de ver a mudança."
+   },
+   {
+    "question": "O que mais o livro inclui?",
+    "answer": "Além dos sermões, o livro traz uma seção de perguntas e respostas sobre as objeções mais comuns e testemunhos de pessoas que disseram ter sido curadas nas reuniões de Bosworth. Bosworth foi um dos evangelistas de cura mais conhecidos da sua época, e o livro continua sendo reeditado e influente nos meios pentecostais e carismáticos."
+   }
+  ],
   "publication_year": 1924,
   "source_type": "ai_translation",
   "source_url": "https://archive.org/details/christhealerserm00bosw_0",

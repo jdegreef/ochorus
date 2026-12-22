@@ -12,7 +12,32 @@
   "cover_byline": "Gareth Evans",
   "description": "Um guia conciso e fiel ao coração do ensino de Gareth Evans — a fé como obra de Deus respondida pela obediência, a esperança como expectativa certa, o permanecer em Cristo, a aliança do Cenáculo, a cura por meio do perdão e da libertação, todo crente liberado para voar alto e o anseio pela presença manifesta de Deus. Catorze capítulos breves, cada um terminando com perguntas e uma oração, escritos pela Ochorus como um guia independente do ministério de Gareth Evans, que menciona os livros dele para o estudo pessoal do leitor.",
   "about_html": "<p>Este livro é um guia sobre Gareth Evans, não um livro escrito por ele. Escrito pela Ochorus, ele apresenta em catorze capítulos breves o ensino de um professor de física galês que se tornou pastor, capelão de navio e mestre itinerante da Bíblia, com um capítulo sobre sua vida, uma conclusão e um guia de seus livros. Seu fio condutor é a convicção dele de que, em cada área da vida cristã, Deus age primeiro, e a parte do crente é tomar a Sua mão e andar com Ele; e o livro pondera com delicadeza os poucos pontos em que um leitor atento pode querer lê-lo com cuidado.</p><p>É importante deixar claro o que este livro é e o que não é. É uma obra independente de exposição, resumo e apreciação. Não foi escrito, revisado nem endossado por Gareth Evans, e não é publicado por nenhuma organização que detenha direitos sobre os seus escritos, nem afiliado a ela ou por ela endossado. Todas as descrições do seu ensino são resumos do próprio autor deste guia; os livros e o ministério falado de Evans são mencionados apenas para o estudo pessoal do leitor, que é calorosamente incentivado a ler essas obras por si mesmo. Nada do texto do próprio Gareth Evans é reproduzido aqui — apenas as Escrituras, citadas nesta edição em português segundo a Bíblia Livre para o Mundo, e o relato da Ochorus sobre o que ele ensinou.</p><p>Seus cinco livros são de sua propriedade autoral e estão disponíveis gratuitamente na biblioteca da Ochorus com sua permissão, e onze de seus sermões, transcritos de suas gravações em áudio, também aparecem ali com sua permissão. Eles são o melhor lugar para conhecê-lo.</p>",
-  "qa": [],
+  "qa": [
+   {
+    "question": "O que é Os ensinamentos essenciais de Gareth Evans?",
+    "answer": "É um guia breve ao coração do ensino de Gareth Evans, escrito como complemento independente ao seu ministério, e não por ele. Depois de um capítulo sobre sua vida, apresenta a fé como obra de Deus respondida com obediência, a esperança como expectativa certa, ouvir a voz de Deus, permanecer em Cristo, a aliança do cenáculo, a cura pelo perdão e pela liberação, cada crente liberado para voar alto e o anseio pela presença manifesta de Deus, com um guia para os seus livros."
+   },
+   {
+    "question": "Quem é Gareth Evans?",
+    "answer": "Gareth Evans nasceu em 1938 em Merthyr Tydfil, nos vales mineiros do sul do País de Gales. Sua mãe morreu quando ele tinha treze anos. Chegou à fé aos dezesseis, depois de lhe perguntarem o que faria com o Senhor Jesus Cristo, encontrou seu lar espiritual na igreja pentecostal Elim de Bridgend e formou-se em física em Swansea. Ensinou física por vinte anos antes de entrar no ministério pastoral, e de 1991 a 1994 ele e sua esposa Anne serviram como capelães a bordo do navio-hospital Anastasis, na África Ocidental."
+   },
+   {
+    "question": "Quais são os três tipos de fé no ensino de Gareth Evans?",
+    "answer": "Em seu livro sobre a fé, Ele Sustém os Meus Amanhãs, ele distingue a fé que salva, pela qual uma pessoa confia em Cristo pela primeira vez; a fé que cresce como fruto do Espírito ao andar com Deus; e o dom da fé, dado para momentos específicos de necessidade ou de ministério. O livro dá a cada uma um capítulo próprio, depois de esclarecer primeiro o que a fé não é, e então as acompanha pelas pessoas de Hebreus 11."
+   },
+   {
+    "question": "Qual é o lema da vida de Gareth Evans?",
+    "answer": "Quando estudante, um cristão mais velho, Aubrey Evans, lhe disse que quem segue o Senhor de longe ainda pode vê-lo, mas quem corre um passo à frente da Luz do mundo acaba andando na própria sombra. Desse conselho nasceu sua decisão de andar com Jesus, nem à frente nem atrás dele. O livro conta a história no capítulo sobre sua vida e volta a ela no ensino sobre a orientação."
+   },
+   {
+    "question": "Do que trata A Chave na Minha Mão?",
+    "answer": "É o livro mais conhecido de Gareth Evans, sobre a aliança do cenáculo, o corpo de Cristo, a ofensa, a alma ferida e a cura pelo perdão e pela liberação. O complemento se apoia nele nos capítulos finais, incluindo um chamado «A rocha de escândalo». Também traz um capítulo de advertências, e seu guia de leitura aconselha ler o livro devagar junto com elas e procurar alguém que caminhe com você se ele reabrir feridas antigas."
+   },
+   {
+    "question": "Por onde começar a ler Gareth Evans?",
+    "answer": "O guia de leitura do livro recomenda começar com Ele Sustém os Meus Amanhãs, seu livro sobre a fé, no qual vários capítulos do complemento se apoiam. Depois, ler A Chave na Minha Mão, devagar e junto com as advertências do complemento. Pedras de Passagem, sua autobiografia, conta toda a sua vida como uma série de pedras de passagem colocadas por Deus. Voe Como a Águia e Um Banquete à Mesa, um breve estudo de Efésios, completam seus cinco livros."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

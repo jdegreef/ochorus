@@ -12,7 +12,32 @@
   "cover_byline": "Richard Baxter",
   "description": "Um guia conciso e fiel ao coração pastoral de Richard Baxter — o descanso eterno dos santos, o chamado aos não convertidos e o encargo do pastor de cuidar de si mesmo e de todo o rebanho. Quinze capítulos breves, cada um terminando com perguntas e uma oração, escritos pela Ochorus para acompanhar as próprias obras de Baxter, que estão em domínio público e às quais o leitor é calorosamente convidado a recorrer diretamente.",
   "about_html": "<p>Este livro é um guia sobre Richard Baxter, não um livro escrito por ele. Escrito pela Ochorus, ele apresenta a sabedoria pastoral do grande puritano de Kidderminster em quinze capítulos breves, num português simples e moderno.</p><p>Baxter escrevia, segundo suas próprias palavras, como um moribundo a moribundos, e essa urgência nunca o abandonou. De uma vida inteira de doença e trabalho nasceram livros que a Igreja jamais deixou de lado: O Descanso Eterno dos Santos, sobre o céu para o qual caminham os cansados; Um Chamado aos Não Convertidos, dirigido com lágrimas aos descuidados; e O Pastor Reformado, ainda o livro mais penetrante que um pastor pode ler sobre a própria alma. Este volume acompanha esses temas e outros mais — a conversão, a religião em família, a crucificação do mundo, os conselhos para os melancólicos, a paz entre os cristãos — e termina cada capítulo, como Baxter faria, com o autoexame e a oração.</p><p>Os escritos de Baxter estão em domínio público e disponíveis gratuitamente. Como o seu inglês do século dezessete pode ser árduo, este guia apresenta o seu pensamento em prosa moderna em vez de citá-lo, e menciona as suas obras ao longo do texto para que o leitor possa ir à fonte. As citações bíblicas desta edição em português são da Bíblia Livre para o Mundo.</p>",
-  "qa": [],
+  "qa": [
+   {
+    "question": "O que é Os ensinamentos essenciais de Richard Baxter?",
+    "answer": "É um guia breve ao coração pastoral de Richard Baxter, escrito como complemento às suas próprias obras e não por ele. Depois de um capítulo sobre sua vida, apresenta seu chamado a ser um simples cristão, o descanso eterno dos santos, o apelo aos não convertidos, fé e justificação, a obra do pastor e da catequese, a religião familiar, a vida de fé, aproveitar bem o tempo, conselhos para os melancólicos, a paz entre os cristãos, o sofrimento e os pensamentos diante da morte."
+   },
+   {
+    "question": "Quem foi Richard Baxter?",
+    "answer": "Richard Baxter nasceu em 12 de novembro de 1615 em Rowton, Shropshire. Nunca foi à universidade, mas à força de muita leitura tornou-se um dos homens mais eruditos da Inglaterra. Em 1641 foi para Kidderminster, uma rude cidade de tecelões, onde seu paciente trabalho pastoral transformou a paróquia em uns vinte anos. Depois de 1662 foi afastado da Igreja da Inglaterra, pregou quando lhe era permitido e escreveu cerca de 140 obras. Morreu em Londres em 8 de dezembro de 1691, aos setenta e seis anos."
+   },
+   {
+    "question": "O que Baxter queria dizer com «um simples cristão»?",
+    "answer": "Cansado de lhe perguntarem a que partido pertencia, Baxter disse que era cristão, um simples cristão, sem outra religião, e que não aceitaria ser rotulado por nenhum nome mais estreito. O complemento dedica um capítulo a isso e observa que quase três séculos depois C. S. Lewis tomou a expressão emprestada para um livro. Ela também molda o capítulo posterior sobre a paz entre os cristãos, pela qual Baxter trabalhou a vida inteira."
+   },
+   {
+    "question": "Do que trata O Pastor Reformado?",
+    "answer": "É a exortação de Baxter aos ministros, sobre as palavras de Paulo: «Cuidai de vós mesmos e de todo o rebanho». Ele chamava os pastores a cuidar primeiro da própria alma e depois de cada pessoa da paróquia, sobretudo visitando as famílias e ensinando-as uma a uma. Em Kidderminster dedicou-se a catequizar os lares da sua paróquia. O complemento dedica capítulos ao pastor e à catequese, com uma advertência sobre como aplicar seu método hoje."
+   },
+   {
+    "question": "O livro diz que Baxter deve ser lido com cuidado?",
+    "answer": "Sim. Menciona seu ensino sobre a justificação, em que a preocupação de proteger a santidade o levou a um remédio que, no juízo da maioria dos teólogos reformados de então e de depois, comprometia a gratuidade da justificação. Seus seguidores posteriores levaram suas ideias mais longe do que ele, e a controvérsia sobre o que veio a ser chamado de neonomianismo dividiu o não conformismo inglês por gerações. O complemento expõe os dois lados e depois diz claramente que concorda com esse juízo da maioria."
+   },
+   {
+    "question": "Por onde começar a ler Richard Baxter?",
+    "answer": "O guia de leitura do livro recomenda começar com O Pastor Reformado (1656), seu livro mais útil e o que ainda é lido, que todo pastor, presbítero e professor de escola dominical deveria ler uma vez. Depois, ler Um Apelo aos Não Convertidos (1658), curto, simples e ainda útil como presente evangelístico. O Descanso Eterno dos Santos (1650) é melhor lido numa versão resumida, que conserva a descrição do céu e as orientações para a meditação celestial."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",
