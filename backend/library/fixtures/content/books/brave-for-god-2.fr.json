@@ -12,7 +12,32 @@
   "cover_title": "Courageux pour Dieu",
   "description": "Six nouvelles histoires vraies de foi, racontées simplement pour les jeunes lecteurs : un pauvre cordonnier qui donna la Bible à l’Inde ; un garçon de filature qui traversa l’Afrique à pied et combattit la traite des esclaves ; un évêque ougandais qui aima même un dirigeant cruel ; une brillante savante indienne qui sauva les veuves et les orphelins que personne d’autre ne voulait aider ; une horlogère qui cacha les pourchassés ; et un coureur qui renonça à sa course. Des gens ordinaires rendus courageux par Dieu — le deuxième livre de Courageux pour Dieu.",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Qu’est-ce que Courageux pour Dieu : Livre deux ?",
+    "answer": "C’est le deuxième livre de Courageux pour Dieu, une série d’histoires vraies de foi racontées simplement pour les jeunes lecteurs. Il contient six histoires : William Carey, David Livingstone, Festo Kivengere, Pandita Ramabai, Corrie ten Boom et Eric Liddell, des gens ordinaires que Dieu a rendus courageux."
+   },
+   {
+    "question": "Qui était William Carey ?",
+    "answer": "William Carey était un pauvre cordonnier d’un village anglais qui apprit seul des langues dans des livres posés sur son établi, avec une carte du monde dessinée à la main au mur. Il dit aux autres chrétiens : « Attendez de grandes choses de Dieu ; entreprenez de grandes choses pour Dieu », puis il partit lui-même en Inde, où il travailla à donner aux habitants la Bible dans leurs propres langues."
+   },
+   {
+    "question": "Qu’a fait David Livingstone ?",
+    "answer": "David Livingstone traversa l’Afrique à pied, plus loin que presque tous les voyageurs avant lui. Partout où il allait, il voyait des marchands d’esclaves arracher les gens à leurs foyers et les emmener enchaînés. Il appela la traite des esclaves la plaie ouverte du monde et fit de sa fin l’œuvre de sa vie."
+   },
+   {
+    "question": "Comment Festo Kivengere a-t-il aimé son ennemi ?",
+    "answer": "Festo Kivengere était un prédicateur et évêque ougandais très aimé. Quand le cruel dirigeant Idi Amin prit le pouvoir et tua beaucoup de gens, Festo dut fuir pour sauver sa vie. Pourtant il choisit de ne pas haïr, en se souvenant que Jésus avait prié sur la croix : « Père, pardonne-leur. » Il écrivit même un livre intitulé I Love Idi Amin (« J’aime Idi Amin ») pour montrer que le pardon est plus fort que la haine."
+   },
+   {
+    "question": "Qui était Pandita Ramabai ?",
+    "answer": "Pandita Ramabai était une brillante érudite indienne qui prenait soin des veuves et des orphelins que personne d’autre ne voulait aider. Pendant une famine, elle recueillit des centaines de filles affamées et d’orphelins et leur bâtit une maison près de la ville de Pune. Elle l’appela Mukti, ce qui veut dire Salut, et des milliers de femmes et d’enfants secourus y furent nourris, instruits et aimés."
+   },
+   {
+    "question": "Quelles sont les histoires de Corrie ten Boom et d’Eric Liddell ?",
+    "answer": "Corrie ten Boom était une horlogère néerlandaise dont la famille cacha des Juifs pourchassés dans une pièce secrète derrière le mur de sa chambre. Trahies, elle et sa sœur Betsie furent envoyées dans un camp de prisonniers, où Betsie disait qu’aucun gouffre n’est si profond que l’amour de Dieu ne soit plus profond encore. Eric Liddell était un coureur qui refusa de courir le cent mètres olympique parce qu’il avait lieu un dimanche."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

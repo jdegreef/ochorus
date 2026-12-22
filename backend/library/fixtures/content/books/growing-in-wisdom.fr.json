@@ -7,6 +7,32 @@
   "title": "Grandir en sagesse",
   "subtitle": "Un guide chrétien pour les études, la vie et la réussite",
   "description": "Un guide chrétien pour les études, la vie et la réussite, écrit pour les élèves et les jeunes. Ses courts chapitres — accompagnés de douze pratiques de vie et de dix passages clés des Écritures à mémoriser — vous aident à grandir en sagesse, en caractère et en foi : découvrir votre vocation, bien étudier, résister à la tentation, gérer l’argent et les émotions, et bâtir un avenir qui honore Dieu.",
+  "qa": [
+   {
+    "question": "Qu’est-ce que Grandir en sagesse ?",
+    "answer": "Grandir en sagesse est un guide chrétien sur les études, la vie et la réussite pour les étudiants et les jeunes, écrit d’abord en pensant aux jeunes lecteurs d’Ouganda. Ses courts chapitres traitent de la découverte de sa vocation, de l’application et de la discipline, de l’art d’étudier, de la lutte contre la procrastination, de l’intégrité, de l’amitié et de la pression des pairs, des émotions et du stress, de la prière, de l’argent, de la pureté et de la vision d’avenir, et se terminent par douze pratiques de vie et dix versets clés à mémoriser."
+   },
+   {
+    "question": "Que dit le livre sur le but de la vie ?",
+    "answer": "Le livre commence par dire aux lecteurs qu’ils sont nés pour une raison, et que Dieu ne s’est pas trompé en les plaçant dans leur famille, leur école et ce moment de l’histoire. Il cite Jérémie 29.11, Dieu a des projets pour donner un avenir et de l’espérance, et prend l’histoire de Joseph, passé de rêveur à esclave, puis à prisonnier et à dirigeant, pour montrer que le dessein de Dieu se déploie avec le temps."
+   },
+   {
+    "question": "Comment aide-t-il à vaincre la procrastination ?",
+    "answer": "Il décrit deux voix que tout élève entend, l’une qui dit « travaille maintenant » et l’autre « plus tard », et appelle la paresse et la procrastination des voleurs silencieux qui volent le temps, les notes et la destinée. Son conseil est de commencer petit : commencer les devoirs, réviser une matière, lire un chapitre, car l’élan vient une fois qu’on a commencé, et la discipline commence par un petit choix."
+   },
+   {
+    "question": "Quels exemples de discipline utilise-t-il ?",
+    "answer": "Il cite Daniel, resté fidèle et discipliné même captif à Babylone, et Stephen Kiprotich, qui grandit dans un petit village ougandais, s’entraîna en courant de longues distances pieds nus et remporta en 2012 une médaille d’or olympique pour l’Ouganda. La leçon : la réussite se voit en public, mais la préparation se fait en privé."
+   },
+   {
+    "question": "Quelles habitudes d’étude recommande-t-il ?",
+    "answer": "Le chapitre sur l’art d’étudier efficacement presse les élèves de planifier leur temps d’étude plutôt que de lire seulement quand ils en ont envie, de revoir leurs notes chaque jour tant qu’elles sont fraîches, car même trente minutes de révision quotidienne font une grande différence, et de poser des questions quand ils ne comprennent pas, car les élèves appliqués sont curieux."
+   },
+   {
+    "question": "Quelles sont les douze pratiques de vie ?",
+    "answer": "Le livre se termine par douze pratiques pour avancer avec maturité en Christ. Elles commencent par débuter chaque journée avec Dieu dans la prière et l’Écriture, ne serait-ce que cinq minutes, et par rester constant dans la prière comme dans une amitié plutôt que comme un devoir, et elles se terminent par rêver grand et confier son avenir à Dieu, sans jamais se croire trop petit ou trop jeune pour avoir un impact."
+   }
+  ],
   "hook": "Études, amis, pression, argent et échecs : un guide pour grandir avec sagesse.",
   "author": [
    "ochorus-originals"

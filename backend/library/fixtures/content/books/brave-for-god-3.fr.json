@@ -12,7 +12,32 @@
   "cover_title": "Courageux pour Dieu",
   "description": "Six nouvelles histoires vraies de foi, racontées simplement pour les jeunes lecteurs : un homme qui cacha la Bible dans un oreiller pour la sauver ; une épouse et une sœur qui allèrent vivre parmi le peuple même qui avait tué ceux qu’elles aimaient ; un saint homme aux pieds nus qui traversa l’Himalaya pour Jésus ; une dame qui gagna les enfants de Chine avec des biscuits ; une médecin qui fit confiance à Dieu dans la nuit ; et un homme qui embrasa l’Afrique de l’Est. Le troisième livre de Courageux pour Dieu.",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Qu’est-ce que Courageux pour Dieu : Livre trois ?",
+    "answer": "C’est le troisième livre de Courageux pour Dieu, des histoires vraies de foi racontées simplement pour les jeunes lecteurs. Ses six histoires parlent d’Adoniram Judson, de Jim et Elisabeth Elliot, de Sundar Singh, de Lottie Moon, d’Helen Roseveare et de Simeon Nsibambi, des gens qui ont fait confiance à Dieu dans le danger, la perte et les difficultés."
+   },
+   {
+    "question": "Comment un oreiller a-t-il sauvé la Bible ?",
+    "answer": "Adoniram Judson partit d’Amérique pour la Birmanie en 1812 et passa des années à traduire toute la Bible en birman. Quand la guerre éclata, il fut jeté en prison, et les précieuses pages étaient en danger. Sa femme Ann les cousit dans un oreiller dur et bosselé et le lui apporta. Les gardes ne firent pas attention à ce vilain oreiller ; il dormit donc chaque nuit sur la Bible, et elle fut sauvée."
+   },
+   {
+    "question": "Qu’est-il arrivé à Jim et Elisabeth Elliot ?",
+    "answer": "Jim Elliot et quatre amis voulaient que le peuple waorani, dans les forêts de l’Équateur, entende parler de Jésus. En 1956, les cinq hommes furent tués à coups de lance sur un banc de sable. Aux yeux du monde, c’était un gâchis tragique, mais Elisabeth Elliot, avec la sœur de l’un des autres hommes, alla plus tard vivre parmi ceux-là mêmes qui les avaient tués, et beaucoup se mirent à suivre Jésus."
+   },
+   {
+    "question": "Qui était Sundar Singh ?",
+    "answer": "Sundar Singh était un saint homme indien qui suivit Jésus après que Christ lui fut apparu. Il traversa pieds nus l’Himalaya jusqu’au Tibet, pays dangereux pour un chrétien, où il fut battu et une fois laissé pour mort. On l’appelait l’apôtre aux pieds sanglants. En 1929, il repartit une fois de plus pour le Tibet et on ne le revit jamais."
+   },
+   {
+    "question": "Quelles sont les histoires de Lottie Moon et d’Helen Roseveare ?",
+    "answer": "Lottie Moon partit en Chine et gagna le cœur des enfants avec des assiettes de biscuits, donnant tout ce qu’elle avait pour le peuple qu’elle aimait ; les chrétiens se souviennent encore d’elle chaque Noël. Helen Roseveare était une brillante médecin anglaise partie au Congo ; faite prisonnière et maltraitée pendant une rébellion violente, elle choisit, une fois libérée et reposée, d’y retourner pour continuer à soigner et former des médecins africains."
+   },
+   {
+    "question": "Qui était Simeon Nsibambi ?",
+    "answer": "Simeon Nsibambi était un Ougandais dont le feu pour Dieu se communiqua à d’autres, qui le reçurent de lui et le transmirent de village en village et de pays en pays. Ce fut le grand Réveil d’Afrique de l’Est, qui balaya l’Ouganda, le Rwanda, le Kenya et la Tanzanie et changea des centaines de milliers de vies."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",
