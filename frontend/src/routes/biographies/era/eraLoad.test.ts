@@ -9,9 +9,9 @@ vi.mock('$lib/lang.svelte', () => ({ getLang: () => 'en' }));
 const presence = vi.hoisted(() => vi.fn());
 vi.mock('$lib/library-public', () => ({
 	listAuthors: async () => [],
-	listBooks: async () => [],
 	listEraPresence: presence
 }));
+vi.mock('$lib/shelfPack', () => ({ listShelfBooks: async () => [] }));
 
 const { load } = await import('./[era]/+page');
 const run = (era: string) =>

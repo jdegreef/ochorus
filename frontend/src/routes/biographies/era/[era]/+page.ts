@@ -1,5 +1,6 @@
-import { listAuthors, listBooks, listEraPresence, type BookSummary } from '$lib/library-public';
+import { listAuthors, listEraPresence, type BookSummary } from '$lib/library-public';
 import { loadShelf } from '$lib/loadShelf';
+import { listShelfBooks } from '$lib/shelfPack';
 import { getLang } from '$lib/lang.svelte';
 import { error, redirect } from '@sveltejs/kit';
 import { localizeHref } from '$lib/href';
@@ -40,7 +41,7 @@ export const load: PageLoad = async ({ params, fetch }) => {
 	// the page still renders.
 	let books: BookSummary[] = [];
 	try {
-		books = await listBooks(lang, fetch);
+		books = await listShelfBooks(lang, fetch);
 	} catch {
 		books = [];
 	}

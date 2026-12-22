@@ -444,7 +444,9 @@
 						name: a.name,
 						url: absUrl(localizeHref(`/authors/${a.slug}`)),
 						image: a.photo_url ? absUrl(a.photo_url) : undefined,
-						description: a.bio || undefined,
+						// No `description`: every bio is already on the page as text, and
+						// repeating 189 of them here was ~60 KB of each locale's HTML. The
+						// author page's own Person carries it.
 						birthDate: a.birth_year ? String(a.birth_year) : undefined,
 						deathDate: a.death_year ? String(a.death_year) : undefined
 					}

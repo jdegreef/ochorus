@@ -1,5 +1,6 @@
-import { listAuthors, listBooks, listHubs, type BookSummary, type Hub } from '$lib/library-public';
+import { listAuthors, listHubs, type BookSummary, type Hub } from '$lib/library-public';
 import { loadShelf } from '$lib/loadShelf';
+import { listShelfBooks } from '$lib/shelfPack';
 import { getLang } from '$lib/lang.svelte';
 import type { PageLoad } from './$types';
 
@@ -29,7 +30,7 @@ export const load: PageLoad = async ({ fetch }) => {
 	// so the biographies still render.
 	let books: BookSummary[] = [];
 	try {
-		books = await listBooks(lang, fetch);
+		books = await listShelfBooks(lang, fetch);
 	} catch {
 		books = [];
 	}
