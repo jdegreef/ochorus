@@ -1,0 +1,8 @@
+{
+	"_why": "Google recovery plan (2026-12-19), phase 4: grow the pages we ask Google to index slowly, so the site never again looks like a page factory. The Dec 2026 core update demoted the whole site after the pages Google knew about went from ~25k to ~47k in a month. src/lib/indexGrowth.test.ts counts the URLs in the built sitemap and fails when they outgrow this budget. To add more on purpose, raise `baseline` (and move `baselineDate` to today) in the same PR, and say why in its description.",
+	"baseline": 11899,
+	"baselineDate": "2026-12-22",
+	"pauseUntil": "2027-01-31",
+	"pauseSlack": 150,
+	"perWeek": 300
+}

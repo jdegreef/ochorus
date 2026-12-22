@@ -535,7 +535,7 @@ jobs:
       # those, so they are promised to Google and then refused.
       - name: Frontend — built-output guards
         working-directory: frontend
-        run: npx vitest run src/lib/href.test.ts src/lib/prerenderCoverage.test.ts
+        run: npx vitest run src/lib/href.test.ts src/lib/prerenderCoverage.test.ts src/lib/indexGrowth.test.ts
 
       # The browser download is the single most expensive thing in this workflow.
       # Keyed on the lockfile, so a Playwright version bump re-downloads.
