@@ -2949,6 +2949,22 @@
 						>{chapter.author_name}</a
 					>
 				</p>
+				<!-- The last chapter goes on to the author's other books: before this
+				     it led only back to its own contents (BookFinished, the full end of
+				     the book, renders client-side, after the reader reaches it). -->
+				{#if !chapter.next && chapter.more_by_author?.length}
+					<p class="mt-2 text-center text-small text-muted">
+						{t('book.moreBy').replace('%name%', chapter.author_name)}:
+						{#each chapter.more_by_author as other, i (other.slug)}{#if i}<span
+									class="sep"
+									aria-hidden="true"> · </span
+								>{/if}<a
+								href={localizeHref(`/books/${other.slug}`)}
+								class="hover:text-text"
+								lang={contentLang(language)}>{other.title}</a
+							>{/each}
+					</p>
+				{/if}
 			</div>
 
 			<!-- The end of the book, once it is finished: the arrival, and the ways

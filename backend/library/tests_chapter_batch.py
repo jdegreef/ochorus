@@ -149,8 +149,23 @@ class ChapterBatchTests(TestCase):
             self._batch("?language=en&limit=2")
         for order in range(VERSE_FLOOR + 2, 20):
             Chapter.objects.create(book=self.book, order=order, title="", body_html="<p>x</p>")
-        with self.assertNumQueries(7):
+        # This run reaches the book's last chapter: +1 for its "More by" books.
+        with self.assertNumQueries(8):
             self._batch("?language=en&limit=20")
+
+    def test_only_the_last_chapter_links_more_by_the_author(self):
+        author = self.book.author
+        Book.objects.create(author=author, slug="other", language="en", title="Another Work")
+        Book.objects.create(author=author, slug="w-teens", language="en", title="A Work (For Teens)")
+        Book.objects.create(author=author, slug="otra", language="es", title="Otra obra")
+        Book.objects.create(
+            author=author, slug="hidden", language="en", title="Hidden", is_published=False
+        )
+        last = VERSE_FLOOR + 1
+        first = self.client.get("/api/library/books/w/chapters/1/?language=en").data
+        self.assertEqual(first["more_by_author"], [])
+        end = self.client.get(f"/api/library/books/w/chapters/{last}/?language=en").data
+        self.assertEqual(end["more_by_author"], [{"slug": "other", "title": "Another Work"}])
 
 
 class IndexedLanguagesTests(TestCase):

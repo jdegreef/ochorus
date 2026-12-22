@@ -569,6 +569,10 @@ export interface Chapter {
 	/** Another chapter of this edition has the same title, so the page names
 	 *  this one with its part ("The First Stage (Part Two)"). */
 	title_repeats?: boolean;
+	/** On a book's last chapter, up to four of the author's other books in
+	 *  this language (young-reader editions left out); [] on any other chapter.
+	 *  Optional: an API behind this build omits it. */
+	more_by_author?: { slug: string; title: string }[];
 }
 
 /** Where a cited reference's scripture page lives, when one exists. */

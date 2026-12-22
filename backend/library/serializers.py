@@ -2731,6 +2731,8 @@ class ChapterDetailSerializer(serializers.ModelSerializer):
             "previously",
             "part",
             "title_repeats",
+            # The last chapter's "More by" links ([] on any other chapter).
+            "more_by_author",
         ]
 
     def _batch(self, obj):
@@ -2743,6 +2745,11 @@ class ChapterDetailSerializer(serializers.ModelSerializer):
 
     def get_prev(self, obj):
         return _nav(self._batch(obj).siblings.get(obj.order - 1))
+
+    more_by_author = serializers.SerializerMethodField()
+
+    def get_more_by_author(self, obj):
+        return self._batch(obj).more_by_author(obj)
 
     def get_next(self, obj):
         return _nav(self._batch(obj).siblings.get(obj.order + 1))
@@ -2765,6 +2772,10 @@ def part_of(parts: list, order: int) -> dict | None:
     return found and {
         k: found[k] for k in ("title", "year", "subtitle") if found.get(k)
     }
+
+
+#: How many of the author's other books a book's last chapter links.
+MORE_BY_AUTHOR = 4
 
 
 class ChapterBatch:
@@ -2851,8 +2862,34 @@ class ChapterBatch:
         self._catena = CatenaLookup(book)
         self._catena.prefetch(chapters)
 
+        # The author's other books in this language, for the LAST chapter's
+        # "More by" links (`more_by_author`). Every chapter already links its
+        # book and author; the last one is where a reader (and a crawler) goes
+        # on to another work, and before this it led only back to the contents.
+        # One query, and only for a run that holds a book's last chapter.
+        self._more_by_author = []
+        if any(c.order + 1 not in self.siblings for c in chapters):
+            self._more_by_author = list(
+                Book.objects.filter(
+                    author_id=book.author_id, language=book.language, is_published=True
+                )
+                .exclude(slug=book.slug)
+                # A young-reader edition is the same work again (slug convention).
+                .exclude(slug__endswith="-children")
+                .exclude(slug__endswith="-teens")
+                .order_by("sort_order", "title")
+                .values("slug", "title")[:MORE_BY_AUTHOR]
+            )
+
     def holds(self, chapter) -> bool:
         return chapter.pk in self._cited
+
+    def more_by_author(self, chapter):
+        """Up to ``MORE_BY_AUTHOR`` of the author's other books — on the book's
+        last chapter only; [] on every other."""
+        if chapter.order + 1 in self.siblings:
+            return []
+        return self._more_by_author
 
     def scripture_refs(self, chapter):
         return [{"ref": r, "page": self._pages.get(r)} for r in self._cited[chapter.pk]]
