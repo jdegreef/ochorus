@@ -7,6 +7,40 @@
   "title": "Tout par grâce",
   "subtitle": "Une parole pressante à ceux qui cherchent le salut",
   "description": "« Tout par grâce » est la présentation claire et fervente de l’Évangile par Charles Spurgeon, écrite pour le lecteur qui aspire à être sauvé mais ne sait pas par où commencer. Pas à pas, il montre que Dieu justifie l’impie, que le salut vient de la grâce par la foi et non des œuvres, et que la repentance et la foi sont elles-mêmes des dons de Dieu. Chaleureux, direct et riche en images familières, il presse une seule invitation : venez à Christ tel que vous êtes.",
+  "qa": [
+   {
+    "question": "Pour qui Tout par grâce a-t-il été écrit ?",
+    "answer": "Charles Spurgeon l’a écrit pour quelqu’un qui n’est pas encore chrétien et qui se croit trop loin pour le devenir. Il s’adresse tout du long au lecteur à la deuxième personne, et parle directement à celui qui désire être sauvé sans savoir par où commencer : simple jusqu’à la franchise, il refuse de laisser ce lecteur sans un chemin clair."
+   },
+   {
+    "question": "Quel est le message central du livre ?",
+    "answer": "Pas à pas, Spurgeon montre que Dieu justifie l’impie, que le salut est par grâce, par la foi et non par les œuvres, et que la repentance et la foi elles-mêmes sont des dons de Dieu. Le titre résume l’argument : si une seule part du salut dépendait des progrès du lecteur, il serait perdu ; c’est précisément pourquoi il ne l’est pas."
+   },
+   {
+    "question": "À quelles objections Spurgeon répond-il ?",
+    "answer": "Il les prend dans l’ordre où les gens les soulèvent vraiment : je ne suis pas assez bon, je ne ressens rien, j’ai déjà essayé, je ne sais pas comment croire. Au lieu de les écarter, il répond à chacune simplement, ce qui explique en bonne partie pourquoi le livre aide les lecteurs inquiets depuis plus d’un siècle."
+   },
+   {
+    "question": "Sur quel passage biblique repose le livre ?",
+    "answer": "Le texte sous-jacent est Éphésiens 2.8 : c’est par la grâce que nous sommes sauvés, par le moyen de la foi, et cela ne vient pas de nous, c’est le don de Dieu. Spurgeon bâtit tout son appel sur ce verset et y revient pour montrer qu’une grâce qui dépendrait, même en partie, du mérite du lecteur ne serait plus une grâce."
+   },
+   {
+    "question": "Le salut par la foi seule n’est-il pas « trop facile » ?",
+    "answer": "Spurgeon prévoit justement cette objection et y répond longuement. Il ne dit pas que le péché est peu de chose, mais que la foi n’est pas une œuvre : on ne demande pas au lecteur de mériter quoi que ce soit, mais de faire confiance. Faire dépendre le salut de la qualité de nos sentiments ou de nos efforts, dit-il, c’est mal comprendre ce qui est offert."
+   },
+   {
+    "question": "Que veut dire Spurgeon quand il affirme que la foi n’est pas une œuvre ?",
+    "answer": "Que celui qui dit ne pas savoir assez bien croire a mal compris ce qu’on lui demande. La foi n’est pas un exploit de plus à mesurer et à trouver insuffisant ; c’est simplement se reposer sur Christ. Ce qui est demandé, ce n’est pas une foi assez forte, mais une vraie confiance en celui qui sauve l’impie."
+   },
+   {
+    "question": "Quel est le style du livre ?",
+    "answer": "Il a les habitudes d’un prédicateur plus que d’un écrivain : paragraphes courts, images familières et refus de quitter un point avant qu’il ait porté. Spurgeon l’a écrit en 1886, vers la fin d’un ministère passé à prêcher à des milliers de personnes à Londres, et la chaleur et la franchise de la chaire se sentent à chaque page."
+   },
+   {
+    "question": "Pourquoi Tout par grâce est-il si souvent recommandé ?",
+    "answer": "C’est le plus court des livres de Spurgeon sur ce rayon et celui qu’on offre le plus souvent. Écrit comme une parole sérieuse à ceux qui cherchent le salut, il sert aussi bien de point de départ que de livre à donner à quelqu’un : une présentation simple et chaleureuse de l’Évangile qui insiste sur une seule invitation, venir à Christ tel que l’on est."
+   }
+  ],
   "hook": "L’original complet : la parole simple de Spurgeon à quiconque se croit trop loin.",
   "author": [
    "charles-h-spurgeon"
