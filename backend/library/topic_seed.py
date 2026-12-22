@@ -660,6 +660,7 @@ TOPICS = [
             "key-teachings-of-g-k-chesterton",
             "the-everlasting-man",
             "what-the-bible-teaches",
+            "a-lamp-for-the-road",
             "coram-deo",
             "genesis",
             "gospel-of-matthew",

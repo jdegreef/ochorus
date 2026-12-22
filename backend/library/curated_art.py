@@ -1762,6 +1762,16 @@ class Original(NamedTuple):
 
 # slug -> the ground we drew. Slugs match Book.slug (shared across languages).
 ORIGINAL_GROUND: dict[str, Original] = {
+    # A Lamp For The Road: Forty Passages Every Christian Should Know (Ochorus
+    # Original, 2026-12-22): a traveller's lamp on a road at night.
+    # Generator: scripts/original_grounds/a_lamp_for_the_road.py.
+    "a-lamp-for-the-road": Original(
+        "a70ff3ec878a2e5c1392855e657273c67609be3ee7bab3c2cb3900cf462bc020",
+        "Psalm 119:105, 'Your word is a lamp to guide my feet and a light for the "
+        "road I travel': a robed traveller with a staff on a road winding into dark "
+        "hills under the stars, a small oil lamp held low lighting only the next few "
+        "steps. No likeness.",
+    ),
     # After His Heart: Spiritual Leadership in the Way of Jesus (Ochorus
     # Original, 2026-11-20): a shepherd leading his flock over a ridge at dusk.
     # Generator: scripts/original_grounds/after_his_heart.py.
