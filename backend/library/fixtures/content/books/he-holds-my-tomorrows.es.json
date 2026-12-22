@@ -10,6 +10,40 @@
   "title": "Él sostiene mis mañanas",
   "subtitle": "Un estudio sobre la fe",
   "description": "Este libro ahonda en el verdadero significado de la fe, abordando ideas equivocadas comunes y explorando definiciones y distinciones bíblicas como la «obra de fe» y el «andar de fe». Por medio de ejemplos bíblicos y del examen de distintas clases de fe —la fe salvadora, el fruto de la fe y el don de fe—, busca esclarecer cómo obra la fe en la vida del creyente. Contenido: Controversia—Tres clases de fe—Andar por fe—Oír la voz de Dios—Hebreos 11—Caín y Abel—Enoc—Noé—Abraham—Sara—La confesión de fe—Abraham probado—Isaac y Jacob—José—Moisés—Rahab—¿Qué más diré?",
+  "qa": [
+   {
+    "question": "¿De qué trata Él sostiene mis mañanas?",
+    "answer": "Es un estudio sobre la fe de Gareth Evans, que explora el verdadero significado de la fe y aborda ideas equivocadas comunes sobre ella. Recorriendo la Escritura, y sobre todo Hebreos 11, examina distintas clases de fe, como la fe que salva, el fruto de la fe y el don de la fe, y las distinciones bíblicas entre la «obra de la fe» y el «andar de la fe», para mostrar cómo funciona realmente la fe en la vida del creyente."
+   },
+   {
+    "question": "¿Quién es Gareth Evans?",
+    "answer": "Gareth Evans es un maestro de la Biblia y predicador cuyo ministerio ha incluido la enseñanza, la obra misionera y conferencias durante muchos años. Él sostiene mis mañanas refleja su enfoque práctico y centrado en la Escritura, aplicado aquí a uno de los temas centrales de la vida cristiana: la fe."
+   },
+   {
+    "question": "¿Qué ideas equivocadas sobre la fe aborda el libro?",
+    "answer": "Afronta malentendidos comunes sobre qué es la fe, distinguiendo la fe bíblica de un optimismo vago o de una mera creencia. Examinando las definiciones y distinciones de la propia Escritura, como la diferencia entre la «obra de la fe» y el «andar de la fe», o entre la fe que salva y otras clases de fe, el libro busca despejar la confusión y mostrar lo que la fe significa de verdad."
+   },
+   {
+    "question": "¿Qué clases de fe distingue el libro?",
+    "answer": "Examina varias, entre ellas la fe que salva (por la que una persona es justificada), el fruto de la fe (producido por el Espíritu) y el don de la fe. Al distinguirlas, Evans ayuda a los lectores a ver que la Escritura habla de la fe en más de un sentido, y que entender las diferencias aclara cómo obra la fe en la vida del creyente."
+   },
+   {
+    "question": "¿Por qué presta el libro tanta atención a Hebreos 11?",
+    "answer": "Porque Hebreos 11 es la gran galería bíblica de la fe: la define y la ilustra con figuras como Abel, Enoc, Noé, Abraham, Sara, Moisés y Rahab. Evans recorre estos ejemplos para mostrar la fe en acción a lo largo de la Escritura, sacando de cada vida una lección sobre cómo la fe genuina confía en Dios y le obedece."
+   },
+   {
+    "question": "¿Qué diferencia hay entre la «obra de la fe» y el «andar de la fe»?",
+    "answer": "Son dos de las distinciones que el libro toma de la Escritura. En términos generales, la «obra de la fe» se refiere a lo que la fe hace y produce, mientras que el «andar de la fe» se refiere a la vida continua de confianza y obediencia con la que vive el creyente. Evans las separa para ayudar a los lectores a entender la fe como un poder activo y como una manera diaria de vivir."
+   },
+   {
+    "question": "¿Para quién es este libro?",
+    "answer": "Para todo cristiano que quiera entender mejor la fe, sobre todo quienes están confundidos por ideas equivocadas o quieren ir más allá de una noción superficial. Arraigado en la Escritura y rico en ejemplos bíblicos, sirve a creyentes comunes que buscan comprender cómo funciona realmente la fe y vivir por ella con más confianza."
+   },
+   {
+    "question": "¿Por dónde empezar a leer?",
+    "answer": "Por el principio, siguiendo el recorrido del libro desde el significado y las clases de fe hasta los ejemplos de Hebreos 11. Como construye su enseñanza desde las definiciones hacia la galería bíblica de la fe, se aprovecha mejor leído en orden, con los pasajes de la Escritura abiertos al lado."
+   }
+  ],
   "hook": "Qué es de verdad la fe, y lo que Noé, Abraham y Rahab nos enseñan sobre confiarle a Dios el mañana.",
   "publication_year": null,
   "source_type": "ai_translation",

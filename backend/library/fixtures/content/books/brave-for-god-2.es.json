@@ -14,7 +14,32 @@
   "description": "Seis historias verdaderas más de fe, contadas con sencillez para lectores jóvenes: un zapatero pobre que le dio la Biblia a la India; un muchacho de una fábrica que cruzó África a pie y luchó contra el comercio de esclavos; un obispo ugandés que amó incluso a un gobernante cruel; una brillante erudita india que rescató a las viudas y a los huérfanos a quienes nadie más quería ayudar; un relojero que escondió a los perseguidos; y un corredor que renunció a la carrera. Personas comunes a quienes Dios hizo valientes: el segundo libro de Valientes por Dios.",
   "hook": "",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "¿Qué es Valientes por Dios: Libro dos?",
+    "answer": "Es el segundo libro de Valientes por Dios, una serie de historias verdaderas de fe contadas con sencillez para lectores jóvenes. Tiene seis historias: William Carey, David Livingstone, Festo Kivengere, Pandita Ramabai, Corrie ten Boom y Eric Liddell, personas comunes a las que Dios hizo valientes."
+   },
+   {
+    "question": "¿Quién fue William Carey?",
+    "answer": "William Carey era un zapatero pobre de un pueblo inglés que aprendió idiomas por su cuenta con libros apoyados en su banco de trabajo, con un mapa del mundo dibujado a mano en la pared. Dijo a otros cristianos: «Espera grandes cosas de Dios; emprende grandes cosas para Dios», y luego fue él mismo a la India, donde trabajó para dar a la gente la Biblia en sus propios idiomas."
+   },
+   {
+    "question": "¿Qué hizo David Livingstone?",
+    "answer": "David Livingstone cruzó África a pie, más lejos que casi cualquier viajero antes que él. Dondequiera que iba veía a traficantes de esclavos arrancar a la gente de sus hogares y llevársela encadenada. Llamó al comercio de esclavos la llaga abierta del mundo e hizo de acabar con él la obra de su vida."
+   },
+   {
+    "question": "¿Cómo amó Festo Kivengere a su enemigo?",
+    "answer": "Festo Kivengere era un predicador y obispo ugandés muy querido. Cuando el cruel gobernante Idi Amin tomó el poder y mató a muchas personas, Festo tuvo que huir para salvar su vida. Sin embargo, decidió no odiar, recordando que Jesús oró en la cruz: «Padre, perdónalos». Incluso escribió un libro titulado I Love Idi Amin («Amo a Idi Amin») para mostrar que el perdón es más fuerte que el odio."
+   },
+   {
+    "question": "¿Quién fue Pandita Ramabai?",
+    "answer": "Pandita Ramabai fue una brillante erudita india que cuidaba de viudas y huérfanos a quienes nadie más quería ayudar. Durante una hambruna reunió a cientos de niñas hambrientas y huérfanos y les construyó un hogar cerca de la ciudad de Pune. Lo llamó Mukti, que significa Salvación, y allí miles de mujeres y niños rescatados fueron alimentados, educados y amados."
+   },
+   {
+    "question": "¿Cuáles son las historias de Corrie ten Boom y Eric Liddell?",
+    "answer": "Corrie ten Boom era una relojera holandesa cuya familia escondió a judíos perseguidos en una habitación secreta detrás de la pared de su dormitorio. Traicionadas, ella y su hermana Betsie fueron enviadas a un campo de prisioneros, donde Betsie decía que no hay pozo tan profundo que el amor de Dios no sea más profundo todavía. Eric Liddell era un corredor que no quiso correr los cien metros olímpicos porque se celebraban en domingo."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

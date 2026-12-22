@@ -12,7 +12,32 @@
   "cover_title": "",
   "description": "Dieciocho mensajes del fontanero de Bradford convertido en evangelista, impresos en 1924 tal como los predicó, incluidos los mensajes en lenguas y su interpretación. El único tema de Wigglesworth es la fe que toma a Dios por su palabra —«Todas las cosas son posibles si creéis»—, y lo desarrolla a través del nombre de Jesús, la sanidad, la justicia y la vida en el Espíritu, y luego a través de la lista que Pablo da de los dones del Espíritu en 1 Corintios 12, un don tras otro. Llano, directo y lleno de historias de sus reuniones en Belfast, Nueva Zelanda, Australia y Escandinavia, termina con un llamado a pedir y a creer.",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "¿Qué es Fe siempre creciente?",
+    "answer": "Es una colección de dieciocho mensajes de Smith Wigglesworth, el evangelista inglés de Bradford que había sido fontanero antes de su ministerio. Publicados en 1924, los sermones se imprimieron casi tal como los predicaba, incluidos mensajes en lenguas con su interpretación, y están llenos de historias de sus reuniones en Gran Bretaña y en todo el mundo."
+   },
+   {
+    "question": "¿Cuál es el mensaje principal de Fe siempre creciente?",
+    "answer": "El gran tema único de Wigglesworth es una fe que toma a Dios en su palabra. Abre con Marcos 11:23-24 sobre la fe que mueve montañas, y vuelve una y otra vez a la convicción de que, si tan solo crees, todo es posible. La fe, dice, puede cambiar a cualquier persona, por atada que esté, porque una sola palabra de Dios basta."
+   },
+   {
+    "question": "¿Qué enseña Wigglesworth sobre la sanidad?",
+    "answer": "Varios mensajes tratan de la sanidad, entre ellos «Yo soy Jehová tu sanador» y «Él mismo tomó nuestras enfermedades». Wigglesworth enseña que Jesús es el mismo ayer, hoy y por los siglos, y que todavía salva y sana como en los Evangelios. Cuenta muchas historias de personas sanadas cuando él oraba, y anima a los enfermos a creer a Dios."
+   },
+   {
+    "question": "¿Qué enseña el libro sobre el Espíritu Santo?",
+    "answer": "Wigglesworth describe qué significa estar lleno del Espíritu Santo y sostiene que la evidencia bíblica del bautismo del Espíritu es hablar en lenguas, como en el día de Pentecostés. Anima a los creyentes a buscar una vida en el Espíritu, llena del poder de Dios para una vida santa y para el servicio."
+   },
+   {
+    "question": "¿Cómo trata Wigglesworth los dones del Espíritu?",
+    "answer": "La segunda mitad del libro recorre la lista de dones espirituales de Pablo en 1 Corintios 12, un don cada vez: la palabra de ciencia y la fe, los dones de sanidades y de milagros, la profecía, el discernimiento de espíritus y las lenguas. Los trata como dones presentes para la iglesia, que deben desearse y usarse en amor."
+   },
+   {
+    "question": "¿Por qué es tan particular la predicación de Wigglesworth?",
+    "answer": "Su estilo es sencillo, directo y urgente: el hablar de un trabajador más que de un erudito. Habla de un Dios maravilloso cuya gracia y poder no tienen límite, y advierte contra medir a Dios por los límites de nuestra incredulidad. Sus mensajes son menos argumentos que llamados a confiar en Dios ahora, y por eso siguen siendo muy leídos en círculos pentecostales."
+   }
+  ],
   "publication_year": 1924,
   "source_type": "ai_translation",
   "source_url": "https://archive.org/details/everincreasingfa00wigg_0",

@@ -14,7 +14,32 @@
   "description": "La biografía autorizada de George Müller, escrita poco después de su muerte por su amigo Arthur T. Pierson y recomendada, en su introducción, por el yerno y albacea de Müller, James Wright. Apoyándose en el propio Relato de Müller y en los informes anuales de su obra, Pierson sigue al estudiante descarriado de Halle hasta su conversión, su llamamiento a Bristol y las cinco grandes Casas de Huérfanos de Ashley Down, donde más de diez mil huérfanos fueron recibidos sin pedir nada a hombre alguno y dependiendo solo de Dios. Cuenta la historia menos por su cronología que por sus lecciones de vida santa y de servicio, con un solo propósito: extender el testimonio de George Müller acerca de un Dios que oye la oración, y responder así a la pregunta: «¿Dónde está el Señor, el Dios de Elías?». Un apéndice reúne las Escrituras que moldearon a Müller y un tesoro de sus dichos sabios.",
   "hook": "",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "¿Qué es George Müller de Bristol?",
+    "answer": "Es la biografía autorizada de George Müller, escrita por su amigo Arthur T. Pierson poco después de la muerte de Müller en 1898, con una introducción del yerno de Müller, James Wright. Basándose en el propio Relato de Müller y en los informes anuales de su obra, cuenta la historia de los orfanatos de Bristol y la vida de oración que los sostenía."
+   },
+   {
+    "question": "¿Quién fue George Müller?",
+    "answer": "Müller nació en Prusia y fue, según su propio relato, un joven descarriado y deshonesto, que en un momento fabricó lo que llamó toda una cadena de mentiras. Convertido siendo estudiante, llegó a Inglaterra como misionero, fue pastor en Bristol y allí fundó los orfanatos de Ashley Down, que cuidaron a miles de niños."
+   },
+   {
+    "question": "¿Cómo se sostenían los orfanatos?",
+    "answer": "Müller decidió no pedir nunca dinero a nadie ni endeudarse, sino dar a conocer sus necesidades solo a Dios en oración. Con los años, él y sus colaboradores confiaron en Dios para el alimento diario, los edificios y el personal. Pierson cuenta muchas historias de necesidades cubiertas en el último momento, sin ningún llamamiento a la gente."
+   },
+   {
+    "question": "¿Por qué comenzó Müller la obra con huérfanos?",
+    "answer": "Pierson explica que Müller quería sobre todo dar una prueba visible de que Dios todavía oye y contesta la oración. Los orfanatos debían ser una respuesta viva a la pregunta: «¿Dónde está el Señor, el Dios de Elías?». Cuidar huérfanos era la obra, pero el propósito más profundo era fortalecer la fe de los creyentes en todas partes."
+   },
+   {
+    "question": "¿Cuántas respuestas a la oración registró Müller?",
+    "answer": "Según Pierson, Müller calculó que podía rastrear respuestas claras a oraciones concretas en cincuenta mil casos. A medida que ejercitaba su fe, esta se fortalecía, hasta que le resultó tan natural pedir confiadamente a Dios cien, mil o diez mil libras como antes lo había sido pedir una libra o un penique."
+   },
+   {
+    "question": "¿Qué hizo Müller en sus últimos años?",
+    "answer": "A partir de los setenta años, Müller viajó mucho, predicando en numerosos países en lo que Pierson llama el período de testimonio mundial. Hablaba de la fe, la oración y la Biblia ante grandes auditorios. El apéndice del libro reúne las Escrituras que formaron a Müller y una colección de sus dichos sabios."
+   }
+  ],
   "publication_year": 1899,
   "source_type": "ai_translation",
   "source_url": "https://www.gutenberg.org/ebooks/26522",

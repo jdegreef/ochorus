@@ -14,7 +14,32 @@
   "description": "Seis historias verdaderas más de fe, contadas con sencillez para lectores jóvenes: un hombre que escondió la Biblia en una almohada para salvarla; dos esposas que se fueron a vivir entre las mismas personas que habían matado a sus maridos; un hombre santo descalzo que cruzó el Himalaya por Jesús; una señora que se ganó a los niños de China con galletas; una doctora que confió en Dios en la oscuridad; y un hombre que encendió un fuego en toda África oriental. El tercer libro de Valientes por Dios.",
   "hook": "",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "¿Qué es Valientes por Dios: Libro tres?",
+    "answer": "Es el tercer libro de Valientes por Dios, historias verdaderas de fe contadas con sencillez para lectores jóvenes. Sus seis historias tratan de Adoniram Judson, Jim y Elisabeth Elliot, Sundar Singh, Lottie Moon, Helen Roseveare y Simeon Nsibambi, personas que confiaron en Dios en el peligro, la pérdida y la dificultad."
+   },
+   {
+    "question": "¿Cómo salvó una almohada la Biblia?",
+    "answer": "Adoniram Judson zarpó de Estados Unidos hacia Birmania en 1812 y pasó años traduciendo toda la Biblia al birmano. Cuando llegó la guerra lo encerraron en prisión, y las preciosas páginas corrían peligro. Su esposa Ann las cosió dentro de una almohada dura y llena de bultos y se la llevó. Los guardias no hicieron caso de aquella fea almohada, así que él durmió cada noche sobre la Biblia y esta se salvó."
+   },
+   {
+    "question": "¿Qué les pasó a Jim y Elisabeth Elliot?",
+    "answer": "Jim Elliot y cuatro amigos querían que el pueblo waorani, en las selvas de Ecuador, oyera hablar de Jesús. En 1956 los cinco hombres murieron alanceados en un banco de arena. Para el mundo pareció un desperdicio trágico, pero Elisabeth Elliot, junto con la hermana de uno de los otros hombres, fue después a vivir entre las mismas personas que los habían matado, y muchos llegaron a seguir a Jesús."
+   },
+   {
+    "question": "¿Quién fue Sundar Singh?",
+    "answer": "Sundar Singh fue un hombre santo indio que siguió a Jesús después de que Cristo se le apareciera. Cruzó descalzo el Himalaya hasta el Tíbet, una tierra peligrosa para un cristiano, donde fue golpeado y una vez dado por muerto. La gente lo llamaba el apóstol de los pies sangrantes. En 1929 partió una vez más hacia el Tíbet y nunca más se le volvió a ver."
+   },
+   {
+    "question": "¿Cuáles son las historias de Lottie Moon y Helen Roseveare?",
+    "answer": "Lottie Moon fue a China y se ganó el corazón de los niños con platos de galletas, dando todo lo que tenía por el pueblo que amaba; los cristianos todavía la recuerdan cada Navidad. Helen Roseveare era una brillante médica inglesa que fue al Congo, fue hecha prisionera y maltratada durante una violenta rebelión, y después, una vez liberada y repuesta, decidió volver para seguir curando y formar médicos africanos."
+   },
+   {
+    "question": "¿Quién fue Simeon Nsibambi?",
+    "answer": "Simeon Nsibambi fue un ugandés cuyo fuego por Dios se contagió a otros, que lo recibieron de él y lo pasaron de aldea en aldea y de país en país. Llegó a ser el gran Avivamiento de África Oriental, que se extendió por Uganda, Ruanda, Kenia y Tanzania y cambió cientos de miles de vidas."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

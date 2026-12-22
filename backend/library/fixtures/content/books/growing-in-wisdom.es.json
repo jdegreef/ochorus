@@ -14,7 +14,32 @@
   "description": "Una guía cristiana para el estudio, la vida y el éxito, escrita para estudiantes y jóvenes. Sus capítulos breves —con doce prácticas para la vida y diez textos clave de la Escritura para memorizar— te ayudan a crecer en sabiduría, carácter y fe: descubrir tu propósito, estudiar bien, resistir la tentación, manejar el dinero y las emociones, y construir un futuro que honre a Dios.",
   "hook": "Estudios, amigos, presión, dinero y fracasos: una guía para crecer con sabiduría.",
   "about_html": "<p>Crecer en sabiduría es un libro original de Ochorus, escrito por James DeGreef para estudiantes y jóvenes que comienzan su camino en la vida. A diferencia de la mayor parte de la biblioteca, no es un clásico de dominio público, sino una guía contemporánea, ofrecida gratuitamente a lectores de todo el mundo.</p><p>Sus capítulos van desde descubrir tu propósito hasta construir una visión para el futuro, y cada uno une un consejo práctico —cómo estudiar, cómo vencer la pereza, cómo enfrentar el fracaso, cómo administrar el tiempo y el dinero— con un texto de la Escritura, una reflexión para meditar y una oración final. Dos secciones más, Doce prácticas para la vida y Diez textos clave para estudiantes, reúnen hábitos y versículos para llevar contigo y memorizar.</p><p>Escrito pensando especialmente en los estudiantes de África Oriental, sus ejemplos van desde José y David hasta Ben Carson y el atleta ugandés Stephen Kiprotich, y su voz es siempre cálida, directa y arraigada en la convicción de que nadie es demasiado joven ni demasiado pequeño para vivir sabiamente para Dios. En esta edición española, las citas bíblicas siguen de cerca la versión Reina-Valera.</p>",
-  "qa": [],
+  "qa": [
+   {
+    "question": "¿Qué es Crecer en sabiduría?",
+    "answer": "Crecer en sabiduría es una guía cristiana sobre el estudio, la vida y el éxito para estudiantes y jóvenes, escrita primero pensando en lectores jóvenes de Uganda. Sus capítulos breves tratan de descubrir el propósito, la diligencia y la disciplina, estudiar bien, vencer la procrastinación, la integridad, la amistad y la presión de grupo, las emociones y el estrés, la oración, el dinero, la pureza y la visión de futuro, y terminan con doce prácticas de vida y diez versículos clave para memorizar."
+   },
+   {
+    "question": "¿Qué dice el libro sobre el propósito?",
+    "answer": "El libro empieza diciendo a los lectores que nacieron por una razón, y que Dios no se equivocó al ponerlos en su familia, su escuela y este momento de la historia. Cita Jeremías 29:11, que Dios tiene planes para dar esperanza y futuro, y usa la historia de José, que pasó de soñador a esclavo, a prisionero y a gobernante, para mostrar que el propósito de Dios crece con el tiempo."
+   },
+   {
+    "question": "¿Cómo ayuda con la procrastinación?",
+    "answer": "Describe dos voces que todo estudiante oye, una que dice «trabaja ahora» y otra «más tarde», y llama a la pereza y la procrastinación ladrones silenciosos que roban tiempo, notas y destino. Su consejo es empezar por algo pequeño: comenzar la tarea, repasar una materia, leer un capítulo, porque el impulso llega una vez que empiezas y la disciplina comienza con una pequeña decisión."
+   },
+   {
+    "question": "¿Qué ejemplos de disciplina usa?",
+    "answer": "Señala a Daniel, que se mantuvo fiel y disciplinado incluso cautivo en Babilonia, y a Stephen Kiprotich, que creció en un pequeño pueblo de Uganda, entrenó corriendo largas distancias descalzo y en 2012 ganó una medalla de oro olímpica para Uganda. La lección es que el éxito aparece en público, pero la preparación ocurre en privado."
+   },
+   {
+    "question": "¿Qué hábitos de estudio recomienda?",
+    "answer": "El capítulo sobre estudiar con eficacia anima a los estudiantes a planificar su tiempo de estudio en lugar de leer solo cuando tienen ganas, a repasar sus apuntes cada día mientras están frescos, porque incluso treinta minutos de repaso diario marcan una gran diferencia, y a hacer preguntas cuando no entienden, porque los estudiantes diligentes son curiosos."
+   },
+   {
+    "question": "¿Cuáles son las doce prácticas de vida?",
+    "answer": "El libro termina con doce prácticas para avanzar con madurez en Cristo. Comienzan con empezar cada día con Dios en oración y Escritura, aunque sea cinco minutos, y mantenerse constante en la oración como una amistad más que como un deber, y terminan con soñar en grande y confiar a Dios tu futuro, sin pensar nunca que eres demasiado pequeño o demasiado joven para causar un impacto."
+   }
+  ],
   "publication_year": 2026,
   "source_type": "ai_translation",
   "source_url": "",
