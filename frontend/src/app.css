@@ -2089,8 +2089,12 @@ nav.appnav .brand {
 	:root[data-ink] nav.appnav .brand .brandmark {
 		animation: brand-ink 1.9s cubic-bezier(0.55, 0, 0.3, 1) 0.2s both;
 	}
-	/* The seasonal star / flames over the logo wait until it is drawn. */
-	:root[data-ink] nav.appnav .brand > :not(.brandmark) {
+	/* The seasonal star / flames over the logo wait until it is drawn. They are
+	   the brand link's <svg> children (the logo itself is a span). Named by tag,
+	   not `:not(.brandmark)`: a rightmost compound with no positive feature makes
+	   dropping data-ink restyle every element in the document (~100 ms on a
+	   throttled phone, 2026-12-22 trace); a tag keeps it to the page's svgs. */
+	:root[data-ink] nav.appnav .brand > svg {
 		animation: brand-ink-after 2.1s step-end both;
 	}
 }

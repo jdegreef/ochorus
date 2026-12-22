@@ -306,8 +306,16 @@
 	// Reflect the URL locale on <html> for accessibility + correct hyphenation.
 	$effect(() => {
 		if (browser) {
-			document.documentElement.lang = getLocale();
-			document.documentElement.dir = getTextDirection(getLocale());
+			// Only when they differ: the prerendered <html> already carries both,
+			// and writing an attribute — even to the value it has — makes Chromium
+			// restyle the whole document for `:lang()` / `[dir]` rules. That was
+			// ~120 ms on a throttled phone right after hydration (trace,
+			// 2026-12-22), a long task a first tap waits behind (INP).
+			const de = document.documentElement;
+			const lang = getLocale();
+			const dir = getTextDirection(lang);
+			if (de.lang !== lang) de.lang = lang;
+			if (de.dir !== dir) de.dir = dir;
 		}
 	});
 
