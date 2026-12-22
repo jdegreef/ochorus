@@ -733,6 +733,8 @@
   "common_topics": "المواضيع",
   "sermons_jump_preacher": "انتقل إلى واعظ",
   "books_jump_author": "انتقل إلى مؤلف",
+  "books_az_index": "جميع الكتب مرتبةً أبجديًا",
+  "sermons_az_index": "جميع العظات مرتبةً أبجديًا",
   "bios_jump_az": "انتقل إلى حرف",
   "bios_more_books": "مزيد من كتب هذا الكاتب",
   "bios_show_more": "عرض %n% إضافية",

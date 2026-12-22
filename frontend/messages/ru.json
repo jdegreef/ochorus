@@ -733,6 +733,8 @@
   "common_topics": "Темы",
   "sermons_jump_preacher": "Перейти к проповеднику",
   "books_jump_author": "Перейти к автору",
+  "books_az_index": "Все книги по алфавиту",
+  "sermons_az_index": "Все проповеди по алфавиту",
   "bios_jump_az": "Перейти к букве",
   "bios_more_books": "Другие книги этого писателя",
   "bios_show_more": "Показать ещё %n%",

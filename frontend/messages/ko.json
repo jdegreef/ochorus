@@ -733,6 +733,8 @@
   "common_topics": "주제",
   "sermons_jump_preacher": "설교자로 이동",
   "books_jump_author": "저자로 이동",
+  "books_az_index": "모든 책 가나다순",
+  "sermons_az_index": "모든 설교 가나다순",
   "bios_jump_az": "글자로 이동",
   "bios_more_books": "이 저자의 다른 책",
   "bios_show_more": "%n%개 더 보기",

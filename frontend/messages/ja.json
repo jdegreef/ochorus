@@ -733,6 +733,8 @@
   "common_topics": "トピック",
   "sermons_jump_preacher": "説教者へ移動",
   "books_jump_author": "著者へ移動",
+  "books_az_index": "すべての本（タイトル順）",
+  "sermons_az_index": "すべての説教（タイトル順）",
   "bios_jump_az": "文字へ移動",
   "bios_more_books": "この著者のほかの本",
   "bios_show_more": "さらに%n%件を表示",

@@ -733,6 +733,8 @@
   "common_topics": "主题",
   "sermons_jump_preacher": "跳到传道人",
   "books_jump_author": "跳到作者",
+  "books_az_index": "全部书籍（按拼音排序）",
+  "sermons_az_index": "全部讲道（按拼音排序）",
   "bios_jump_az": "跳到字母",
   "bios_more_books": "这位作者的更多书",
   "bios_show_more": "再显示 %n% 项",
