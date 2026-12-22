@@ -59,6 +59,42 @@ export async function probeBuild(
 	}
 }
 
+/**
+ * The build file a failed lazy import or CSS preload names, or null: Chrome
+ * says "Failed to fetch dynamically imported module: <url>", Vite "Unable to
+ * preload CSS for <url>". Safari's "Importing a module script failed." names
+ * none. Only this site's own `/_app/` files count; nothing else is fetched.
+ */
+export function failedFile(error: unknown, origin: string): string | null {
+	const message = isObject(error) && 'message' in error ? String(error.message) : '';
+	const found = /(https?:\/\/\S+)\s*$/.exec(message)?.[1];
+	if (!found) return null;
+	try {
+		const url = new URL(found);
+		return url.origin === origin && url.pathname.startsWith('/_app/') ? url.href : null;
+	} catch {
+		return null;
+	}
+}
+
+/**
+ * Fetch a build file again: `true` when it is there now (the first attempt was
+ * the reader's connection failing), `false` when the server says it is not (a
+ * real gap in the live build: no route serves HTML in its place, so a 404 or an
+ * HTML answer is a missing file), `null` when the server cannot be reached.
+ */
+export async function probeFile(
+	url: string,
+	fetcher: typeof fetch = fetch
+): Promise<boolean | null> {
+	try {
+		const res = await fetcher(url, { method: 'HEAD', cache: 'no-store' });
+		return res.ok && !(res.headers.get('content-type') ?? '').includes('text/html');
+	} catch {
+		return null;
+	}
+}
+
 const held = new WeakSet<object>();
 /** Held errors a reporter tried to send: the ones nobody else handled. */
 const wanted = new WeakSet<object>();
@@ -79,6 +115,9 @@ export interface StaleBuildOptions {
 	check: () => Promise<BuildCheck>;
 	/** Report a failure that was not a stale build. */
 	report: (error: unknown) => void;
+	/** Fetch the failed file again (`probeFile`); absent, a failure on the
+	 *  current build is reported without asking. */
+	refetch?: (error: unknown) => Promise<boolean | null>;
 	isOnline?: () => boolean;
 	target?: Pick<Window, 'addEventListener' | 'removeEventListener'>;
 }
@@ -88,6 +127,7 @@ export interface StaleBuildOptions {
 export function armStaleBuildCheck({
 	check,
 	report,
+	refetch,
 	isOnline = () => navigator.onLine !== false,
 	target = window
 }: StaleBuildOptions): () => void {
@@ -112,11 +152,19 @@ export function armStaleBuildCheck({
 			// Unreachable: a network failure, so it stays held and unreported.
 			// The next failure asks again.
 			if (result === null) return;
-			held.delete(error);
-			if (wanted.has(error)) {
-				wanted.delete(error);
-				report(error);
-			}
+			// The build is current, so the file should be there. Ask once more:
+			// if it loads now, the reader's connection dropped that one request
+			// (most of these came from China and Singapore, OCHORUS-WEB-G), and it
+			// stays held like any network failure. Only a file the live build
+			// really lacks, or one no URL names, is reported.
+			(refetch ? refetch(error).catch(() => null) : Promise.resolve(false)).then((there) => {
+				if (there !== false) return;
+				held.delete(error);
+				if (wanted.has(error)) {
+					wanted.delete(error);
+					report(error);
+				}
+			});
 		});
 	};
 

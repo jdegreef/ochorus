@@ -1,8 +1,10 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import {
 	armStaleBuildCheck,
+	failedFile,
 	isHeldForStaleCheck,
 	probeBuild,
+	probeFile,
 	type StaleBuildOptions
 } from './staleBuild';
 
@@ -123,6 +125,38 @@ describe('armStaleBuildCheck', () => {
 		expect(reporterSees(error)).toBe(true);
 	});
 
+	it('keeps a current build’s failure held when the file loads on a second try', async () => {
+		for (const there of [true, null]) {
+			const refetch = vi.fn(async () => there);
+			const { target, report } = arm({ check: async () => false, refetch });
+			const { error } = preloadError(target);
+			reporterSees(error);
+			await settle();
+			// The reader's connection dropped one request (or is down): not ours.
+			expect(refetch).toHaveBeenCalledExactlyOnceWith(error);
+			expect(report).not.toHaveBeenCalled();
+			expect(reporterSees(error)).toBe(false);
+			disarm?.();
+		}
+	});
+
+	it('reports a file the current build really lacks', async () => {
+		const { target, report } = arm({ check: async () => false, refetch: async () => false });
+		const { error } = preloadError(target);
+		reporterSees(error);
+		await settle();
+		expect(report).toHaveBeenCalledExactlyOnceWith(error);
+		expect(reporterSees(error)).toBe(true);
+	});
+
+	it('never refetches for a stale build', async () => {
+		const refetch = vi.fn(async () => false);
+		const { target } = arm({ refetch });
+		preloadError(target);
+		await settle();
+		expect(refetch).not.toHaveBeenCalled();
+	});
+
 	it('holds nothing it was not handed', () => {
 		expect(isHeldForStaleCheck(new Error('unrelated'))).toBe(false);
 		expect(isHeldForStaleCheck(null)).toBe(false);
@@ -152,5 +186,53 @@ describe('probeBuild', () => {
 		const fetcher = vi.fn(respond({ version: 'a' }));
 		await probeBuild('/_app/version.json', 'a', fetcher);
 		expect(fetcher).toHaveBeenCalledWith('/_app/version.json', { cache: 'no-store' });
+	});
+});
+
+describe('failedFile', () => {
+	const ORIGIN = 'https://ochorus.com';
+
+	it('reads the file from Chrome’s import failure and Vite’s CSS one', () => {
+		const js = `${ORIGIN}/_app/immutable/chunks/dSTyPwLr.js`;
+		const css = `${ORIGIN}/_app/immutable/assets/EmptyArt.WJY3VlZi.css`;
+		const imp = new TypeError(`Failed to fetch dynamically imported module: ${js}`);
+		expect(failedFile(imp, ORIGIN)).toBe(js);
+		expect(failedFile(new Error(`Unable to preload CSS for ${css}`), ORIGIN)).toBe(css);
+	});
+
+	it('names nothing it should not fetch', () => {
+		expect(failedFile(new TypeError('Importing a module script failed.'), ORIGIN)).toBeNull();
+		const elsewhere = new TypeError(
+			'Failed to fetch dynamically imported module: https://x.io/_app/a.js'
+		);
+		expect(failedFile(elsewhere, ORIGIN)).toBeNull();
+		const notBuild = new TypeError(`Failed to fetch dynamically imported module: ${ORIGIN}/api/x`);
+		expect(failedFile(notBuild, ORIGIN)).toBeNull();
+		expect(failedFile('a string', ORIGIN)).toBeNull();
+	});
+});
+
+describe('probeFile', () => {
+	const respond = (ok: boolean, type = 'text/javascript') =>
+		(async () => ({
+			ok,
+			headers: new Headers({ 'content-type': type })
+		})) as unknown as typeof fetch;
+
+	it('tells a file that is there from one that is not', async () => {
+		expect(await probeFile('/_app/a.js', respond(true))).toBe(true);
+		expect(await probeFile('/_app/a.js', respond(false))).toBe(false);
+		// A page in its place is not the file.
+		expect(await probeFile('/_app/a.js', respond(true, 'text/html; charset=utf-8'))).toBe(false);
+	});
+
+	it('says null when the server cannot be reached, and never uses a cached copy', async () => {
+		const offline = (async () => {
+			throw new TypeError('Failed to fetch');
+		}) as unknown as typeof fetch;
+		expect(await probeFile('/_app/a.js', offline)).toBeNull();
+		const fetcher = vi.fn(respond(true));
+		await probeFile('/_app/a.js', fetcher);
+		expect(fetcher).toHaveBeenCalledWith('/_app/a.js', { method: 'HEAD', cache: 'no-store' });
 	});
 });

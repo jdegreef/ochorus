@@ -7,7 +7,13 @@ import { armCspReports } from '$lib/cspReport';
 import { SITE_URL } from '$lib/config';
 import { loadUiCatalog } from '$lib/i18n.svelte';
 import { armSentryOnError } from '$lib/sentryOnError';
-import { armStaleBuildCheck, isHeldForStaleCheck, probeBuild } from '$lib/staleBuild';
+import {
+	armStaleBuildCheck,
+	failedFile,
+	isHeldForStaleCheck,
+	probeBuild,
+	probeFile
+} from '$lib/staleBuild';
 import { updated } from '$app/state';
 // Static, tiny (a regex list): lets the first-error listener ignore extension
 // errors without loading the SDK. The rest of sentryScrub stays lazy.
@@ -99,6 +105,13 @@ if (!dev) {
 			const found = await probeBuild(`${assets}/_app/version.json`, version);
 			if (found) await updated.check(); // stale either way: the probe saw it
 			return found;
+		},
+		// On a current build, fetch the named file again before reporting: a
+		// reader's dropped request is not a missing file. Safari names none, so
+		// its failure is reported as before.
+		refetch: async (error) => {
+			const url = failedFile(error, location.origin);
+			return url ? probeFile(url) : false;
 		},
 		report: (error) => {
 			console.error('[ochorus] failed to load part of the page', error);
