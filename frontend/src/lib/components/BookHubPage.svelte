@@ -22,6 +22,7 @@
 	let {
 		label,
 		path,
+		canonicalPath,
 		lede,
 		books,
 		biosHref,
@@ -31,6 +32,8 @@
 		/** The hub's short name ("Puritans", "The Early Church"). */
 		label: string;
 		path: string;
+		/** Another hub that lists exactly these books, as the canonical. */
+		canonicalPath?: string;
 		/** The hub's own intro, when it has one; else the counts sentence. */
 		lede?: string;
 		books: BookSummary[];
@@ -47,7 +50,7 @@
 			.replace('%count%', String(books.length))
 			.replace('%writers%', String(writers))
 	);
-	const canonical = $derived(`${SITE_URL}${localizeHref(path)}`);
+	const canonical = $derived(`${SITE_URL}${localizeHref(canonicalPath ?? path)}`);
 	const crumbs = $derived([
 		{ name: t('common.home'), href: '/' },
 		{ name: t('nav.books'), href: '/books' },
@@ -67,7 +70,7 @@
 	title={`${title} — Ochorus`}
 	{description}
 	{canonical}
-	hreflang={hreflangFor(path, [getLang()])}
+	hreflang={hreflangFor(canonicalPath ?? path, [getLang()])}
 	structuredData={[listLd, breadcrumbLd(crumbs)]}
 />
 

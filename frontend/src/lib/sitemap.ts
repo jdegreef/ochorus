@@ -52,6 +52,7 @@ import {
 	bookTraditionPath,
 	eraBooks,
 	erasWithBooks,
+	eraTwin,
 	traditionBooks,
 	traditionsWithBooks
 } from '$lib/bookHubs';
@@ -802,7 +803,8 @@ async function build(): Promise<SitemapData> {
 		for (const h of traditionsWithBooks(x.hubs, x.books))
 			addBookHub(bookTraditionPath(h.slug), x.locale, traditionBooks(h, x.books));
 		for (const era of erasWithBooks(x.books))
-			addBookHub(bookEraPath(era), x.locale, eraBooks(era, x.books));
+			if (!eraTwin(era, x.hubs, x.books))
+				addBookHub(bookEraPath(era), x.locale, eraBooks(era, x.books));
 	}
 	pages.push(...bookHubs.values());
 

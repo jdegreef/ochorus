@@ -32,6 +32,20 @@ describe('truncateMeta', () => {
 		// to a word/ellipsis cut instead of collapsing to "One."
 		expect(truncateMeta(text, 160)).not.toBe('One.');
 	});
+
+	it('keeps unspaced Chinese and Japanese text instead of cutting at its one space', () => {
+		const zh = '免费下载 PDF & EPUB。' + '保罗写给一个他从未去过的教会的最长书信'.repeat(10);
+		const out = truncateMeta(zh, 160);
+		expect(out.length).toBeGreaterThan(120);
+		expect(zh.startsWith(out.replace(/…$/, ''))).toBe(true);
+		const ja = 'E. M. バウンズが' + '祈りの力について語る古典です'.repeat(15);
+		expect(truncateMeta(ja, 160).length).toBeGreaterThan(120);
+	});
+
+	it('ends at a Chinese or Japanese full stop in the back half', () => {
+		const text = 'あ'.repeat(120) + '。' + 'い'.repeat(100);
+		expect(truncateMeta(text, 160)).toBe('あ'.repeat(120) + '。');
+	});
 });
 
 describe('fitTitle', () => {

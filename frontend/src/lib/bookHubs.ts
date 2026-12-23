@@ -71,3 +71,19 @@ export const erasWithBooks = (books: BookSummary[]): EraId[] =>
 
 /** How many writers a list of books is by. */
 export const writerCount = (books: BookSummary[]) => new Set(books.map((b) => b.author.slug)).size;
+
+/**
+ * The tradition hub listing exactly an era's books, if one does — then the two
+ * pages are one page twice. In ten languages "Early church" by era and by
+ * tradition carried the same books, title and description; the era page
+ * names the tradition hub as its canonical and leaves the sitemap.
+ */
+export function eraTwin(era: EraId, hubs: Hub[], books: BookSummary[]): Hub | undefined {
+	const key = (list: BookSummary[]) =>
+		list
+			.map((b) => b.slug)
+			.sort()
+			.join(' ');
+	const own = key(eraBooks(era, books));
+	return traditionsWithBooks(hubs, books).find((h) => key(traditionBooks(h, books)) === own);
+}

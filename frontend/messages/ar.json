@@ -1296,7 +1296,7 @@
   "books_meta_description": "تصفّح مكتبة Ochorus — كتب مسيحية كلاسيكية لأندرو موراي، وتشارلز سبرجن، ووتشمان ني، وهانا وايتال سميث وغيرهم. قراءة مجانية.",
   "books_meta_title": "كتب مسيحية كلاسيكية مجانية",
   "books_hub_title": "%label%: كتب كلاسيكية مجانية",
-  "books_hub_description": "%count% كتابًا مسيحيًا كلاسيكيًا لـ %writers% كاتبًا، مجانية للقراءة على الإنترنت.",
+  "books_hub_description": "كتب مسيحية كلاسيكية مجانية للقراءة على الإنترنت. عدد الكتب: %count%، عدد الكتّاب: %writers%.",
   "books_hub_their_lives": "اقرأ سيرهم",
   "books_hub_their_books": "اقرأ كتبهم",
   "books_hub_other_traditions": "كتب من تقاليد أخرى",

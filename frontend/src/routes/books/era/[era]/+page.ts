@@ -1,7 +1,7 @@
 import { error } from '@sveltejs/kit';
 import { getLang } from '$lib/lang.svelte';
-import { listBooks } from '$lib/library-public';
-import { eraBooks, erasWithBooks } from '$lib/bookHubs';
+import { listBooks, listHubs } from '$lib/library-public';
+import { eraBooks, erasWithBooks, eraTwin } from '$lib/bookHubs';
 import { eraById } from '$lib/eras';
 import type { EntryGenerator, PageLoad } from './$types';
 
@@ -23,8 +23,14 @@ export const entries: EntryGenerator = async () => {
 export const load: PageLoad = async ({ params }) => {
 	const era = eraById(params.era);
 	if (!era) throw error(404, 'Not found');
-	const books = await listBooks(getLang());
+	const lang = getLang();
+	const [hubs, books] = await Promise.all([listHubs(lang), listBooks(lang)]);
 	const eras = erasWithBooks(books);
 	if (!eras.includes(era.id)) throw error(404, 'Not found');
-	return { era, books: eraBooks(era.id, books), others: eras.filter((e) => e !== era.id) };
+	return {
+		era,
+		books: eraBooks(era.id, books),
+		others: eras.filter((e) => e !== era.id),
+		twin: eraTwin(era.id, hubs, books)?.slug ?? null
+	};
 };
