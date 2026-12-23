@@ -3137,23 +3137,47 @@ class ScriptureGraphView(APIView):
             # before this, and the build died on /scripture/genesis/1/27/, a
             # verse cited but under the floor. The reader must never be handed a
             # link to a page the floor deliberately withheld.
-            from .scripture_graph import VERSE_FLOOR
+            from .scripture_graph import VERSE_FLOOR, bucket, english_citation_rows
 
+            # The verses a reference elsewhere ANCHORS to here (`link_url`:
+            # `/scripture/romans/8/#v6`). That link is decided by `bucket` over
+            # every citation row, which counts more than the best-row-per-chapter
+            # tally above, so a verse can carry a link yet fall outside this
+            # list's top 25 — and the build died on the missing `id="v6"`
+            # (#12914). Every such verse is listed, whatever the cap.
+            key = ids[0] // 1000
+            by_verse, _ = bucket(
+                english_citation_rows().filter(
+                    start_verse_id__lte=key * 1000 + 999, end_verse_id__gte=key * 1000
+                )
+            )
+            anchored = {
+                vid: len(cids)
+                for vid, cids in by_verse.items()
+                if vid // 1000 == key and vid % 1000 and len(cids) >= VERSE_FLOOR
+            }
             # Only the verses the page's label covers: a verse OWB lacks has
-            # its own page, under the ASV's label, but no line here.
+            # its own page, under the ASV's label, and no line here unless a
+            # link lands on it, when it shows that page's text.
             cited = [
                 {
                     "number": vid % 1000,
                     "text": text,
-                    "citing_count": len(cids),
-                    "has_page": len(cids) >= VERSE_FLOOR,
+                    "citing_count": max(len(per_verse.get(vid, ())), anchored.get(vid, 0)),
+                    "has_page": vid in anchored
+                    or len(per_verse.get(vid, ())) >= VERSE_FLOOR,
                 }
-                for vid, cids in per_verse.items()
-                if (text := owb_text(vid))
+                for vid in per_verse.keys() | anchored.keys()
+                if (text := owb_text(vid) or (vid in anchored and graph_verse_text(vid)))
             ]
-            data["verses"] = sorted(
-                cited, key=lambda v: (-v["citing_count"], v["number"])
-            )[:VERSE_SPAN_CAP]
+            cited.sort(key=lambda v: (-v["citing_count"], v["number"]))
+            listed = cited[:VERSE_SPAN_CAP]
+            shown = {v["number"] for v in listed}
+            listed += [
+                v for v in cited if key * 1000 + v["number"] in anchored and v["number"] not in shown
+            ]
+            listed.sort(key=lambda v: (-v["citing_count"], v["number"]))
+            data["verses"] = listed
             # Prev/next among the chapter pages, so a reader (and a crawler) can
             # walk the reverse index. Here rather than in the page: the page used
             # to fetch the whole ~155 KB page list for two neighbours.
