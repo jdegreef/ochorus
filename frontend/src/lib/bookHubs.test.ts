@@ -4,6 +4,7 @@ import {
 	BOOK_HUB_FLOOR,
 	eraBooks,
 	erasWithBooks,
+	eraTwin,
 	hasPage,
 	traditionBooks,
 	traditionsWithBooks
@@ -73,5 +74,19 @@ describe('eras', () => {
 		// Neither the imprint nor the undated Father is filed as modern.
 		expect(eraBooks('modern', books).map((b) => b.slug)).toEqual(['x']);
 		expect(erasWithBooks(books)).toEqual(['puritans']);
+	});
+});
+
+describe('eraTwin', () => {
+	const owen = hub('puritans', ['john-owen', 'richard-sibbes', 'richard-baxter', 'john-bunyan']);
+
+	it('names the tradition hub that lists exactly the era’s books', () => {
+		expect(eraTwin('puritans', [owen], puritans)?.slug).toBe('puritans');
+	});
+
+	it('names none when either side has a book the other lacks', () => {
+		const more = [...puritans, book('pathway', 'thomas-watson', 1620)];
+		expect(eraTwin('puritans', [owen], more)).toBeUndefined();
+		expect(eraTwin('puritans', [], puritans)).toBeUndefined();
 	});
 });

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import BookHubPage from '$lib/components/BookHubPage.svelte';
-	import { bookEraPath } from '$lib/bookHubs';
+	import { bookEraPath, bookTraditionPath } from '$lib/bookHubs';
 	import { eraById } from '$lib/eras';
 	import { i18n } from '$lib/i18n.svelte';
 
@@ -11,6 +11,7 @@
 <BookHubPage
 	label={t(data.era.k)}
 	path={bookEraPath(data.era.id)}
+	canonicalPath={data.twin ? bookTraditionPath(data.twin) : undefined}
 	books={data.books}
 	biosHref={`/biographies/era/${data.era.id}/`}
 	others={data.others.map((id) => ({ href: bookEraPath(id), label: t(eraById(id)!.k) }))}

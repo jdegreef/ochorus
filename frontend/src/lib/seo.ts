@@ -280,16 +280,21 @@ export function truncateMeta(text: string, max = 160): string {
 	const clean = (text ?? '').replace(/\s+/g, ' ').trim();
 	if (clean.length <= max) return clean;
 	const slice = clean.slice(0, max);
+	// Chinese and Japanese end a sentence with 。！？ and no space after it.
 	const sentence = Math.max(
 		slice.lastIndexOf('. '),
 		slice.lastIndexOf('! '),
-		slice.lastIndexOf('? ')
+		slice.lastIndexOf('? '),
+		...[...'。！？'].map((mark) => slice.lastIndexOf(mark))
 	);
 	// Only honour a sentence end in the back half; an early one would throw away
 	// most of the budget.
 	if (sentence >= max * 0.6) return slice.slice(0, sentence + 1).trim();
+	// A last space in the front half means unspaced text (Chinese, Japanese),
+	// where cutting there threw away nearly all of it: the zh/ja book pages
+	// shipped "免费下载 PDF & EPUB。…" and "E. M.…". Cut at the character instead.
 	const word = slice.lastIndexOf(' ');
-	return (word > 0 ? slice.slice(0, word) : slice).trim() + '…';
+	return (word >= max * 0.5 ? slice.slice(0, word) : slice).trim() + '…';
 }
 
 /** Where a search result's title stops being shown (~600px of Arial). */
