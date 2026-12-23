@@ -422,6 +422,28 @@ class GraphViewTests(TestCase):
         self.assertFalse(by_number[1]["has_page"])
         self.assertTrue(by_number[28]["has_page"])
 
+    def test_every_verse_a_link_anchors_to_is_listed_past_the_cap(self):
+        # A reference elsewhere links to /scripture/romans/8/#v6 whenever
+        # `pages_for` says verse 6 has a page; the list is capped, and the
+        # prerender build died on the missing id="v6" (#12914). Cap of one
+        # here: verse 28 fills it, verse 6 must still be listed.
+        from unittest import mock
+
+        from .scripture_graph import link_url, pages_for
+
+        for i in range(VERSE_FLOOR):
+            cite(self.book, 400 + i, "Romans 8:6")
+        from django.core.management import call_command
+
+        call_command("index_citations", "--all", verbosity=0)
+        url = link_url(pages_for(["Romans 8:6"])["Romans 8:6"])
+        self.assertEqual(url, "/scripture/romans/8/#v6")
+        with mock.patch("library.scripture_graph.VERSE_SPAN_CAP", 1):
+            res = self.client.get("/api/library/scripture/romans/8/")
+        numbers = [v["number"] for v in res.data["verses"]]
+        self.assertIn(6, numbers)
+        self.assertIn(28, numbers)
+
     def test_every_linkable_verse_really_serves(self):
         # The guard that matters: whatever the chapter page offers as a link
         # must resolve, or the build breaks on it.
