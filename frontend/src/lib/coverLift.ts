@@ -98,6 +98,7 @@ export const COVER_LIFT: Record<string, number> = {
 	'the-rise-and-progress-of-religion-in-the-soul': 1.35,
 	'the-shepherd-of-hermas': 1.15,
 	'the-spiritual-exercises': 1.15,
+	'torches-in-the-dark': 1.45,
 	'tukutendereza': 1.45,
 	'walking-with-god-in-genesis': 1.45,
 	'who-is-the-rich-man-that-shall-be-saved': 1.10,

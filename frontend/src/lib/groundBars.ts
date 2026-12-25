@@ -126,6 +126,7 @@ export const GROUND_BARS: Record<string, number> = {
 	'the-unselfishness-of-god': 0.110,
 	'the-way-to-god': 0.015,
 	'till-he-come': 0.040,
+	'torches-in-the-dark': 0.045,
 	'tukutendereza': 0.110,
 	'union-and-communion': 0.020,
 	'waiting-on-god': 0.020,

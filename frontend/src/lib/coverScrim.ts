@@ -233,6 +233,7 @@ export const COVER_SCRIM: Record<string, number> = {
 	'the-upper-room': 0.75,
 	'things-as-they-are': 0.45,
 	'to-autolycus': 0.60,
+	'torches-in-the-dark': 0.80,
 	'treatise-on-the-love-of-god': 0.65,
 	'treatises-of-cyprian': 0.65,
 	'tukutendereza': 0.30,

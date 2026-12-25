@@ -2963,6 +2963,14 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "winding through the valley, the palms of Jericho, and a shepherd’s staff left "
         "standing on the dark rock. No likeness.",
     ),
+    # Torches in the Dark (Those Who Called on His Name 4, 2026-12-26).
+    # Generator: scripts/original_grounds/those_who_called_on_his_name.py.
+    "torches-in-the-dark": Original(
+        "dd14f8fcd63fa3a5110214a07cb3d9669a3ff59b2328bf90762d33d8a2888272",
+        "Judges 7:16-20: a clay jar cracking open around a torch, with Gideon’s other "
+        "torches ringing the dark hills, and a ram’s horn lying in the grass. No "
+        "likeness.",
+    ),
     # From the River to the Mountain: Moses and Prayer (Those Who Called on His
     # Name 2, Ochorus Original, 2026-12-26): the burning bush below Horeb.
     # Generator: scripts/original_grounds/from_the_river_to_the_mountain.py.

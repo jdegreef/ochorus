@@ -68236,6 +68236,41 @@
 				480
 			]
 		},
+		"torches-in-the-dark": {
+			"ground": "97e73cb6ecddbba51f66debd98c45e16bd6c1e69ff6f7f7d07f4de7d8741332f",
+			"style": "originals",
+			"volume": "4",
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[289, 250, 311, 294],
+					[143, 328, 457, 404],
+					[169, 394, 431, 470]
+				],
+				"subtitle": [
+					[144, 528, 456, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
+		},
 		"treatise-on-grace": {
 			"ground": "d6b53b4250ac2410bd69234d546abbd076347855d0a45e794f0abb9fee3b2496",
 			"style": "enlightenment",

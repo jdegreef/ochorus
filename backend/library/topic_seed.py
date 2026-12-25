@@ -53,6 +53,7 @@ TOPICS = [
             "walking-with-god-in-genesis",
             "from-the-river-to-the-mountain",
             "from-sinai-to-nebo",
+            "torches-in-the-dark",
             "jesus-teacher-of-prayer",
             "devoted-to-prayer",
             "faithful-unto-death",
