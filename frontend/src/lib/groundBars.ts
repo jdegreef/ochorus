@@ -127,6 +127,7 @@ export const GROUND_BARS: Record<string, number> = {
 	'tukutendereza': 0.110,
 	'union-and-communion': 0.020,
 	'waiting-on-god': 0.020,
+	'walking-with-god-in-genesis': 0.020,
 	'watchman-nee-a-life': 0.040,
 	'who-is-the-rich-man-that-shall-be-saved': 0.025
 };

@@ -76135,6 +76135,41 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"walking-with-god-in-genesis": {
+			"ground": "d97fd6617a4567361e0a161074a951d01bd46fd2fbaaa8f1ea013993a3f980b8",
+			"style": "originals",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[292, 250, 308, 294],
+					[174, 328, 426, 404],
+					[165, 394, 435, 470]
+				],
+				"subtitle": [
+					[138, 528, 462, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
+		},
 		"watchman-nee-a-life": {
 			"ground": "f30ea137235a5c8b437bb14f76b35401fe9beead579df070d556d3bf84414386",
 			"style": "house",

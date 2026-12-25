@@ -50,6 +50,7 @@ TOPICS = [
             "key-teachings-of-e-m-bounds",
             "the-practice-of-the-presence-of-god",
             "the-prayers-jesus-learned",
+            "walking-with-god-in-genesis",
             "jesus-teacher-of-prayer",
             "devoted-to-prayer",
             "faithful-unto-death",

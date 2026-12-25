@@ -342,6 +342,23 @@
  }
 },
 {
+ "model": "library.series",
+ "fields": {
+  "slug": "those-who-called-on-his-name",
+  "title": "Those Who Called on His Name",
+  "description": "How the people of the Bible prayed, told in short chapters that follow their lives. Each chapter has one scene, one prayer and one lesson, then looks to Jesus, and ends with a prayer to make your own, one small thing to try and two questions to talk about. The first book, Walking with God, follows Adam, Noah and the patriarchs through Genesis.",
+  "sort_order": 180,
+  "audience": "adults",
+  "min_age": null,
+  "max_age": null,
+  "tagline": "Learning to pray from the people of the Bible.",
+  "verse_text": "They called out to the LORD, and he answered them",
+  "verse_ref": "Psalm 99:6",
+  "created_at": "2026-12-25T00:00:00Z",
+  "updated_at": "2026-12-25T00:00:00Z"
+ }
+},
+{
  "model": "library.seriestranslation",
  "fields": {
   "series": [

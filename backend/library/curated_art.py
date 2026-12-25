@@ -2955,6 +2955,16 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "the book's colour under a paper sun, and in front a mission house among the palms of Calabar, its doorway lit. "
         "No likeness.",
     ),
+    # Walking with God: Adam, Noah and the Patriarchs (Those Who Called on His
+    # Name 1, Ochorus Original, 2026-12-25): one walker, two lines of footprints.
+    # Generator: scripts/original_grounds/walking_with_god_in_genesis.py.
+    "walking-with-god-in-genesis": Original(
+        "d725a8847b3bf5525e0d6bf84ad1edb11985a86a89c2be27e537da4809889a24",
+        "Genesis 5:24, 'Enoch walked with God': a robed walker with a staff on a "
+        "desert flat before dawn, seen from behind, with two lines of footprints "
+        "running back toward the reader, one dark and one lit. No figure of God is "
+        "drawn, only the second trail. No likeness.",
+    ),
 }
 
 

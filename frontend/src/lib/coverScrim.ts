@@ -235,6 +235,7 @@ export const COVER_SCRIM: Record<string, number> = {
 	'treatises-of-cyprian': 0.65,
 	'tukutendereza': 0.30,
 	'unspoken-sermons': 0.75,
+	'walking-with-god-in-genesis': 0.80,
 	'watchman-nee-a-life': 0.65,
 	'way-into-holiest': 0.75,
 	'who-is-the-rich-man-that-shall-be-saved': 0.60,
