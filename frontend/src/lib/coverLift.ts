@@ -37,6 +37,7 @@ export const COVER_LIFT: Record<string, number> = {
 	'exhortation-to-the-heathen': 1.15,
 	'first-principles-of-the-reformation': 1.45,
 	'foxes-book-of-martyrs': 1.25,
+	'from-the-river-to-the-mountain': 1.45,
 	'generals-of-the-faith': 1.15,
 	'george-muller-of-bristol': 1.45,
 	'growing-in-wisdom': 1.45,

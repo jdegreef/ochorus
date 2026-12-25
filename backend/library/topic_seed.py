@@ -51,6 +51,7 @@ TOPICS = [
             "the-practice-of-the-presence-of-god",
             "the-prayers-jesus-learned",
             "walking-with-god-in-genesis",
+            "from-the-river-to-the-mountain",
             "jesus-teacher-of-prayer",
             "devoted-to-prayer",
             "faithful-unto-death",

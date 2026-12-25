@@ -2955,6 +2955,15 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "the book's colour under a paper sun, and in front a mission house among the palms of Calabar, its doorway lit. "
         "No likeness.",
     ),
+    # From the River to the Mountain: Moses and Prayer (Those Who Called on His
+    # Name 2, Ochorus Original, 2026-12-26): the burning bush below Horeb.
+    # Generator: scripts/original_grounds/from_the_river_to_the_mountain.py.
+    "from-the-river-to-the-mountain": Original(
+        "4b4d5a338161570a9ab6cc1febaf23dcc3ce67034b178e7575d295c566cc2f92",
+        "Exodus 3:2-5: a thorn bush burning at dusk with its leaves still green, a "
+        "pair of sandals set down beside it, Mount Horeb dark behind, and a silver "
+        "line of river far off. No figure and no likeness.",
+    ),
     # Walking with God: Adam, Noah and the Patriarchs (Those Who Called on His
     # Name 1, Ochorus Original, 2026-12-25): one walker, two lines of footprints.
     # Generator: scripts/original_grounds/walking_with_god_in_genesis.py.
