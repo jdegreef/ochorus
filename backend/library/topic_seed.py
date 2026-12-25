@@ -52,6 +52,7 @@ TOPICS = [
             "the-prayers-jesus-learned",
             "walking-with-god-in-genesis",
             "from-the-river-to-the-mountain",
+            "from-sinai-to-nebo",
             "jesus-teacher-of-prayer",
             "devoted-to-prayer",
             "faithful-unto-death",

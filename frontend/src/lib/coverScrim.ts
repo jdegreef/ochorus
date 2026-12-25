@@ -61,6 +61,7 @@ export const COVER_SCRIM: Record<string, number> = {
 	'first-epistle-of-clement': 0.65,
 	'first-principles-of-the-reformation': 0.75,
 	'foxes-book-of-martyrs': 0.35,
+	'from-sinai-to-nebo': 0.55,
 	'from-the-river-to-the-mountain': 0.80,
 	'generals-of-the-faith': 0.70,
 	'george-muller-of-bristol': 0.10,

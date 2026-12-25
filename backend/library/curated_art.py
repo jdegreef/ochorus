@@ -2955,6 +2955,14 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "the book's colour under a paper sun, and in front a mission house among the palms of Calabar, its doorway lit. "
         "No likeness.",
     ),
+    # From Sinai to Nebo (Those Who Called on His Name 3, 2026-12-26).
+    # Generator: scripts/original_grounds/those_who_called_on_his_name.py.
+    "from-sinai-to-nebo": Original(
+        "e06ead3f0c5060e36bcc5c2f1ccd616c4570ae3cc8e99f737fad5646cd1b61c2",
+        "Deuteronomy 34:1-4: the view from Mount Nebo at first light, with the Jordan "
+        "winding through the valley, the palms of Jericho, and a shepherd’s staff left "
+        "standing on the dark rock. No likeness.",
+    ),
     # From the River to the Mountain: Moses and Prayer (Those Who Called on His
     # Name 2, Ochorus Original, 2026-12-26): the burning bush below Horeb.
     # Generator: scripts/original_grounds/from_the_river_to_the_mountain.py.
