@@ -103,10 +103,10 @@ See also `backend/CLAUDE.md` and `frontend/CLAUDE.md`.
 - **French sermons quote OWB** (`owb-fr`; owner decision 2026-12-10): the five
   Segond-quoting sermons of #11371 were re-quoted. Other French works are
   unchanged.
-- **Arabic sermons quote OWB** (`owb-ar`; owner decision 2026-12-16): all 100
-  Arabic sermons were re-quoted from the Van Dyck. Arabic books are being
-  re-quoted to `owb-ar` one book per PR (owner decision 2026-12-17); until a
-  book's PR lands it still quotes the Van Dyck (`arb-vd`).
+- **Arabic quotes OWB everywhere** (`owb-ar`): all 100 Arabic sermons were
+  re-quoted from the Van Dyck (owner decision 2026-12-16), and so were all 108
+  Arabic books, one book per PR (owner decision 2026-12-17; the last, #12882,
+  merged 2026-12-18). New Arabic work quotes `owb-ar`, not the Van Dyck.
 
 ## The fixture (now a friendly edge)
 
