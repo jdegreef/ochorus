@@ -2978,6 +2978,13 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "1 Samuel 3:3-10: the lamp of God still burning in the temple at Shiloh in the "
         "hours before dawn, beside an empty sleeping mat. No likeness.",
     ),
+    # From the Fields to the Caves (Those Who Called on His Name 6, 2026-12-26).
+    # Generator: scripts/original_grounds/those_who_called_on_his_name.py.
+    "from-the-fields-to-the-caves": Original(
+        "12ec1e83ed4d74bd4b66c0a44d16b291deb46d324010ad892cc9ac621c9973fb",
+        "1 Samuel 16:11 and Psalm 23: David’s flock on the hills near Bethlehem under "
+        "the evening star, with a shepherd’s staff. No likeness.",
+    ),
     # From the River to the Mountain: Moses and Prayer (Those Who Called on His
     # Name 2, Ochorus Original, 2026-12-26): the burning bush below Horeb.
     # Generator: scripts/original_grounds/from_the_river_to_the_mountain.py.

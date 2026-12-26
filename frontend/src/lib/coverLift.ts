@@ -38,6 +38,7 @@ export const COVER_LIFT: Record<string, number> = {
 	'first-principles-of-the-reformation': 1.45,
 	'foxes-book-of-martyrs': 1.25,
 	'from-sinai-to-nebo': 1.15,
+	'from-the-fields-to-the-caves': 1.45,
 	'from-the-river-to-the-mountain': 1.45,
 	'generals-of-the-faith': 1.15,
 	'george-muller-of-bristol': 1.45,

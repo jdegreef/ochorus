@@ -55,6 +55,7 @@ TOPICS = [
             "from-sinai-to-nebo",
             "torches-in-the-dark",
             "your-servant-is-listening",
+            "from-the-fields-to-the-caves",
             "jesus-teacher-of-prayer",
             "devoted-to-prayer",
             "faithful-unto-death",

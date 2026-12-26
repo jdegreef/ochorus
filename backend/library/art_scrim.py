@@ -69,6 +69,7 @@ ART_SCRIM: dict[str, float] = {
     "first-principles-of-the-reformation": 0.75,
     "foxes-book-of-martyrs": 0.35,
     "from-sinai-to-nebo": 0.55,
+    "from-the-fields-to-the-caves": 0.80,
     "from-the-river-to-the-mountain": 0.80,
     "generals-of-the-faith": 0.70,
     "george-muller-of-bristol": 0.10,

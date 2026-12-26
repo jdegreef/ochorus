@@ -26376,6 +26376,41 @@
 				556
 			]
 		},
+		"from-the-fields-to-the-caves": {
+			"ground": "7b4170f8f35aab32c7af394d2c6ff4ad4086d09fe3315e35406f86d7257e8f83",
+			"style": "originals",
+			"volume": "6",
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[289, 250, 311, 294],
+					[67, 328, 533, 404],
+					[121, 394, 479, 470]
+				],
+				"subtitle": [
+					[115, 528, 485, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
+		},
 		"from-the-river-to-the-mountain": {
 			"ground": "85655b896ae776eebd5f065f7ddcfed62c4a539c006c3004f7c349278a9dafde",
 			"style": "originals",

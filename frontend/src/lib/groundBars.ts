@@ -51,6 +51,7 @@ export const GROUND_BARS: Record<string, number> = {
 	'fire-against-the-dark': 0.040,
 	'first-principles-of-the-reformation': 0.030,
 	'from-sinai-to-nebo': 0.050,
+	'from-the-fields-to-the-caves': 0.040,
 	'from-the-river-to-the-mountain': 0.070,
 	'george-muller-of-bristol': 0.110,
 	'gleanings-among-the-sheaves': 0.020,
