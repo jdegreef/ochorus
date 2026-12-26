@@ -3048,6 +3048,13 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "Luke 9:51: a pale road winding through hills at evening toward the lit city of "
         "Jerusalem, with olive trees beside it. No likeness.",
     ),
+    # The Cross and the Throne (Those Who Called on His Name 16, 2026-12-26).
+    # Generator: scripts/original_grounds/those_who_called_on_his_name.py.
+    "the-cross-and-the-throne": Original(
+        "e06e255191f72e400d5e572c27d1a35e96288ef51850b18f75127cb9ec71cd3a",
+        "Luke 24:2: an open tomb filled with light, the stone rolled aside, and three "
+        "empty crosses on the hill at sunrise. No likeness.",
+    ),
     # From the River to the Mountain: Moses and Prayer (Those Who Called on His
     # Name 2, Ochorus Original, 2026-12-26): the burning bush below Horeb.
     # Generator: scripts/original_grounds/from_the_river_to_the_mountain.py.

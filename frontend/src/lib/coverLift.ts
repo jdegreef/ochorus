@@ -87,6 +87,7 @@ export const COVER_LIFT: Record<string, number> = {
 	'the-big-story': 1.45,
 	'the-christians-secret-of-a-happy-life-4': 1.20,
 	'the-consolation-of-philosophy': 1.10,
+	'the-cross-and-the-throne': 1.35,
 	'the-crown-and-the-broken-heart': 1.45,
 	'the-death-of-death-in-the-death-of-christ': 1.45,
 	'the-divine-institutes': 1.20,

@@ -65,6 +65,7 @@ TOPICS = [
             "the-god-who-hears-her",
             "long-before-daylight",
             "on-the-road-to-jerusalem",
+            "the-cross-and-the-throne",
             "jesus-teacher-of-prayer",
             "devoted-to-prayer",
             "faithful-unto-death",

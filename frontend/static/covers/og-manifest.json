@@ -64212,6 +64212,42 @@
 				529
 			]
 		},
+		"the-cross-and-the-throne": {
+			"ground": "e8cf1b5d0c22600e112fcdcb455d0059a785c234344231b4c9d146a2caf7a0e8",
+			"style": "originals",
+			"volume": "16",
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.35,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[280, 236, 320, 280],
+					[87, 314, 513, 390],
+					[134, 380, 466, 456]
+				],
+				"subtitle": [
+					[162, 514, 438, 542],
+					[179, 542, 421, 570]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				224,
+				570
+			]
+		},
 		"the-crown-and-the-broken-heart": {
 			"ground": "f3fbecd36cf639555cb69e42bc5b803654b36a7ee5161495196dc0c154d9af55",
 			"style": "originals",
