@@ -322,6 +322,41 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"a-cloud-the-size-of-a-hand": {
+			"ground": "8c6720d941df369ff0992d47140cea0a22c1267b913741d34960d88e9b793913",
+			"style": "originals",
+			"volume": "9",
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.5,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[289, 250, 311, 294],
+					[127, 328, 473, 404],
+					[90, 394, 510, 470]
+				],
+				"subtitle": [
+					[173, 528, 427, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
+		},
 		"a-hidden-fire": {
 			"ground": "b1312f96232edaabdd1d5d794a3754b6b2824dc63e7667eca68bdc029dacee3c",
 			"style": "originals",

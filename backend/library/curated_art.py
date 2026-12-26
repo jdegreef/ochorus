@@ -2999,6 +2999,13 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "2 Kings 19:14: Hezekiah’s letter from the king of Assyria lying open on the "
         "temple floor beside a lamp. No likeness.",
     ),
+    # A Cloud the Size of a Hand (Those Who Called on His Name 9, 2026-12-26).
+    # Generator: scripts/original_grounds/those_who_called_on_his_name.py.
+    "a-cloud-the-size-of-a-hand": Original(
+        "07389cdee6face0ab52048a66ac65628b711685f785d2ac32cd2475fd77ab46f",
+        "1 Kings 18:44: a small cloud rising over the sea in the evening, seen from the "
+        "height of Mount Carmel. No likeness.",
+    ),
     # From the River to the Mountain: Moses and Prayer (Those Who Called on His
     # Name 2, Ochorus Original, 2026-12-26): the burning bush below Horeb.
     # Generator: scripts/original_grounds/from_the_river_to_the_mountain.py.

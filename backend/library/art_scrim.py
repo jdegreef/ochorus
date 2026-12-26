@@ -18,6 +18,7 @@ that draw a cover; `coverScrim.test.ts` fails if the two drift.
 
 ART_SCRIM: dict[str, float] = {
     "a-brand-plucked-from-the-fire": 0.75,
+    "a-cloud-the-size-of-a-hand": 0.50,
     "a-hidden-fire": 0.75,
     "a-lamp-for-the-road": 0.75,
     "a-practical-view-of-christianity": 0.50,
