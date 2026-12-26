@@ -41,6 +41,8 @@ class Pwa {
 
 	#waiting: ServiceWorker | null = null;
 	#reloading = false;
+	/** This tab asked a waiting worker to take over (applyUpdate). */
+	#applying = false;
 
 	init() {
 		if (!browser) return;
@@ -53,7 +55,18 @@ class Pwa {
 		if (dev || IS_APP || !('serviceWorker' in navigator)) return;
 
 		// A new worker took control → reload once so the fresh assets are used.
+		// Only when it REPLACED one: the worker claims its clients on activate
+		// (service-worker.ts), so a first-ever visit — a page no worker
+		// controlled — gets a controllerchange too, a few seconds in, once the
+		// install has cached the shell. That page already runs this build, yet it
+		// reloaded under the newcomer: scroll lost, a half-typed search wiped.
+		// Once claimed, a later change IS a replacement (an update another tab
+		// applied, say), so only that first claim is passed over.
+		let controlled = !!navigator.serviceWorker.controller;
 		navigator.serviceWorker.addEventListener('controllerchange', () => {
+			const firstClaim = !controlled;
+			controlled = true;
+			if (firstClaim && !this.#applying) return;
 			if (this.#reloading) return;
 			this.#reloading = true;
 			location.reload();
@@ -132,6 +145,7 @@ class Pwa {
 	/** Apply the waiting update; the controllerchange handler reloads the page. */
 	applyUpdate() {
 		this.updateReady = false;
+		this.#applying = true;
 		if (this.#waiting) this.#waiting.postMessage({ type: 'SKIP_WAITING' });
 		else location.reload();
 	}

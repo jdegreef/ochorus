@@ -967,6 +967,19 @@
 					{/each}
 				</div>
 			</div>
+		{:else if !searchError && (hydrated ? stale && !scope && q.trim().length >= minQueryLength(getLang()) : true)}
+			<!-- The row's room while the first answer for a query lands: it only
+			     mounts once there are facets, so the pinned bar grew by a row and
+			     shoved the results down ~55px on every searched page load. Before
+			     hydration the prerendered page can't see the query, so the boot
+			     script flags one (app.html data-search-q) and only then is it held.
+			     Not inside a scope ("search this book"): that answer is nearly
+			     always one kind, which draws no tabs, so a held row would collapse. -->
+			<div class="search-tabs tabs-hold mt-3 lg:max-w-3xl" class:pre={!hydrated} aria-hidden="true">
+				<div class="tab-strip flex gap-1">
+					<span class="subnav-link subnav-link-tight invisible">{t('search.filterByType')}</span>
+				</div>
+			</div>
 		{/if}
 	</div>
 
@@ -1404,6 +1417,12 @@
 	}
 	.search-tabs.is-stale {
 		opacity: 0.55;
+	}
+	.tabs-hold.pre {
+		display: none;
+	}
+	:global(html[data-search-q]) .tabs-hold.pre {
+		display: block;
 	}
 	/* The top result: one soft ground, no border (boxless, like the shelves). */
 	.top-result {

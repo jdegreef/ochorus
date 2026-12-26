@@ -136,7 +136,7 @@
 			{/if}
 		</div>
 	{:else}
-		<a href={withSource(localizeHref(loginHref), 'header')} use:seenOnView={'header'} class="account-signin btn btn-sm btn-primary hover:no-underline">
+		<a href={withSource(localizeHref(loginHref), 'header')} use:seenOnView={'header'} class="account-signin btn btn-sm btn-primary whitespace-nowrap hover:no-underline">
 			{t('account.signIn')}
 		</a>
 	{/if}

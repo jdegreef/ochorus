@@ -311,6 +311,10 @@
 		}
 		.sotd-title {
 			font-size: var(--fs-h2);
+			/* Two lines held: a narrow box (a phone, the rail) wraps most titles
+			   to two, and the placeholder's one bar left everything under the
+			   band to jump ~27px down when the pick landed. */
+			min-height: 2.2em;
 		}
 		.sotd-band :global(.sotd-face) {
 			width: 4rem;

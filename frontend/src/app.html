@@ -188,6 +188,30 @@
 					}
 				}
 			} catch (e) {}
+			// A search page opened on a query (and not inside a scope, whose answer
+			// is one kind): its type tabs will mount, so the prerendered page holds
+			// their row (src/routes/search .tabs-hold).
+			if (
+				/(^|\/)search\/?$/.test(location.pathname) &&
+				/[?&]q=[^&]/.test(location.search) &&
+				!/[?&]scope=[^&]/.test(location.search)
+			)
+				document.documentElement.setAttribute('data-search-q', '');
+			try {
+				// A chapter that will open in page mode (stored, or the wide-screen
+				// default for a reader who never chose — $lib/readerPrefs, at its
+				// READER_PREFS_KEY and WIDE_SCREEN_MIN). The chapter is prerendered as
+				// one scrolling column; page mode is the app's, so on a desktop the
+				// text painted narrow and then snapped to the two-column spread on
+				// hydration (a 0.17 layout shift on every chapter). Flagged here, the
+				// article is held invisible until the chapter has mounted (app.css,
+				// data-reader-ready). Same chapter test as $lib/earlyResume.
+				if (/\/books\/[^/]+\/(?:modern\/)?(\d+|introduction|conclusion)\/?$/.test(location.pathname)) {
+					var rp = JSON.parse(localStorage.getItem('ochorus:reader-prefs') || '{}') || {};
+					if (rp.paged === true || (rp.paged !== false && window.innerWidth >= 1024))
+						document.documentElement.setAttribute('data-reader-paged', '');
+				}
+			} catch (e) {}
 			// Chrome fires its install offer once, early — often before the app has
 			// mounted. Hold it for $lib/install.svelte.ts so it isn't missed, and so
 			// Chrome's own mini-infobar doesn't appear at a random moment.
