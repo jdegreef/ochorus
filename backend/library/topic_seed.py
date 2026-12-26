@@ -60,6 +60,8 @@ TOPICS = [
             "spread-before-the-lord",
             "a-cloud-the-size-of-a-hand",
             "on-the-watchtower",
+            "windows-toward-jerusalem",
+            "the-long-way-home",
             "jesus-teacher-of-prayer",
             "devoted-to-prayer",
             "faithful-unto-death",

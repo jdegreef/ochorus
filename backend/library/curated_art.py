@@ -3013,6 +3013,20 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "Habakkuk 2:1: a watchtower on a hill at dusk with a lamp in its window, and a "
         "small town beyond. No likeness.",
     ),
+    # Windows Toward Jerusalem (Those Who Called on His Name 11, 2026-12-26).
+    # Generator: scripts/original_grounds/those_who_called_on_his_name.py.
+    "windows-toward-jerusalem": Original(
+        "37835d356d2121af06d1423bbf7da07e9340eaf95bfa70c65aca92b1f0a538cf",
+        "Daniel 6:10: an open window looking toward a city, and two lions lying in the "
+        "shadows below. No likeness.",
+    ),
+    # The Long Way Home (Those Who Called on His Name 12, 2026-12-26).
+    # Generator: scripts/original_grounds/those_who_called_on_his_name.py.
+    "the-long-way-home": Original(
+        "b5698bc9d12d03d4e845323c2fabbe28958cc2b1c22619ecb7b9cb551fcfad29",
+        "Nehemiah 4:21: a half-built wall under the stars, with a builder’s lantern and "
+        "trowel, and the city beyond. No likeness.",
+    ),
     # From the River to the Mountain: Moses and Prayer (Those Who Called on His
     # Name 2, Ochorus Original, 2026-12-26): the burning bush below Horeb.
     # Generator: scripts/original_grounds/from_the_river_to_the_mountain.py.

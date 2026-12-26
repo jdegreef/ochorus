@@ -96,6 +96,7 @@ export const COVER_LIFT: Record<string, number> = {
 	'the-grace-and-duty-of-being-spiritually-minded': 1.10,
 	'the-idea-of-a-university': 1.30,
 	'the-instructor': 1.20,
+	'the-long-way-home': 1.45,
 	'the-practice-of-the-presence-of-god': 1.45,
 	'the-practice-of-the-presence-of-god-children': 1.45,
 	'the-rent-veil': 1.10,
@@ -106,6 +107,7 @@ export const COVER_LIFT: Record<string, number> = {
 	'tukutendereza': 1.45,
 	'walking-with-god-in-genesis': 1.45,
 	'who-is-the-rich-man-that-shall-be-saved': 1.10,
+	'windows-toward-jerusalem': 1.45,
 	'your-servant-is-listening': 1.45,
 };
 

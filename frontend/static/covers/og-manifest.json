@@ -65047,6 +65047,41 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"the-long-way-home": {
+			"ground": "ef419409b8e49aa30df3625ff0fd7ff9f965c4ccf71cafdedde1dd4ed5b0269a",
+			"style": "originals",
+			"volume": "12",
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[280, 250, 320, 294],
+					[160, 328, 440, 404],
+					[137, 394, 463, 470]
+				],
+				"subtitle": [
+					[119, 528, 481, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
+		},
 		"the-lords-prayer": {
 			"ground": "3498dd3657f5c74657027651a372144c142d9a15d7a6d6cfa73a6ca0f57d1374",
 			"style": "press",
@@ -76583,6 +76618,42 @@
 			"middle": [
 				301,
 				494
+			]
+		},
+		"windows-toward-jerusalem": {
+			"ground": "60fd25e1ab7c727ca545efa4a8409f8fff1b05ed0ee38dac70e2742ed0aa5d7a",
+			"style": "originals",
+			"volume": "11",
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.45,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[283, 217, 317, 261],
+					[160, 295, 440, 371],
+					[184, 361, 416, 437],
+					[143, 427, 457, 503]
+				],
+				"subtitle": [
+					[206, 562, 394, 590]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				205,
+				590
 			]
 		},
 		"with-and-without-christ": {

@@ -121,6 +121,7 @@ export const GROUND_BARS: Record<string, number> = {
 	'the-idea-of-a-university': 0.040,
 	'the-jerusalem-sinner-saved': 0.030,
 	'the-life-of-god-in-the-soul-of-man': 0.020,
+	'the-long-way-home': 0.065,
 	'the-practice-of-the-presence-of-god': 0.110,
 	'the-princess-and-the-goblin': 0.110,
 	'the-reformed-pastor': 0.040,
@@ -138,6 +139,7 @@ export const GROUND_BARS: Record<string, number> = {
 	'walking-with-god-in-genesis': 0.020,
 	'watchman-nee-a-life': 0.040,
 	'who-is-the-rich-man-that-shall-be-saved': 0.025,
+	'windows-toward-jerusalem': 0.110,
 	'your-servant-is-listening': 0.110
 };
 
