@@ -7,6 +7,7 @@
 	import { offerFinish } from '$lib/progress';
 	import { localizeHref } from '$lib/href';
 	import { getLang } from '$lib/lang.svelte';
+	import { longDate } from '$lib/longDate';
 	import { hydrateSrc } from '$lib/hydrateSrc';
 	import { i18n } from '$lib/i18n.svelte';
 	import { feastDay, liturgicalSeason, SEASON_COLOUR, seasonLabelKey } from '$lib/liturgical';
@@ -90,8 +91,7 @@
 	// first (as their own calendars print it), the civil one after it.
 	const today = $derived.by(() => {
 		const lang = getLang();
-		const civil = new Intl.DateTimeFormat(lang, { weekday: 'long', day: 'numeric', month: 'long' });
-		if (lang !== 'am' || tradition !== 'ethiopian') return civil.format(now);
+		if (lang !== 'am' || tradition !== 'ethiopian') return longDate(now, lang);
 		const ethiopic = new Intl.DateTimeFormat('am-u-ca-ethiopic', { weekday: 'long', day: 'numeric', month: 'long' });
 		const short = new Intl.DateTimeFormat('am', { day: 'numeric', month: 'short' });
 		return `${ethiopic.format(now)} (${short.format(now)})`;

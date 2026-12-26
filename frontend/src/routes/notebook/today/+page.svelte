@@ -8,6 +8,7 @@
 	import { readJSON, writeJSON } from '$lib/persisted';
 	import { DAILY_DRAFT_KEY } from '$lib/reading-schema';
 	import { localToday } from '$lib/streak';
+	import { longDate } from '$lib/longDate';
 	import { lookupScripture, type ScriptureResult } from '$lib/scripture.svelte';
 	import { appendPhrase, dictation } from '$lib/dictation.svelte';
 	import DictateButton from '$lib/components/notebook/DictateButton.svelte';
@@ -109,7 +110,7 @@
 
 	onDestroy(() => dictation.stop());
 
-	const longDate = new Date().toLocaleDateString(locale, { weekday: 'long', day: 'numeric', month: 'long' });
+	const todayLabel = longDate(new Date(), locale);
 </script>
 
 <svelte:head><title>{t('notebook.dailyTitle')} — Ochorus</title><meta name="robots" content="noindex" /></svelte:head>
@@ -127,7 +128,7 @@
 			</div>
 		{:else}
 			<header class="mb-5 text-center">
-				<p class="text-small text-muted">{longDate} · <span class="streak">{m.notebook_daily_day_n({ n: String(dayNumber) })}</span></p>
+				<p class="text-small text-muted">{todayLabel} · <span class="streak">{m.notebook_daily_day_n({ n: String(dayNumber) })}</span></p>
 				<h1 class="text-h1 mt-1">{t('notebook.dailyTitle')}</h1>
 			</header>
 

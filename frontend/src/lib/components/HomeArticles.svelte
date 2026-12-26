@@ -3,6 +3,7 @@
 	import { listArticles, type ArticleSummary } from '$lib/library-public';
 	import { localDayNumber, pickDailyArticles } from '$lib/dailyArticles';
 	import { getLang } from '$lib/lang.svelte';
+	import { longDate } from '$lib/longDate';
 	import { readingTime } from '$lib/reading';
 	import { i18n } from '$lib/i18n.svelte';
 	import { localizeHref } from '$lib/href';
@@ -38,7 +39,7 @@
 		if (localDayNumber(now) === pickedDay) return;
 		pickedDay = localDayNumber(now);
 		picks = pickDailyArticles(shelf, now, COUNT, GUIDE_CAP);
-		dateLabel = now.toLocaleDateString(getLang(), { weekday: 'long', day: 'numeric', month: 'long' });
+		dateLabel = longDate(now, getLang());
 	}
 
 	onMount(() => {

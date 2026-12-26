@@ -3,6 +3,7 @@
 	import { getDailyShelf, type DailyEntry } from '$lib/library-public';
 	import { dateKey } from '$lib/dailyDate';
 	import { getLang } from '$lib/lang.svelte';
+	import { longDate } from '$lib/longDate';
 	import { contentLang } from '$lib/reading';
 	import { i18n } from '$lib/i18n.svelte';
 	import { localizeHref } from '$lib/href';
@@ -42,7 +43,7 @@
 		const key = dateKey(now);
 		if (key === pickedFor) return;
 		pickedFor = key;
-		dateLabel = now.toLocaleDateString(getLang(), { weekday: 'long', day: 'numeric', month: 'long' });
+		dateLabel = longDate(now, getLang());
 		getDailyShelf(key, getLang())
 			.then((r) => {
 				readings = r.readings;

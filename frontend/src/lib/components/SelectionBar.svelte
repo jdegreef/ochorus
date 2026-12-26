@@ -9,6 +9,7 @@
 	import { onBack, share as shareSheet } from '$lib/platform';
 	import { clampPopoverLeft, HEADER_OFFSET } from '$lib/reading';
 	import type { Segment } from '$lib/marks.svelte';
+	import { publishHeight } from '$lib/actions/publishHeight';
 	import { portal } from '$lib/actions/portal';
 
 	/**
@@ -341,6 +342,7 @@
 		bind:this={bar}
 		class="selbar"
 		use:portal
+		use:publishHeight={'--selbar-h'}
 		class:below
 		class:docked={touch}
 		style={touch ? undefined : `top: ${top}px; left: ${left}px`}

@@ -180,10 +180,15 @@
 		   Listen bar, so clear whichever is up — plus any bar docked ON TOP of
 		   that, which publishes its height as --dockbar-h (use:publishHeight;
 		   ReadBar, the book and plan pages' phone read bar), whose button the pill
-		   would cover. */
+		   would cover. The reader's own bottom bar (--foot-h, safe area included)
+		   counts too: the welcome card sat on its Previous, Aa and Next. */
 		bottom: calc(
-			1rem + max(env(safe-area-inset-bottom) + var(--listenbar-h, 0px), var(--tabbar-h, 0px)) +
-				var(--dockbar-h, 0px)
+			1rem +
+				max(
+					env(safe-area-inset-bottom) + var(--listenbar-h, 0px),
+					var(--tabbar-h, 0px),
+					var(--foot-h, 0px)
+				) + var(--dockbar-h, 0px) + var(--selbar-clear, 0px)
 		);
 		z-index: var(--z-toast);
 		display: flex;
@@ -191,6 +196,11 @@
 		align-items: flex-end;
 		gap: 0.5rem;
 		pointer-events: none;
+	}
+	/* On touch a selection's bar docks just above the reader's bottom bar, where
+	   the stack now sits: stand on top of it, not over its buttons. */
+	:global(body:has(.selbar.docked)) .pwa-stack {
+		--selbar-clear: calc(var(--selbar-h, 0px) + 0.5rem);
 	}
 	.pwa-pill,
 	.pwa-toast {
@@ -255,8 +265,9 @@
 		}
 	}
 	/* A drawer or sheet (the reader's Contents, Text settings) owns the screen:
-	   the card would otherwise sit on top of its list. */
-	:global(body:has(.drawer-panel)) .midbook {
+	   the card would otherwise sit on top of its list. So does a verse, a
+	   definition or a selection's bar the reader has just asked for. */
+	:global(body:has(.drawer-panel, .scripture-pop, .define-pop, .selbar)) .midbook {
 		display: none;
 	}
 	.install {

@@ -1063,7 +1063,7 @@
 				     (Share, Give) and look inside (Search). Share and Search are icon-only on
 				     desktop (`.icon-in-row`); when narrow the `.action-strip` becomes design
 				     B's labelled icon strip. -->
-				<div class="action-strip mt-3">
+				<div class="action-strip-box mt-3"><div class="action-strip">
 					<FavoriteButton kind="book" slug={book.slug} showLabel />
 					<AddToShelfButton slug={book.slug} shortLabel />
 					<BookDownloadMenu {book} />
@@ -1085,7 +1085,7 @@
 						<Icon name="search" size={16} />
 						<span class="btn-label">{t('nav.search')}</span>
 					</a>
-				</div>
+				</div></div>
 				<!-- Admins only (reporting:view opens the page; the API gates it too).
 				     English, like the admin it leads to. Outside the strip, which is
 				     the reader's row of five. -->

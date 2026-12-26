@@ -409,7 +409,7 @@
 						<h2 id="from-reading" class="text-h2">{t('notebook.fromReading')}</h2>
 						<!-- Colours only make sense where highlights show. -->
 						{#if readingView !== 'bookmarks'}
-							<div class="flex items-center gap-2" role="group" aria-label={t('notebook.filterColor')}>
+							<div class="flex flex-wrap items-center gap-x-1 gap-y-2 sm:gap-x-2" role="group" aria-label={t('notebook.filterColor')}>
 								<button
 									class="chip"
 									class:active={colorFilter === ''}

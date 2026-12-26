@@ -2458,7 +2458,7 @@
 		{/if}
 
 		<p class="eyebrow chapter-kicker mb-1 text-muted">
-			{#if chapter.part}<span lang={contentLang(language)}>{chapter.part.title}</span>{' · '}{/if}{#if kickerNumber !== null}{t('continue.chapter')} {kickerNumber} · {/if}{readingTime(chapter.word_count)}
+			{#if chapter.part}<span lang={contentLang(language)}>{chapter.part.title}</span>{' · '}{/if}{#if kickerNumber !== null}{t('continue.chapter')} {kickerNumber}{' · '}{/if}{readingTime(chapter.word_count)}
 			{#if listen.offered}
 				· {listenTime(chapter.word_count, listen.rate)}
 			{/if}

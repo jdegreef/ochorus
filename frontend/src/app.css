@@ -468,6 +468,7 @@
 
 :root[data-theme='light'] {
 	--bg: #faf6ef;
+	--season-white-tint: 22%;
 	--surface: #ffffff;
 	--surface-2: #f4eee3;
 	--text: #221c15;
@@ -509,6 +510,7 @@
    indigo accent so links/buttons stay recognisable. */
 :root[data-theme='sepia'] {
 	--bg: #f4ecd8;
+	--season-white-tint: 22%;
 	--surface: #fbf5e6;
 	--surface-2: #ece0c8;
 	--text: #40331f;
@@ -605,6 +607,10 @@
 	   season's NAME is the information), and always on the hero's dark scrim. */
 	--season-violet: #a98be0;
 	--season-white: #f6ecd2;
+	/* How much of it the Today card takes at Christmas and Easter. A breath on
+	   lamplight, where 22% of a cream turned the card mid-brown and its small
+	   text fell to 3.4:1; the paper themes set their own below. */
+	--season-white-tint: 5%;
 	--season-red: #e0625a;
 	--season-green: #86c08f;
 	/* A Christmas gift's ribbon and bow (routes/gift): decoration on the card's
@@ -2450,6 +2456,22 @@ nav.appnav .navsearch.navsearch-away {
 		position: absolute;
 		inset-block: min(0px, calc((100% - 2.75rem) / 2));
 		inset-inline: min(0px, calc((100% - 2.75rem) / 2));
+	}
+}
+
+/* The book page's action strip scrolls sideways when it is narrow (see
+   .action-strip), and a scroll box clips whatever is positioned inside it: the
+   Shelf menu, and Download's and Share's dropdowns from 640px, opened where
+   nobody could see them. So there the menus hang from the box AROUND the strip
+   (.action-strip-box), which doesn't scroll, not from their own buttons;
+   `menuShift` measures from whichever box that is. Unlayered, to outrank the
+   `.relative` utility and ShareButton's scoped rule. */
+.action-strip-box {
+	position: relative;
+}
+@container action-host (max-width: 559.98px) {
+	.action-host .action-strip :is(.relative, .share-wrap) {
+		position: static;
 	}
 }
 

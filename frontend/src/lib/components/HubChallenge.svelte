@@ -59,6 +59,9 @@
 	const name = $derived(splitSeriesTitle(series.title).name);
 	const meta = $derived(seriesMeta(series.slug));
 	const days = $derived(String(challenge.days));
+	// "30-day" stays on one line: a word joiner after the hyphen, not U+2011,
+	// which the display face may lack.
+	const noHyphenBreak = (s: string) => s.replace(/-/g, '-\u2060');
 	const dayLabel = $derived(
 		t('audience.challengeDay').replace('%d%', String(place?.day ?? 0)).replace('%n%', days)
 	);
@@ -74,7 +77,7 @@
 			<h2 id="challenge-heading" class="mt-1 font-display text-h2 font-semibold leading-tight">
 				{place.done
 					? t('audience.challengeDone')
-					: t('audience.challengeTitle').replace('%n%', days)}
+					: noHyphenBreak(t('audience.challengeTitle').replace('%n%', days))}
 			</h2>
 			<p class="mt-2 max-w-xl text-small text-muted">
 				{place.done

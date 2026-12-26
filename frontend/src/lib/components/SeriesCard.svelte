@@ -9,13 +9,16 @@
 		seriesProgress,
 		splitSeriesTitle,
 		cardLanguages,
-		seriesOrder
+		seriesOrder,
+		numeral,
+		volumeLabel
 	} from '$lib/series';
 	import { contentLang, readingMinutes } from '$lib/reading';
 	import { getLang, localeName } from '$lib/lang.svelte';
 	import { i18n } from '$lib/i18n.svelte';
 	import { localizeHref } from '$lib/href';
 	import { seriesMeta } from '$lib/emblemNames';
+	import { UNNUMBERED_SERIES } from '$lib/coverStyles';
 	import { seriesAges } from '$lib/series';
 	import SeriesSegments from './SeriesSegments.svelte';
 	import ShelfCard from './ShelfCard.svelte';
@@ -125,6 +128,15 @@
 					'')
 			: ''
 	);
+	// The next book's number, in a series read in order. The button then says
+	// "Start with Book 1" — whole on a phone, where the title was cut off after
+	// repeating the series' name ("Tell Me the Story – Book 1: In the …"). Null
+	// (the title is used) in a collection, and past the four books the fan carries.
+	const nextNumber = $derived(
+		next && series.ordered && !UNNUMBERED_SERIES.has(series.slug)
+			? (series.covers.find((c) => c.slug === next.book.slug)?.series_position ?? null)
+			: null
+	);
 	// The book list: every volume with its stage, once progress is read.
 	const bookList = $derived(
 		!compact && series.titles?.length === slugs.length
@@ -231,7 +243,11 @@
 		<a class="btn btn-sm btn-ghost max-w-full" href={localizeHref(`/books/${next.book.slug}`)}>
 			<!-- The verb holds its line; the title gives way (truncates) on a phone. -->
 			<span class="shrink-0 whitespace-nowrap">
-				{#if continuing}
+				{#if nextNumber && continuing}
+					{`${t('plans.continue')} · ${volumeLabel(nextNumber, getLang())}`}
+				{:else if nextNumber}
+					{t('originals.startSeries').replace('%n%', numeral(nextNumber, getLang()))}
+				{:else if continuing}
 					{t('plans.continue')}
 				{:else if nextTitle}
 					{t('author.startWith')}
@@ -239,7 +255,7 @@
 					{t('book.beginReading')}
 				{/if}
 			</span>
-			{#if nextTitle}<span class="truncate" dir="auto">{nextTitle}</span>{/if}
+			{#if nextTitle && !nextNumber}<span class="truncate" dir="auto">{nextTitle}</span>{/if}
 		</a>
 	{:else if hasAction}
 		<p class="text-small text-muted">{t('series.allRead')}</p>
@@ -313,6 +329,8 @@
 		.companion {
 			display: inline-flex;
 			align-items: center;
+			/* Flex drops the space before the companion's arrow. */
+			gap: 0.3em;
 			min-height: 2rem;
 		}
 		.book-list li {
