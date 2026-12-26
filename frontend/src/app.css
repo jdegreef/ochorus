@@ -1401,6 +1401,15 @@ html[data-home-for='member']:not([data-home-ready]) .home-root > :not(.home-wait
 .home-wait {
 	display: none;
 }
+/* A chapter that opens in page mode (`data-reader-paged`, set by the app.html
+   boot script): the prerendered article is the scrolling column, so it is
+   held invisible until the chapter route has mounted and laid out the
+   spread (`data-reader-ready`) rather than painting narrow and snapping
+   wide. The same 3 s safety net as the home page's hold. */
+html[data-reader-paged]:not([data-reader-ready]) article.reading-article {
+	visibility: hidden;
+	animation: home-reveal 0s 3s forwards;
+}
 html[data-home-for='member']:not([data-home-ready]) .home-wait {
 	display: block;
 	position: absolute;

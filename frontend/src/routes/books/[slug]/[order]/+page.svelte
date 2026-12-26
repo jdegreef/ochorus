@@ -371,6 +371,13 @@
 	onMount(() => {
 		const wantsModern = new URLSearchParams(location.search).get('edition') === 'modern';
 		if (wantsModern && edition !== 'modern') invalidateAll();
+		// Mounted: the article now has its real layout (page mode's spread, if
+		// it is on). Release the boot flag's hold (app.html data-reader-paged,
+		// app.css) a frame later, once this render is on the page.
+		const id = requestAnimationFrame(() =>
+			document.documentElement.setAttribute('data-reader-ready', '')
+		);
+		return () => cancelAnimationFrame(id);
 	});
 
 	let tocOpen = $state(false);
