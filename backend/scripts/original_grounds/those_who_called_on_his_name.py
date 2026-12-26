@@ -1,5 +1,8 @@
 """The grounds for Those Who Called on His Name, books 3 to 18 (2026-12-25).
 
+RETIRED 2026-12-26: the series now wears worded leather covers, drawn by
+`frontend/scripts/those-who-called-covers.mjs`. Kept as the receipt for the scenes.
+
     python3 backend/scripts/original_grounds/those_who_called_on_his_name.py OUTDIR [SLUG ...]
 
 One small scene from each book, drawn in the same hand: a night or half-light

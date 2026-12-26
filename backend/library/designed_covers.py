@@ -87,6 +87,8 @@ from typing import NamedTuple
 #: committed file. Add an entry when you add a cover; change one only when you
 #: mean to replace the artwork.
 DESIGNED: dict[str, str] = {
+    "/covers/a-cloud-the-size-of-a-hand.jpg":
+        "524677f9f2555b9940844e6cfe660adb3756709d99b32188c29363b89a4eaac2",
     "/covers/a-retrospect-children.jpg":
         "df182354203c95fb652f66605aca61511ebf76b1c2f3a4f1dc4930249cfde4c7",
     "/covers/a-retrospect-teens.jpg":
@@ -101,6 +103,12 @@ DESIGNED: dict[str, str] = {
         "818722e5ec6ae8ad955eb88481552b54c8822084238e62af8957274f18a54fe4",
     "/covers/feasting-at-the-table.jpg":
         "75428579274b21090f44604464e1608fa54321307892f01791ac7b1f46a28713",
+    "/covers/from-sinai-to-nebo.jpg":
+        "7b70d6c7d59081068bf88baa8fffcf2b616e8ab56c7e5cc64145530d2b01b47d",
+    "/covers/from-the-fields-to-the-caves.jpg":
+        "aec0ed97120ee25a1221057f9ab976990fd7cf6c9d5681ef84786af540578653",
+    "/covers/from-the-river-to-the-mountain.jpg":
+        "4755011203dc059d2796ab5230792c54a17cedb497d79350b8df3ae3fd84bf18",
     "/covers/godliness.jpg":
         "50b72ef83e3f24780d1274148d034ea55317bb5c2d36c1b339d2213c80593dd1",
     "/covers/great-things.jpg":
@@ -113,6 +121,8 @@ DESIGNED: dict[str, str] = {
         "d1a0e7653d874c4df65e1a37e4963724028584faa66ce51d69892acdfa6cc997",
     "/covers/jesus-himself-2.jpg":
         "e40e84e7b60120827a09351a7dc152c7d78a7bab62246cb50382f825ebd29c13",
+    "/covers/long-before-daylight.jpg":
+        "e6420c921ef58d41f986ea0253c315782331b9780a791ca802bd252367e58601",
     "/covers/lord-teach-us-to-pray-2.jpg":
         "d1a60e268eb163232e075407d5b3ca24ee2caf70b056dce1f02ad048117c6da0",
     "/covers/men-and-women-who-gave-everything-2.jpg":
@@ -123,6 +133,10 @@ DESIGNED: dict[str, str] = {
         "46b871cd0fe570bf38f6f6fe628064d7643d5d5baee2f77777331c347fd4ab99",
     "/covers/men-who-tended-the-flock-2.jpg":
         "e051d1a0e83eb33f8254ef9a68fbe79c2cc6f0ba3b271a0a10de15a77a5eb1b5",
+    "/covers/on-the-road-to-jerusalem.jpg":
+        "25be33368aa2ae22f3deb250f28dd16f273269e49492cb4ceaf9c41b119e1f4b",
+    "/covers/on-the-watchtower.jpg":
+        "4547e80301a825b8fa173bd6aeaa5aba716ee5ce396ed342733a8d0b76588929",
     "/covers/pilgrims-progress-children.jpg":
         "9250c3a997cdeff08f92539bc745ab5ee7adb483788d16e610c2b924125c98fe",
     "/covers/pilgrims-progress-teens.jpg":
@@ -133,8 +147,12 @@ DESIGNED: dict[str, str] = {
         "f3659ad885cb95c3bf8f0d954d45c078c709674407fd560fcc4cf96d1bd60554",
     "/covers/rise-up-men-of-god-2.jpg":
         "183c80450cd76f8c3522bdae6a8ca1490896ba71656cefbd645b741387237d31",
+    "/covers/singing-at-midnight.jpg":
+        "5a2c723cfc42f8ffd11638231c956cad1b395d2ddc94eda331acc99d59e93ea8",
     "/covers/soar-like-the-eagle-3.jpg":
         "2db8925dd6782464cd895d241508324b7955d9678acf8f6afd33d4c4a5d2c107",
+    "/covers/spread-before-the-lord.jpg":
+        "025179821007bdf123e30f4a45422ca00847c86a6045c1ad002debf5cfcc375f",
     "/covers/stepping-stones-2.jpg":
         "f3564c524858961bbe55d4a7b900f70b88589a349ca8ad56f9b94ef92bce15da",
     "/covers/talks-to-the-farmer-teens.jpg":
@@ -143,8 +161,16 @@ DESIGNED: dict[str, str] = {
         "120ca61d19bce6c692bc1bc8c9eecc38543224945496fbb427f0c1ecdbf6ed48",
     "/covers/the-christians-secret-of-a-happy-life-4.jpg":
         "d9b9836cb2eaa1cd8d669cb3f2fc880ed884c0ab020e13afb7fde2e6ea2685e5",
+    "/covers/the-cross-and-the-throne.jpg":
+        "7c79df516b7ea92caead7c94eddee1967eaaff9c4aee5dddd7a25498629d0424",
+    "/covers/the-crown-and-the-broken-heart.jpg":
+        "f44c0113fcedc7f983c271228a913ab64e1468a559643e6f222e8dcbcd0322e6",
     "/covers/the-god-of-all-comfort.jpg":
         "d2917c2f827ac26b0570ef7995dfe2c7bc0560ad81e4ccf1937dbc265b1a9dcd",
+    "/covers/the-god-who-hears-her.jpg":
+        "120b3854e6b9b9a5180933a9e46117c5fcbd4ab865e5c9dfac5ef138d9a43483",
+    "/covers/the-house-where-they-prayed.jpg":
+        "d69e4d03353442265eefbfeebb17604658b62a4294757a0b604184142b8a23f1",
     "/covers/the-inner-chamber.jpg":
         "524abc40f0fb242aaba695875851382a6d98481799a6178304d47c8befbde671",
     "/covers/the-key-in-my-hand.jpg":
@@ -153,6 +179,8 @@ DESIGNED: dict[str, str] = {
         "71984f6a7041ad1bd19388512f88044e57e62efc49823a2f38bc2c2c7e834ba1",
     "/covers/the-life-of-trust-teens.jpg":
         "65c2b20e3fa9bdd79b0ae99354579b4a81ade87f573cba9e7d9db495bbe892cf",
+    "/covers/the-long-way-home.jpg":
+        "09815613f48b8542cbda8d691d76c808c2a5610d76e7e17afea2189d84013357",
     "/covers/the-masters-indwelling.jpg":
         "389d6f2248dd21120d79be7def954bebe8ed895a93b0517eefa45e6ee8715949",
     "/covers/the-person-and-work-of-the-holy-spirit.jpg":
@@ -161,10 +189,18 @@ DESIGNED: dict[str, str] = {
         "a990801a9928f654ed2da0760f6d7c0a64d974e24d72d3ff9485fc05ac4ddfc6",
     "/covers/the-unselfishness-of-god.jpg":
         "da76ca7d2a047bac2463d0ab58af54f40d987ce0bf5127001d102d553f8f4078",
+    "/covers/torches-in-the-dark.jpg":
+        "1814e7946e64210d5866f8992274863933db21f02dd18dc6e1b6dbdace66b312",
+    "/covers/walking-with-god-in-genesis.jpg":
+        "f5463b85334f59b261d30b005d9200394b2ea658d5a237e23386adc1c3ce58f0",
+    "/covers/windows-toward-jerusalem.jpg":
+        "efba5559078fc8daab27b1829d2199aeb0b0871e831c698db34512f5b70d9ec4",
     "/covers/women-who-moved-heaven-2.jpg":
         "471f2e18290bd563bab4220c6664aea4adebbcc06e1c07749f9843ef805cad0f",
     "/covers/yes-in-him.jpg":
         "d57f952e449776126472c5a0783da9528eba92e54ce2d48e1d0c4e51702ad26b",
+    "/covers/your-servant-is-listening.jpg":
+        "2028ee5dc623ce0a69409f6296e697784ce1a231b09b33bc27bd0c13318e812d",
 }
 
 

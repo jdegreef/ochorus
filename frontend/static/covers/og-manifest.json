@@ -322,41 +322,6 @@
 			"caps": false,
 			"sitemark": null
 		},
-		"a-cloud-the-size-of-a-hand": {
-			"ground": "8c6720d941df369ff0992d47140cea0a22c1267b913741d34960d88e9b793913",
-			"style": "originals",
-			"volume": "9",
-			"script": "latin",
-			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
-			"art": true,
-			"scrim": 0.5,
-			"lift": 1,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[114, 102, 486, 131]
-				],
-				"title": [
-					[289, 250, 311, 294],
-					[127, 328, 473, 404],
-					[90, 394, 510, 470]
-				],
-				"subtitle": [
-					[173, 528, 427, 556]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				238,
-				556
-			]
-		},
 		"a-hidden-fire": {
 			"ground": "b1312f96232edaabdd1d5d794a3754b6b2824dc63e7667eca68bdc029dacee3c",
 			"style": "originals",
@@ -26376,111 +26341,6 @@
 			"caps": false,
 			"sitemark": null
 		},
-		"from-sinai-to-nebo": {
-			"ground": "54940affc27fcf2aae14ee574c57ef93c8df80ae2bb57211c2617e5d1bc0ae7f",
-			"style": "originals",
-			"volume": "3",
-			"script": "latin",
-			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
-			"art": true,
-			"scrim": 0.55,
-			"lift": 1.15,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[114, 102, 486, 131]
-				],
-				"title": [
-					[290, 250, 310, 294],
-					[136, 328, 464, 404],
-					[186, 394, 414, 470]
-				],
-				"subtitle": [
-					[84, 528, 516, 556]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				238,
-				556
-			]
-		},
-		"from-the-fields-to-the-caves": {
-			"ground": "7b4170f8f35aab32c7af394d2c6ff4ad4086d09fe3315e35406f86d7257e8f83",
-			"style": "originals",
-			"volume": "6",
-			"script": "latin",
-			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
-			"art": true,
-			"scrim": 0.8,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[114, 102, 486, 131]
-				],
-				"title": [
-					[289, 250, 311, 294],
-					[67, 328, 533, 404],
-					[121, 394, 479, 470]
-				],
-				"subtitle": [
-					[115, 528, 485, 556]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				238,
-				556
-			]
-		},
-		"from-the-river-to-the-mountain": {
-			"ground": "85655b896ae776eebd5f065f7ddcfed62c4a539c006c3004f7c349278a9dafde",
-			"style": "originals",
-			"volume": "2",
-			"script": "latin",
-			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
-			"art": true,
-			"scrim": 0.8,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[114, 102, 486, 131]
-				],
-				"title": [
-					[289, 250, 311, 294],
-					[75, 328, 525, 404],
-					[62, 394, 538, 470]
-				],
-				"subtitle": [
-					[103, 528, 497, 556]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				238,
-				556
-			]
-		},
 		"galatians": {
 			"ground": "568b3ab47ddae11d43472fc559311dc1745de7fe95d022d4aedbe6c00ee31a26",
 			"style": "devotional",
@@ -47953,41 +47813,6 @@
 				620
 			]
 		},
-		"long-before-daylight": {
-			"ground": "70c8b6395b7704f6934a716fd8f87b40ed4397b30d663787c347552a9096720f",
-			"style": "originals",
-			"volume": "14",
-			"script": "latin",
-			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
-			"art": true,
-			"scrim": 0.8,
-			"lift": 1.3,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[114, 102, 486, 131]
-				],
-				"title": [
-					[280, 250, 320, 294],
-					[117, 328, 483, 404],
-					[170, 394, 430, 470]
-				],
-				"subtitle": [
-					[171, 528, 429, 556]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				238,
-				556
-			]
-		},
 		"lord-teach-us-to-pray-2": {
 			"ground": "fc403523b14e6b4ab8dd850c056604856b8a7bf38feaf549f6b1fc0dbc8817e6",
 			"style": "devotional",
@@ -48791,41 +48616,6 @@
 				475
 			]
 		},
-		"on-the-road-to-jerusalem": {
-			"ground": "16a5eedc18f473f1c2157fe6ec154dd9294fe363a95463dc0b8869a467faebb8",
-			"style": "originals",
-			"volume": "15",
-			"script": "latin",
-			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
-			"art": true,
-			"scrim": 0.75,
-			"lift": 1,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[114, 102, 486, 131]
-				],
-				"title": [
-					[281, 250, 319, 294],
-					[116, 328, 484, 404],
-					[107, 394, 493, 470]
-				],
-				"subtitle": [
-					[51, 528, 549, 556]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				238,
-				556
-			]
-		},
 		"on-the-trinity": {
 			"ground": "c0b5da6b6bf09f0d7295e03e24c8f6605c40c05e1e94a2f31bad4f49288cb548",
 			"style": "inscriptional",
@@ -48840,41 +48630,6 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
-		},
-		"on-the-watchtower": {
-			"ground": "7b3da9a45779e374d05d7209d95ebca5458bdcfc52e5db12fcd8773c5258bded",
-			"style": "originals",
-			"volume": "10",
-			"script": "latin",
-			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
-			"art": true,
-			"scrim": 0.6,
-			"lift": 1.4,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[114, 102, 486, 131]
-				],
-				"title": [
-					[279, 250, 321, 294],
-					[201, 328, 399, 404],
-					[115, 394, 485, 470]
-				],
-				"subtitle": [
-					[180, 528, 420, 556]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				238,
-				556
-			]
 		},
 		"open-your-mouth-wide": {
 			"ground": "47ec13781f6a2dd5a0d65d7360d2f1443e07978e6d31999d9fd70fc405ad8e3a",
@@ -58503,41 +58258,6 @@
 			"caps": false,
 			"sitemark": null
 		},
-		"singing-at-midnight": {
-			"ground": "b51c0720f585caf04676b6447e92f8157b4d28d5dd3770ab3f831c093c955446",
-			"style": "originals",
-			"volume": "18",
-			"script": "latin",
-			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
-			"art": true,
-			"scrim": 0.8,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[114, 102, 486, 131]
-				],
-				"title": [
-					[280, 250, 320, 294],
-					[150, 328, 450, 404],
-					[162, 394, 438, 470]
-				],
-				"subtitle": [
-					[217, 528, 383, 556]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				238,
-				556
-			]
-		},
 		"small-catechism": {
 			"ground": "7199cc67412be241f3a7d4403a9b830685cc09717da90cf34e08eb08708f06a4",
 			"style": "press",
@@ -58668,41 +58388,6 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
-		},
-		"spread-before-the-lord": {
-			"ground": "671b4c3f76a8e2fa748c85bb2a0d7b9faf19dd252b96b5500188456f6ab007db",
-			"style": "originals",
-			"volume": "8",
-			"script": "latin",
-			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
-			"art": true,
-			"scrim": 0.8,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[114, 102, 486, 131]
-				],
-				"title": [
-					[289, 250, 311, 294],
-					[86, 328, 514, 404],
-					[153, 394, 447, 470]
-				],
-				"subtitle": [
-					[181, 528, 419, 556]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				238,
-				556
-			]
 		},
 		"spurgeon-on-prayer": {
 			"ground": "01c102b43a408ef9cac58d20bcde892a01d65cfab95db7a96caaad057f3b7f21",
@@ -64247,78 +63932,6 @@
 				529
 			]
 		},
-		"the-cross-and-the-throne": {
-			"ground": "e8cf1b5d0c22600e112fcdcb455d0059a785c234344231b4c9d146a2caf7a0e8",
-			"style": "originals",
-			"volume": "16",
-			"script": "latin",
-			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
-			"art": true,
-			"scrim": 0.7,
-			"lift": 1.35,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[114, 102, 486, 131]
-				],
-				"title": [
-					[280, 236, 320, 280],
-					[87, 314, 513, 390],
-					[134, 380, 466, 456]
-				],
-				"subtitle": [
-					[162, 514, 438, 542],
-					[179, 542, 421, 570]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				224,
-				570
-			]
-		},
-		"the-crown-and-the-broken-heart": {
-			"ground": "f3fbecd36cf639555cb69e42bc5b803654b36a7ee5161495196dc0c154d9af55",
-			"style": "originals",
-			"volume": "7",
-			"script": "latin",
-			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
-			"art": true,
-			"scrim": 0.65,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[114, 102, 486, 131]
-				],
-				"title": [
-					[291, 217, 310, 261],
-					[135, 295, 465, 371],
-					[188, 361, 412, 437],
-					[95, 427, 505, 503]
-				],
-				"subtitle": [
-					[161, 562, 439, 590]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				205,
-				590
-			]
-		},
 		"the-death-of-death-in-the-death-of-christ": {
 			"ground": "8c3a549dfb025d0081510298f6f7dd4c30eb06a8f871a6c47b78068ac4737e61",
 			"style": "press",
@@ -64761,41 +64374,6 @@
 				505
 			]
 		},
-		"the-god-who-hears-her": {
-			"ground": "acd7d2d397ab17fb3a9f80fbd9ff8fb6e00bf220f91a2fcbf0ae43997cd33032",
-			"style": "originals",
-			"volume": "13",
-			"script": "latin",
-			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
-			"art": true,
-			"scrim": 0.6,
-			"lift": 1.4,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[114, 102, 486, 131]
-				],
-				"title": [
-					[281, 250, 319, 294],
-					[97, 328, 503, 404],
-					[145, 394, 455, 470]
-				],
-				"subtitle": [
-					[139, 528, 461, 556]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				238,
-				556
-			]
-		},
 		"the-gospel-of-healing": {
 			"ground": "05fbf49fb1b67d63712dabaca8c8586877422f76d1165904f7f34c1aa8e54b3c",
 			"style": "revival",
@@ -64944,42 +64522,6 @@
 			"bar": 0.03,
 			"caps": false,
 			"sitemark": null
-		},
-		"the-house-where-they-prayed": {
-			"ground": "241322b650b9c1083be37847094762d0c73cd4f690192bb8747a09b914e662f0",
-			"style": "originals",
-			"volume": "17",
-			"script": "latin",
-			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
-			"art": true,
-			"scrim": 0.65,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0.02,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[114, 102, 486, 131]
-				],
-				"title": [
-					[282, 217, 318, 261],
-					[140, 295, 460, 371],
-					[199, 361, 401, 437],
-					[110, 427, 490, 503]
-				],
-				"subtitle": [
-					[149, 562, 451, 590]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				205,
-				590
-			]
 		},
 		"the-idea-of-a-university": {
 			"ground": "a571bedbafc69ccce64d38428121b3d50abd92a274a37bc32990fbf8f2b70959",
@@ -65258,41 +64800,6 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
-		},
-		"the-long-way-home": {
-			"ground": "ef419409b8e49aa30df3625ff0fd7ff9f965c4ccf71cafdedde1dd4ed5b0269a",
-			"style": "originals",
-			"volume": "12",
-			"script": "latin",
-			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
-			"art": true,
-			"scrim": 0.8,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[114, 102, 486, 131]
-				],
-				"title": [
-					[280, 250, 320, 294],
-					[160, 328, 440, 404],
-					[137, 394, 463, 470]
-				],
-				"subtitle": [
-					[119, 528, 481, 556]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				238,
-				556
-			]
 		},
 		"the-lords-prayer": {
 			"ground": "3498dd3657f5c74657027651a372144c142d9a15d7a6d6cfa73a6ca0f57d1374",
@@ -68657,41 +68164,6 @@
 			"middle": [
 				315,
 				480
-			]
-		},
-		"torches-in-the-dark": {
-			"ground": "97e73cb6ecddbba51f66debd98c45e16bd6c1e69ff6f7f7d07f4de7d8741332f",
-			"style": "originals",
-			"volume": "4",
-			"script": "latin",
-			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
-			"art": true,
-			"scrim": 0.8,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[114, 102, 486, 131]
-				],
-				"title": [
-					[289, 250, 311, 294],
-					[143, 328, 457, 404],
-					[169, 394, 431, 470]
-				],
-				"subtitle": [
-					[144, 528, 456, 556]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				238,
-				556
 			]
 		},
 		"treatise-on-grace": {
@@ -76663,41 +76135,6 @@
 			"caps": false,
 			"sitemark": null
 		},
-		"walking-with-god-in-genesis": {
-			"ground": "d97fd6617a4567361e0a161074a951d01bd46fd2fbaaa8f1ea013993a3f980b8",
-			"style": "originals",
-			"volume": "1",
-			"script": "latin",
-			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
-			"art": true,
-			"scrim": 0.8,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[114, 102, 486, 131]
-				],
-				"title": [
-					[292, 250, 308, 294],
-					[174, 328, 426, 404],
-					[165, 394, 435, 470]
-				],
-				"subtitle": [
-					[138, 528, 462, 556]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				238,
-				556
-			]
-		},
 		"watchman-nee-a-life": {
 			"ground": "f30ea137235a5c8b437bb14f76b35401fe9beead579df070d556d3bf84414386",
 			"style": "house",
@@ -76832,42 +76269,6 @@
 				494
 			]
 		},
-		"windows-toward-jerusalem": {
-			"ground": "60fd25e1ab7c727ca545efa4a8409f8fff1b05ed0ee38dac70e2742ed0aa5d7a",
-			"style": "originals",
-			"volume": "11",
-			"script": "latin",
-			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
-			"art": true,
-			"scrim": 0.45,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[114, 102, 486, 131]
-				],
-				"title": [
-					[283, 217, 317, 261],
-					[160, 295, 440, 371],
-					[184, 361, 416, 437],
-					[143, 427, 457, 503]
-				],
-				"subtitle": [
-					[206, 562, 394, 590]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				205,
-				590
-			]
-		},
 		"with-and-without-christ": {
 			"ground": "e0d60ededd29de0341d0b78fce4acce5da1bb5f6e190c3ecab63d64971149870",
 			"style": "revival",
@@ -76948,41 +76349,6 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
-		},
-		"your-servant-is-listening": {
-			"ground": "a575c5abd4165b37cb992795a7e123946f1eb85a0171fc69ccc62ce2b5cd80bd",
-			"style": "originals",
-			"volume": "5",
-			"script": "latin",
-			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
-			"art": true,
-			"scrim": 0.7,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[114, 102, 486, 131]
-				],
-				"title": [
-					[289, 250, 311, 294],
-					[104, 328, 496, 404],
-					[124, 394, 476, 470]
-				],
-				"subtitle": [
-					[154, 528, 446, 556]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				238,
-				556
-			]
 		},
 		"zechariah": {
 			"ground": "05be89abbdc33b3db42191912e1e635b957ca01d47af109f980414296c14fd93",
