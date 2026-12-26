@@ -98,6 +98,7 @@ export const GROUND_BARS: Record<string, number> = {
 	'secret-power': 0.030,
 	'selected-sermons-whitefield': 0.020,
 	'small-catechism': 0.030,
+	'spread-before-the-lord': 0.060,
 	'st-francis-of-assisi': 0.110,
 	'talks-to-the-farmer-children': 0.085,
 	'the-big-story': 0.110,

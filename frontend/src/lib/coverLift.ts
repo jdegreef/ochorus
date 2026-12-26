@@ -79,6 +79,7 @@ export const COVER_LIFT: Record<string, number> = {
 	'rooted-4': 1.20,
 	'samuel-ajayi-crowther-a-life-children': 1.30,
 	'small-catechism': 1.20,
+	'spread-before-the-lord': 1.45,
 	'susanna-wesley-clarke': 1.05,
 	'talks-to-the-farmer-children': 1.45,
 	'the-big-story': 1.45,

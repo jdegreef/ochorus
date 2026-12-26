@@ -184,6 +184,7 @@ export const COVER_SCRIM: Record<string, number> = {
 	'samuel-ajayi-crowther-a-life-children': 0.40,
 	'selected-sermons-whitefield': 0.45,
 	'small-catechism': 0.80,
+	'spread-before-the-lord': 0.80,
 	'susanna-wesley-clarke': 0.65,
 	'table-talk': 0.70,
 	'talks-to-the-farmer': 0.40,

@@ -57,6 +57,7 @@ TOPICS = [
             "your-servant-is-listening",
             "from-the-fields-to-the-caves",
             "the-crown-and-the-broken-heart",
+            "spread-before-the-lord",
             "jesus-teacher-of-prayer",
             "devoted-to-prayer",
             "faithful-unto-death",

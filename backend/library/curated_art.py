@@ -2988,9 +2988,16 @@ ORIGINAL_GROUND: dict[str, Original] = {
     # The Crown and the Broken Heart (Those Who Called on His Name 7, 2026-12-26).
     # Generator: scripts/original_grounds/those_who_called_on_his_name.py.
     "the-crown-and-the-broken-heart": Original(
-        "9c3f78d9a686ae2582e3064164774829e12430f213646154428e3fda741a66de",
+        "aabf12e73dd9ade1d4cca550756e13d68af748e141298e560b8910f135ef3964",
         "2 Samuel 12 and Psalm 51: a crown lying on its side in the dust, with evening "
         "light through an arched window. No likeness.",
+    ),
+    # Spread Before the LORD (Those Who Called on His Name 8, 2026-12-26).
+    # Generator: scripts/original_grounds/those_who_called_on_his_name.py.
+    "spread-before-the-lord": Original(
+        "f0acbe8ebf1ce6786221583df8f90a184de21ebf8b0a4b594955ad8429bf01d8",
+        "2 Kings 19:14: Hezekiah’s letter from the king of Assyria lying open on the "
+        "temple floor beside a lamp. No likeness.",
     ),
     # From the River to the Mountain: Moses and Prayer (Those Who Called on His
     # Name 2, Ochorus Original, 2026-12-26): the burning bush below Horeb.
