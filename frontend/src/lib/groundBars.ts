@@ -121,6 +121,7 @@ export const GROUND_BARS: Record<string, number> = {
 	'the-god-who-hears-her': 0.050,
 	'the-hill-of-cinders': 0.110,
 	'the-holy-war': 0.030,
+	'the-house-where-they-prayed': 0.020,
 	'the-idea-of-a-university': 0.040,
 	'the-jerusalem-sinner-saved': 0.030,
 	'the-life-of-god-in-the-soul-of-man': 0.020,

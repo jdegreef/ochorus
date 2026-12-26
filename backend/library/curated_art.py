@@ -3055,6 +3055,14 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "Luke 24:2: an open tomb filled with light, the stone rolled aside, and three "
         "empty crosses on the hill at sunrise. No likeness.",
     ),
+    # The House Where They Prayed (Those Who Called on His Name 17, 2026-12-26).
+    # Generator: scripts/original_grounds/those_who_called_on_his_name.py.
+    "the-house-where-they-prayed": Original(
+        "275760ee17d51123da253ff10f4000bdc211842c8207b359b36cc9ed128524e6",
+        "Acts 12:12–16: a house at night with lamplight in its windows and its door "
+        "ajar, and a broken chain lying on the ground outside, for Peter at the gate. "
+        "No likeness.",
+    ),
     # From the River to the Mountain: Moses and Prayer (Those Who Called on His
     # Name 2, Ochorus Original, 2026-12-26): the burning bush below Horeb.
     # Generator: scripts/original_grounds/from_the_river_to_the_mountain.py.

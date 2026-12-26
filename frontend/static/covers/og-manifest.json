@@ -64910,6 +64910,42 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"the-house-where-they-prayed": {
+			"ground": "241322b650b9c1083be37847094762d0c73cd4f690192bb8747a09b914e662f0",
+			"style": "originals",
+			"volume": "17",
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[282, 217, 318, 261],
+					[140, 295, 460, 371],
+					[199, 361, 401, 437],
+					[110, 427, 490, 503]
+				],
+				"subtitle": [
+					[149, 562, 451, 590]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				205,
+				590
+			]
+		},
 		"the-idea-of-a-university": {
 			"ground": "a571bedbafc69ccce64d38428121b3d50abd92a274a37bc32990fbf8f2b70959",
 			"style": "revival",

@@ -100,6 +100,7 @@ ART_LIFT: dict[str, float] = {
     "the-glory-of-christ": 1.30,
     "the-god-who-hears-her": 1.40,
     "the-grace-and-duty-of-being-spiritually-minded": 1.10,
+    "the-house-where-they-prayed": 1.45,
     "the-idea-of-a-university": 1.30,
     "the-instructor": 1.20,
     "the-long-way-home": 1.45,

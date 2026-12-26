@@ -226,6 +226,7 @@ ART_SCRIM: dict[str, float] = {
     "the-grace-and-duty-of-being-spiritually-minded": 0.55,
     "the-great-catechism": 0.85,
     "the-hexaemeron": 0.70,
+    "the-house-where-they-prayed": 0.65,
     "the-idea-of-a-university": 0.60,
     "the-imitation-of-christ": 0.65,
     "the-instructor": 0.35,
