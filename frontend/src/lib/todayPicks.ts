@@ -18,7 +18,7 @@ import { bibleIn } from '$lib/bible';
 import { pickDailyChapter, type DailyChapter } from '$lib/dailyChapter';
 import { dateKey } from '$lib/dailyDate';
 import { pickDailySermon } from '$lib/dailySermon';
-import { pickToday, type Verse } from '$lib/todayCard';
+import { pickToday, startsMidSentence, trimUnpairedQuotes, type Verse } from '$lib/todayCard';
 import { lookupScripture } from '$lib/scripture.svelte';
 import { contentLang } from '$lib/reading';
 import { readTodaySnapshot } from '$lib/todaySnapshot';
@@ -39,22 +39,27 @@ const OWB_TRIES = 3;
 /** The day's verse in the OWB: in English the first candidate the Scripture
  *  API has (looked up together), elsewhere the first the shelf sent the OWB's
  *  words for; null when there is none. Only where the shelf sends no OWB at
- *  all (a language without one) is the first candidate's own quotation used. */
+ *  all (a language without one) is the first candidate's own quotation used.
+ *  A candidate that starts mid-sentence gives way to one that stands alone. */
 async function verseOf(verses: (Verse & { from: DailyEntry })[], lang: string): Promise<TodayPicks['verse']> {
 	if (lang !== 'en') {
 		if (verses.some((v) => v.from.verse !== undefined)) {
-			const v = verses.find((v) => v.from.verse);
+			const held = verses.filter((v) => v.from.verse);
+			const v = held.find((v) => !startsMidSentence(v.from.verse!)) ?? held[0];
 			return v
-				? { text: v.from.verse!, ref: `${v.ref} · OWB`, lang: contentLang(v.from.book.language) }
+				? { text: trimUnpairedQuotes(v.from.verse!), ref: `${v.ref} · OWB`, lang: contentLang(v.from.book.language) }
 				: null;
 		}
 		const v = verses[0];
 		return v ? { text: v.text, ref: v.ref, lang: contentLang(v.from.book.language) } : null;
 	}
 	const found = await Promise.all(verses.slice(0, OWB_TRIES).map((v) => lookupScripture(v.ref)));
-	const hit = found.find((r) => r?.verses.length);
+	const hits = found.flatMap((r) =>
+		r?.verses.length ? [{ text: r.verses.map((v) => v.text).join(' '), reference: r.reference }] : []
+	);
+	const hit = hits.find((h) => !startsMidSentence(h.text)) ?? hits[0];
 	return hit
-		? { text: hit.verses.map((v) => v.text).join(' '), ref: `${hit.reference} · OWB`, lang: 'en' }
+		? { text: trimUnpairedQuotes(hit.text), ref: `${hit.reference} · OWB`, lang: 'en' }
 		: null;
 }
 

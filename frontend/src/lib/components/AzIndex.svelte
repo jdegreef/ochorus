@@ -81,6 +81,17 @@
 		color: var(--text);
 		text-decoration: none;
 	}
+	/* 28px rows are too close for a finger: 44px each on touch, the link
+	   itself carrying the height so the whole row's height is tappable. */
+	@media (pointer: coarse) {
+		.az-index li {
+			padding-block: 0;
+		}
+		.az-index a {
+			display: inline-block;
+			padding-block: calc((2.75rem - 1lh) / 2);
+		}
+	}
 	.az-index a:hover {
 		color: var(--accent);
 		text-decoration: underline;

@@ -7,6 +7,8 @@
 	import QuoteContext from '$lib/components/QuoteContext.svelte';
 	import { sourceProse } from '$lib/quoteSource';
 	import { i18n } from '$lib/i18n.svelte';
+	import { dismissable } from '$lib/actions/dismissable';
+	import { menuShift } from '$lib/menuShift';
 
 	const t = i18n.t;
 
@@ -82,6 +84,20 @@
 			cardBusy = false;
 		}
 	}
+
+	// The Share menu, placed from its button so it can't hang off a phone's edge.
+	let shareOpen = $state(false);
+	let shareRoot = $state<HTMLDivElement>();
+	let shareWidth = $state(176);
+	let shareShift = $state(0);
+	function toggleShare() {
+		if (!shareOpen && shareRoot) ({ width: shareWidth, shift: shareShift } = menuShift(shareRoot, 176));
+		shareOpen = !shareOpen;
+	}
+	function shareAs(style: 'quote' | 'postcard') {
+		shareOpen = false;
+		void quoteCard(style);
+	}
 </script>
 
 <li class="quote" class:featured>
@@ -105,16 +121,32 @@
 			<!-- Text, not a glyph: the icon set has no copy mark, and extending a
 			     curated set for a minor affordance is not worth it. -->
 			<button class="tap act" onclick={copy}>{copied ? t('quotes.copied') : t('quotes.copy')}</button>
-			<!-- The same "Quote card" the reader offers on a highlight: a branded
-			     PNG with the line and its source, built to leave the site. Reuses the
-			     reader's label so the one action reads the same in both places. -->
-			<button class="tap act" onclick={() => quoteCard()} disabled={cardBusy} aria-busy={cardBusy}
-				>{t('reader.quoteCard')}</button
-			>
-			<!-- The same quote as a vintage postcard — the card's second style. -->
-			<button class="tap act" onclick={() => quoteCard('postcard')} disabled={cardBusy} aria-busy={cardBusy}
-				>{t('reader.postcard')}</button
-			>
+			<!-- The two pictures of the line, behind one Share: side by side with
+			     the rest they ran past a phone's row, and Postcard sat alone under
+			     it. "Quote card" is the reader's own on a highlight (a branded PNG
+			     with the line and its source), Postcard its second style; both
+			     reuse the reader's labels. -->
+			<div class="share" bind:this={shareRoot} use:dismissable={{ open: shareOpen, onDismiss: () => (shareOpen = false) }}>
+				<button
+					class="tap act"
+					onclick={toggleShare}
+					disabled={cardBusy}
+					aria-busy={cardBusy}
+					aria-expanded={shareOpen}>{t('reader.share')}</button
+				>
+				{#if shareOpen}
+					<div
+						class="account-menu share-menu"
+						style:width="{shareWidth}px"
+						style:left="{shareShift}px"
+						role="group"
+						aria-label={t('reader.share')}
+					>
+						<button type="button" class="account-item" onclick={() => shareAs('quote')}>{t('reader.quoteCard')}</button>
+						<button type="button" class="account-item" onclick={() => shareAs('postcard')}>{t('reader.postcard')}</button>
+					</div>
+				{/if}
+			</div>
 		</div>
 	</div>
 	{#if contextMounted}
@@ -158,6 +190,15 @@
 		flex-wrap: wrap;
 		align-items: center;
 		gap: 0.5rem;
+	}
+	.share {
+		position: relative;
+	}
+	/* Physical `left` from the script, in screen pixels — the same in RTL. Two
+	   classes, to outrank the unlayered .account-menu. */
+	.account-menu.share-menu {
+		inset-inline: auto;
+		min-width: 0;
 	}
 	.cite {
 		color: var(--color-muted);

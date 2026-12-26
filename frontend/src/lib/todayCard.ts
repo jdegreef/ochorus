@@ -63,6 +63,40 @@ export function splitVerse(excerpt: string): Verse | null {
 	return { text, ref };
 }
 
+/** Double quote marks that come in pairs. Single ones are left alone: ’ is
+ *  also the apostrophe. */
+const PAIRS: Record<string, string> = { '“': '”', '«': '»', '「': '」' };
+
+/**
+ * A verse on its own, without the quote marks whose partner is in another
+ * verse: Matthew 28:20 closes a speech that opens two verses earlier, so
+ * alone it ended on a stray ”. Marks that pair up inside the verse stay.
+ */
+export function trimUnpairedQuotes(text: string): string {
+	const drop = new Set<number>();
+	for (const [open, close] of Object.entries(PAIRS)) {
+		const opened: number[] = [];
+		for (let i = 0; i < text.length; i++) {
+			if (text[i] === open) opened.push(i);
+			else if (text[i] === close && opened.pop() === undefined) drop.add(i);
+		}
+		for (const i of opened) drop.add(i);
+	}
+	return drop.size
+		? text
+				.split('')
+				.filter((_, i) => !drop.has(i))
+				.join('')
+				.trim()
+		: text;
+}
+
+/** Whether a verse picks up mid-sentence ("and teach them to keep…"): its
+ *  first letter is lower case. Always false in a script with no case. */
+export function startsMidSentence(text: string): boolean {
+	return /^\P{L}*\p{Ll}/u.test(text);
+}
+
 /**
  * The day's devotional — one of the shelf's books, a different one each day
  * — and the verses on offer: every other book's entry that opens on a verse,

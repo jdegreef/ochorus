@@ -468,6 +468,7 @@
 
 :root[data-theme='light'] {
 	--bg: #faf6ef;
+	--season-white-tint: 22%;
 	--surface: #ffffff;
 	--surface-2: #f4eee3;
 	--text: #221c15;
@@ -509,6 +510,7 @@
    indigo accent so links/buttons stay recognisable. */
 :root[data-theme='sepia'] {
 	--bg: #f4ecd8;
+	--season-white-tint: 22%;
 	--surface: #fbf5e6;
 	--surface-2: #ece0c8;
 	--text: #40331f;
@@ -605,6 +607,10 @@
 	   season's NAME is the information), and always on the hero's dark scrim. */
 	--season-violet: #a98be0;
 	--season-white: #f6ecd2;
+	/* How much of it the Today card takes at Christmas and Easter. A breath on
+	   lamplight, where 22% of a cream turned the card mid-brown and its small
+	   text fell to 3.4:1; the paper themes set their own below. */
+	--season-white-tint: 5%;
 	--season-red: #e0625a;
 	--season-green: #86c08f;
 	/* A Christmas gift's ribbon and bow (routes/gift): decoration on the card's
@@ -1164,6 +1170,12 @@
 			/* If a language is longer still, the strip scrolls, never the page. */
 			overflow-x: auto;
 			scrollbar-width: none;
+		}
+		/* A scroll box also clips what hangs below it: with it on, the Shelf menu
+		   (and Download's and Share's dropdowns from 640px) opened where nobody
+		   could see it. So the strip stops scrolling while a menu is open. */
+		.action-strip:has([aria-expanded='true']) {
+			overflow: visible;
 		}
 		.action-strip > * {
 			display: flex;

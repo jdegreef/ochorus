@@ -127,7 +127,8 @@
 		height: var(--dot);
 		border-radius: var(--radius-pill);
 		font-weight: 600;
-		color: var(--group, var(--color-accent));
+		/* Toward the text colour: the bare hue was 3.2:1 on its own tint. */
+		color: color-mix(in srgb, var(--group, var(--color-accent)) 65%, var(--color-text));
 		background: color-mix(in srgb, var(--group, var(--color-accent)) 14%, var(--color-surface));
 		border: 2px solid color-mix(in srgb, var(--group, var(--color-accent)) 50%, transparent);
 	}

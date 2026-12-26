@@ -1,4 +1,4 @@
-import { mount, unmount } from 'svelte';
+import { flushSync, mount, unmount } from 'svelte';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
 // The card's Quote-card button hands the branded PNG renderer the SAME source
@@ -49,10 +49,18 @@ const teardown = () => {
 	component = undefined;
 };
 
+const button = (el: HTMLElement, label: string) =>
+	[...el.querySelectorAll('button')].find((b) => b.textContent?.trim() === label);
+
+/** Opens Share if it is closed, and finds "Quote card" in its menu. */
 const cardButton = (el: HTMLElement): HTMLButtonElement => {
-	const btn = [...el.querySelectorAll('button')].find((b) => b.textContent?.trim() === 'Quote card');
+	if (!button(el, 'Quote card')) {
+		button(el, 'Share')?.click();
+		flushSync();
+	}
+	const btn = button(el, 'Quote card');
 	if (!btn) throw new Error('Quote card button not found');
-	return btn as HTMLButtonElement;
+	return btn;
 };
 
 afterEach(() => {
@@ -61,13 +69,15 @@ afterEach(() => {
 });
 
 describe('the quote card offers a shareable Quote card', () => {
-	it('renders a Quote card button beside Copy', () => {
+	it('keeps Quote card and Postcard behind one Share button', () => {
 		const el = render({
 			quote: quote(),
 			authorName: 'Gareth Evans',
 			cite: 'Chapter 16 ¶45'
 		});
+		expect(button(el, 'Quote card')).toBeUndefined();
 		expect(cardButton(el)).toBeTruthy();
+		expect(button(el, 'Postcard')).toBeTruthy();
 	});
 
 	it('shares the line with author and "Work, chapter N" as its source', async () => {

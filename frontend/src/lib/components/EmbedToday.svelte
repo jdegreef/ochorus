@@ -8,6 +8,7 @@
 	import { localizeHref } from '$lib/href';
 	import { i18n } from '$lib/i18n.svelte';
 	import { getLang } from '$lib/lang.svelte';
+	import { longDate } from '$lib/longDate';
 	import { contentLang, readingTime } from '$lib/reading';
 	import { watchToday } from '$lib/today';
 	import { loadTodayPicks, type TodayPicks } from '$lib/todayPicks';
@@ -55,7 +56,7 @@
 		const lang = getLang();
 		const next = await loadTodayPicks(now, lang);
 		if (key !== pickedFor) return;
-		dateLabel = now.toLocaleDateString(lang, { weekday: 'long', day: 'numeric', month: 'long' });
+		dateLabel = longDate(now, lang);
 		picks = next;
 	}
 

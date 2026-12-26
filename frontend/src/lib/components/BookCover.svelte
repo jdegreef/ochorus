@@ -12,6 +12,7 @@
 	} from '$lib/coverArt';
 	import { bylineEchoesTitle, isLongTitle, titleFit } from '$lib/coverCardMarkup';
 	import { coverSubtitle, coverTitle, editionOf, phrases } from '$lib/coverTitle';
+	import { longestWordEm } from '$lib/titleFit';
 	import { editionKind } from '$lib/edition';
 	import { coverLayoutFor, groundQuery, inkDarkFor, typeTopFor } from '$lib/coverLayouts';
 	import { framedBar, groundBar } from '$lib/groundBars';
@@ -404,7 +405,7 @@
 			     characters (see `scriptOf`). -->
 			<!-- Japanese is cut into phrases joined by <wbr> (`phrases`), so under
 			     keep-all a line breaks between phrases and nowhere else. -->
-			<div class="title" {lang} dir="auto">
+			<div class="title" {lang} dir="auto" style:--title-word={layout?.layout === 'linocut' ? longestWordEm(edition.words) || undefined : undefined}>
 				{#each titleParts as part, i (i)}{#if i}<wbr />{/if}{part}{/each}
 			</div>
 			{#if edition.edition}<div class="edition" data-audience={editionKind(book.slug)} {lang} dir="auto">{edition.edition}</div>{/if}
@@ -538,6 +539,25 @@
 	   Scoped here, not in cover-type.css, which the og twins are drawn from. */
 	.medallion.toned img {
 		filter: grayscale(1) sepia(0.35) contrast(1.05);
+	}
+	/* They Were Young's one-word titles are set at 16–18% of the cover, which a
+	   nine-letter word in a wide script ("Покликані") overran, losing its first
+	   and last letters. The longest word (`longestWordEm`, in em) now caps the
+	   size at the 84% the block has between its margins; a shorter word keeps
+	   the recipe's size. The two sizes are cover-type.css's own. */
+	.cover-plate.over-art.cover-layout-linocut .cover-type:not(.long-title) .title {
+		font-size: min(16cqw, calc(84cqw / var(--title-word, 1)));
+	}
+	@container (max-width: 220px) {
+		.cover-plate.over-art.cover-layout-linocut .cover-type:not(.long-title) .title {
+			font-size: min(18cqw, calc(84cqw / var(--title-word, 1)));
+		}
+	}
+	/* A thumbnail's title is zoomed 1.25 (cover-type.css), so its cap is less. */
+	@container (max-width: 110px) {
+		.cover-plate.over-art.cover-layout-linocut .cover-type:not(.long-title) .title {
+			font-size: min(18cqw, calc(67.2cqw / var(--title-word, 1)));
+		}
 	}
 	/* Lamplight only: the page is dark, and a bright painting beside it glares. */
 	:global(:root:not([data-theme='light'], [data-theme='sepia'])) .cover-edge.bright {

@@ -52,3 +52,28 @@ describe('the day verse outside English', () => {
 		expect(v?.text).toBe('A Jehová he puesto siempre delante de mí; no seré conmovido');
 	});
 });
+
+describe('a verse that stands alone', () => {
+	beforeEach(() => vi.clearAllMocks());
+	const hit = (reference: string, text: string) => ({ reference, verses: [{ number: 1, text }] });
+
+	it('passes over one that starts mid-sentence', async () => {
+		m.getDailyShelf.mockResolvedValue({
+			readings: [entry('a', '“x y” Matt 28:20'), entry('b', '“x y” Ps 16:8')]
+		});
+		m.lookupScripture.mockImplementation(async (ref: string) =>
+			ref.startsWith('Matt')
+				? hit('Matthew 28:20', 'and teach them to keep all I commanded.”')
+				: hit('Psalm 16:8', 'I keep the LORD always before me.')
+		);
+		expect((await loadDayVerse(day, 'en'))?.ref).toBe('Psalm 16:8 · OWB');
+	});
+
+	it('still shows it when there is no other, without its stray quote mark', async () => {
+		m.getDailyShelf.mockResolvedValue({ readings: [entry('a', '“x y” Matt 28:20')] });
+		m.lookupScripture.mockResolvedValue(
+			hit('Matthew 28:20', 'and teach them to keep all I commanded.”')
+		);
+		expect((await loadDayVerse(day, 'en'))?.text).toBe('and teach them to keep all I commanded.');
+	});
+});

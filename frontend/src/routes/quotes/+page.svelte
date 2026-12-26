@@ -188,8 +188,7 @@
 							{(i18n.tn(a.count, 'quotes.countOne', 'quotes.countMany')).replace(
 								'%count%',
 								String(a.count)
-							)}{#if a.work_count > 0}
-								· {(i18n.tn(a.work_count, 'quotes.worksOne', 'quotes.worksMany')).replace(
+							)}{#if a.work_count > 0}{' · '}{(i18n.tn(a.work_count, 'quotes.worksOne', 'quotes.worksMany')).replace(
 									'%count%',
 									String(a.work_count)
 								)}{/if}

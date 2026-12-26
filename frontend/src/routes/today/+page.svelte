@@ -2,6 +2,7 @@
 	import { i18n } from '$lib/i18n.svelte';
 	import { localizeHref } from '$lib/href';
 	import { getLang } from '$lib/lang.svelte';
+	import { dayAndMonth } from '$lib/longDate';
 	import { SITE_URL, WHATSAPP_CHANNEL_URL } from '$lib/config';
 	import { collectionPage, fitList } from '$lib/seo';
 	import type { DailyEntry } from '$lib/library-public';
@@ -23,7 +24,7 @@
 	const t = i18n.t;
 
 	let readings = $state<DailyEntry[]>([]);
-	const dateLabel = new Date().toLocaleDateString(getLang(), { day: 'numeric', month: 'long' });
+	const dateLabel = dayAndMonth(new Date(), getLang());
 
 	const authors = $derived(readings.map((r) => r.book.author.name));
 	const title = $derived(`${fitList(t('daily.title'), authors)} — Ochorus`);

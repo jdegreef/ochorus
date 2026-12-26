@@ -5,6 +5,7 @@
 	import { dateKey } from '$lib/dailyDate';
 	import { loadTodayPicks, type TodayPicks } from '$lib/todayPicks';
 	import { getLang } from '$lib/lang.svelte';
+	import { longDate } from '$lib/longDate';
 	import { contentLang, readingTime } from '$lib/reading';
 	import { i18n } from '$lib/i18n.svelte';
 	import { localizeHref } from '$lib/href';
@@ -58,7 +59,9 @@
 	const tint = $derived(
 		season === 'ordinary' || season === 'pentecost' || season === 'holyWeek'
 			? ''
-			: `color-mix(in srgb, var(--season-${SEASON_COLOUR[season] === 'white' ? 'white' : 'violet'}) ${SEASON_COLOUR[season] === 'white' ? 22 : 9}%, var(--color-surface))`
+			: SEASON_COLOUR[season] === 'white'
+				? 'color-mix(in srgb, var(--season-white) var(--season-white-tint), var(--color-surface))'
+				: 'color-mix(in srgb, var(--season-violet) 9%, var(--color-surface))'
 	);
 	/** In Advent or Lent: the season's calendar ($lib/seasonCalendar), for the
 	 *  row under the columns that leads to it on /today. Loaded beside the
@@ -98,7 +101,7 @@
 		pickedFor = key;
 		const next = await loadTodayPicks(now, lang);
 		if (key !== pickedFor) return;
-		dateLabel = now.toLocaleDateString(lang, { weekday: 'long', day: 'numeric', month: 'long' });
+		dateLabel = longDate(now, lang);
 		day = now;
 		picks = next;
 	}
