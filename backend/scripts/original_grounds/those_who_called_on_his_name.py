@@ -278,7 +278,10 @@ def lions_window():
 def broken_wall():
     rnd = random.Random(312)
     out = ""
-    top = lambda x: 640 if x < 130 else 690 if x < 200 else 742 if x < 400 else 690 if x < 460 else 628
+
+    def top(x):
+        return 640 if x < 130 else 690 if x < 200 else 742 if x < 400 else 690 if x < 460 else 628
+
     for row in range(9):
         y = 782 - row * 20
         x = -20 + (row % 2) * 18
