@@ -188,7 +188,7 @@
 					env(safe-area-inset-bottom) + var(--listenbar-h, 0px),
 					var(--tabbar-h, 0px),
 					var(--foot-h, 0px)
-				) + var(--dockbar-h, 0px)
+				) + var(--dockbar-h, 0px) + var(--selbar-clear, 0px)
 		);
 		z-index: var(--z-toast);
 		display: flex;
@@ -196,6 +196,11 @@
 		align-items: flex-end;
 		gap: 0.5rem;
 		pointer-events: none;
+	}
+	/* On touch a selection's bar docks just above the reader's bottom bar, where
+	   the stack now sits: stand on top of it, not over its buttons. */
+	:global(body:has(.selbar.docked)) .pwa-stack {
+		--selbar-clear: calc(var(--selbar-h, 0px) + 0.5rem);
 	}
 	.pwa-pill,
 	.pwa-toast {

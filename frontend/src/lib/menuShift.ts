@@ -11,7 +11,7 @@
  *
  * Returns the width and the PHYSICAL `left` offset relative to the button's
  * containing box (the menu's `position: relative` parent shares the button's
- * left edge), so the caller sets `style:left` / `style:width` and clears the
+ * left edge; where that parent is `static`, its own offset parent), so the caller sets `style:left` / `style:width` and clears the
  * logical insets. Screen pixels, so the same in RTL.
  */
 export function menuShift(
@@ -28,5 +28,8 @@ export function menuShift(
 	const fromLeft = (align === 'start') !== rtl;
 	const desired = fromLeft ? btn.left : btn.right - width;
 	const left = Math.min(Math.max(desired, gutter), vw - gutter - width);
-	return { width, shift: left - btn.left };
+	// A static anchor (the book page's narrow action strip) hangs its menu from
+	// the positioned box around it, so the offset is from that box's edge.
+	const host = getComputedStyle(anchor).position === 'static' && (anchor as HTMLElement).offsetParent;
+	return { width, shift: left - (host ? host.getBoundingClientRect() : btn).left };
 }

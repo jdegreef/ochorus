@@ -78,6 +78,13 @@ describe('trimUnpairedQuotes', () => {
 		expect(trimUnpairedQuotes('Jesus said, “Follow me.”')).toBe('Jesus said, “Follow me.”');
 		expect(trimUnpairedQuotes('He said, “Go. Don’t wait.')).toBe('He said, Go. Don’t wait.');
 	});
+
+	it('reads the straight marks the English OWB uses', () => {
+		expect(trimUnpairedQuotes('until the close of the age."')).toBe('until the close of the age.');
+		expect(trimUnpairedQuotes('God said, "I will be with you.')).toBe('God said, I will be with you.');
+		expect(trimUnpairedQuotes('Go," he said. "Follow me."')).toBe('Go, he said. "Follow me."');
+		expect(trimUnpairedQuotes('He said, "Go."')).toBe('He said, "Go."');
+	});
 });
 
 describe('startsMidSentence', () => {

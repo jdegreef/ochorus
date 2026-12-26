@@ -1171,12 +1171,6 @@
 			overflow-x: auto;
 			scrollbar-width: none;
 		}
-		/* A scroll box also clips what hangs below it: with it on, the Shelf menu
-		   (and Download's and Share's dropdowns from 640px) opened where nobody
-		   could see it. So the strip stops scrolling while a menu is open. */
-		.action-strip:has([aria-expanded='true']) {
-			overflow: visible;
-		}
 		.action-strip > * {
 			display: flex;
 			justify-content: center;
@@ -2462,6 +2456,22 @@ nav.appnav .navsearch.navsearch-away {
 		position: absolute;
 		inset-block: min(0px, calc((100% - 2.75rem) / 2));
 		inset-inline: min(0px, calc((100% - 2.75rem) / 2));
+	}
+}
+
+/* The book page's action strip scrolls sideways when it is narrow (see
+   .action-strip), and a scroll box clips whatever is positioned inside it: the
+   Shelf menu, and Download's and Share's dropdowns from 640px, opened where
+   nobody could see them. So there the menus hang from the box AROUND the strip
+   (.action-strip-box), which doesn't scroll, not from their own buttons;
+   `menuShift` measures from whichever box that is. Unlayered, to outrank the
+   `.relative` utility and ShareButton's scoped rule. */
+.action-strip-box {
+	position: relative;
+}
+@container action-host (max-width: 559.98px) {
+	.action-host .action-strip :is(.relative, .share-wrap) {
+		position: static;
 	}
 }
 

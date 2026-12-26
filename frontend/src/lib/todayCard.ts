@@ -63,24 +63,45 @@ export function splitVerse(excerpt: string): Verse | null {
 	return { text, ref };
 }
 
-/** Double quote marks that come in pairs. Single ones are left alone: ’ is
- *  also the apostrophe. */
-const PAIRS: Record<string, string> = { '“': '”', '«': '»', '「': '」' };
+/** Quote marks that come in pairs. ’ is left alone: it is also the apostrophe. */
+const PAIRS: Record<string, string> = { '“': '”', '«': '»', '「': '」', '『': '』' };
+
+/** Whether the straight `"` at `i` opens a quotation: something follows it, and
+ *  only a space, a bracket, a dash or another quote mark comes before it. */
+function opensAt(text: string, i: number): boolean {
+	return /[^\s]/.test(text[i + 1] ?? '') && (i === 0 || /[\s([—–'‘“]/.test(text[i - 1]));
+}
 
 /**
  * A verse on its own, without the quote marks whose partner is in another
  * verse: Matthew 28:20 closes a speech that opens two verses earlier, so
- * alone it ended on a stray ”. Marks that pair up inside the verse stay.
+ * alone it ended on a stray `"`. Marks that pair up inside the verse stay.
+ * The OWB writes straight marks in some languages (English among them) and
+ * curly or angled ones in others.
  */
 export function trimUnpairedQuotes(text: string): string {
 	const drop = new Set<number>();
-	for (const [open, close] of Object.entries(PAIRS)) {
+	const pair = (open: (i: number) => boolean, close: (i: number) => boolean) => {
 		const opened: number[] = [];
 		for (let i = 0; i < text.length; i++) {
-			if (text[i] === open) opened.push(i);
-			else if (text[i] === close && opened.pop() === undefined) drop.add(i);
+			if (open(i)) opened.push(i);
+			else if (close(i) && opened.pop() === undefined) drop.add(i);
 		}
 		for (const i of opened) drop.add(i);
+	};
+	for (const [open, shut] of Object.entries(PAIRS)) {
+		pair(
+			(i) => text[i] === open,
+			(i) => text[i] === shut
+		);
+	}
+	// Straight marks say nothing of which way they face, so only an odd count
+	// proves one is alone.
+	if ((text.split('"').length - 1) % 2) {
+		pair(
+			(i) => text[i] === '"' && opensAt(text, i),
+			(i) => text[i] === '"'
+		);
 	}
 	return drop.size
 		? text
