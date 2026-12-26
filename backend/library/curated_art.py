@@ -2971,6 +2971,13 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "torches ringing the dark hills, and a ram’s horn lying in the grass. No "
         "likeness.",
     ),
+    # Your Servant Is Listening (Those Who Called on His Name 5, 2026-12-26).
+    # Generator: scripts/original_grounds/those_who_called_on_his_name.py.
+    "your-servant-is-listening": Original(
+        "93773aa04bcbdf13ea3920775849821f4b21244c4b69a87f6f34eb9cd8035923",
+        "1 Samuel 3:3-10: the lamp of God still burning in the temple at Shiloh in the "
+        "hours before dawn, beside an empty sleeping mat. No likeness.",
+    ),
     # From the River to the Mountain: Moses and Prayer (Those Who Called on His
     # Name 2, Ochorus Original, 2026-12-26): the burning bush below Horeb.
     # Generator: scripts/original_grounds/from_the_river_to_the_mountain.py.

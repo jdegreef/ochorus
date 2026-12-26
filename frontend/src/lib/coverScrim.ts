@@ -244,6 +244,7 @@ export const COVER_SCRIM: Record<string, number> = {
 	'who-is-the-rich-man-that-shall-be-saved': 0.60,
 	'with-and-without-christ': 0.80,
 	'women-who-moved-heaven-2': 0.60,
+	'your-servant-is-listening': 0.70,
 };
 
 /** How far to scale the scrim over one work's painting. */

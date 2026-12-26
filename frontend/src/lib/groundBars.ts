@@ -132,7 +132,8 @@ export const GROUND_BARS: Record<string, number> = {
 	'waiting-on-god': 0.020,
 	'walking-with-god-in-genesis': 0.020,
 	'watchman-nee-a-life': 0.040,
-	'who-is-the-rich-man-that-shall-be-saved': 0.025
+	'who-is-the-rich-man-that-shall-be-saved': 0.025,
+	'your-servant-is-listening': 0.110
 };
 
 /** The bar to crop past for a painted ground's url; 0 for anything else. */

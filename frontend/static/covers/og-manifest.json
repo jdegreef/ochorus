@@ -76490,6 +76490,41 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"your-servant-is-listening": {
+			"ground": "a575c5abd4165b37cb992795a7e123946f1eb85a0171fc69ccc62ce2b5cd80bd",
+			"style": "originals",
+			"volume": "5",
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[289, 250, 311, 294],
+					[104, 328, 496, 404],
+					[124, 394, 476, 470]
+				],
+				"subtitle": [
+					[154, 528, 446, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
+		},
 		"zechariah": {
 			"ground": "05be89abbdc33b3db42191912e1e635b957ca01d47af109f980414296c14fd93",
 			"style": "devotional",

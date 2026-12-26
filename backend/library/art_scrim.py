@@ -251,4 +251,5 @@ ART_SCRIM: dict[str, float] = {
     "who-is-the-rich-man-that-shall-be-saved": 0.60,
     "with-and-without-christ": 0.80,
     "women-who-moved-heaven-2": 0.60,
+    "your-servant-is-listening": 0.70,
 }

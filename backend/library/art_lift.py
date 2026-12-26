@@ -105,4 +105,5 @@ ART_LIFT: dict[str, float] = {
     "tukutendereza": 1.45,
     "walking-with-god-in-genesis": 1.45,
     "who-is-the-rich-man-that-shall-be-saved": 1.10,
+    "your-servant-is-listening": 1.45,
 }
