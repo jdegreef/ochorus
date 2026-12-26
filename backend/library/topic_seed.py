@@ -63,6 +63,7 @@ TOPICS = [
             "windows-toward-jerusalem",
             "the-long-way-home",
             "the-god-who-hears-her",
+            "long-before-daylight",
             "jesus-teacher-of-prayer",
             "devoted-to-prayer",
             "faithful-unto-death",

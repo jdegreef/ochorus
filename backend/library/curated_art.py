@@ -3034,6 +3034,13 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "Genesis 16:14: a stone well in the desert at dusk with a water jar beside it, "
         "for Hagar and the God who saw her. No likeness.",
     ),
+    # Long Before Daylight (Those Who Called on His Name 14, 2026-12-26).
+    # Generator: scripts/original_grounds/those_who_called_on_his_name.py.
+    "long-before-daylight": Original(
+        "232e7ba71e5b8817d48978c85123a48b532b943455fb2e42a05cf7861bf6708a",
+        "Mark 1:35: the Sea of Galilee before sunrise, with a small boat, the morning "
+        "star, and footprints going up the hill. No likeness.",
+    ),
     # From the River to the Mountain: Moses and Prayer (Those Who Called on His
     # Name 2, Ochorus Original, 2026-12-26): the burning bush below Horeb.
     # Generator: scripts/original_grounds/from_the_river_to_the_mountain.py.

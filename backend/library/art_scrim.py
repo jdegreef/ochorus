@@ -143,6 +143,7 @@ ART_SCRIM: dict[str, float] = {
     "life-and-diary-of-david-brainerd": 0.75,
     "life-experience-gospel-labours": 0.70,
     "life-of-pascal": 0.65,
+    "long-before-daylight": 0.80,
     "lord-teach-us-to-pray-2": 0.80,
     "mary-slessor-a-life": 0.75,
     "mary-slessor-a-life-children": 0.10,

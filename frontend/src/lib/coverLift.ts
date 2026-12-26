@@ -61,6 +61,7 @@ export const COVER_LIFT: Record<string, number> = {
 	'letters-of-jerome': 1.20,
 	'letters-of-samuel-rutherford': 1.30,
 	'life-and-diary-of-david-brainerd': 1.45,
+	'long-before-daylight': 1.30,
 	'lord-teach-us-to-pray-2': 1.45,
 	'mary-slessor-a-life-children': 1.45,
 	'men-of-prayer-2': 1.25,
