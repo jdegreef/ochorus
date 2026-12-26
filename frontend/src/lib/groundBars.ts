@@ -100,6 +100,7 @@ export const GROUND_BARS: Record<string, number> = {
 	'school-of-prayer': 0.040,
 	'secret-power': 0.030,
 	'selected-sermons-whitefield': 0.020,
+	'singing-at-midnight': 0.100,
 	'small-catechism': 0.030,
 	'spread-before-the-lord': 0.060,
 	'st-francis-of-assisi': 0.110,

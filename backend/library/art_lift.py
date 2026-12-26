@@ -83,6 +83,7 @@ ART_LIFT: dict[str, float] = {
     "revelations-of-divine-love": 1.45,
     "rooted-4": 1.20,
     "samuel-ajayi-crowther-a-life-children": 1.30,
+    "singing-at-midnight": 1.45,
     "small-catechism": 1.20,
     "spread-before-the-lord": 1.45,
     "susanna-wesley-clarke": 1.05,

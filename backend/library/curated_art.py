@@ -3063,6 +3063,13 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "ajar, and a broken chain lying on the ground outside, for Peter at the gate. "
         "No likeness.",
     ),
+    # Singing at Midnight (Those Who Called on His Name 18, 2026-12-26).
+    # Generator: scripts/original_grounds/those_who_called_on_his_name.py.
+    "singing-at-midnight": Original(
+        "88f46f8c80e07f2a16c9be589997661fae824c04695a775e80e8378a38ec063b",
+        "Acts 27:20–29: a small ship on a dark, heaving sea at midnight, with a lamp "
+        "shining at her bow, for the God who gave Paul everyone on board. No likeness.",
+    ),
     # From the River to the Mountain: Moses and Prayer (Those Who Called on His
     # Name 2, Ochorus Original, 2026-12-26): the burning bush below Horeb.
     # Generator: scripts/original_grounds/from_the_river_to_the_mountain.py.

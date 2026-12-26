@@ -58503,6 +58503,41 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"singing-at-midnight": {
+			"ground": "b51c0720f585caf04676b6447e92f8157b4d28d5dd3770ab3f831c093c955446",
+			"style": "originals",
+			"volume": "18",
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[280, 250, 320, 294],
+					[150, 328, 450, 404],
+					[162, 394, 438, 470]
+				],
+				"subtitle": [
+					[217, 528, 383, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
+		},
 		"small-catechism": {
 			"ground": "7199cc67412be241f3a7d4403a9b830685cc09717da90cf34e08eb08708f06a4",
 			"style": "press",

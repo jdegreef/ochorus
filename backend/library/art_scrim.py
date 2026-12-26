@@ -194,6 +194,7 @@ ART_SCRIM: dict[str, float] = {
     "samuel-ajayi-crowther-a-life": 0.85,
     "samuel-ajayi-crowther-a-life-children": 0.40,
     "selected-sermons-whitefield": 0.45,
+    "singing-at-midnight": 0.80,
     "small-catechism": 0.80,
     "spread-before-the-lord": 0.80,
     "susanna-wesley-clarke": 0.65,

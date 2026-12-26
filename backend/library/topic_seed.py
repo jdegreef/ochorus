@@ -67,6 +67,7 @@ TOPICS = [
             "on-the-road-to-jerusalem",
             "the-cross-and-the-throne",
             "the-house-where-they-prayed",
+            "singing-at-midnight",
             "jesus-teacher-of-prayer",
             "devoted-to-prayer",
             "faithful-unto-death",
