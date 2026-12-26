@@ -64,6 +64,7 @@ TOPICS = [
             "the-long-way-home",
             "the-god-who-hears-her",
             "long-before-daylight",
+            "on-the-road-to-jerusalem",
             "jesus-teacher-of-prayer",
             "devoted-to-prayer",
             "faithful-unto-death",

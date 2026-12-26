@@ -3041,6 +3041,13 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "Mark 1:35: the Sea of Galilee before sunrise, with a small boat, the morning "
         "star, and footprints going up the hill. No likeness.",
     ),
+    # On the Road to Jerusalem (Those Who Called on His Name 15, 2026-12-26).
+    # Generator: scripts/original_grounds/those_who_called_on_his_name.py.
+    "on-the-road-to-jerusalem": Original(
+        "6d29d8cc3a050075d50d1c43b9a7cb521f8dcefa104979ed9bf614e1ddace5b6",
+        "Luke 9:51: a pale road winding through hills at evening toward the lit city of "
+        "Jerusalem, with olive trees beside it. No likeness.",
+    ),
     # From the River to the Mountain: Moses and Prayer (Those Who Called on His
     # Name 2, Ochorus Original, 2026-12-26): the burning bush below Horeb.
     # Generator: scripts/original_grounds/from_the_river_to_the_mountain.py.

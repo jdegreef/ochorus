@@ -48791,6 +48791,41 @@
 				475
 			]
 		},
+		"on-the-road-to-jerusalem": {
+			"ground": "16a5eedc18f473f1c2157fe6ec154dd9294fe363a95463dc0b8869a467faebb8",
+			"style": "originals",
+			"volume": "15",
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[281, 250, 319, 294],
+					[116, 328, 484, 404],
+					[107, 394, 493, 470]
+				],
+				"subtitle": [
+					[51, 528, 549, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
+		},
 		"on-the-trinity": {
 			"ground": "c0b5da6b6bf09f0d7295e03e24c8f6605c40c05e1e94a2f31bad4f49288cb548",
 			"style": "inscriptional",
