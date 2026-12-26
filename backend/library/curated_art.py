@@ -2982,8 +2982,15 @@ ORIGINAL_GROUND: dict[str, Original] = {
     # Generator: scripts/original_grounds/those_who_called_on_his_name.py.
     "from-the-fields-to-the-caves": Original(
         "12ec1e83ed4d74bd4b66c0a44d16b291deb46d324010ad892cc9ac621c9973fb",
-        "1 Samuel 16:11 and Psalm 23: David’s flock on the hills near Bethlehem under "
-        "the evening star, with a shepherd’s staff. No likeness.",
+        "1 Samuel 16:11 and Psalm 23: David’s flock on the hills near Bethlehem by "
+        "moonlight, with his lyre and five smooth stones. No likeness.",
+    ),
+    # The Crown and the Broken Heart (Those Who Called on His Name 7, 2026-12-26).
+    # Generator: scripts/original_grounds/those_who_called_on_his_name.py.
+    "the-crown-and-the-broken-heart": Original(
+        "9c3f78d9a686ae2582e3064164774829e12430f213646154428e3fda741a66de",
+        "2 Samuel 12 and Psalm 51: a crown lying on its side in the dust, with evening "
+        "light through an arched window. No likeness.",
     ),
     # From the River to the Mountain: Moses and Prayer (Those Who Called on His
     # Name 2, Ochorus Original, 2026-12-26): the burning bush below Horeb.

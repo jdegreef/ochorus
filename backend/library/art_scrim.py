@@ -204,6 +204,7 @@ ART_SCRIM: dict[str, float] = {
     "the-christians-secret-of-a-happy-life-4": 0.70,
     "the-consolation-of-philosophy": 0.85,
     "the-crook-in-the-lot": 0.65,
+    "the-crown-and-the-broken-heart": 0.65,
     "the-death-of-death-in-the-death-of-christ": 0.75,
     "the-dialogue-of-catherine-of-siena": 0.55,
     "the-didache": 0.70,

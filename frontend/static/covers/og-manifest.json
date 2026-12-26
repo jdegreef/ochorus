@@ -64037,6 +64037,42 @@
 				529
 			]
 		},
+		"the-crown-and-the-broken-heart": {
+			"ground": "422441a7153caac6fbf95d504560a4ad55378aa98841e881fe44251b90c084c2",
+			"style": "originals",
+			"volume": "7",
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[291, 217, 310, 261],
+					[135, 295, 465, 371],
+					[188, 361, 412, 437],
+					[95, 427, 505, 503]
+				],
+				"subtitle": [
+					[161, 562, 439, 590]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				205,
+				590
+			]
+		},
 		"the-death-of-death-in-the-death-of-christ": {
 			"ground": "8c3a549dfb025d0081510298f6f7dd4c30eb06a8f871a6c47b78068ac4737e61",
 			"style": "press",

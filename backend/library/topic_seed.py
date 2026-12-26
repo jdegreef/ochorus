@@ -56,6 +56,7 @@ TOPICS = [
             "torches-in-the-dark",
             "your-servant-is-listening",
             "from-the-fields-to-the-caves",
+            "the-crown-and-the-broken-heart",
             "jesus-teacher-of-prayer",
             "devoted-to-prayer",
             "faithful-unto-death",

@@ -105,6 +105,7 @@ export const GROUND_BARS: Record<string, number> = {
 	'the-book-of-pastoral-rule': 0.045,
 	'the-city-of-god': 0.100,
 	'the-consolation-of-philosophy': 0.020,
+	'the-crown-and-the-broken-heart': 0.050,
 	'the-death-of-death-in-the-death-of-christ': 0.050,
 	'the-deeper-christian-life': 0.095,
 	'the-didache': 0.015,
