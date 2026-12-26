@@ -77,6 +77,7 @@ export const GROUND_BARS: Record<string, number> = {
 	'ministry-of-intercession': 0.030,
 	'necessity-of-prayer': 0.050,
 	'on-the-making-of-man': 0.025,
+	'on-the-watchtower': 0.110,
 	'pandita-ramabai-a-life-children': 0.110,
 	'paradise-lost': 0.110,
 	'parochial-and-plain-sermons-vii': 0.110,

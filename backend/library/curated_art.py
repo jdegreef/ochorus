@@ -3003,8 +3003,15 @@ ORIGINAL_GROUND: dict[str, Original] = {
     # Generator: scripts/original_grounds/those_who_called_on_his_name.py.
     "a-cloud-the-size-of-a-hand": Original(
         "07389cdee6face0ab52048a66ac65628b711685f785d2ac32cd2475fd77ab46f",
-        "1 Kings 18:44: a small cloud rising over the sea in the evening, seen from the "
-        "height of Mount Carmel. No likeness.",
+        "1 Kings 18:44: a small cloud over the sea at evening, with ravens flying "
+        "and fire on a stone altar on the hill.",
+    ),
+    # On the Watchtower (Those Who Called on His Name 10, 2026-12-26).
+    # Generator: scripts/original_grounds/those_who_called_on_his_name.py.
+    "on-the-watchtower": Original(
+        "df90c26cde2a6c8bcc30fcb6ace13f0d0c8f4075e6dc26ee40f411c5658386b4",
+        "Habakkuk 2:1: a watchtower on a hill at dusk with a lamp in its window, and a "
+        "small town beyond. No likeness.",
     ),
     # From the River to the Mountain: Moses and Prayer (Those Who Called on His
     # Name 2, Ochorus Original, 2026-12-26): the burning bush below Horeb.

@@ -154,6 +154,7 @@ export const COVER_SCRIM: Record<string, number> = {
 	'on-the-holy-spirit': 0.80,
 	'on-the-making-of-man': 0.65,
 	'on-the-priesthood': 0.60,
+	'on-the-watchtower': 0.60,
 	'orthodoxy': 0.40,
 	'our-daily-walk': 0.85,
 	'pandita-ramabai-a-life': 0.70,

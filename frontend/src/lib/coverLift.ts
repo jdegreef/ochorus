@@ -70,6 +70,7 @@ export const COVER_LIFT: Record<string, number> = {
 	'on-the-holy-spirit': 1.05,
 	'on-the-making-of-man': 1.45,
 	'on-the-priesthood': 1.05,
+	'on-the-watchtower': 1.40,
 	'pandita-ramabai-a-life-children': 1.30,
 	'paradise-lost': 1.45,
 	'parochial-and-plain-sermons-vii': 1.40,

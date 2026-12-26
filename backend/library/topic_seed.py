@@ -59,6 +59,7 @@ TOPICS = [
             "the-crown-and-the-broken-heart",
             "spread-before-the-lord",
             "a-cloud-the-size-of-a-hand",
+            "on-the-watchtower",
             "jesus-teacher-of-prayer",
             "devoted-to-prayer",
             "faithful-unto-death",
