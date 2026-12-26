@@ -64620,6 +64620,41 @@
 				505
 			]
 		},
+		"the-god-who-hears-her": {
+			"ground": "acd7d2d397ab17fb3a9f80fbd9ff8fb6e00bf220f91a2fcbf0ae43997cd33032",
+			"style": "originals",
+			"volume": "13",
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.4,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[281, 250, 319, 294],
+					[97, 328, 503, 404],
+					[145, 394, 455, 470]
+				],
+				"subtitle": [
+					[139, 528, 461, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
+		},
 		"the-gospel-of-healing": {
 			"ground": "05fbf49fb1b67d63712dabaca8c8586877422f76d1165904f7f34c1aa8e54b3c",
 			"style": "revival",

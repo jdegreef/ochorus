@@ -219,6 +219,7 @@ ART_SCRIM: dict[str, float] = {
     "the-first-apology": 0.65,
     "the-glory-of-christ": 0.20,
     "the-god-of-all-comfort": 0.85,
+    "the-god-who-hears-her": 0.60,
     "the-grace-and-duty-of-being-spiritually-minded": 0.55,
     "the-great-catechism": 0.85,
     "the-hexaemeron": 0.70,

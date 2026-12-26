@@ -62,6 +62,7 @@ TOPICS = [
             "on-the-watchtower",
             "windows-toward-jerusalem",
             "the-long-way-home",
+            "the-god-who-hears-her",
             "jesus-teacher-of-prayer",
             "devoted-to-prayer",
             "faithful-unto-death",

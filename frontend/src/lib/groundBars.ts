@@ -116,6 +116,7 @@ export const GROUND_BARS: Record<string, number> = {
 	'the-everlasting-man': 0.065,
 	'the-glory-of-christ': 0.025,
 	'the-glowstone-bargain': 0.095,
+	'the-god-who-hears-her': 0.050,
 	'the-hill-of-cinders': 0.110,
 	'the-holy-war': 0.030,
 	'the-idea-of-a-university': 0.040,

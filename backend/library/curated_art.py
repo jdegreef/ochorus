@@ -3027,6 +3027,13 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "Nehemiah 4:21: a half-built wall under the stars, with a builder’s lantern and "
         "trowel, and the city beyond. No likeness.",
     ),
+    # The God Who Hears Her (Those Who Called on His Name 13, 2026-12-26).
+    # Generator: scripts/original_grounds/those_who_called_on_his_name.py.
+    "the-god-who-hears-her": Original(
+        "139343542fc9649ff7f70a6d16d88203f0172f91af3587bb0e483990c0947fc5",
+        "Genesis 16:14: a stone well in the desert at dusk with a water jar beside it, "
+        "for Hagar and the God who saw her. No likeness.",
+    ),
     # From the River to the Mountain: Moses and Prayer (Those Who Called on His
     # Name 2, Ochorus Original, 2026-12-26): the burning bush below Horeb.
     # Generator: scripts/original_grounds/from_the_river_to_the_mountain.py.
