@@ -41,7 +41,7 @@ import re
 
 from django.test import SimpleTestCase
 
-from library.content_fixtures import rows_by_file, translated_bible_editions
+from library.content_fixtures import iter_work_files, translated_bible_editions
 from library.originals import is_original
 
 # Translations whose markup does NOT match their English source.
@@ -119,7 +119,7 @@ def _corpus() -> tuple[dict, dict]:
     books: dict[str, dict[str, dict[int, str]]] = {}
     sermons: dict[str, dict[str, str]] = {}
     originals: set[tuple[str, str]] = set()
-    for rows in rows_by_file().values():
+    for _path, rows in iter_work_files():
         for obj in rows:
             f, model = obj["fields"], obj["model"]
             if model in ("library.book", "library.sermon") and is_original(

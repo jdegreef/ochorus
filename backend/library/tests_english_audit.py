@@ -835,28 +835,16 @@ class CorrectionsHygieneTests(SimpleTestCase):
                 for value in values(row.get("fields") or {})
             )
 
-        # Each pair is looked for in its own work's files first (`<slug>.<lang>.json`),
-        # and only on a miss in the whole fixture. Scanning the full ~380 MB
-        # corpus once per pair is what made this one test take over half an
-        # hour; the fallback keeps the verdict exactly the same — "somewhere".
+        # Each pair is looked for in its own work's files first (`<slug>.<lang>.json`);
+        # the misses are then looked for in every file, all of them in one pass.
+        # One work or one file in memory at a time: joining the whole corpus into
+        # a string took this test to 6 GB (2026-12-26).
         by_slug: dict[str, list] = {}
         for path in paths:
             by_slug.setdefault(path.name.split(".", 1)[0], []).append(path)
-        own_text: dict[str, str] = {}
-        whole: list[str] = []
-
-        def found(slug, *texts):
-            if slug not in own_text:
-                own_text[slug] = text_of(by_slug.get(slug, ()))
-            if any(t in own_text[slug] for t in texts):
-                return True
-            if not whole:
-                whole.append(text_of(paths))
-            return any(t in whole[0] for t in texts)
-
-        dead = [
-            (slug, old)
-            for slug, entry in BODY_CORRECTIONS.items()
+        missing: list[tuple[str, str, str]] = []
+        for slug, entry in BODY_CORRECTIONS.items():
+            own = text_of(by_slug.get(slug, ()))
             # A declared paragraph break has the same two states, spelled with
             # the seam closed up (not yet applied) and split (applied).
             for old, new in (
@@ -879,9 +867,15 @@ class CorrectionsHygieneTests(SimpleTestCase):
                 # A back-matter cut: its first block (not yet applied) and the
                 # ending it cuts after (applied). Dead means both are gone.
                 *entry.get("back_matter", ()),
-            )
-            if not found(slug, old, new)
-        ]
+            ):
+                if old not in own and new not in own:
+                    missing.append((slug, old, new))
+        for path in paths:
+            if not missing:
+                break
+            text = text_of([path])
+            missing = [pair for pair in missing if pair[1] not in text and pair[2] not in text]
+        dead = [(slug, old) for slug, old, _new in missing]
         self.assertEqual(dead, [], "BODY_CORRECTIONS entries matching nothing in the fixture")
 
     def test_reformed_pastor_ch04_paragraphing_restored(self):
