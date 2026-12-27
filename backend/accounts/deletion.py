@@ -10,7 +10,7 @@ from __future__ import annotations
 from django.db import transaction
 
 from . import supabase_admin
-from .models import AdminGrant, UserProfile
+from .models import AdminGrant, DeletedAccount, UserProfile
 
 
 def delete_account(profile: UserProfile) -> dict:
@@ -30,5 +30,9 @@ def delete_account(profile: UserProfile) -> dict:
         grants_revoked = (
             AdminGrant.objects.filter(email__iexact=email).delete()[0] if email else 0
         )
+        if auth_deleted:
+            # First, so no request can slip in between and re-create it. Only
+            # once the sign-in is gone: where it survives, the reader may return.
+            DeletedAccount.record(profile.supabase_uid)
         profile.user.delete()
     return {"auth_deleted": auth_deleted, "grants_revoked": grants_revoked}

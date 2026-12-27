@@ -427,6 +427,8 @@
   "account_signed_out_note": "ログインすると（右上）、読書の記録をすべての端末で同期できます。",
   "account_local_note": "読書の進み具合はこの端末に保存されています。",
   "account_sign_out": "ログアウト",
+  "account_sign_out_everywhere": "すべての端末でログアウト",
+  "account_sign_out_everywhere_failed": "ほかの端末をログアウトできませんでした。接続を確認して、もう一度お試しください。",
   "marks_detached": "ハイライトを付けた後、この箇所の本文が変更されました。",
   "signout_unsynced_title": "まだ同期されていない変更があります",
   "signout_unsynced_body": "この端末には保存されていますが、まだアカウントに反映されていません — 多くの場合、オフラインであることが原因です。今ログアウトすると、これらの変更はこの端末から削除されます。",

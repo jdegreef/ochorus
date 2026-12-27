@@ -427,6 +427,8 @@
   "account_signed_out_note": "Masuk (kanan atas) untuk menyinkronkan bacaan Anda di semua perangkat.",
   "account_local_note": "Kemajuan membaca Anda tersimpan di perangkat ini.",
   "account_sign_out": "Keluar",
+  "account_sign_out_everywhere": "Keluar di semua perangkat",
+  "account_sign_out_everywhere_failed": "Tidak dapat keluar di perangkat Anda yang lain. Periksa koneksi, lalu coba lagi.",
   "marks_detached": "Teks di sini telah berubah sejak Anda menyorotnya.",
   "signout_unsynced_title": "Beberapa perubahan belum tersinkron",
   "signout_unsynced_body": "Perubahan itu tersimpan di perangkat ini tetapi belum sampai ke akun Anda — biasanya karena Anda sedang luring. Jika keluar sekarang, perubahan itu akan terhapus dari perangkat ini.",

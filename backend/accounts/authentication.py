@@ -97,7 +97,8 @@ def token_email_is_verified(payload) -> bool:
     """True only if the Supabase token positively asserts the email is verified.
 
     Supabase carries this in ``user_metadata.email_verified`` (and, on newer
-    projects, a top-level ``email_verified``). Absent or false → not verified, so
+    projects, a top-level ``email_verified``). ``user_metadata`` is the user's own to edit, so this alone does not grant
+    admin access: ``accounts.permissions`` also asks Supabase. Absent or false,
     the address must NOT be trusted for authorization: with email confirmation
     disabled anyone could sign up claiming the admin's address, and the admin
     allowlist keys on the address alone (see ``accounts.permissions``).
@@ -253,7 +254,16 @@ class SupabaseJWTAuthentication(authentication.BaseAuthentication):
             raise exceptions.AuthenticationFailed("Token is missing the 'sub' claim.")
 
         email = payload.get("email") or ""
-        user, _ = User.objects.get_or_create(username=sub, defaults={"email": email})
+        user = User.objects.filter(username=sub).first()
+        if user is None:
+            from .models import DeletedAccount
+
+            # A token outlives the account it was issued for (up to its expiry).
+            # Another device still holding one must not bring a deleted account
+            # back, and then its reading data with it.
+            if DeletedAccount.covers(sub):
+                raise exceptions.AuthenticationFailed("This account has been deleted.")
+            user, _ = User.objects.get_or_create(username=sub, defaults={"email": email})
         if email and user.email != email:
             user.email = email
             user.save(update_fields=["email"])

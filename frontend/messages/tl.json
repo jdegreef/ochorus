@@ -427,6 +427,8 @@
   "account_signed_out_note": "Mag-sign in (kanang itaas) upang i-sync ang iyong pagbasa sa iyong mga device.",
   "account_local_note": "Nakatago sa device na ito ang iyong pag-usad sa pagbasa.",
   "account_sign_out": "Mag-sign out",
+  "account_sign_out_everywhere": "Mag-sign out sa lahat ng device",
+  "account_sign_out_everywhere_failed": "Hindi na-sign out ang iba mong device. Tingnan ang koneksiyon at subukang muli.",
   "marks_detached": "Nagbago ang teksto rito mula nang i-highlight mo ito.",
   "signout_unsynced_title": "May ilang pagbabagong hindi pa naka-sync",
   "signout_unsynced_body": "Nakatago ang mga ito sa device na ito ngunit hindi pa nakararating sa iyong account — kadalasan dahil offline ka. Kapag nag-sign out ka ngayon, mabubura ang mga ito sa device na ito.",

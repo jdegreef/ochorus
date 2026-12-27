@@ -427,6 +427,8 @@
   "account_signed_out_note": "Sign in (top right) to sync your reading across devices.",
   "account_local_note": "Your reading progress is saved on this device.",
   "account_sign_out": "Sign out",
+  "account_sign_out_everywhere": "Sign out on all devices",
+  "account_sign_out_everywhere_failed": "Couldn’t sign out your other devices. Check your connection and try again.",
   "marks_detached": "The text here has changed since you highlighted it.",
   "signout_unsynced_title": "Some changes haven’t synced yet",
   "signout_unsynced_body": "They’re saved on this device but haven’t reached your account — usually because you’re offline. Signing out now would remove them from this device.",
