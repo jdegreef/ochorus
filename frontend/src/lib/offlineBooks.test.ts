@@ -1,6 +1,7 @@
 import { afterEach, beforeEach, describe, it, expect, vi } from 'vitest';
 import { coverVariants } from './coverArt';
 import { offlineBooks } from './offlineBooks.svelte';
+import { savedChapters } from './offlinePartial';
 import { preloaded, setPreloadFails } from '../test/app-navigation';
 
 const KEY = 'ochorus:offline-books';
@@ -250,5 +251,76 @@ describe('a download brings the code that renders it (#1140)', () => {
 		fakeCaches([]);
 		await offlineBooks.download({ ...book, slug: 'empty', chapters: [] });
 		expect(preloaded).toEqual([]);
+	});
+});
+
+describe('a download says it is saved only when it is', () => {
+	const book = {
+		slug: 'godliness',
+		title: 'Godliness',
+		language: 'en',
+		cover_url: '',
+		author: { name: 'Catherine Booth' },
+		chapters: [{ order: 1 }, { order: 2 }, { order: 3 }]
+	};
+	/** A cache that really stores, and refuses the URLs `full` matches. */
+	function workingCache(full: (url: string) => boolean) {
+		const store = new Set<string>();
+		vi.stubGlobal('caches', {
+			open: async () => ({
+				keys: async () => [...store].map((u) => new Request(u)),
+				delete: async (req: Request | string) =>
+					store.delete(abs(typeof req === 'string' ? req : req.url)),
+				put: async (url: string) => {
+					if (full(url)) throw new DOMException('full', 'QuotaExceededError');
+					store.add(abs(url));
+				},
+				match: async (url: string) => (store.has(abs(url)) ? new Response('{}') : undefined)
+			})
+		});
+		return store;
+	}
+
+	beforeEach(() => {
+		vi.stubGlobal('fetch', async () => new Response('{}', { status: 200 }));
+		Object.defineProperty(navigator, 'onLine', { value: true, configurable: true });
+	});
+
+	it('is not saved, or listed, when storage refused everything', async () => {
+		workingCache(() => true);
+		expect(await offlineBooks.download(book)).toBe(false);
+		expect(offlineBooks.has('godliness', 'en')).toBe(false);
+		expect(offlineBooks.list()).toEqual([]);
+	});
+
+	it('is partial when a chapter failed, and a second download completes it', async () => {
+		let failing = true;
+		workingCache((u) => failing && u.includes('/chapters/2/'));
+		expect(await offlineBooks.download(book)).toBe(false);
+		expect(offlineBooks.has('godliness', 'en')).toBe(false);
+		expect(savedChapters(offlineBooks.entry('godliness', 'en')!)).toBe(2);
+
+		failing = false;
+		expect(await offlineBooks.download(book)).toBe(true);
+		expect(offlineBooks.has('godliness', 'en')).toBe(true);
+	});
+
+	it('keeps a complete book complete when a repeat download loses the network', async () => {
+		workingCache(() => false);
+		await offlineBooks.download(book);
+		vi.stubGlobal('fetch', async () => Promise.reject(new TypeError('offline')));
+		expect(await offlineBooks.download(book)).toBe(true);
+	});
+
+	it('verify corrects an entry whose chapters are gone', async () => {
+		const store = workingCache(() => false);
+		await offlineBooks.download(book);
+		await offlineBooks.verify('godliness', 'en');
+		expect(offlineBooks.has('godliness', 'en')).toBe(true);
+
+		store.delete([...store].find((u) => u.includes('/chapters/3/'))!);
+		await offlineBooks.verify('godliness', 'en');
+		expect(offlineBooks.entry('godliness', 'en')?.missing).toBe(1);
+		expect(offlineBooks.has('godliness', 'en')).toBe(false);
 	});
 });

@@ -95,7 +95,8 @@ class ShelfDownload {
 	async removeAll(shelf: string, books: ShelfBookRef[]): Promise<void> {
 		if (this.job) return;
 		for (const b of books) {
-			if (offlineBooks.has(b.slug, b.language)) await offlineBooks.remove(b.slug, b.language);
+			// `entry`, not `has`: a partial download takes space too.
+			if (offlineBooks.entry(b.slug, b.language)) await offlineBooks.remove(b.slug, b.language);
 		}
 		const { [shelf]: _previous, ...rest } = this.results;
 		this.results = rest;

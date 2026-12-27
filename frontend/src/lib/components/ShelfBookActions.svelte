@@ -4,6 +4,8 @@
 	import { localizeHref } from '$lib/href';
 	import { favorites } from '$lib/favorites.svelte';
 	import { offlineBooks } from '$lib/offlineBooks.svelte';
+	import { partialLabel } from '$lib/offlinePartial';
+	import { pwa } from '$lib/pwa.svelte';
 	import { getBook } from '$lib/library-public';
 	import {
 		offerFinish,
@@ -62,6 +64,8 @@
 	});
 
 	const saved = $derived(offlineBooks.has(book.slug, book.language));
+	const entry = $derived(offlineBooks.entry(book.slug, book.language));
+	const partial = $derived(entry?.missing ? entry : null);
 	const active = $derived(
 		offlineBooks.active?.slug === book.slug && offlineBooks.active.language === book.language
 			? offlineBooks.active
@@ -191,8 +195,20 @@
 	</div>
 {:else if offlineBooks.supported}
 	<button class="account-item" onclick={download} disabled={!!offlineBooks.active}>
-		{@render row('download', failed ? t('offline.needsConnection') : t('offline.download'))}
+		{@render row(
+			'download',
+			partial
+				? t('offline.finish')
+				: failed
+					? t(pwa.online ? 'offline.failed' : 'offline.needsConnection')
+					: t('offline.download')
+		)}
 	</button>
+	{#if partial}
+		<p class="ms-7 mb-1 text-small text-muted" role="status">
+			{partialLabel(partial)}
+		</p>
+	{/if}
 {/if}
 
 <button
