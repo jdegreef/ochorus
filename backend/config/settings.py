@@ -178,6 +178,13 @@ REST_FRAMEWORK = {
     "DEFAULT_PERMISSION_CLASSES": [
         "rest_framework.permissions.AllowAny",
     ],
+    # DRF's three defaults, with JSON through the parser that drops characters
+    # Postgres can't store (common/parsers.py).
+    "DEFAULT_PARSER_CLASSES": [
+        "common.parsers.CleanJSONParser",
+        "rest_framework.parsers.FormParser",
+        "rest_framework.parsers.MultiPartParser",
+    ],
     # JSON only in production. The browsable API renders an interactive HTML
     # console over every endpoint — enumerating fields and drawing write forms
     # for the admin ones — on an origin whose entire job is to serve JSON to a

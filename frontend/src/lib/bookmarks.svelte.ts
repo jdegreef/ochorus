@@ -11,6 +11,7 @@ import { readJSON, writeJSON } from './persisted';
 import { readingSync } from './readingSync';
 import { undo } from './undo.svelte';
 import { addPending, bookmarkTarget, clearPending } from './removals';
+import { cutText } from './strings';
 
 /**
  * Explicit bookmarks — places the reader saved on purpose (a paragraph within a
@@ -37,7 +38,7 @@ export const byPosition = (a: Bookmark, b: Bookmark) => a.order - b.order || a.p
 
 /** A bookmark's display snippet: the opening of its paragraph's visible text. */
 export function snippetOf(el: HTMLElement | undefined): string {
-	return (el?.innerText ?? '').trim().replace(/\s+/g, ' ').slice(0, 90);
+	return cutText((el?.innerText ?? '').trim().replace(/\s+/g, ' '), 90);
 }
 
 class Bookmarks {

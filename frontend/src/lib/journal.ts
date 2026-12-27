@@ -14,6 +14,7 @@
 
 import { currentStreak, localToday } from './streak';
 import { WORK_KINDS, type WorkKind } from './reading-schema';
+import { cutText } from './strings';
 
 /** A note; a prayer (a request that can be answered); or the day's guided
  *  prayer — the reader's own words for the day, carrying no prayer-list fields. */
@@ -97,7 +98,7 @@ export function newEntryId(now = Date.now(), rand = Math.random): string {
 	return `${now.toString(36)}-${rand().toString(36).slice(2, 10) || '0'}`;
 }
 
-const str = (v: unknown, n: number) => (typeof v === 'string' ? v.slice(0, n) : '');
+const str = (v: unknown, n: number) => (typeof v === 'string' ? cutText(v, n) : '');
 const ms = (v: unknown): number | null =>
 	typeof v === 'number' && Number.isFinite(v) && v > 0 ? v : null;
 
@@ -156,7 +157,7 @@ export function cleanEntry(v: unknown): JournalEntry | null {
 		title: str(o.title, TITLE_MAX),
 		body: str(o.body, BODY_MAX),
 		ref: str(o.ref, REF_MAX),
-		collection: str(o.collection, 200).trim().slice(0, COLLECTION_MAX),
+		collection: cutText(str(o.collection, 200).trim(), COLLECTION_MAX),
 		pinnedAt: ms(o.pinnedAt),
 		person: prayer ? str(o.person, PERSON_MAX) : '',
 		group: prayer && PRAYER_GROUPS.includes(o.group as PrayerGroup) ? (o.group as PrayerGroup) : '',
