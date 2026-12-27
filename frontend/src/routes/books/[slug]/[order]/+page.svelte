@@ -52,6 +52,7 @@
 	} from '$lib/progress';
 	import { readerPrefs, MARGIN } from '$lib/readerPrefs.svelte';
 	import { readerUi } from '$lib/readerUi.svelte';
+	import { paletteUi } from '$lib/paletteUi.svelte';
 	import { nextBarHidden } from '$lib/readerAutohide';
 	import { createWheelTurn, wheelBelongsElsewhere } from '$lib/wheelTurn';
 	import FocusExit from '$lib/components/FocusExit.svelte';
@@ -1587,6 +1588,7 @@
 
 	/** Something is open over the page: keys and wheel are its, not a page turn. */
 	const panelOpen = () =>
+		paletteUi.open ||
 		moreOpen ||
 		reader.open ||
 		define.open ||

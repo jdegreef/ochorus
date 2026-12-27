@@ -22,12 +22,31 @@ describe('createWheelTurn', () => {
 		expect(run([[0, 3]], 1)).toEqual([1]);
 	});
 
+	/** A trackpad flick from `start`: eight rising events, then inertia. */
+	const flick = (start: number, peak: number, events = 90): [number, number][] =>
+		Array.from({ length: events }, (_, i) => [
+			start + i * 16,
+			i < 8 ? (peak * (i + 1)) / 8 : peak * 0.95 ** (i - 7)
+		]);
+
 	it('turns once for a trackpad flick and its inertia', () => {
-		const flick: [number, number][] = [];
-		for (let i = 0; i < 90; i++) {
-			flick.push([i * 16, i < 8 ? 10 + i * 10 : 80 * 0.95 ** (i - 8)]);
-		}
-		expect(run(flick)).toEqual([1]);
+		expect(run(flick(0, 80))).toEqual([1]);
+		expect(run(flick(0, 300))).toEqual([1]);
+	});
+
+	it('turns once per flick, even inside the inertia of the last', () => {
+		expect(run([...flick(0, 100, 37), ...flick(600, 80, 37), ...flick(1200, 75)])).toEqual([1, 1, 1]);
+	});
+
+	it('is not reversed by a stray opposite event as the fingers lift', () => {
+		const f = flick(0, 80);
+		f[12] = [f[12][0], -1];
+		expect(run(f)).toEqual([1]);
+	});
+
+	it('counts quick separate notches, up to a few a second', () => {
+		expect(run([[0, 100], [210, 100]])).toEqual([1, 1]);
+		expect(run([0, 100, 200, 300, 400].map((t) => [t, 100]))).toEqual([1, 1, 1]);
 	});
 
 	it('keeps turning, slowly, while a mouse wheel is spun steadily', () => {

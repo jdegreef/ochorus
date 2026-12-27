@@ -385,10 +385,9 @@ export function popoverPlacement(o: {
 	const above = o.lineBottom - o.lineHeight - POPOVER_GAP - o.header;
 	const under = o.height <= below || below >= above;
 	const maxHeight = Math.max(under ? below : above, 96);
-	return {
-		top: under
-			? o.lineBottom + POPOVER_GAP
-			: o.lineBottom - o.lineHeight - POPOVER_GAP - Math.min(o.height, maxHeight),
-		maxHeight
-	};
+	const height = Math.min(o.height, maxHeight);
+	const top = under
+		? o.lineBottom + POPOVER_GAP
+		: o.lineBottom - o.lineHeight - POPOVER_GAP - height;
+	return { top: under ? top : Math.max(top, o.header), maxHeight };
 }
