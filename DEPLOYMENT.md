@@ -185,6 +185,9 @@ makes it quick.
   it closes itself on recovery; GitHub emails watchers on the new issue. Point it
   at other hosts with the repository variables `UPTIME_SITE_URL` and
   `UPTIME_API_URL`.
+- **Alerts** (`.github/workflows/alerts.yml`): when a scheduled workflow (deploy
+  train, backup, dependency audit, prerender audit, IndexNow) fails, one issue
+  labelled `scheduled-check` opens, and closes itself when it next passes.
 - **Reader-data backup** (`.github/workflows/backup-reader-data.yml`): nightly,
   encrypted `pg_dump` of the user tables (accounts, reading, feedback, emails),
   restored into a scratch Postgres and row-count checked every run. Needs the
