@@ -68,13 +68,16 @@ class Scripture {
 	omitted = $state(false);
 	top = $state(0);
 	left = $state(0);
+	/** The reference's own height, so the popover can open above it. */
+	height = $state(0);
 	#token = 0;
 
-	async show(ref: string, top: number, left: number, href = '') {
+	async show(ref: string, top: number, left: number, href = '', height = 0) {
 		if (!browser || !ref) return;
 		this.ref = ref;
 		this.href = href;
 		this.top = top;
+		this.height = height;
 		// 22rem is .scripture-pop's width; a reference near either margin used to
 		// render half off-screen.
 		this.left = clampPopoverLeft(left, 22 * 16);

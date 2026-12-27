@@ -5,7 +5,7 @@
 	import BrandGlyph from '$lib/components/BrandGlyph.svelte';
 	import { glossaryLinkHref, glossaryTermsIn, titleCase } from '$lib/glossary';
 	import { assetHtml } from '$lib/assetUrl';
-	import { hasVerseNumbers, markVerse } from '$lib/verse';
+	import { hasVerseNumbers, markVerse, VERSE_NUMBER } from '$lib/verse';
 	import { markTitleEcho } from '$lib/titleEcho';
 	import { anchorParagraphs, paragraphFromHash } from '$lib/paragraphAnchor';
 	import { alignHeadingLevels } from '$lib/headingLevels';
@@ -53,6 +53,7 @@
 	import { readerPrefs, MARGIN } from '$lib/readerPrefs.svelte';
 	import { readerUi } from '$lib/readerUi.svelte';
 	import { nextBarHidden } from '$lib/readerAutohide';
+	import { createWheelTurn, wheelBelongsElsewhere } from '$lib/wheelTurn';
 	import FocusExit from '$lib/components/FocusExit.svelte';
 	import { marks } from '$lib/marks.svelte';
 	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
@@ -395,6 +396,8 @@
 	function openingLine(html: string): string {
 		const m = /<p\b[^>]*>([\s\S]*?)<\/p>/i.exec(html.slice(0, 8000));
 		return (m?.[1] ?? '')
+			// Verse numbers first: tags off, "1So the heavens" is what is left.
+			.replace(VERSE_NUMBER, '')
 			.replace(/<[^>]+>/g, '')
 			.replace(/&amp;/g, '&')
 			.replace(/&quot;/g, '"')
@@ -1342,13 +1345,15 @@
 		// place in this book yet: say where they are and offer the beginning
 		// ($lib/midBook). Only on the page the visit entered on — a chapter
 		// picked from the contents or turned to is the reader's own choice —
-		// and not on chapter 1, a plan day, or a deliberate jump. The record is
-		// read BEFORE saveProgress, which is what gives them a place.
+		// and not on chapter 1 (by number: a Bible book's is stored second,
+		// after its Introduction), a plan day, or a deliberate jump. The record
+		// is read BEFORE saveProgress, which is what gives them a place.
+		const number = chapterNumber(s, order);
 		if (
 			midBook.landing &&
 			localRecord == null &&
-			order > 1 &&
-			chapterNumber(s, order) !== null &&
+			number !== null &&
+			number > 1 &&
 			!deliberateJump &&
 			!planSlug
 		) {
@@ -1356,8 +1361,8 @@
 				slug: s,
 				bookTitle: chapter.book_title,
 				author: chapter.author_name,
-				order: chapterNumber(s, order) ?? order,
-				firstHref: chapterHref(1),
+				order: number,
+				firstHref: chapterHref(order - number + 1),
 				bookHref: localizeHref(`/books/${s}`)
 			});
 		} else {
@@ -1589,22 +1594,21 @@
 		window.scrollBy({ top: dir * window.innerHeight * 0.85, behavior: scrollBehavior() });
 	}
 
+	/** Something is open over the page: keys and wheel are its, not a page turn. */
+	const panelOpen = () =>
+		reader.open ||
+		define.open ||
+		scripture.open ||
+		readerUi.panelOpen ||
+		tocOpen ||
+		searchOpen ||
+		notesOpen;
+
 	/** Keyboard: ←/→ chapters (or paragraph skip while listening), space pages. */
 	function onKeydown(e: KeyboardEvent) {
 		if (e.metaKey || e.ctrlKey || e.altKey) return;
 		const el = e.target as HTMLElement;
-		if (
-			el?.closest?.('input, textarea, select, [contenteditable="true"]') ||
-			reader.open ||
-			define.open ||
-			// These two were missing, so a page turned underneath an open scripture
-			// popover or text-settings panel while the reader was using it.
-			scripture.open ||
-			readerUi.panelOpen ||
-			tocOpen ||
-			searchOpen ||
-			notesOpen
-		) {
+		if (el?.closest?.('input, textarea, select, [contenteditable="true"]') || panelOpen()) {
 			// Escape here belongs to the panel, which closes itself; leaving focus
 			// mode on the same key press lost both at once. The next Escape, with
 			// the panel gone, exits focus mode below.
@@ -1643,6 +1647,17 @@
 			if (paged) turnPage(e.shiftKey ? -1 : 1);
 			else pageScroll(e.shiftKey ? -1 : 1);
 		}
+	}
+
+	/** The wheel turns pages in paged mode, where there is nothing to scroll
+	 *  ($lib/wheelTurn). Sideways travel is the browser's own back gesture, and
+	 *  with Ctrl it zooms: both are left alone, as is anything open on top. */
+	const wheelTurn = createWheelTurn();
+	function onWheel(e: WheelEvent) {
+		if (!paged || e.ctrlKey || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+		if (panelOpen() || wheelBelongsElsewhere(e.target as Element)) return;
+		const dir = wheelTurn(e.deltaY, e.deltaMode, e.timeStamp);
+		if (dir) turnPage(dir);
 	}
 
 	/** Which zone a tap lands in (see below). Touch: thirds (deadZone 0.34).
@@ -2120,6 +2135,7 @@
 <svelte:window
 	onscroll={onScroll}
 	onkeydown={onKeydown}
+	onwheel={onWheel}
 	ontouchstart={onWinTouchStart}
 	ontouchmove={onWinTouchMove}
 />

@@ -7,7 +7,7 @@
  * measure is close to the viewport, that is most of them.
  */
 import { describe, expect, it, afterEach, vi } from 'vitest';
-import { clampPopoverLeft } from './reading';
+import { clampPopoverLeft, popoverPlacement } from './reading';
 
 const WIDTH = 320; // a 20rem popover
 const GUTTER = 12;
@@ -57,5 +57,22 @@ describe('clampPopoverLeft', () => {
 	it('is inert without a window (prerender)', () => {
 		vi.stubGlobal('window', undefined);
 		expect(clampPopoverLeft(42, WIDTH)).toBe(42);
+	});
+});
+
+describe('popoverPlacement', () => {
+	const at = (lineBottom: number, height: number) =>
+		popoverPlacement({ lineBottom, lineHeight: 30, height, viewport: 1000, header: 64 });
+
+	it('opens under the line when there is room', () => {
+		expect(at(300, 400)).toEqual({ top: 308, maxHeight: 680 });
+	});
+	it('opens over the line near the bottom of the screen', () => {
+		expect(at(800, 400).top).toBe(800 - 30 - 8 - 400);
+	});
+	it('takes the roomier side and caps itself when it fits neither', () => {
+		const p = at(600, 900);
+		expect(p.maxHeight).toBe(600 - 30 - 8 - 64);
+		expect(p.top).toBe(64);
 	});
 });

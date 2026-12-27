@@ -54,7 +54,7 @@
 		onNote?: (segments: Segment[]) => void;
 		/** Current highlight colour of the selection, or null if not highlighted. */
 		highlightColor?: (segments: Segment[]) => string | null;
-		onDefine?: (word: string, top: number, left: number) => void;
+		onDefine?: (word: string, top: number, left: number, height?: number) => void;
 		/** Retire a definition opened for a word the selection has since outgrown. */
 		onDefineClose?: () => void;
 		/** Start a Notebook note or prayer about the selected passage. */
@@ -87,7 +87,7 @@
 	 *  where to open it — kept, because a tap on the button can clear the
 	 *  selection before its click lands. */
 	let defineWord = $state('');
-	let defineAt = { top: 0, left: 0 };
+	let defineAt = { top: 0, left: 0, height: 0 };
 
 	/**
 	 * A pointer-driven selection in progress. Its intermediate states are not
@@ -144,7 +144,11 @@
 		defineWord = define && touch ? text : '';
 		if (defineWord && sel) {
 			const r = sel.getRangeAt(0).getBoundingClientRect();
-			defineAt = { top: r.bottom + window.scrollY, left: r.left + window.scrollX + r.width / 2 };
+			defineAt = {
+				top: r.bottom + window.scrollY,
+				left: r.left + window.scrollX + r.width / 2,
+				height: r.height
+			};
 		}
 		if (define && sel && !touch) {
 			visible = false;
@@ -159,8 +163,8 @@
 			const word = text;
 			const top = rect.bottom + window.scrollY;
 			const left = rect.left + window.scrollX + rect.width / 2;
-			if (immediate) define(word, top, left);
-			else defineTimer = setTimeout(() => define(word, top, left), DEFINE_SETTLE_MS);
+			if (immediate) define(word, top, left, rect.height);
+			else defineTimer = setTimeout(() => define(word, top, left, rect.height), DEFINE_SETTLE_MS);
 			return;
 		}
 
@@ -356,7 +360,7 @@
 				<button
 					class="selbar-btn"
 					onclick={() => {
-						onDefine?.(defineWord, defineAt.top, defineAt.left);
+						onDefine?.(defineWord, defineAt.top, defineAt.left, defineAt.height);
 						visible = false;
 					}}>{t('reader.definition')}</button
 				>

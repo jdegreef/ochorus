@@ -945,7 +945,7 @@
 		     its counts, and a click on one, would belong to the previous query. -->
 		{#if hasFacets && !searchError && q.trim().length >= minQueryLength(getLang())}
 			<div
-				class="search-tabs mt-3 lg:max-w-3xl"
+				class="search-tabs mt-3"
 				class:is-stale={stale}
 				role="group"
 				aria-label={t('search.filterByType')}
@@ -975,7 +975,7 @@
 			     script flags one (app.html data-search-q) and only then is it held.
 			     Not inside a scope ("search this book"): that answer is nearly
 			     always one kind, which draws no tabs, so a held row would collapse. -->
-			<div class="search-tabs tabs-hold mt-3 lg:max-w-3xl" class:pre={!hydrated} aria-hidden="true">
+			<div class="search-tabs tabs-hold mt-3" class:pre={!hydrated} aria-hidden="true">
 				<div class="tab-strip flex gap-1">
 					<span class="subnav-link subnav-link-tight invisible">{t('search.filterByType')}</span>
 				</div>

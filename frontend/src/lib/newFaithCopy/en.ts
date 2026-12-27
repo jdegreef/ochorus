@@ -230,7 +230,7 @@ const copy: NewFaithCopy = {
 		keep: {
 			heading: 'Keep them with you',
 			note: 'Save any verse as your phone’s lock screen, and change it each week as you learn them. Or print all ten as cards for your wallet.',
-			ground: 'Lock screen colour',
+			ground: 'Lock screen color',
 			grounds: { indigo: 'Night blue', amber: 'Amber', moss: 'Moss green', plum: 'Plum' },
 			save: 'Save as lock screen',
 			saving: 'Drawing it…',

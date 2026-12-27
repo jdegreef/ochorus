@@ -4,6 +4,7 @@
 	import { glossaryHref } from '$lib/glossary';
 	import { define } from '$lib/define.svelte';
 	import { focusTrap } from '$lib/actions/focusTrap';
+	import { fitPopover } from '$lib/actions/fitPopover';
 	import { portal } from '$lib/actions/portal';
 	import { i18n } from '$lib/i18n.svelte';
 
@@ -25,7 +26,8 @@
 		bind:this={card}
 		class="define-pop"
 		use:portal
-		style="top: {define.top}px; left: {define.left}px"
+		style:left="{define.left}px"
+		use:fitPopover={{ top: define.top, height: define.height }}
 		role="dialog"
 		aria-label="{t('reader.definition')}: {define.word}"
 		use:focusTrap={{ onEscape: () => define.close() }}
@@ -69,7 +71,9 @@
 		position: absolute;
 		z-index: var(--z-floating);
 		width: min(22rem, calc(100vw - 2rem));
-		transform: translate(-50%, 0.5rem);
+		transform: translateX(-50%);
+		overflow-y: auto;
+		overscroll-behavior: contain;
 		padding: 0.9rem 1rem;
 		border-radius: var(--radius-card);
 		border: 1px solid var(--border);

@@ -41,7 +41,7 @@ const MIN_RUN = 3;
 const PARA = /<p>([\s\S]*?)<\/p>/g;
 const TAG = /<[^>]+>/g;
 /** A Bible verse number as build_owb_book sets it (backend `text.VERSE_MARKER`). */
-const VERSE_NUMBER = /<sup class="v"[^>]*>[^<]*<\/sup>/g;
+export const VERSE_NUMBER = /<sup class="v"[^>]*>[^<]*<\/sup>/g;
 
 /** Whether a chapter body carries Bible verse numbers. */
 export const hasVerseNumbers = (html: string): boolean => html.includes('<sup class="v"');

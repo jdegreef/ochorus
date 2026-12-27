@@ -2,6 +2,7 @@
 	import Icon from '$lib/components/Icon.svelte';
 	import { scripture } from '$lib/scripture.svelte';
 	import { focusTrap } from '$lib/actions/focusTrap';
+	import { fitPopover } from '$lib/actions/fitPopover';
 	import { portal } from '$lib/actions/portal';
 	import { i18n } from '$lib/i18n.svelte';
 	import { bibleIn } from '$lib/bible';
@@ -36,7 +37,8 @@
 		bind:this={card}
 		class="scripture-pop"
 		use:portal
-		style="top: {scripture.top}px; left: {scripture.left}px"
+		style:left="{scripture.left}px"
+		use:fitPopover={{ top: scripture.top, height: scripture.height }}
 		role="dialog"
 		aria-label="{t('reader.scripture')}: {scripture.result?.reference ?? scripture.ref}"
 		use:focusTrap={{ onEscape: () => scripture.close() }}
@@ -82,7 +84,9 @@
 		position: absolute;
 		z-index: var(--z-floating);
 		width: min(22rem, calc(100vw - 2rem));
-		transform: translate(-50%, 0.5rem);
+		transform: translateX(-50%);
+		overflow-y: auto;
+		overscroll-behavior: contain;
 		padding: 0.9rem 1rem;
 		border-radius: var(--radius-card);
 		border: 1px solid var(--border);

@@ -210,7 +210,8 @@ export class ReaderText {
 			a.dataset.ref,
 			r.bottom + window.scrollY,
 			r.left + window.scrollX + r.width / 2,
-			a.getAttribute('href') ?? ''
+			a.getAttribute('href') ?? '',
+			r.height
 		);
 		return true;
 	};
@@ -244,8 +245,8 @@ export class ReaderText {
 		return id ? marks.getColor(id) : null;
 	};
 
-	onDefine = (word: string, top: number, left: number): void => {
-		void define.show(word, top, left);
+	onDefine = (word: string, top: number, left: number, height = 0): void => {
+		void define.show(word, top, left, height);
 	};
 
 	/** Retire a definition once the selection has grown past the word it was for. */
