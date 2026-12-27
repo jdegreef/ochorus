@@ -21,6 +21,7 @@ from __future__ import annotations
 from django.conf import settings
 from rest_framework import permissions
 
+from . import supabase_admin
 from .authentication import token_email_is_verified
 
 #: Client addresses that count as "the developer's own machine".
@@ -52,7 +53,19 @@ def is_admin_user(user, request=None) -> bool:
     # is *verified*. Otherwise — e.g. if Supabase email confirmation is disabled —
     # anyone could register claiming the admin's email and inherit admin. DRF puts
     # the decoded JWT on ``request.auth``; absent (no token) → not verified.
-    return token_email_is_verified(getattr(request, "auth", None))
+    return _proves_email(request, user, email)
+
+
+def _proves_email(request, user, email: str) -> bool:
+    """Is ``email`` really this user's, for an address that grants admin access?
+
+    The token must say it is verified, and Supabase must not say otherwise: the
+    claim can come from ``user_metadata``, which users edit themselves. When
+    Supabase can't be asked the token stands, or an outage there would lock
+    every admin out."""
+    if not token_email_is_verified(getattr(request, "auth", None)):
+        return False
+    return supabase_admin.owns_email(getattr(user, "username", ""), email) is not False
 
 
 class IsAdminEmail(permissions.BasePermission):
@@ -65,12 +78,18 @@ class IsAdminEmail(permissions.BasePermission):
 
 
 def _verified_email(user, request) -> str | None:
-    """The signed-in user's email, but only if the token proves it verified —
-    the same bar :func:`is_admin_user` holds the allowlist to. ``None`` otherwise."""
+    """The signed-in user's email, but only if it is proved theirs — the same bar
+    :func:`is_admin_user` holds the allowlist to. ``None`` otherwise. Supabase is
+    asked only about an address that holds a grant, never on an ordinary
+    reader's request."""
     email = (getattr(user, "email", "") or "").strip().lower()
     if not email:
         return None
     if not token_email_is_verified(getattr(request, "auth", None)):
+        return None
+    from .models import AdminGrant
+
+    if AdminGrant.objects.filter(email=email).exists() and not _proves_email(request, user, email):
         return None
     return email
 

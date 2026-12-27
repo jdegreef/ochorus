@@ -427,6 +427,8 @@
   "account_signed_out_note": "Yingira (waggulu ku ddyo) okukwataganya okusoma kwo ku byuma byonna.",
   "account_local_note": "Okusoma kwo kuterekebwa ku kyuma kino.",
   "account_sign_out": "Fuluma",
+  "account_sign_out_everywhere": "Fuluma ku byuma byonna",
+  "account_sign_out_everywhere_failed": "Tetusobodde kukufulumya ku byuma byo ebirala. Kebera yintaneti oddemu ogezeeko.",
   "marks_detached": "Ebiwandiiko wano bikyuse okuva lwe wabissaako langi.",
   "signout_unsynced_title": "Enkyukakyuka ezimu tezinnatuuka ku akawunti yo",
   "signout_unsynced_body": "Ziterekeddwa ku kyuma kino naye tezinnatuuka ku akawunti yo — emirundi mingi kubanga toli ku yintaneti. Bw’ofuluma kati, zijja kuggyibwawo ku kyuma kino.",

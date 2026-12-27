@@ -337,6 +337,16 @@
 					<button class="btn btn-ghost mt-5" disabled={auth.signingOut} onclick={() => auth.signOut()}
 						>{auth.signingOut ? t('settings.syncing') : t('account.signOut')}</button
 					>
+					<button
+						class="btn btn-ghost mt-5"
+						disabled={auth.signingOut}
+						onclick={() => auth.signOut({ everywhere: true })}>{t('account.signOutEverywhere')}</button
+					>
+					{#if auth.signOutEverywhereFailed}
+						<p class="mt-2 text-small text-danger" role="alert">
+							{t('account.signOutEverywhereFailed')}
+						</p>
+					{/if}
 				{:else if auth.enabled}
 					<!-- A real button, not "Sign in (top right)": on a phone the top
 					     bar's sign-in button gives way to the tab bar's More sheet. -->

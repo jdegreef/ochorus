@@ -22,6 +22,8 @@ from dataclasses import dataclass
 
 from django.conf import settings
 
+from accounts import supabase_admin
+
 
 @dataclass(frozen=True)
 class Chore:
@@ -51,6 +53,14 @@ CHORES: tuple[Chore, ...] = (
         "The API guard has only reported since 23 Nov; until it enforces, anyone can scrape /api/.",
         "docs/api-access.md",
         detect=lambda: settings.API_GUARD_MODE == "enforce",
+    ),
+    Chore(
+        "supabase-confirm-email",
+        "Turn on Confirm email in Supabase",
+        "Admin access goes by email address: with this off, anyone can sign up as an "
+        "address they don't own.",
+        "Supabase › Authentication › Sign In / Providers › Email",
+        detect=lambda: bool(supabase_admin.confirms_emails()),
     ),
     Chore(
         "build-facts-token",

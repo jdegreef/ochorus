@@ -427,6 +427,8 @@
   "account_signed_out_note": "登录（右上角）即可在各设备间同步你的阅读。",
   "account_local_note": "你的阅读进度保存在这台设备上。",
   "account_sign_out": "退出登录",
+  "account_sign_out_everywhere": "在所有设备上退出登录",
+  "account_sign_out_everywhere_failed": "无法在您的其他设备上退出登录。请检查网络连接，然后重试。",
   "marks_detached": "你标记这段之后，这里的文字有了改动。",
   "signout_unsynced_title": "有些更改还没有同步",
   "signout_unsynced_body": "它们保存在这台设备上，但还没有同步到你的账户——通常是因为你处于离线状态。现在退出登录会把它们从这台设备上删除。",

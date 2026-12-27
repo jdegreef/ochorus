@@ -1,5 +1,9 @@
+from datetime import timedelta
+
 from django.conf import settings
 from django.db import models
+from django.utils import timezone
+from django.utils.crypto import salted_hmac
 
 
 def split_providers(value: str) -> list[str]:
@@ -324,3 +328,36 @@ class PromptTally(models.Model):
 
     def __str__(self) -> str:
         return f"{self.day} {self.source} {self.kind}={self.count}"
+
+
+class DeletedAccount(models.Model):
+    """That an account was deleted, so a token issued to it can't re-create it.
+
+    A Supabase access token is valid until it expires, even after its user is
+    gone, and the API makes an account for any valid token it hasn't seen. Only
+    a keyed hash of the Supabase id is kept, and only for :data:`KEEP`: longer
+    than any token lives, and then nothing remains of the account.
+    """
+
+    KEEP = timedelta(days=30)
+
+    uid_hash = models.CharField(max_length=64, unique=True)
+    deleted_at = models.DateTimeField(default=timezone.now)
+
+    def __str__(self) -> str:
+        return f"deleted {self.deleted_at:%Y-%m-%d}"
+
+    @staticmethod
+    def _hash(uid) -> str:
+        return salted_hmac("accounts.DeletedAccount", str(uid), algorithm="sha256").hexdigest()
+
+    @classmethod
+    def record(cls, uid) -> None:
+        cls.objects.filter(deleted_at__lt=timezone.now() - cls.KEEP).delete()
+        cls.objects.update_or_create(
+            uid_hash=cls._hash(uid), defaults={"deleted_at": timezone.now()}
+        )
+
+    @classmethod
+    def covers(cls, uid) -> bool:
+        return cls.objects.filter(uid_hash=cls._hash(uid)).exists()
