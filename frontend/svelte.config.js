@@ -5,6 +5,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { APP, appAssetOrigin } from './app-target.js';
 import { cspDirectives } from './csp.config.js';
 import { prerenderConcurrency } from './prerender-concurrency.js';
+import { missingIdHandler } from './prerender-warnings.js';
 
 /** The origin of a URL-shaped build env var, or '' when unset/unparseable. */
 function originOf(value) {
@@ -142,6 +143,8 @@ const config = {
 						'its data before re-deploying.'
 				);
 			},
+			// A link to a missing heading fails CI but only warns in a deploy.
+			handleMissingId: missingIdHandler(process.env),
 			// The crawler only follows links from the live index pages, so
 			// unpublished books/authors are dropped from the prerendered set on the
 			// next build (a backend-only unpublish doesn't rebuild the web service —

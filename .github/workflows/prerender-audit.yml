@@ -44,7 +44,26 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      # Check the site against the content of the commit it is RUNNING. Against
+      # main's tip, every book merged since the last deploy train read as a
+      # missing page, and most red runs were that. An older deploy publishes no
+      # build-info.json (the host answers with the HTML shell): use main then.
+      - name: Which commit is live?
+        id: live
+        env:
+          BASE: ${{ inputs.base || 'https://ochorus.com' }}
+        run: |
+          curl -fsSL --max-time 30 --retry 3 "${BASE%/}/build-info.json" -o info.json || true
+          jq -e 'type == "object"' info.json >/dev/null 2>&1 || echo '{}' > info.json
+          commit=$(jq -r '.commit // ""' info.json)
+          [[ "$commit" =~ ^[0-9a-f]{40}$ ]] || commit=""
+          echo "commit=$commit" >> "$GITHUB_OUTPUT"
+          echo "Live commit: ${commit:-unknown, using main}"
+          mv info.json "$RUNNER_TEMP/build-info.json"
+
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ steps.live.outputs.commit || github.sha }}
 
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
@@ -61,3 +80,12 @@ jobs:
         env:
           BASE: ${{ inputs.base || 'https://ochorus.com' }}
         run: node scripts/check-content-prerendered.mjs --base "$BASE"
+
+      # Links to a heading that doesn't exist, which the deploy let through
+      # rather than freeze the site (frontend/prerender-warnings.js).
+      - name: Links to missing headings
+        if: always() && steps.live.outcome == 'success'
+        run: |
+          jq -r '(.missingIds // [])[] | "::error::\(.path)#\(.id) does not exist; linked from \(.referrers | join(", "))"' \
+            "$RUNNER_TEMP/build-info.json"
+          jq -e '(.missingIds // []) | length == 0' "$RUNNER_TEMP/build-info.json" >/dev/null
