@@ -769,6 +769,7 @@
   "book_chapter_range": "%min%–%max% мин на главу",
   "book_modern_explainer": "Современная версия обновляет старые слова вроде «thee» и «hath». Смысл и голос автора сохраняются.",
   "book_series_volume": "Книга {position} из {total} в серии «{series}»",
+  "book_series_position": "Книга {position} из {total}",
   "book_series_member": "Входит в серию «{series}»",
   "book_series_next": "Следующая в серии",
   "series_progress": "Прочитано: {done} из {total}",

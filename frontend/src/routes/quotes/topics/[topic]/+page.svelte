@@ -10,6 +10,9 @@
 	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
 	import QuoteCard from '$lib/components/QuoteCard.svelte';
 	import ScriptureEpigraph from '$lib/components/ScriptureEpigraph.svelte';
+	import PhoneShowMore from '$lib/components/PhoneShowMore.svelte';
+	import { phonePager } from '$lib/phonePager.svelte';
+	import { pagedSnapshot } from '$lib/paging.svelte';
 	import AccountCta from '$lib/components/AccountCta.svelte';
 	import { i18n } from '$lib/i18n.svelte';
 
@@ -22,6 +25,19 @@
 	const topic = $derived(page.topic);
 	const phrase = $derived(onPhrase(topic.title));
 	const total = $derived(page.authors.reduce((n, g) => n + g.count, 0));
+
+	// Twenty quotations at a time on a phone, where the longest themes ran to
+	// thirty screens. `starts` is where each writer's quotations begin.
+	const flat = $derived(page.authors.flatMap((g) => g.quotes));
+	const starts = $derived(
+		page.authors.map((_, i) => page.authors.slice(0, i).reduce((n, g) => n + g.quotes.length, 0))
+	);
+	const phone = phonePager(
+		() => flat,
+		() => topic.slug,
+		{ at: (id) => starts[page.authors.findIndex((g) => `a-${g.author.slug}` === id)] }
+	);
+	export const snapshot = pagedSnapshot(() => phone.pages);
 
 	const path = $derived(`/quotes/topics/${topic.slug}/`);
 	const canonical = $derived(`${SITE_URL}${path}`);
@@ -121,8 +137,8 @@
 		</nav>
 	{/if}
 
-	{#each page.authors as g (g.author.slug)}
-		<section class="group" id={`a-${g.author.slug}`} style={`--hue: ${hueForBirthYear(g.author.birth_year)}`}>
+	{#each page.authors as g, gi (g.author.slug)}
+		<section class="group" class:phone-later={phone.later(starts[gi])} id={`a-${g.author.slug}`} style={`--hue: ${hueForBirthYear(g.author.birth_year)}`}>
 			<h2 class="who">
 				<!-- Link to the author's own theme page only when it was built (see
 				     has_page); otherwise the name is plain, and their quotes still
@@ -135,12 +151,14 @@
 				<span class="count text-small font-normal">{g.count}</span>
 			</h2>
 			<ol class="quotes">
-				{#each g.quotes as q (q.slug)}
-					<QuoteCard quote={q} authorName={g.author.name} cite={citeLine(q)} />
+				{#each g.quotes as q, i (q.slug)}
+					<QuoteCard quote={q} authorName={g.author.name} cite={citeLine(q)} later={phone.later(starts[gi] + i)} />
 				{/each}
 			</ol>
 		</section>
 	{/each}
+
+	<PhoneShowMore pager={phone.pages} />
 
 	<!-- The book-and-sermon shelves on the same theme ($lib/topicQuotes): from
 	     the lines back to the works they come from. -->

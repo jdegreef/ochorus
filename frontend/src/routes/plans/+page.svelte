@@ -20,6 +20,8 @@
 	import { planMeta } from '$lib/emblemNames';
 	import { queryChip, type FilterChip } from '$lib/filterChips';
 	import { SHELF_SEARCH_MIN, matchesQuery } from '$lib/shelfSearch';
+	import { inTheme, PLAN_THEMES, PLAN_THEME_LABEL, type PlanTheme } from '$lib/planThemes';
+	import { scrollEdges } from '$lib/actions/scrollEdges';
 	import { urlFilters } from '$lib/urlFilters.svelte';
 	import { page } from '$app/stores';
 
@@ -52,8 +54,8 @@
 		long: 'plans.lengthLong'
 	};
 	const filters = urlFilters({
-		defaults: { q: '', length: '' },
-		allowed: { length: BUCKETS },
+		defaults: { q: '', length: '', theme: '' },
+		allowed: { length: BUCKETS, theme: PLAN_THEMES },
 		url: () => $page.url
 	});
 	const countIn = (list: PlanSummary[]) => {
@@ -69,7 +71,13 @@
 		const q = filters.values.q.trim().toLowerCase();
 		return plans.filter((p) => matchesQuery(q, p.title, p.description));
 	});
-	const matchCounts = $derived(countIn(matching));
+	const len = $derived(filters.values.length as LengthBucket | '');
+	const theme = $derived(filters.values.theme as PlanTheme | '');
+	/** Each row's chips count what the OTHER choice leaves, so a chip's number is
+	 *  what pressing it shows. */
+	const themed = $derived(theme ? matching.filter((p) => inTheme(p.slug, theme)) : matching);
+	const ofLength = $derived(len ? matching.filter((p) => bucketOf(p.day_count) === len) : matching);
+	const matchCounts = $derived(countIn(themed));
 	// Only buckets that hold a plan are offered, and the chips only when the
 	// plans actually spread across two of them.
 	const shownBuckets = $derived(BUCKETS.filter((b) => counts[b] > 0));
@@ -77,9 +85,22 @@
 	const showLength = $derived(plans.length >= 3 && shownBuckets.length >= 2);
 	/** The length choices, said once for the inline chips and the phone sheet. */
 	const lengthOptions = $derived([
-		{ v: '', label: t('plans.lengthAll'), count: matching.length },
+		{ v: '', label: t('plans.lengthAll'), count: themed.length },
 		...shownBuckets.map((b) => ({ v: b, label: t(LENGTH_LABEL[b]), count: matchCounts[b] }))
 	]);
+
+	/** What a plan is for or reads: only themes this language has plans in. */
+	const themeOptions = $derived(
+		PLAN_THEMES.filter((v) => plans.some((p) => inTheme(p.slug, v))).map((v) => ({
+			v,
+			label: t(PLAN_THEME_LABEL[v]),
+			count: ofLength.filter((p) => inTheme(p.slug, v)).length
+		}))
+	);
+	/** One row of quick filters: each chip switches itself on and off, and a
+	 *  length and a theme can be on together. */
+	const toggle = (kind: 'length' | 'theme', v: string) =>
+		(filters.values[kind] = filters.values[kind] === v ? '' : v);
 
 	// Sort is a view choice for this visit, and deliberately NOT restored from
 	// localStorage: a sorted shelf is a flat list and the resting one is grouped,
@@ -97,10 +118,7 @@
 
 	const filtering = $derived(filters.active);
 	const clearFilters = () => filters.reset();
-	const filtered = $derived.by(() => {
-		const len = filters.values.length;
-		return len ? matching.filter((p) => bucketOf(p.day_count) === len) : matching;
-	});
+	const filtered = $derived(len ? themed.filter((p) => bucketOf(p.day_count) === len) : themed);
 	const shownPlans = $derived(
 		sort === 'shelf'
 			? filtered
@@ -123,8 +141,13 @@
 		const c: FilterChip[] = [];
 		const q = queryChip(filters);
 		if (q) c.push(q);
-		const len = filters.values.length as LengthBucket | '';
 		if (len) c.push({ kind: 'length', label: t(LENGTH_LABEL[len]), onRemove: () => (filters.values.length = '') });
+		if (theme)
+			c.push({
+				kind: 'theme',
+				label: t(PLAN_THEME_LABEL[theme]),
+				onRemove: () => (filters.values.theme = '')
+			});
 		return c;
 	});
 
@@ -172,8 +195,22 @@
 	structuredData={plans.length ? [plansLd] : []}
 />
 
-<!-- The length chips of the inline row (sm up); the phone sheet offers the
-     same choices as SheetChoices. -->
+<!-- Bible, Family, Church year: beside the lengths at every width. -->
+{#snippet themeChips()}
+	{#each themeOptions as o (o.v)}
+		{@const on = theme === o.v}
+		<button
+			type="button"
+			class="chip"
+			class:active={on}
+			aria-pressed={on}
+			onclick={() => toggle('theme', o.v)}>{o.label}<span class="count">{o.count}</span></button
+		>
+	{/each}
+{/snippet}
+
+<!-- The length chips of the inline row (sm up); a phone has its own row of
+     quick filters under the search, and the same choices in its sheet. -->
 {#snippet lengthChips()}
 	<div class="flex flex-wrap gap-1.5" role="group" aria-label={t('plans.lengthAll')}>
 		{#each lengthOptions as o (o.v)}
@@ -188,6 +225,7 @@
 				{o.label}<span class="count">{o.count}</span>
 			</button>
 		{/each}
+		{@render themeChips()}
 	</div>
 {/snippet}
 
@@ -247,7 +285,7 @@
 		{/if}
 
 		{#if showSearch || showLength}
-			<div class="filter-row mb-6">
+			<div class="filter-row {showLength ? 'mb-3 sm:mb-6' : 'mb-6'}">
 				{#if showSearch}
 					<input
 						bind:value={filters.values.q}
@@ -260,7 +298,7 @@
 				{/if}
 				<!-- Phone only: the same controls, as one-tap choices in a sheet. -->
 				<FilterSheet
-					count={filters.values.length ? 1 : 0}
+					count={(len ? 1 : 0) + (theme ? 1 : 0)}
 					shown={filtered.length}
 					showLabel={t('plans.showResults')}
 					filtered={filtering}
@@ -294,6 +332,33 @@
 							<option value={o.v}>{t(o.k)}</option>
 						{/each}
 					</select>
+				</div>
+			</div>
+		{/if}
+
+		{#if showLength}
+			<!-- A phone's quick filters. Sixty plans ran to fourteen screens, and
+			     the choices that shorten the list sat behind the Filters button. -->
+			<!-- The wrapper hides it from sm: .chip-scroller sets its own display. -->
+			<div class="mb-6 sm:hidden">
+				<div
+					class="chip-scroller"
+					role="group"
+					aria-label={t('common.filters')}
+					use:scrollEdges
+				>
+					{#each lengthOptions.slice(1) as o (o.v)}
+						{@const on = len === o.v}
+						<button
+							type="button"
+							class="chip"
+							class:active={on}
+							aria-pressed={on}
+							onclick={() => toggle('length', o.v)}
+							>{o.label}<span class="count">{o.count}</span></button
+						>
+					{/each}
+					{@render themeChips()}
 				</div>
 			</div>
 		{/if}

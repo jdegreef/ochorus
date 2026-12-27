@@ -769,6 +769,7 @@
   "book_chapter_range": "%min% تا %max% دقیقه برای هر فصل",
   "book_modern_explainer": "ویرایش امروزی واژه‌های کهنی مانند «thee» و «hath» را به‌روز می‌کند. معنا و صدای نویسنده می‌ماند.",
   "book_series_volume": "کتاب {position} از {total} در {series}",
+  "book_series_position": "کتاب {position} از {total}",
   "book_series_member": "بخشی از {series}",
   "book_series_next": "بعدی در این مجموعه",
   "series_progress": "{done} از {total} خوانده شد",

@@ -38,7 +38,7 @@
 
 <nav
 	bind:this={el}
-	class="az-rail flex max-w-full gap-x-0.5 gap-y-0.5 overflow-x-auto text-small [scrollbar-width:none] sm:flex-wrap sm:overflow-visible {cls}"
+	class="az-rail flex max-w-full items-center gap-x-0.5 gap-y-0.5 overflow-x-auto text-small [scrollbar-width:none] sm:flex-wrap sm:overflow-visible {cls}"
 	aria-label={label}
 >
 	{#each letters as letter (letter)}

@@ -59,6 +59,15 @@ export function pager<T>(
 }
 export type Pager = ReturnType<typeof pager>;
 
+/** Several pagers on one page, as the one `pagedSnapshot` takes. */
+export function pagerGroup(pagers: Pick<Pager, 'capture' | 'restore'>[]) {
+	return {
+		capture: (): PagerState[] => pagers.map((p) => p.capture()),
+		restore: (states: PagerState[] | undefined) =>
+			pagers.forEach((p, i) => p.restore(states?.[i]))
+	};
+}
+
 /**
  * A route's SvelteKit `snapshot` for a paged shelf, so Back from an item lands
  * where you were. Without it the shelf re-mounted at one page and the restored
@@ -71,11 +80,9 @@ export type Pager = ReturnType<typeof pager>;
  * restore the count, wait for the rows, then put the scroll back. A shelf
  * component exposes its pager as `export const pages`.
  */
-export function pagedSnapshot(
-	pages: () =>
-		| { capture(): PagerState | undefined; restore(s: PagerState | undefined): void }
-		| undefined
-): Snapshot<{ paging: PagerState | undefined; y: number }> {
+export function pagedSnapshot<S = PagerState>(
+	pages: () => { capture(): S | undefined; restore(s: S | undefined): void } | undefined
+): Snapshot<{ paging: S | undefined; y: number }> {
 	return {
 		capture: () => ({ paging: pages()?.capture(), y: scrollY }),
 		restore: async ({ paging, y }) => {

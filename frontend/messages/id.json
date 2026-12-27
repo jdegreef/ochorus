@@ -769,6 +769,7 @@
   "book_chapter_range": "%min%–%max% menit per bab",
   "book_modern_explainer": "Versi modern memperbarui kata-kata lama seperti “thee” dan “hath”. Makna dan gaya bahasa penulis tetap dipertahankan.",
   "book_series_volume": "Buku {position} dari {total} dalam {series}",
+  "book_series_position": "Buku {position} dari {total}",
   "book_series_member": "Bagian dari {series}",
   "book_series_next": "Berikutnya dalam seri ini",
   "series_progress": "{done} dari {total} sudah dibaca",

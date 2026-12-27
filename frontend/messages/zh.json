@@ -769,6 +769,7 @@
   "book_chapter_range": "每章 %min%–%max% 分钟",
   "book_modern_explainer": "现代版更新了 “thee”、“hath” 等古旧词语。意思和作者的语气都保持不变。",
   "book_series_volume": "{series}第 {position} 册，共 {total} 册",
+  "book_series_position": "第 {position} 册，共 {total} 册",
   "book_series_member": "属于{series}",
   "book_series_next": "本丛书的下一本",
   "series_progress": "已读 {done}/{total}",

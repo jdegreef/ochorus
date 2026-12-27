@@ -59,6 +59,7 @@
 	import GroupHeading from '$lib/components/GroupHeading.svelte';
 	import { churchCalendar } from '$lib/churchCalendar.svelte';
 	import { seasonSearchKey, seasonTerms } from '$lib/seasonSearch';
+	import { takeSearchFocus } from '$lib/searchKeyboard';
 
 	const t = i18n.t;
 
@@ -686,7 +687,15 @@
 		//
 		// After a frame, not during mount: SvelteKit moves focus itself once
 		// navigation settles, and a focus() call in the same tick is simply undone.
-		if (window.matchMedia?.('(pointer: fine)').matches) {
+		// The exception is a phone reader who tapped the header's search button to
+		// type: the tap opened the keyboard ($lib/searchKeyboard), and the box
+		// takes it over, with anything typed on the way.
+		const typed = input && takeSearchFocus(input);
+		if (typed && !q.trim()) {
+			q = typed;
+			onInput();
+		}
+		if (typed === null && window.matchMedia?.('(pointer: fine)').matches) {
 			requestAnimationFrame(() => {
 				if (!q.trim() && input && document.activeElement !== input) input.focus();
 			});

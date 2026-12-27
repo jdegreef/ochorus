@@ -769,6 +769,7 @@
   "book_chapter_range": "በምዕራፍ %min%–%max% ደቂቃ",
   "book_modern_explainer": "ዘመናዊው እትም እንደ “thee” እና “hath” ያሉ የቆዩ ቃላትን ያዘምናል። ትርጉሙና የደራሲው ድምፅ ይቆያሉ።",
   "book_series_volume": "ከ{series} {total} መጻሕፍት {position}ኛው",
+  "book_series_position": "ከ{total} መጻሕፍት {position}ኛው",
   "book_series_member": "የ{series} አካል",
   "book_series_next": "በተከታታዩ ቀጣዩ",
   "series_progress": "ከ{total} {done} ተነብቧል",

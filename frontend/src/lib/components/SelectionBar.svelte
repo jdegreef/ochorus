@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Icon from '$lib/components/Icon.svelte';
 	import { tick } from 'svelte';
 	import { i18n } from '$lib/i18n.svelte';
 	import { segmentsFromSelection } from '$lib/rangeMarks';
@@ -73,6 +74,9 @@
 	let selectedText = $state('');
 	let segments = $state<Segment[]>([]);
 	let copied = $state(false);
+	/** The docked bar's second tier (Copy, the cards, the Notebook, a suggested
+	 *  edit) is open. Closed again by each new selection. */
+	let moreOpen = $state(false);
 	let cardBusy = $state(false);
 	/**
 	 * Touch screens get the bar docked above the reader's footer instead of
@@ -179,6 +183,7 @@
 			visible = false;
 			return;
 		}
+		if (text !== selectedText || !visible) moreOpen = false;
 		selectedText = text;
 		segments = segmentsFromSelection(container, sel);
 		copied = false;
@@ -228,7 +233,11 @@
 		const data = { title: cite.book, text: `“${selectedText}” — ${cite.author}`, url: quoteUrl() };
 		// The OS sheet (the app's native one, or the browser's); a dismissed
 		// sheet does nothing, no sheet at all copies instead.
-		if ((await shareSheet(data)) === 'unavailable') await copy();
+		if ((await shareSheet(data)) === 'unavailable') {
+			await copy();
+			// The ✓ is on Copy, which a docked bar keeps behind ⋯: show it.
+			if (touch) moreOpen = true;
+		}
 	}
 
 	/** `postcard` picks the card's second style (`$lib/postcardCard`); the
@@ -328,6 +337,21 @@
 	onpointercancel={settle}
 />
 
+{#snippet copyButton()}
+	<button class="selbar-btn" onclick={copy}>
+		{copied ? '✓ ' : ''}{t('reader.copyQuote')}
+	</button>
+{/snippet}
+{#snippet cardButtons()}
+	<button class="selbar-btn" onclick={() => quoteCard()} disabled={cardBusy}>
+		{t('reader.quoteCard')}
+	</button>
+	<span class="selbar-sep"></span>
+	<button class="selbar-btn" onclick={() => quoteCard('postcard')} disabled={cardBusy}>
+		{t('reader.postcard')}
+	</button>
+{/snippet}
+
 {#if visible}
 	<!--
 	  Pressing a button must not collapse the selection. Without this, mousedown
@@ -362,19 +386,18 @@
 				>
 				<span class="selbar-sep"></span>
 			{/if}
-			<button class="selbar-btn" onclick={copy}>
-				{copied ? '✓ ' : ''}{t('reader.copyQuote')}
-			</button>
-			<span class="selbar-sep"></span>
-			<button class="selbar-btn" onclick={share}>{t('reader.share')}</button>
-			<span class="selbar-sep"></span>
-			<button class="selbar-btn" onclick={() => quoteCard()} disabled={cardBusy}>
-				{t('reader.quoteCard')}
-			</button>
-			<span class="selbar-sep"></span>
-			<button class="selbar-btn" onclick={() => quoteCard('postcard')} disabled={cardBusy}>
-				{t('reader.postcard')}
-			</button>
+			<!-- Docked on a phone the bar covers the text, so it keeps to one row:
+			     Share, the colours, Note, and ⋯ for the rest. Share and ⋯ are icons,
+			     so the row holds on a 320px phone and in the longer languages. -->
+			{#if !touch}{@render copyButton()}<span class="selbar-sep"></span>{/if}
+			<button
+				class="selbar-btn"
+				onclick={share}
+				aria-label={touch ? t('reader.share') : undefined}
+				title={touch ? t('reader.share') : undefined}
+				>{#if touch}<Icon name="share" size={18} />{:else}{t('reader.share')}{/if}</button
+			>
+			{#if !touch}<span class="selbar-sep"></span>{@render cardButtons()}{/if}
 			{#if onHighlight && segments.length > 0}
 				<span class="selbar-sep"></span>
 				<span class="selbar-swatches" role="group" aria-label={t('reader.highlight')}>
@@ -398,16 +421,36 @@
 			{#if onNote && segments.length > 0}
 				<span class="selbar-sep"></span>
 				<button
-					class="selbar-btn"
+					class="selbar-btn selbar-note"
+					aria-label={t('reader.note')}
 					onclick={() => {
 						onNote(segments);
 						window.getSelection()?.removeAllRanges();
 						visible = false;
-					}}>{t('reader.note')}</button
+					}}
+					><span class="selbar-note-label">{t('reader.note')}</span><span class="selbar-note-icon"
+						><Icon name="pen" size={18} /></span
+					></button
+				>
+			{/if}
+			{#if touch}
+				<button
+					class="selbar-btn selbar-more"
+					aria-expanded={moreOpen}
+					aria-controls={moreOpen ? 'selbar-more' : undefined}
+					aria-label={t('nav.more')}
+					title={t('nav.more')}
+					onclick={() => (moreOpen = !moreOpen)}><Icon name="more" size={20} /></button
 				>
 			{/if}
 		</span>
-		{#if onJournal && segments.length > 0}
+		{#if touch && moreOpen}
+			<span class="selbar-row selbar-rest" id="selbar-more">
+				{@render copyButton()}
+				{@render cardButtons()}
+			</span>
+		{/if}
+		{#if onJournal && segments.length > 0 && (!touch || moreOpen)}
 			<!-- A second row: taking the passage into the Notebook. -->
 			<span class="selbar-row">
 				<button class="selbar-btn" onclick={() => journal('note')}>✎ {t('reader.writeAbout')}</button>
@@ -415,7 +458,7 @@
 				<button class="selbar-btn" onclick={() => journal('prayer')}>🙏 {t('reader.prayThis')}</button>
 			</span>
 		{/if}
-		{#if onSuggestEdit && segments.length > 0}
+		{#if onSuggestEdit && segments.length > 0 && (!touch || moreOpen)}
 			<!-- Feedback on the passage — a suggested edit, into the admin queue. -->
 			<span class="selbar-row">
 				<button class="selbar-btn" onclick={suggestEdit}>{t('reader.suggestEdit')}</button>
@@ -459,6 +502,51 @@
 	.selbar-row {
 		padding-top: 0.25rem;
 		border-top: 1px solid var(--border);
+	}
+	.selbar-rest {
+		flex-wrap: wrap;
+	}
+	/* Colours a little under the 44px touch size, so the row stays one row. */
+	@media (max-width: 379.98px) {
+		.docked .hl-swatch {
+			width: 2.1rem;
+			height: 2.1rem;
+		}
+	}
+	@media (max-width: 359.98px) {
+		.docked .hl-swatch {
+			width: 1.9rem;
+			height: 1.9rem;
+		}
+	}
+	.selbar-more {
+		margin-inline-start: auto;
+	}
+	.selbar-more[aria-expanded='true'] {
+		background: var(--surface-2);
+	}
+	/* The second tier wraps, so a rule between two buttons can end a line. */
+	.selbar-rest .selbar-sep {
+		display: none;
+	}
+	.selbar-note-icon {
+		display: none;
+	}
+	/* The smallest phones: Note as its pen, for the same one row. */
+	@media (max-width: 359.98px) {
+		.docked .selbar-note-label {
+			display: none;
+		}
+		.docked .selbar-note-icon {
+			display: inline;
+		}
+		.docked .selbar-main {
+			gap: 0.1rem;
+		}
+		.docked .selbar-swatches {
+			gap: 0.25rem;
+			padding: 0 0.1rem;
+		}
 	}
 	/* Flipped under the selection — see `below` in update(). */
 	.selbar.below {

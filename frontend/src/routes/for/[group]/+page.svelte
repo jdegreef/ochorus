@@ -12,6 +12,9 @@
 	import GroupHeading from '$lib/components/GroupHeading.svelte';
 	import Icon from '$lib/components/Icon.svelte';
 	import PersonCard from '$lib/components/PersonCard.svelte';
+	import PhoneShowMore from '$lib/components/PhoneShowMore.svelte';
+	import { pagedSnapshot, pagerGroup } from '$lib/paging.svelte';
+	import { phonePager } from '$lib/phonePager.svelte';
 	import PlanShelfCard from '$lib/components/PlanShelfCard.svelte';
 	import QandA from '$lib/components/QandA.svelte';
 	import QuoteText from '$lib/components/QuoteText.svelte';
@@ -86,6 +89,14 @@
 	 *  not this group's): links from elsewhere on the site name them, so each
 	 *  still lands, at the top of the sections, rather than nowhere. */
 	const absent = $derived(navSections([...FOR_SECTIONS]).filter((s) => !order.includes(s)));
+	// The three lists that can run long, a few at a time on a phone
+	// ($lib/phonePager): the churches' page offers 49 leader's guides, one above
+	// another for eleven screens.
+	const guides = phonePager(() => shelf.guides, () => page.slug, { first: 6, page: 12 });
+	const offline = phonePager(() => shelf.offline, () => page.slug, { first: 6, page: 12 });
+	const languages = phonePager(() => shelf.languages, () => page.slug, { first: 4, page: 20 });
+	const lists = pagerGroup([guides.pages, offline.pages, languages.pages]);
+	export const snapshot = pagedSnapshot(() => lists);
 	const report = (action: string) => track(FOR_EVENT, { group: page.slug, action });
 	// The languages band shows each language's covers on one page, and a
 	// script's faces load only on its own locale's documents ($lib/fontSheets):
@@ -323,15 +334,13 @@
 			<h2 id="guides-heading" class="text-h2">{c.guidesHeading}</h2>
 			<p class="mt-2 max-w-2xl text-body text-muted">{c.guidesBody}</p>
 			<div class="book-grid mt-6">
-				{#each shelf.guides as book (book.slug)}
-					<BookCard
-						{book}
-						showAuthor
-						showSeries={false}
-						link={guideCardLink(book, i18n.t)}
-					/>
+				{#each shelf.guides as book, i (book.slug)}
+					<div class="min-w-0" class:phone-later={guides.later(i)}>
+						<BookCard {book} showAuthor showSeries={false} link={guideCardLink(book, i18n.t)} />
+					</div>
 				{/each}
 			</div>
+			<PhoneShowMore pager={guides.pages} />
 		</section>
 		{:else if section === 'offline'}
 		<section id="offline" class="jump-anchor mt-14" aria-labelledby="offline-heading">
@@ -345,9 +354,12 @@
 			</div>
 			<p class="mt-2 max-w-2xl text-body text-muted">{page.offline?.note}</p>
 			<ul class="offline mt-6">
-				{#each shelf.offline as o (o.book.slug)}
+				{#each shelf.offline as o, i (o.book.slug)}
 					{@const href = localizeHref(`/books/${o.book.slug}`)}
-					<li class="offline-row rounded-card border border-border bg-surface p-3">
+					<li
+						class="offline-row rounded-card border border-border bg-surface p-3"
+						class:phone-later={offline.later(i)}
+					>
 						<a class="offline-cover" {href} tabindex="-1" aria-hidden="true"
 							><BookCover book={o.book} rounded="rounded" /></a
 						>
@@ -372,6 +384,7 @@
 					</li>
 				{/each}
 			</ul>
+			<PhoneShowMore pager={offline.pages} />
 		</section>
 		{:else if section === 'languages'}
 		<!-- What each live language holds, from its own lists (no English
@@ -380,8 +393,11 @@
 			<h2 id="languages-heading" class="text-h2">{c.languagesHeading}</h2>
 			<p class="mt-2 max-w-2xl text-body text-muted">{c.languagesBody}</p>
 			<ul class="languages mt-6">
-				{#each shelf.languages as l (l.code)}
-					<li class="language rounded-card border border-border bg-surface p-4">
+				{#each shelf.languages as l, i (l.code)}
+					<li
+						class="language rounded-card border border-border bg-surface p-4"
+						class:phone-later={languages.later(i)}
+					>
 						<h3 class="text-h3"><span lang={l.code}>{l.native}</span></h3>
 						{#if l.native !== l.name}<p class="text-small text-muted">{l.name}</p>{/if}
 						<p class="mt-2 text-small text-muted">
@@ -404,6 +420,7 @@
 					</li>
 				{/each}
 			</ul>
+			<PhoneShowMore pager={languages.pages} />
 		</section>
 		{:else if section === 'invite'}
 		<section id="invite" class="jump-anchor mt-14" aria-labelledby="invite-heading">

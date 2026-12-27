@@ -12,6 +12,9 @@
 	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
 	import QuoteCard from '$lib/components/QuoteCard.svelte';
 	import ShareButton from '$lib/components/ShareButton.svelte';
+	import PhoneShowMore from '$lib/components/PhoneShowMore.svelte';
+	import { phonePager } from '$lib/phonePager.svelte';
+	import { pagedSnapshot } from '$lib/paging.svelte';
 	import AccountCta from '$lib/components/AccountCta.svelte';
 	import { initials, portraitPosition } from '$lib/portraits';
 	import { i18n } from '$lib/i18n.svelte';
@@ -31,6 +34,18 @@
 	// quotations in reading order, so grouping is a scan, not a sort.
 	const eraHue = $derived(hueForBirthYear(page.author.birth_year));
 	const groups = $derived(groupQuotes(page, eraHue));
+
+	// Twenty quotations at a time on a phone ($lib/phonePager). `starts` is where
+	// each work's quotations begin.
+	const starts = $derived(
+		groups.map((_, i) => groups.slice(0, i).reduce((n, g) => n + g.quotes.length, 0))
+	);
+	const phone = phonePager(
+		() => page.quotes,
+		() => page.author.slug,
+		{ at: (id) => starts[groups.findIndex((g) => g.id === id)] }
+	);
+	export const snapshot = pagedSnapshot(() => phone.pages);
 
 	const path = $derived(`/quotes/${page.author.slug}/`);
 	const canonical = $derived(`${SITE_URL}${path}`);
@@ -159,8 +174,8 @@
 		</nav>
 	{/if}
 
-	{#each groups as g (g.id)}
-		<section class="group" id={g.id} style={`--hue: ${g.hue}`}>
+	{#each groups as g, gi (g.id)}
+		<section class="group" class:phone-later={phone.later(starts[gi])} id={g.id} style={`--hue: ${g.hue}`}>
 			<h2 class="work">
 				{#if g.slug}
 					<a href={`/books/${g.slug}/`}>{g.work}</a>
@@ -171,12 +186,14 @@
 			</h2>
 
 			<ol class="quotes">
-				{#each g.quotes as q (q.slug)}
-					<QuoteCard quote={q} authorName={page.author.name} cite={citeChapter(q)} />
+				{#each g.quotes as q, i (q.slug)}
+					<QuoteCard quote={q} authorName={page.author.name} cite={citeChapter(q)} later={phone.later(starts[gi] + i)} />
 				{/each}
 			</ol>
 		</section>
 	{/each}
+
+	<PhoneShowMore pager={phone.pages} />
 
 	<AccountCta source="quote" />
 </div>

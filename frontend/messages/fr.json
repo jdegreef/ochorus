@@ -769,6 +769,7 @@
   "book_chapter_range": "%min% à %max% min par chapitre",
   "book_modern_explainer": "Moderne met à jour les mots anciens comme « thee » et « hath ». Le sens et la voix de l’auteur restent.",
   "book_series_volume": "Livre {position} sur {total} de {series}",
+  "book_series_position": "Livre {position} sur {total}",
   "book_series_member": "Fait partie de {series}",
   "book_series_next": "Suivant dans la série",
   "series_progress": "{done} sur {total} lus",

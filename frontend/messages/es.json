@@ -769,6 +769,7 @@
   "book_chapter_range": "%min%–%max% min por capítulo",
   "book_modern_explainer": "Moderno actualiza palabras antiguas como “thee” y “hath”. El sentido y la voz del autor se mantienen.",
   "book_series_volume": "Libro {position} de {total} de {series}",
+  "book_series_position": "Libro {position} de {total}",
   "book_series_member": "Parte de {series}",
   "book_series_next": "Siguiente en la serie",
   "series_progress": "{done} de {total} leídos",
