@@ -55,7 +55,7 @@ def main() -> int:
     failed = True
     if not (api_key and service_id):
         text = "Not configured: RENDER_API_KEY and RENDER_SERVICE_ID_WEB are both needed."
-    elif why := check(commit, last_deployed(SERVICE)):
+    elif why := check(commit, last_deployed(SERVICE, service_id, api_key)):
         text = f"Not rebuilding {SERVICE}: {why}."
     elif os.environ.get("DRY_RUN"):
         failed = False

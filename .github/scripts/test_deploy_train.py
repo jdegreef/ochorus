@@ -314,6 +314,56 @@ class SpendCapHintTest(unittest.TestCase):
         self.assertIn("spend limit", note)
 
 
+class LastDeployedTest(unittest.TestCase):
+    """LAST is the commit Render built, not the one GitHub recorded."""
+
+    def last(self, answer, key="k"):
+        kwargs = (
+            {"side_effect": answer}
+            if isinstance(answer, Exception)
+            else {"return_value": answer}
+        )
+        with (
+            mock.patch.object(dt, "render_get", **kwargs),
+            mock.patch.object(dt, "last_recorded", return_value="f" * 40) as recorded,
+            mock.patch("builtins.print") as printed,
+        ):
+            sha = dt.last_deployed("ochorus-web", "srv-web", key)
+        return sha, recorded, printed
+
+    def test_the_live_deploys_commit_wins_over_githubs_record(self):
+        # 2026-12-27: Render built 73598906 while GitHub recorded main's tip.
+        sha, recorded, printed = self.last(
+            [
+                full("dep-run", "build_in_progress", sha="1" * 40),
+                full("dep-bad", "build_failed", sha="2" * 40),
+                full("dep-live", "live", sha="3" * 40),
+                full("dep-old", "deactivated", sha="4" * 40),
+            ]
+        )
+        self.assertEqual(sha, "3" * 40)
+        recorded.assert_not_called()
+        printed.assert_not_called()
+
+    def test_github_is_the_fallback_and_says_so(self):
+        for answer in (
+            OSError("down"),
+            {"message": "unauthorized"},
+            [],
+            [full("dep-bad", "build_failed")],
+            [{"deploy": {"id": "dep-x", "status": "live"}}],
+        ):
+            with self.subTest(answer=answer):
+                sha, _, printed = self.last(answer)
+                self.assertEqual(sha, "f" * 40)
+                self.assertIn("::warning", printed.call_args.args[0])
+
+    def test_without_a_key_render_is_not_asked(self):
+        sha, _, printed = self.last(AssertionError("asked"), key="")
+        self.assertEqual(sha, "f" * 40)
+        self.assertIn("no Render API key", printed.call_args.args[0])
+
+
 HOUR = 3600
 NOW = 1_800_000_000
 

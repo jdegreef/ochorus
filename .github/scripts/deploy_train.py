@@ -10,8 +10,8 @@ What it does, in order:
 1. TARGET: the newest first-parent commit on main whose `test-and-build`
    check passed (the same gate branch protection requires). A commit still in
    CI, or red, is passed over for an older green one.
-2. LAST: the commit ochorus-web last deployed successfully, read from the
-   GitHub deployments Render reports ("main - ochorus-web").
+2. LAST: the commit the live ochorus-web was built from, read from Render's
+   own deploy list (see "WHY LAST COMES FROM RENDER").
 3. CHECK (read-only): go red if the last finished ochorus-web deploy failed
    or LAST lags TARGET by more than MAX_WEB_LAG_HOURS, and carry on (see
    "WHY THE TRAIN CHECKS THE LAST WEB DEPLOY").
@@ -83,6 +83,16 @@ reads as `canceled` too, so the run after it goes red once; that is the
 price of not missing a real cancel.) If Render cannot be asked for the
 check, the summary says so and the run is not turned red for it; the lag
 check needs only git and still runs.
+
+WHY LAST COMES FROM RENDER. It used to be the `sha` of the newest successful
+GitHub deployment Render reports ("main - ochorus-web"). That sha is the tip
+of main when the deploy STARTED, not the `commitId` the train asked for, and
+the train often asks for an older one (the tip is still in CI). On 2026-12-27
+the 06:19 run deployed 73598906 while GitHub recorded the tip, d51b7284; the
+13:11 run then read d51b7284 as live, said "Production already holds the
+target" and left a new book off the site behind a green run. Render's deploy
+list carries the commit really built. GitHub's record is only the fallback
+for when Render cannot be asked, and the run prints a warning when it is used.
 
 Needs the RENDER_API_KEY secret and the two service IDs (plain env in the
 workflow). Until the key is set the train deploys nothing and fails the run,
@@ -176,7 +186,42 @@ def green_target() -> str | None:
     return None
 
 
-def last_deployed(service: str) -> str | None:
+def live_commit(service_id: str, api_key: str) -> str | None:
+    """The commit the live deploy of a Render service was built from, or None
+    if none of its recent deploys is live. Raises if Render's answer is not a
+    list, so a garbled answer is never read as "nothing is live"."""
+    items = render_get(f"/services/{service_id}/deploys?limit=20", api_key)
+    if not isinstance(items, list):
+        raise TypeError(f"unexpected deploy list from Render: {str(items)[:200]}")
+    for item in items:  # newest first
+        d = item.get("deploy", item) if isinstance(item, dict) else None
+        if isinstance(d, dict) and d.get("status") == "live":
+            return (d.get("commit") or {}).get("id")
+    return None
+
+
+def last_deployed(service: str, service_id: str, api_key: str) -> str | None:
+    """The commit a service is serving: Render's word, else GitHub's record."""
+    why = "no Render API key or service ID"
+    if service_id and api_key:
+        try:
+            if sha := live_commit(service_id, api_key):
+                return sha
+            why = "none of its recent deploys is live"
+        except Exception as e:  # noqa: BLE001 — HTTPError / URLError / timeout / bad JSON
+            why = str(e)
+    print(
+        f"::warning title=Deploy train::could not read {service}'s live commit from"
+        f" Render ({why}); using GitHub's record, which can name a newer commit"
+        " than the one built",
+        flush=True,
+    )
+    return last_recorded(service)
+
+
+def last_recorded(service: str) -> str | None:
+    """The sha of the newest successful GitHub deployment. It is main's tip at
+    the time, which may be NEWER than the commit built: a fallback only."""
     env = urllib.parse.quote(f"main - {service}")
     for d in gh_api(f"repos/{REPO}/deployments?environment={env}&per_page=30"):
         states = {
@@ -487,9 +532,9 @@ def main() -> int:
             f"No commit in the last {LOOKBACK} has a passing {GATE}; nothing to deploy."
         )
         return 0
-    last = last_deployed(ANCHOR)
     api_key = os.environ.get("RENDER_API_KEY", "").strip()
     ids = {svc: os.environ.get(var, "").strip() for svc, var in SERVICE_ID_VARS.items()}
+    last = last_deployed(ANCHOR, ids[ANCHOR], api_key)
 
     # Is production healthy? Red if not, but deploy all the same (see "WHY THE
     # TRAIN CHECKS THE LAST WEB DEPLOY").
