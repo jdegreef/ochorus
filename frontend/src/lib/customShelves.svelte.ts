@@ -9,6 +9,7 @@ import {
 	type CustomShelf,
 	type ShelvesStore
 } from './shelvesData';
+import { cutText } from './strings';
 
 /**
  * The reader's own Bookshelf shelves ("Lent 2027", "For my small group") —
@@ -66,7 +67,7 @@ class CustomShelves {
 
 	/** Make a shelf; returns its id, or null for an empty name. */
 	create(name: string, firstBook?: string): string | null {
-		const clean = name.trim().slice(0, SHELF_NAME_MAX);
+		const clean = cutText(name.trim(), SHELF_NAME_MAX);
 		if (!clean) return null;
 		const now = Date.now();
 		const id = newShelfId(now);
@@ -83,7 +84,7 @@ class CustomShelves {
 
 	rename(id: string, name: string): void {
 		const s = read()[id];
-		const clean = name.trim().slice(0, SHELF_NAME_MAX);
+		const clean = cutText(name.trim(), SHELF_NAME_MAX);
 		if (!s || !clean || clean === s.name) return;
 		this.#save({ ...s, name: clean, updated: Date.now() });
 	}

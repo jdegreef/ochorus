@@ -16,6 +16,7 @@ import { lang } from './lang.svelte';
 import { readingSync } from './readingSync';
 import { signupSource } from './signupSource';
 import { type AdminScope, type Scopes, can as canDo, hasAnyAdminAccess } from './adminAccess';
+import { cutText } from './strings';
 
 export interface Profile {
 	email: string;
@@ -852,7 +853,7 @@ class Auth {
 	 */
 	async setDisplayName(name: string) {
 		if (!this.user) return;
-		const trimmed = name.trim().slice(0, 120);
+		const trimmed = cutText(name.trim(), 120);
 		this.displayName = trimmed;
 		try {
 			await apiFetch('/api/auth/me/', {

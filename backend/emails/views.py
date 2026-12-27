@@ -21,11 +21,11 @@ from django.utils.html import escape
 from django.views import View
 from django.views.decorators.csrf import csrf_exempt
 from rest_framework import status
-from rest_framework.parsers import JSONParser
 from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
+from common.parsers import CleanJSONParser
 from library.languages import entry as language_entry
 from library.languages import live_codes
 
@@ -326,7 +326,7 @@ class MyEmailPreferencesView(APIView):
     """
 
     permission_classes = [IsAuthenticated]
-    parser_classes = [JSONParser]
+    parser_classes = [CleanJSONParser]
 
     @staticmethod
     def _subscription(request) -> EmailSubscription:

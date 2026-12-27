@@ -17,12 +17,12 @@ from django.http import Http404, HttpResponse, HttpResponseNotModified
 from django.shortcuts import get_object_or_404
 from rest_framework import generics, status
 from rest_framework.pagination import LimitOffsetPagination
-from rest_framework.parsers import JSONParser
 from rest_framework.permissions import AllowAny
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
 from common.params import clamp_int
+from common.parsers import CleanJSONParser
 from common.throttling import ScopedCacheThrottle
 
 from . import book_export, daily_readings, shelf_pack
@@ -2213,7 +2213,7 @@ class SearchClickView(APIView):
     and the forged-form route closes.
     """
 
-    parser_classes = [JSONParser]
+    parser_classes = [CleanJSONParser]
     throttle_classes = [_SearchClickThrottle]
 
     #: A click can only come from a page the reader was served, and both the
