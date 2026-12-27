@@ -10,14 +10,22 @@ name: Back up reader data
 # and its row counts compared with the source, so a backup that would not
 # restore fails loudly instead of being found out during an incident.
 #
-# The repository is public, and so are its Actions artifacts, so the dump is
-# encrypted (AES-256, gpg symmetric) before upload. It needs two secrets:
+# The dump is encrypted (AES-256, gpg symmetric) before it leaves the runner. It
+# needs two secrets:
 #   BACKUP_DATABASE_URL  a Postgres connection string with read access
 #                        (the Supabase session-pooler URL, like DATABASE_URL)
 #   BACKUP_PASSPHRASE    a long random passphrase; keep a copy OFF GitHub
 # Without them the run is skipped with a notice, not failed.
 #
-# Restore: download the artifact, then
+# WHERE IT GOES. The repository is public, and so are its Actions artifacts:
+# anyone could download the encrypted file and try passphrases at leisure. With
+# these four secrets it goes to a private S3-compatible bucket (Cloudflare R2)
+# instead, and no artifact is made:
+#   BACKUP_S3_ENDPOINT, BACKUP_S3_BUCKET, BACKUP_S3_KEY_ID, BACKUP_S3_SECRET
+# Setup: DEPLOYMENT.md, "Reader-data backups". Until all four are set it still
+# makes the artifact, with a warning, since a readable-by-nobody copy beats none.
+#
+# Restore: download the file (bucket or artifact), then
 #   gpg -d reader-data.dump.gpg > reader-data.dump
 #   pg_restore --no-owner --data-only -d "$TARGET_URL" reader-data.dump
 on:
@@ -38,7 +46,8 @@ jobs:
     timeout-minutes: 30
     services:
       scratch:
-        image: postgres:17
+        # Google's mirror, as in ci.yml: Docker Hub rate-limits shared runners.
+        image: mirror.gcr.io/library/postgres:17
         env:
           POSTGRES_PASSWORD: scratch
         ports: ['5432:5432']
@@ -47,6 +56,10 @@ jobs:
     env:
       SOURCE: ${{ secrets.BACKUP_DATABASE_URL }}
       PASSPHRASE: ${{ secrets.BACKUP_PASSPHRASE }}
+      S3_ENDPOINT: ${{ secrets.BACKUP_S3_ENDPOINT }}
+      S3_BUCKET: ${{ secrets.BACKUP_S3_BUCKET }}
+      S3_KEY_ID: ${{ secrets.BACKUP_S3_KEY_ID }}
+      S3_SECRET: ${{ secrets.BACKUP_S3_SECRET }}
       SCRATCH: postgresql://postgres:scratch@localhost:5432/postgres
       # The reader-data tables: Django's user table and the four apps that hold
       # what readers and the admin create.
@@ -60,6 +73,12 @@ jobs:
             echo "go=" >> "$GITHUB_OUTPUT"
           else
             echo "go=1" >> "$GITHUB_OUTPUT"
+          fi
+          if [[ -n "$S3_ENDPOINT" && -n "$S3_BUCKET" && -n "$S3_KEY_ID" && -n "$S3_SECRET" ]]; then
+            echo "private=1" >> "$GITHUB_OUTPUT"
+          elif [[ -n "$S3_ENDPOINT$S3_BUCKET$S3_KEY_ID$S3_SECRET" ]]; then
+            # Half set up is a mistake, not a choice: don't quietly go public.
+            echo "::error::set all four BACKUP_S3_* secrets, or none"; exit 1
           fi
 
       - name: Install the Postgres 17 client
@@ -86,7 +105,7 @@ jobs:
           while read -r t; do
             echo "$t $(psql "$SOURCE" -XAtc "select count(*) from $t")"
           done < tables.txt > source-counts.txt
-          echo "$(wc -l < tables.txt) tables, $(du -h reader-data.dump | cut -f1)"
+          echo "$(wc -l < tables.txt) tables"
 
       - name: Restore drill
         if: steps.gate.outputs.go
@@ -99,17 +118,14 @@ jobs:
           while read -r t n; do
             echo "$t $(psql "$SCRATCH" -XAtc "select count(*) from $t")"
           done < source-counts.txt > restored-counts.txt
-          if ! diff -u source-counts.txt restored-counts.txt; then
-            echo "::error::the restored copy does not match the source"; tail -50 restore.log; exit 1
+          # This log and summary are public: name the tables that differ, never
+          # how many readers, notes or highlights there are, nor the restore log
+          # (its errors can quote rows).
+          if ! cmp -s source-counts.txt restored-counts.txt; then
+            differ=$(diff source-counts.txt restored-counts.txt | awk '/^[<>]/ {print $2}' | sort -u | paste -sd' ' -)
+            echo "::error::the restored copy does not match the source in: $differ"; exit 1
           fi
-          echo "Restored and verified: $(awk '{s+=$2} END {print s}' restored-counts.txt) rows in $(wc -l < restored-counts.txt) tables."
-          {
-            echo "### Reader-data backup"
-            echo
-            echo "Restored and verified. Rows per table:"
-            echo
-            echo '```'; cat restored-counts.txt; echo '```'
-          } >> "$GITHUB_STEP_SUMMARY"
+          echo "Restored and verified: $(wc -l < restored-counts.txt) tables match." | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Encrypt
         if: steps.gate.outputs.go
@@ -118,8 +134,30 @@ jobs:
             --passphrase-fd 0 -o reader-data.dump.gpg reader-data.dump <<<"$PASSPHRASE"
           shred -u reader-data.dump
 
-      - name: Upload
-        if: steps.gate.outputs.go
+      - name: Store in the private bucket
+        if: steps.gate.outputs.go && steps.gate.outputs.private
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.BACKUP_S3_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.BACKUP_S3_SECRET }}
+          AWS_DEFAULT_REGION: auto
+          # R2 rejects the checksum headers newer AWS CLIs add by default.
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+        run: |
+          set -euo pipefail
+          key="s3://$S3_BUCKET/reader-data/$(date -u +%Y-%m-%d)-$GITHUB_RUN_ID.dump.gpg"
+          aws s3 cp --only-show-errors --endpoint-url "$S3_ENDPOINT" reader-data.dump.gpg "$key"
+          # Read it back: a backup nobody can fetch is not one.
+          aws s3 cp --only-show-errors --endpoint-url "$S3_ENDPOINT" "$key" check.gpg
+          cmp reader-data.dump.gpg check.gpg
+          echo "Stored in the private bucket and read back." | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Say that the copy is public
+        if: steps.gate.outputs.go && !steps.gate.outputs.private
+        run: echo "::warning::BACKUP_S3_* not set, so the encrypted backup is a PUBLIC artifact. See DEPLOYMENT.md, Reader-data backups."
+
+      - name: Upload as an artifact
+        if: steps.gate.outputs.go && !steps.gate.outputs.private
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: reader-data-${{ github.run_id }}

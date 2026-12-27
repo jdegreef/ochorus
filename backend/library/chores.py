@@ -109,6 +109,18 @@ CHORES: tuple[Chore, ...] = (
         "Render › ochorus-web › Environment",
     ),
     Chore(
+        "private-reader-backups",
+        "Give the nightly reader backup a private bucket",
+        "Until then the encrypted copy is a download anyone can take from GitHub.",
+        "DEPLOYMENT.md, Monitoring and backups",
+    ),
+    Chore(
+        "github-security",
+        "Turn on GitHub secret scanning, push protection and Dependabot alerts",
+        "They are free for a public repository, and catch a leaked key before it is used.",
+        "GitHub › Settings › Code security",
+    ),
+    Chore(
         "render-spend-limit",
         "Check the Render spend limit",
         "From the November bill review.",

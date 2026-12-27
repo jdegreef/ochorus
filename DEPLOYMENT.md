@@ -190,6 +190,17 @@ makes it quick.
   restored into a scratch Postgres and row-count checked every run. Needs the
   repository secrets `BACKUP_DATABASE_URL` and `BACKUP_PASSPHRASE` (keep the
   passphrase somewhere off GitHub too); skipped until they exist.
+  - *Where it is kept.* Until the four secrets below exist it is an Actions
+    artifact, which anyone can download from a public repository (encrypted, but
+    open to guessing the passphrase). To make it private: in Cloudflare › R2 create
+    a bucket (say `ochorus-backups`, no public access), give it a lifecycle rule
+    that deletes objects after 30 days, and create an API token with *Object Read &
+    Write* on that bucket only. Then add the repository secrets
+    `BACKUP_S3_ENDPOINT` (`https://<account id>.r2.cloudflarestorage.com`),
+    `BACKUP_S3_BUCKET`, `BACKUP_S3_KEY_ID` and `BACKUP_S3_SECRET`, and run the
+    workflow once by hand: its summary says "Stored in the private bucket". Last,
+    delete the old runs' artifacts (Actions › Back up reader data), and change
+    `BACKUP_PASSPHRASE`, since copies of those may exist.
 - **Requests** carry an `X-Request-ID` header, the same id is printed on every log
   line (`WARNING [<id>] ...`) and tagged on the Sentry event. With `SENTRY_DSN`
   set, 2% of requests are traced (`SENTRY_TRACES_SAMPLE_RATE`, `0` turns it off).
