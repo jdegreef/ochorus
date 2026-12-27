@@ -58,7 +58,7 @@ nothing, exit 0. That is green on purpose: production is not frozen, it is
 mid-deploy, and the next scheduled run deploys whatever is still pending.
 FORCE means "deploy even if nothing changed", not "interrupt a build", so it
 waits too; to really cut a build short, cancel it in Render's dashboard and
-re-run. If Render cannot be asked (after BUSY_CHECK_ATTEMPTS tries), the run
+re-run. If Render cannot be asked (after ASK_ATTEMPTS tries), the run
 deploys nothing and goes RED: deploying blind could restart the API under a
 running crawl, and a run that silently skipped would hide a broken key.
 DRY_RUN still asks (it is read-only) and reports what it found.
@@ -91,8 +91,9 @@ the train often asks for an older one (the tip is still in CI). On 2026-12-27
 the 06:19 run deployed 73598906 while GitHub recorded the tip, d51b7284; the
 13:11 run then read d51b7284 as live, said "Production already holds the
 target" and left a new book off the site behind a green run. Render's deploy
-list carries the commit really built. GitHub's record is only the fallback
-for when Render cannot be asked, and the run prints a warning when it is used.
+list carries the commit really built. If Render cannot be asked (after
+ASK_ATTEMPTS tries) the run goes red and deploys nothing: GitHub's record is
+no fallback, because trusting it once is enough to bring the green lie back.
 
 Needs the RENDER_API_KEY secret and the two service IDs (plain env in the
 workflow). Until the key is set the train deploys nothing and fails the run,
@@ -149,7 +150,7 @@ DONE = {
 # running deploy on either service stops the train (see "WHY A RUNNING
 # DEPLOY STOPS THE TRAIN"). Asking Render is retried this many times,
 # POLL_SECONDS apart, before the run gives up and goes red.
-BUSY_CHECK_ATTEMPTS = 5
+ASK_ATTEMPTS = 5
 # A finished web deploy in one of these failed (see "WHY THE TRAIN CHECKS").
 FAILED = DONE - {"live", "deactivated"}
 # How long a deployable commit may wait on main before the run goes red.
@@ -188,48 +189,18 @@ def green_target() -> str | None:
 
 def live_commit(service_id: str, api_key: str) -> str | None:
     """The commit the live deploy of a Render service was built from, or None
-    if none of its recent deploys is live. Raises if Render's answer is not a
-    list, so a garbled answer is never read as "nothing is live"."""
-    items = render_get(f"/services/{service_id}/deploys?limit=20", api_key)
-    if not isinstance(items, list):
-        raise TypeError(f"unexpected deploy list from Render: {str(items)[:200]}")
-    for item in items:  # newest first
-        d = item.get("deploy", item) if isinstance(item, dict) else None
-        if isinstance(d, dict) and d.get("status") == "live":
+    if none of its recent deploys is live."""
+    for d in recent_deploys(service_id, api_key):
+        if d.get("status") == "live":
             return (d.get("commit") or {}).get("id")
     return None
 
 
-def last_deployed(service: str, service_id: str, api_key: str) -> str | None:
-    """The commit a service is serving: Render's word, else GitHub's record."""
-    why = "no Render API key or service ID"
-    if service_id and api_key:
-        try:
-            if sha := live_commit(service_id, api_key):
-                return sha
-            why = "none of its recent deploys is live"
-        except Exception as e:  # noqa: BLE001 — HTTPError / URLError / timeout / bad JSON
-            why = str(e)
-    print(
-        f"::warning title=Deploy train::could not read {service}'s live commit from"
-        f" Render ({why}); using GitHub's record, which can name a newer commit"
-        " than the one built",
-        flush=True,
+def last_deployed(service_id: str, api_key: str) -> str | None:
+    """live_commit, retried; raises RuntimeError if Render never answers."""
+    return ask_render(
+        "reading the live commit", lambda: live_commit(service_id, api_key)
     )
-    return last_recorded(service)
-
-
-def last_recorded(service: str) -> str | None:
-    """The sha of the newest successful GitHub deployment. It is main's tip at
-    the time, which may be NEWER than the commit built: a fallback only."""
-    env = urllib.parse.quote(f"main - {service}")
-    for d in gh_api(f"repos/{REPO}/deployments?environment={env}&per_page=30"):
-        states = {
-            s["state"] for s in gh_api(f"repos/{REPO}/deployments/{d['id']}/statuses")
-        }
-        if "success" in states:
-            return d["sha"]
-    return None
 
 
 def is_ancestor(a: str, b: str) -> bool:
@@ -289,6 +260,19 @@ def render_get(path: str, api_key: str):
         return json.loads(res.read() or b"null")
 
 
+def recent_deploys(service_id: str, api_key: str, limit: int = 20) -> list[dict]:
+    """A service's recent deploys, newest first.
+
+    Render lists each as {"deploy": {...}, "cursor": ...}; a bare {...} is
+    accepted too. An answer that is not a list raises, so a garbled one is
+    never read as "no deploys"."""
+    items = render_get(f"/services/{service_id}/deploys?limit={limit}", api_key)
+    if not isinstance(items, list):
+        raise TypeError(f"unexpected deploy list from Render: {str(items)[:200]}")
+    found = (item.get("deploy", item) for item in items if isinstance(item, dict))
+    return [d for d in found if isinstance(d, dict)]
+
+
 def find_deploy(service_id: str, sha: str, api_key: str) -> str | None:
     """The id of the newest deploy of `sha` on a service (a queued deploy's
     POST returns no id, so it is looked up), or None."""
@@ -300,46 +284,43 @@ def find_deploy(service_id: str, sha: str, api_key: str) -> str | None:
 
 
 def running_deploy(service_id: str, api_key: str) -> tuple[str, str] | None:
-    """(id, status) of a deploy on a service that is not over yet, or None.
-
-    Render lists deploys newest first, each as {"deploy": {...}, "cursor": ...};
-    a bare {...} is accepted too. Anything that is not a list raises, so a
-    garbled answer is never read as "nothing running".
-    """
-    items = render_get(f"/services/{service_id}/deploys?limit=10", api_key)
-    if not isinstance(items, list):
-        raise TypeError(f"unexpected deploy list from Render: {str(items)[:200]}")
-    for item in items:
-        d = item.get("deploy", item) if isinstance(item, dict) else None
-        status = d.get("status") if isinstance(d, dict) else None
+    """(id, status) of a deploy on a service that is not over yet, or None."""
+    for d in recent_deploys(service_id, api_key, limit=10):
+        status = d.get("status")
         if status and status not in DONE:
             return str(d.get("id") or "?"), status
     return None
 
 
-def busy_deploy(ids: dict[str, str], api_key: str) -> str | None:
-    """A note naming a deploy still running on a train service, or None.
-
-    Retried BUSY_CHECK_ATTEMPTS times; if Render never answers, raises
-    RuntimeError, because "could not tell" must not be treated as "idle".
-    """
+def ask_render(doing: str, ask):
+    """ask(), retried ASK_ATTEMPTS times; if Render never answers, raises
+    RuntimeError, because "could not tell" must not be read as an answer."""
     error: Exception | None = None
-    for attempt in range(1, BUSY_CHECK_ATTEMPTS + 1):
+    for attempt in range(1, ASK_ATTEMPTS + 1):
         try:
-            for service, service_id in ids.items():
-                if hit := running_deploy(service_id, api_key):
-                    return f"{service} deploy `{hit[0]}` is still {hit[1]}"
-            return None
+            return ask()
         except Exception as e:  # noqa: BLE001 — HTTPError / URLError / timeout / bad JSON
             error = e
             print(
-                f"  (checking for a running deploy failed,"
-                f" attempt {attempt}/{BUSY_CHECK_ATTEMPTS}: {e})",
+                f"  ({doing} failed, attempt {attempt}/{ASK_ATTEMPTS}: {e})",
                 flush=True,
             )
-            if attempt < BUSY_CHECK_ATTEMPTS:
+            if attempt < ASK_ATTEMPTS:
                 time.sleep(POLL_SECONDS)
-    raise RuntimeError(f"{BUSY_CHECK_ATTEMPTS} attempts failed, last: {error}")
+    raise RuntimeError(f"{ASK_ATTEMPTS} attempts failed, last: {error}")
+
+
+def busy_deploy(ids: dict[str, str], api_key: str) -> str | None:
+    """A note naming a deploy still running on a train service, or None.
+    Raises RuntimeError if Render never answers: unknown is not "idle"."""
+
+    def ask() -> str | None:
+        for service, service_id in ids.items():
+            if hit := running_deploy(service_id, api_key):
+                return f"{service} deploy `{hit[0]}` is still {hit[1]}"
+        return None
+
+    return ask_render("checking for a running deploy", ask)
 
 
 def wait_for(service_id: str, deploy_id: str, sha: str, api_key: str) -> str:
@@ -401,14 +382,9 @@ def spend_cap_hint(d: dict) -> str | None:
 
 def failed_web_deploy(service_id: str, api_key: str) -> str | None:
     """One line naming the newest FINISHED deploy on a service if it failed,
-    or None (it went live, or nothing has finished). Raises if Render's answer
-    is not a list, so a garbled answer is never read as "fine"."""
-    items = render_get(f"/services/{service_id}/deploys?limit=20", api_key)
-    if not isinstance(items, list):
-        raise TypeError(f"unexpected deploy list from Render: {str(items)[:200]}")
-    for item in items:  # newest first
-        d = item.get("deploy", item) if isinstance(item, dict) else None
-        status = d.get("status") if isinstance(d, dict) else None
+    or None (it went live, or nothing has finished)."""
+    for d in recent_deploys(service_id, api_key):
+        status = d.get("status")
         if status not in DONE:
             continue  # still running (or junk): look at the one before it
         if status not in FAILED:
@@ -525,6 +501,12 @@ def why_deploy(target: str, last: str | None) -> tuple[str | None, str]:
     return ", ".join(f"{n} file(s) for {name}" for name, n in counts.items()), ""
 
 
+def write_summary(text: str) -> None:
+    if path := os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(path, "a") as f:
+            f.write("## Deploy train\n\n" + text + "\n")
+
+
 def main() -> int:
     target = green_target()
     if target is None:
@@ -534,7 +516,18 @@ def main() -> int:
         return 0
     api_key = os.environ.get("RENDER_API_KEY", "").strip()
     ids = {svc: os.environ.get(var, "").strip() for svc, var in SERVICE_ID_VARS.items()}
-    last = last_deployed(ANCHOR, ids[ANCHOR], api_key)
+    last = None  # unconfigured: the run goes red below, whatever LAST is
+    if api_key and ids[ANCHOR]:
+        try:
+            last = last_deployed(ids[ANCHOR], api_key)
+        except RuntimeError as e:
+            text = (
+                f"**RED: could not ask Render which commit {ANCHOR} is serving**"
+                f" ({e}). Deployed nothing; the next train tries again."
+            )
+            print(f"::error title=Deploy train::{text}", flush=True)
+            write_summary(text)
+            return 1
 
     # Is production healthy? Red if not, but deploy all the same (see "WHY THE
     # TRAIN CHECKS THE LAST WEB DEPLOY").
@@ -643,9 +636,7 @@ def main() -> int:
 
     text = "\n".join(summary)
     print(text)
-    if path := os.environ.get("GITHUB_STEP_SUMMARY"):
-        with open(path, "a") as f:
-            f.write("## Deploy train\n\n" + text + "\n")
+    write_summary(text)
     return 1 if failed else 0
 
 
