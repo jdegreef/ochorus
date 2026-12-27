@@ -8,9 +8,15 @@
  */
 import { describe, expect, it, vi } from 'vitest';
 
-// A compile-time constant SvelteKit's Vite plugin defines; the internal reads it.
+// Compile-time constants SvelteKit's Vite plugin defines; the internals read them.
 vi.hoisted(() => {
-	(globalThis as Record<string, unknown>).__SVELTEKIT_SERVER_TRACING_ENABLED__ = false;
+	Object.assign(globalThis, {
+		__SVELTEKIT_SERVER_TRACING_ENABLED__: false,
+		__SVELTEKIT_PAYLOAD__: { base: '', assets: '' },
+		__SVELTEKIT_APP_DIR__: '_app',
+		__SVELTEKIT_HASH_ROUTING__: false,
+		__SVELTEKIT_DEV__: false
+	});
 });
 vi.mock('$app/env', () => ({ browser: false, dev: false, building: true, version: 'test' }));
 

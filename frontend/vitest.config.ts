@@ -44,6 +44,10 @@ export default defineConfig({
 			{
 				find: '$app/env/public',
 				replacement: fileURLToPath(new URL('./src/test/env-public.ts', import.meta.url))
+			},
+			{
+				find: '<sveltekit:generated>/server.js',
+				replacement: fileURLToPath(new URL('./src/test/kit-generated-server.ts', import.meta.url))
 			}
 		]
 	},
@@ -53,6 +57,8 @@ export default defineConfig({
 		environment: 'jsdom',
 		include: ['src/**/*.test.ts'],
 		globals: true,
+		// Through Vite, so the aliases above reach the imports inside SvelteKit.
+		server: { deps: { inline: [/@sveltejs\/kit/] } },
 		// Runs before the assertions in every file, and stops the run with one
 		// message when the environment cannot do what these tests need. A broken
 		// jsdom localStorage otherwise surfaces as ~99 unrelated-looking failures
