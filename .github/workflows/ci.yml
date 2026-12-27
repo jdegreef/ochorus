@@ -182,6 +182,8 @@ jobs:
           --health-retries 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        # Normally under two minutes; one hung for the job's whole 20 (2026-12-26).
+        timeout-minutes: 6
         with:
           # 2: the PR merge commit AND its first parent (the base), which the
           # changed-files format check diffs against.
@@ -310,6 +312,7 @@ jobs:
           --health-retries 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        timeout-minutes: 6
 
       - name: Set up Buildx
         uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
@@ -368,6 +371,7 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        timeout-minutes: 6
         with:
           # 2: the PR merge commit AND its first parent (the base), which the
           # changed-files format check diffs against.
@@ -434,6 +438,7 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        timeout-minutes: 6
 
       - name: Build the app and assemble a debug APK
         uses: ./.github/actions/android-debug-build
@@ -457,6 +462,7 @@ jobs:
       DJANGO_DEBUG: 'true' # local SQLite for the prerender API — no Postgres needed
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        timeout-minutes: 6
 
       - name: Install uv
         uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
@@ -598,6 +604,7 @@ jobs:
       EPUBCHECK_VERSION: '5.4.0'
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        timeout-minutes: 6
 
       - name: Install uv
         uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
@@ -639,6 +646,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        timeout-minutes: 6
       - name: python3 -m unittest
         run: |
           pip install --quiet pyyaml
