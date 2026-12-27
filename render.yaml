@@ -22,7 +22,10 @@ services:
     runtime: docker
     rootDir: backend
     dockerfilePath: ./Dockerfile
-    plan: starter # always-on; avoids cold-start spin-down
+    # 1 CPU, 2 GB ($25/month; starter, 0.5 CPU and 512 MB, was $7). Two worker
+    # processes (WEB_CONCURRENCY below) need it: two were OOM-killed on starter.
+    # Lower one, lower both.
+    plan: standard
     healthCheckPath: /api/health/
     # backend/start-web.sh keeps serving 10 s after SIGTERM, then gives
     # gunicorn up to 25 s to finish in-flight requests: 35 s, past Render's
@@ -69,6 +72,10 @@ services:
       # instance twice in five minutes and every web deploy since 11-16 failed.
       # config/memory.py logs the requests that still grow memory.
       - key: MALLOC_ARENA_MAX
+        value: "2"
+      # gunicorn worker processes (backend/start-web.sh), so one heavy request
+      # or a worker's recycle doesn't hold up every reader. Goes with `plan`.
+      - key: WEB_CONCURRENCY
         value: "2"
       - key: DJANGO_SECRET_KEY
         generateValue: true # Render generates a strong secret

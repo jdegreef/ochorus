@@ -6,7 +6,7 @@ Written 2026-12-07. The site has two halves, and bots cost each one differently:
   downloads is bandwidth Render bills ($0.15/GB past 25 GB on Pro; November's
   bill had $52.80 of bandwidth by the 20th, roughly 375 GB). Bots can't slow
   this half down, but they make it cost more.
-- **api.ochorus.com** (one Starter instance: one worker, four threads, 512 MB):
+- **api.ochorus.com** (one Standard instance: two workers of four threads each, 2 GB):
   a bot that runs JavaScript (Googlebot, Bingbot, the AI renderers) calls the API
   from every page it renders. This is the half that gets **slow** when bots are
   busy, and it is the one a burst can knock over (the 502s of 2026-11-29).

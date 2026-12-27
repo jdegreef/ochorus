@@ -560,6 +560,10 @@ _TESTING = len(sys.argv) > 1 and sys.argv[1] == "test"
 # rows a TestCase wrote inside its open transaction.
 SEARCH_PARALLEL = not _TESTING
 
+# With more than one worker process, counters in process memory would let a
+# caller through once per worker, so the workers share them on disk.
+_SHARED_THROTTLE = int(os.getenv("WEB_CONCURRENCY", "1") or 1) > 1
+
 CACHES = {
     # Dummy under test, for the same reason as "throttle" below: LocMemCache
     # lives for the whole process, so one test's memoised value is served to the
@@ -579,9 +583,15 @@ CACHES = {
         "BACKEND": (
             "django.core.cache.backends.dummy.DummyCache"
             if _TESTING
+            else "django.core.cache.backends.filebased.FileBasedCache"
+            if _SHARED_THROTTLE
             else "django.core.cache.backends.locmem.LocMemCache"
         ),
-        "LOCATION": "throttle",
+        "LOCATION": (
+            os.path.join(tempfile.gettempdir(), "ochorus-throttle")
+            if _SHARED_THROTTLE
+            else "throttle"
+        ),
     },
     # Rendered bodies of the big public lists (library.http_cache
     # ``response_cache`` views), keyed on the content version. File-based so

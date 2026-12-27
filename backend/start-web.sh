@@ -23,7 +23,7 @@
 # The gthread worker parks idle keep-alive sockets in a poller, so they hold
 # no thread.
 #
-# WEB_CONCURRENCY: gunicorn worker processes, 1 on the 512 MB Starter plan
+# WEB_CONCURRENCY: gunicorn worker processes, 2 on Standard (render.yaml), 1 on Starter
 # (two were OOM-killed under the web build's crawl). Raise it only with the
 # plan; see the Dockerfile.
 set -u
