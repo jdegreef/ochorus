@@ -191,15 +191,22 @@
 		class="absolute inset-0 -z-10 bg-gradient-to-b from-black/25 via-black/10 to-black/85"
 		aria-hidden="true"
 	></div>
+	<!-- And one from the text's side: by its own column the photo is all white
+	     shirts and book covers. The gold is fixed light, like the white: the
+	     theme's gold-ink is a dark gold, made for paper. -->
+	<div
+		class="absolute inset-0 -z-10 bg-gradient-to-r from-black/75 via-black/45 to-transparent rtl:bg-gradient-to-l"
+		aria-hidden="true"
+	></div>
 	<div
 		class="mx-auto flex min-h-[clamp(420px,60vh,620px)] max-w-5xl flex-col justify-end px-5 py-16 sm:py-24"
 	>
-		<p class="eyebrow mb-3 text-gold-ink">{t('about.title')}</p>
+		<p class="eyebrow hero-gold mb-3">{t('about.title')}</p>
 		<!-- The page <h1>. Light on the photo scrim, so the colour is theme-fixed
 		     white (the ground is the photograph, not a theme surface). -->
 		<h1 class="text-h1 max-w-[16ch] text-white">{t('about.heading')}</h1>
 		<p class="mt-4 max-w-2xl text-body text-white/90">{t('about.p1')}</p>
-		<p class="mt-6 text-small uppercase tracking-[0.12em] text-gold-ink">{t('about.heroMeta')}</p>
+		<p class="mt-6 hero-gold text-small uppercase tracking-[0.12em]">{t('about.heroMeta')}</p>
 	</div>
 </section>
 
@@ -448,3 +455,9 @@
 		</figure>
 	{/if}
 </dialog>
+
+<style>
+	.hero-gold {
+		color: #f0cd86; /* hex-ok: light gold on the hero photograph, in every theme */
+	}
+</style>

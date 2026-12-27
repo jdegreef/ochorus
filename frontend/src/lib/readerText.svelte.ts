@@ -205,12 +205,19 @@ export class ReaderText {
 		// reader asking for the scripture page itself: let the browser have it.
 		if (a.hasAttribute('href') && !isUnmodifiedPrimaryClick(e)) return false;
 		e.preventDefault();
-		const r = a.getBoundingClientRect();
+		// A reference can wrap, even from one column to the next, and its bounding
+		// box is then most of the page: hang the popover from the piece tapped.
+		const pieces = [...a.getClientRects()];
+		const r =
+			pieces.find((p) => e.clientY >= p.top && e.clientY <= p.bottom && e.clientX >= p.left && e.clientX <= p.right) ??
+			pieces.at(-1) ??
+			a.getBoundingClientRect();
 		scripture.show(
 			a.dataset.ref,
 			r.bottom + window.scrollY,
 			r.left + window.scrollX + r.width / 2,
-			a.getAttribute('href') ?? ''
+			a.getAttribute('href') ?? '',
+			r.height
 		);
 		return true;
 	};
@@ -244,8 +251,8 @@ export class ReaderText {
 		return id ? marks.getColor(id) : null;
 	};
 
-	onDefine = (word: string, top: number, left: number): void => {
-		void define.show(word, top, left);
+	onDefine = (word: string, top: number, left: number, height: number): void => {
+		void define.show(word, top, left, height);
 	};
 
 	/** Retire a definition once the selection has grown past the word it was for. */

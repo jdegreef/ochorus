@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { VERSE_NUMBER } from '$lib/verse';
 	import { bookChapterPath } from '$lib/reading-schema';
 	import Arrow from '$lib/components/Arrow.svelte';
 	import DrawerShell from '$lib/components/DrawerShell.svelte';
@@ -115,7 +116,8 @@
 			const paras: Para[] = [];
 			for (const ch of chapters) {
 				if (!ch) continue;
-				div.innerHTML = ch.html;
+				// Without a Bible's verse numbers, so a phrase can cross a verse.
+				div.innerHTML = ch.html.replace(VERSE_NUMBER, '');
 				[...div.children].forEach((el, p) => {
 					const text = (el.textContent ?? '').replace(/\s+/g, ' ').trim();
 					if (text)

@@ -57,8 +57,10 @@ class Define {
 	result = $state<Definition | null>(null);
 	top = $state(0);
 	left = $state(0);
+	/** The word's own height, so the popover can open above it. */
+	height = $state(0);
 
-	async show(rawWord: string, top: number, left: number) {
+	async show(rawWord: string, top: number, left: number, height: number) {
 		if (!browser) return;
 		// \p{L}, not [a-z]: the old class treated an accented letter as
 		// punctuation, so "él" was trimmed to "l" before the lookup ran.
@@ -66,6 +68,7 @@ class Define {
 		if (!word || word.length < 2) return;
 		this.word = word;
 		this.top = top;
+		this.height = height;
 		// 20rem is .define-pop's width — see clampPopoverLeft.
 		this.left = clampPopoverLeft(left, 20 * 16);
 		this.open = true;

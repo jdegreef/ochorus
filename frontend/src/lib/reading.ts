@@ -364,3 +364,30 @@ export function clampPopoverLeft(pageLeft: number, width: number, gutter = 12): 
 	);
 	return clamped + window.scrollX;
 }
+
+/** The gap between a popover and its line (0.5rem), and to the screen's edge. */
+const POPOVER_GAP = 8;
+const POPOVER_EDGE = 12;
+
+/**
+ * Where a reading popover sits vertically, in VIEWPORT coordinates: under its
+ * line if it fits, over it if only that side has room, else on the roomier side
+ * and capped to it (it scrolls inside). `header` is the pinned bar at the top.
+ */
+export function popoverPlacement(o: {
+	lineBottom: number;
+	lineHeight: number;
+	height: number;
+	viewport: number;
+	header: number;
+}): { top: number; maxHeight: number } {
+	const below = o.viewport - POPOVER_EDGE - (o.lineBottom + POPOVER_GAP);
+	const above = o.lineBottom - o.lineHeight - POPOVER_GAP - o.header;
+	const under = o.height <= below || below >= above;
+	const maxHeight = Math.max(under ? below : above, 96);
+	const height = Math.min(o.height, maxHeight);
+	const top = under
+		? o.lineBottom + POPOVER_GAP
+		: o.lineBottom - o.lineHeight - POPOVER_GAP - height;
+	return { top: under ? top : Math.max(top, o.header), maxHeight };
+}
