@@ -42,7 +42,7 @@
 {#if show}
 	<button
 		class="fb-fab"
-		style="--pw: {pageWidth.rem}rem"
+		style={pageWidth.css}
 		aria-label={t('feedback.send')}
 		title={t('feedback.send')}
 		aria-haspopup="dialog"

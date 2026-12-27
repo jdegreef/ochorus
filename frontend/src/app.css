@@ -3176,7 +3176,8 @@ nav.appnav .navsearch.navsearch-away {
 
    Column counts rather than `auto-fill minmax()`: a book cover has a fixed
    aspect ratio, and `auto-fill` at a wide viewport gives a seventh column of
-   postage stamps rather than six readable spines. */
+   postage stamps rather than six readable spines. The last step is the one
+   exception, and is bounded both ways: see it below. */
 .book-grid {
 	display: grid;
 	align-items: stretch;
@@ -3221,9 +3222,17 @@ nav.appnav .navsearch.navsearch-away {
 		grid-template-columns: repeat(5, minmax(0, 1fr));
 	}
 }
+/* Six across, then seven and eight as the column itself widens (a big screen's
+   default page width, or the reader's own setting). Inside min(): a card is at
+   least 11rem and at least an eighth of the row, so never more than eight.
+   Outside it: never wider than a sixth, so never fewer than six. The hair off
+   the divisors keeps a rounded sum from dropping a column. */
 @media (min-width: 80rem) {
 	.book-grid {
-		grid-template-columns: repeat(6, minmax(0, 1fr));
+		grid-template-columns: repeat(
+			auto-fill,
+			minmax(min(max(11rem, (100% - 7rem) / 8.01), (100% - 5rem) / 6.01), 1fr)
+		);
 	}
 }
 
@@ -3237,7 +3246,7 @@ nav.appnav .navsearch.navsearch-away {
    need ~1174px, so 7-up starts at a 73rem (1168px) shelf — which the default
    page width reaches from a ~1250px viewport — and 6-up at 68rem (1088px,
    ~168px cards) fills the step between that and the lg 5-up. Below these, the
-   media ramp above applies unchanged; other shelves keep six. */
+   media ramp above applies unchanged. */
 .book-shelf-room {
 	container: book-shelf / inline-size;
 }
@@ -3249,6 +3258,65 @@ nav.appnav .navsearch.navsearch-away {
 @container book-shelf (min-width: 73rem) {
 	.book-grid--library {
 		grid-template-columns: repeat(7, minmax(0, 1fr));
+	}
+}
+/* Eight on a big screen's wider column (90rem and up). */
+@container book-shelf (min-width: 84rem) {
+	.book-grid--library {
+		grid-template-columns: repeat(8, minmax(0, 1fr));
+	}
+}
+
+/* Card grids whose last row is often one or two cards short (the series cards,
+   the topic families). From lg the short row is centred under the full ones
+   instead of leaving a hole at its end. A list that fits on one row still
+   starts at the start, under its heading: hence the child counts, one more
+   than the columns.
+
+   Flex, because grid cannot centre part of a row. --cols is set by the
+   modifier, and steps up with the row's own width (.card-rows-room), not the
+   viewport's, since the reader sets the page width. */
+.card-rows-room {
+	container: card-rows / inline-size;
+}
+@media (min-width: 64rem) {
+	.card-rows {
+		--cols: 3;
+		--gap: 1.25rem;
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--gap);
+	}
+	.card-rows--small {
+		--cols: 4;
+		--gap: 1.75rem;
+		row-gap: 2.25rem;
+	}
+	.card-rows > * {
+		/* The hair off keeps a rounded sum from wrapping the last card. */
+		flex: 0 0 calc((100% - (var(--cols) - 1) * var(--gap)) / var(--cols) - 0.05px);
+		min-width: 0;
+		/* A card's own height: 100% would stop the row stretching it level;
+		   important, since a card sets that in its own scoped style. */
+		height: auto !important;
+	}
+	@container card-rows not (min-width: 84rem) {
+		.card-rows:not(.card-rows--small):has(> :nth-child(4)),
+		.card-rows--small:has(> :nth-child(5)) {
+			justify-content: center;
+		}
+	}
+	@container card-rows (min-width: 84rem) {
+		.card-rows {
+			--cols: 4;
+		}
+		.card-rows--small {
+			--cols: 5;
+		}
+		.card-rows:not(.card-rows--small):has(> :nth-child(5)),
+		.card-rows--small:has(> :nth-child(6)) {
+			justify-content: center;
+		}
 	}
 }
 
@@ -3875,8 +3943,23 @@ input[type='search'].filter-field::-webkit-search-cancel-button:hover {
    Tailwind max-width: that left six pages at six different base widths, so
    a step meant something different on every page.
 
-   `--pw` is set per page from the pageWidth store; the min() keeps the column
-   inside the viewport on small screens, where it simply goes full-bleed. */
+   `--pw` is the reader's own choice when they have made one (the pageWidth
+   store, set inline on .app-root) and otherwise the screen's default, below;
+   the min() keeps the column inside the viewport on small screens, where it
+   simply goes full-bleed. The steps mirror WIDE_DEFAULTS in the store. */
+:root {
+	--pw: 76rem;
+}
+@media (min-width: 120rem) {
+	:root {
+		--pw: 90rem;
+	}
+}
+@media (min-width: 160rem) {
+	:root {
+		--pw: 104rem;
+	}
+}
 .page-col {
 	--col-w: min(var(--pw, 76rem), calc(100vw - 2.5rem));
 	width: var(--col-w);

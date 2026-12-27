@@ -390,7 +390,7 @@
 		{/if}
 
 		{#if shelf.series.length}
-			<section id="series" class="jump-anchor mb-12">
+			<section id="series" class="jump-anchor mb-12 card-rows-room">
 				<GroupHeading name={t('nav.series')} count={shownSeries.length} />
 				{#if picked}
 					<p class="-mt-2 mb-4 text-small text-muted">
@@ -400,7 +400,7 @@
 						>
 					</p>
 				{/if}
-				<div class="grid items-stretch gap-5 sm:grid-cols-2 lg:grid-cols-3">
+				<div class="grid items-stretch gap-5 sm:grid-cols-2 card-rows">
 					{#each shownSeries as s (s.slug)}
 						<SeriesCard
 							series={s}
@@ -471,9 +471,9 @@
 		{/if}
 
 		{#if shelf.plans.length}
-			<section id="plans" class="jump-anchor mb-12">
+			<section id="plans" class="jump-anchor mb-12 card-rows-room">
 				<GroupHeading name={t('nav.plans')} count={shelf.plans.length} />
-				<div class="grid items-stretch gap-5 sm:grid-cols-2 lg:grid-cols-3">
+				<div class="grid items-stretch gap-5 sm:grid-cols-2 card-rows">
 					{#each shelf.plans as plan (plan.slug)}
 						<PlanShelfCard {plan} headingLevel={3} />
 					{/each}

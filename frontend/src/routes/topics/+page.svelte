@@ -107,9 +107,9 @@
 	{:else}
 		<NeedFinder {needs} place="topics" />
 		{#each groups as group (group.id)}
-			<section class="topic-group">
+			<section class="topic-group card-rows-room">
 				<GroupHeading name={t(topicGroupKey(group.id))} />
-				<div class="topic-grid">
+				<div class="topic-grid card-rows card-rows--small">
 					{#each group.topics as topic (topic.slug)}
 						{@const covers = bookCovers(topic)}
 						<a class="book-card topic-tile" href={localizeHref(`/topics/${topic.slug}`)}>
@@ -140,21 +140,17 @@
 		margin-top: 3rem;
 	}
 	/* Two on a phone (a ~165px card still fans three legible covers), three on
-	   a tablet, four from a desktop up. */
-	.topic-grid {
-		display: grid;
-		grid-template-columns: repeat(2, minmax(0, 1fr));
-		gap: 2rem 1.25rem;
+	   a tablet; from a desktop up .card-rows lays them out, four or five across. */
+	@media not all and (min-width: 64rem) {
+		.topic-grid {
+			display: grid;
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+			gap: 2rem 1.25rem;
+		}
 	}
 	@media (min-width: 640px) {
 		.topic-grid {
 			grid-template-columns: repeat(3, minmax(0, 1fr));
-		}
-	}
-	@media (min-width: 1024px) {
-		.topic-grid {
-			grid-template-columns: repeat(4, minmax(0, 1fr));
-			gap: 2.25rem 1.75rem;
 		}
 	}
 	/* Boxless, wearing the book card's own recipe (design #1: padding, radius,

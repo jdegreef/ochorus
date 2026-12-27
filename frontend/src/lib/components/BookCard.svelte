@@ -160,8 +160,11 @@
 		{/if}
 		{#if seriesLine}
 			<!-- Text, not a link: the whole card is already one. The series page is
-			     a tap away on the book page's own series line. -->
-			<div class="truncate text-eyebrow font-medium text-accent" title={seriesLine}>{seriesLine}</div>
+			     a tap away on the book page's own series line. Two lines: on one,
+			     every long series name was cut to "Book 2 of 18 in Those Who C…". -->
+			<div class="line-clamp-2 leading-snug" title={seriesLine}>
+				<span class="text-eyebrow font-medium text-accent">{seriesLine}</span>
+			</div>
 		{/if}
 		{#if hook}
 			<p id={hookId} class="mt-1 line-clamp-4 pb-1 text-small leading-snug text-text" title={hook}>
