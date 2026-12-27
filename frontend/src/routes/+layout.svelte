@@ -509,7 +509,7 @@
 	class="app-root flex min-h-screen flex-col"
 	style="--reading-scale: {readerPrefs.own.scale}; --reading-measure: {MEASURE[
 		readerPrefs.own.measure
-	]}; --pw: {pageWidth.rem}rem; {appnavH}padding-bottom: var(--tabbar-h, 0px)"
+	]}; {pageWidth.css} {appnavH}padding-bottom: var(--tabbar-h, 0px)"
 >
 	<a href="#main" class="skip-link">{t('a11y.skipToContent')}</a>
 	<!-- Defines the logo <symbol>s once; every BrandMark / BrandGlyph <use>s one. -->

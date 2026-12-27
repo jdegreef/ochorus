@@ -359,7 +359,7 @@
 	{#if view === 'grid'}
 		<div class="book-grid book-grid--library">
 			{#each list as book, i (book.slug)}
-				<BookCard {book} showAuthor {showSeries} eager={eager && i < 7} editions={editionsOf(book)} />
+				<BookCard {book} showAuthor {showSeries} eager={eager && i < 8} editions={editionsOf(book)} />
 			{/each}
 		</div>
 	{:else}
@@ -477,7 +477,7 @@
 						<!-- No author line: every one is the Open Word Bible's. -->
 						<div class="cover-rail browse-row" use:scrollEdges>
 							{#each bibleRow as book, i (book.slug)}
-								<BookCard {book} showAuthor={false} showSeries={false} eager={i < 6} />
+								<BookCard {book} showAuthor={false} showSeries={false} eager={i < 7} />
 							{/each}
 						</div>
 					</section>
@@ -496,7 +496,7 @@
 						</div>
 						<div class="cover-rail browse-row" use:scrollEdges>
 							{#each row.books as book, i (book.slug)}
-								<BookCard {book} showAuthor eager={ri === 0 && bibleRow.length < 4 && i < 6} editions={editionsOf(book)} />
+								<BookCard {book} showAuthor eager={ri === 0 && bibleRow.length < 4 && i < 7} editions={editionsOf(book)} />
 							{/each}
 						</div>
 					</section>
@@ -675,7 +675,7 @@
 								<BookCard
 									{book}
 									showAuthor
-									eager={i < 7}
+									eager={i < 8}
 									anchor={authorAnchor.get(book.slug)}
 									editions={editionsOf(book)}
 								/>
@@ -707,7 +707,7 @@
 	   (the shared .cover-rail carries overflow, hidden phone scrollbar and edge
 	   fades), snapping card by card. Columns are sized off the row's width the
 	   way .book-grid steps — a little over two on a phone, so the next cover
-	   peeks in and says "swipe", then four, five and six across (by the rows'
+	   peeks in and says "swipe", then four to seven across (by the rows'
 	   container, below). Gaps match .book-grid's 1rem. Block padding
 	   keeps a card's hover lift and focus ring inside the scroller's clip. */
 	.browse-row {
@@ -745,6 +745,11 @@
 	@container browse-rows (min-width: 68rem) {
 		.browse-row {
 			--across: 6;
+		}
+	}
+	@container browse-rows (min-width: 84rem) {
+		.browse-row {
+			--across: 7;
 		}
 	}
 </style>

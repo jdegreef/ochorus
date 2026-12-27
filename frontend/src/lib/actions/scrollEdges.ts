@@ -9,9 +9,12 @@
  * their widths without resizing the row.
  *
  *   <div class="chip-scroller" use:scrollEdges>…
+ *
+ * `onoverflow` hears whether the row holds more than it shows, at each sync.
  */
-export function scrollEdges(node: HTMLElement) {
+export function scrollEdges(node: HTMLElement, onoverflow?: (overflows: boolean) => void) {
 	function sync() {
+		onoverflow?.(node.scrollWidth > node.clientWidth + 1);
 		// |scrollLeft|: RTL scrolls negative.
 		const x = Math.abs(node.scrollLeft);
 		node.classList.toggle('more-start', x > 1);
