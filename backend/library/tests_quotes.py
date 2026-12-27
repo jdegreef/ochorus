@@ -14,6 +14,7 @@ from django.core.management import call_command
 from django.test import SimpleTestCase, TestCase
 from rest_framework.test import APIClient
 
+from . import scripture
 from .models import Author, Book, Chapter, Quote, QuoteTopic, Sermon
 from .quote_seed import (
     APPROVED,
@@ -22,6 +23,7 @@ from .quote_seed import (
     QUOTES,
     TOPIC_MEMBERS,
 )
+from .topic_seed import TOPIC_SCRIPTURE
 
 
 class SeedDataTests(SimpleTestCase):
@@ -111,6 +113,22 @@ class QuoteTopicSeedTests(SimpleTestCase):
                 # The epigraph is the topic page's furniture; both halves or
                 # neither, never a reference with no words under it.
                 self.assertEqual(bool(ref.strip()), bool(txt.strip()))
+
+    def test_topic_epigraphs_are_the_open_word_bible(self):
+        """Both topic vocabularies quote the site's one Bible, word for word.
+
+        An epigraph is an excerpt, so it may start mid-verse (its first letter
+        then capitalized), stop early, or skip words at a "…".
+        """
+        verses = [(f"quotes/{s}", ref, txt) for s, _, _, ref, txt in QUOTE_TOPICS]
+        verses += [(f"topics/{s}", ref, txt) for s, (ref, txt) in TOPIC_SCRIPTURE.items()]
+        for name, ref, txt in verses:
+            with self.subTest(topic=name, ref=ref):
+                found = scripture.lookup(ref.replace("–", "-"))
+                self.assertEqual(found["version"], "Open Word Bible")
+                verse = " ".join(v["text"] for v in found["verses"]).lower()
+                for part in txt.split("…"):
+                    self.assertIn(part.strip().rstrip(".").lower(), verse)
 
     def test_every_tag_names_a_known_topic(self):
         for topic_slug in TOPIC_MEMBERS:
