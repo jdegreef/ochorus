@@ -34,6 +34,7 @@ import hashlib
 import json
 import re
 from collections import Counter
+from collections.abc import Iterator
 from functools import lru_cache
 from pathlib import Path
 
@@ -49,7 +50,6 @@ from library.content_fixtures import (
     SERIES_FILE,
     SERMONS_DIR,
     authors_by_slug,
-    load_all_rows,
     ordered_fixture_paths,
     rows_by_file,
     unexpected_files,
@@ -116,39 +116,35 @@ def _dupes(counter: Counter) -> list:
 def files_by_path() -> dict:
     """`rows_by_file()`, parsed once for the whole suite.
 
-    Same reason `all_rows` is cached: the bare call re-reads and re-parses all
-    166 fixture files (~250MB of transient garbage, 0.14s), and three gates in
-    this module want the per-file view.
+    The ONE copy of the corpus this module holds: it is over 1 GB on disk and
+    more in memory, so `all_rows` lists these same rows and `work_bodies` reads
+    them as it goes. Holding three copies took a test worker past 6 GB
+    (2026-12-26). Never cache another, and never change a row.
     """
     return rows_by_file()
 
 
-@lru_cache(maxsize=1)
-def work_bodies() -> tuple[tuple[str, str], ...]:
+def work_bodies() -> Iterator[tuple[str, str]]:
     """(file name, the work's body_html joined) for every work file.
 
     Quote style is a fact about the WORK, so both quote guards read each work
-    whole — and read it here, once, so the two cannot disagree about what a
-    work is.
+    whole — and read it here, so the two cannot disagree about what a work is.
+    One work at a time: the joined bodies are as big as the corpus.
     """
-    return tuple(
-        (path.name, "".join(r["fields"].get("body_html", "") or "" for r in rows))
-        for path, rows in files_by_path().items()
-        if path.name not in {"authors.json", "series.json", "plans.json"}
-    )
+    for path, rows in files_by_path().items():
+        if path.name not in {"authors.json", "series.json", "plans.json"}:
+            yield path.name, "".join(r["fields"].get("body_html", "") or "" for r in rows)
 
 
 @lru_cache(maxsize=1)
 def all_rows() -> list:
-    """Every content row, parsed once for the whole module.
+    """Every content row, in load order: `files_by_path`'s rows, as one list.
 
-    ``load_all_rows`` re-reads all ~690 files on each call (~170MB of transient
-    allocation), and several classes here want the same rows. Cached in the test
-    module rather than in ``content_fixtures`` because the whole-corpus list is
-    exactly the allocation the deploy seeds now avoid — they stream with
-    ``iter_work_files`` — so caching it there would reintroduce it.
+    Cached in the test module rather than in ``content_fixtures`` because the
+    whole corpus in memory is exactly what the deploy seeds avoid — they stream
+    with ``iter_work_files`` — so caching it there would reintroduce it.
     """
-    return load_all_rows()
+    return [row for rows in files_by_path().values() for row in rows]
 
 
 def _cover(fields: dict) -> str:
@@ -3526,7 +3522,7 @@ def descending() -> tuple[tuple[str, str, str], ...]:
     ``all_rows`` above.
     """
     out: list[tuple[str, str, str]] = []
-    for path, rows in rows_by_file().items():
+    for path, rows in files_by_path().items():
         if path.name in {"authors.json", "series.json", "plans.json"}:
             continue
         for row in rows:

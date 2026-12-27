@@ -14,6 +14,7 @@ import {
 	type JournalEntry,
 	type JournalStore
 } from './journal';
+import { cutText } from './strings';
 
 /**
  * The reactive journal — the Notebook's notes and prayers.
@@ -132,7 +133,7 @@ class Journal {
 	 * empty name takes them out of it; the entries themselves are kept.
 	 */
 	renameCollection(from: string, to: string) {
-		const name = to.trim().slice(0, COLLECTION_MAX);
+		const name = cutText(to.trim(), COLLECTION_MAX);
 		for (const e of Object.values(readAll())) {
 			if (!e.deleted && inCollection(e, from)) this.#mutate(e.id, (cur) => ({ ...cur, collection: name }));
 		}

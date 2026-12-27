@@ -16,6 +16,7 @@ import { lang } from './lang.svelte';
 import { readingSync } from './readingSync';
 import { signupSource } from './signupSource';
 import { type AdminScope, type Scopes, can as canDo, hasAnyAdminAccess } from './adminAccess';
+import { cutText } from './strings';
 
 export interface Profile {
 	email: string;
@@ -226,6 +227,9 @@ class Auth {
 	// Sign-out was asked for while changes on this device hadn't reached the
 	// account (offline, a failed push). The layout shows UnsyncedSignOutDialog.
 	signOutBlocked = $state(false);
+	#blockedEverywhere = false;
+	/** "Sign out everywhere" couldn't reach the other devices' sessions. */
+	signOutEverywhereFailed = $state(false);
 	// A sign-out is getting this device's changes to the account first — the
 	// sign-out buttons say so instead of doing nothing for a slow request.
 	signingOut = $state(false);
@@ -667,17 +671,34 @@ class Auth {
 	 * can't get there (offline), nothing happens yet: `signOutBlocked` asks the
 	 * reader (UnsyncedSignOutDialog), who can retry or sign out with `force`,
 	 * discarding them. Resolves true once signed out.
+	 *
+	 * This device only: signing out on a borrowed computer must not sign the
+	 * reader's own phone out with it. `everywhere` ends the others first, and
+	 * stops (false, `signOutEverywhereFailed`) if they can't be reached.
 	 */
-	async signOut({ force = false }: { force?: boolean } = {}): Promise<boolean> {
+	async signOut({
+		force = false,
+		// The dialog's "try again" and "discard" finish the sign-out they were asked about.
+		everywhere = this.signOutBlocked && this.#blockedEverywhere
+	}: { force?: boolean; everywhere?: boolean } = {}): Promise<boolean> {
+		this.signOutEverywhereFailed = false;
 		if (!force) {
 			this.signingOut = true;
 			const settled = await readingSync.settle().finally(() => (this.signingOut = false));
 			if (!settled) {
+				this.#blockedEverywhere = everywhere;
 				this.signOutBlocked = true;
 				return false;
 			}
 		}
 		this.signOutBlocked = false;
+		if (everywhere) {
+			const others = await (await this.#client())?.auth.signOut({ scope: 'others' });
+			if (others?.error) {
+				this.signOutEverywhereFailed = true;
+				return false;
+			}
+		}
 		// Cancel a pending prefs push — it would fire after the token is gone.
 		clearTimeout(this.#pushTimer);
 		// Wipe this user's reading data from the device (on a shared browser it
@@ -686,7 +707,7 @@ class Auth {
 		// unsynced, so it can't stash what the reader chose to discard.
 		readingSync.clearOnSignOut();
 		welcome.forgetPage();
-		await (await this.#client())?.auth.signOut();
+		await (await this.#client())?.auth.signOut({ scope: 'local' });
 		this.user = null;
 		this.#token = null;
 		this.isAdmin = false;
@@ -832,7 +853,7 @@ class Auth {
 	 */
 	async setDisplayName(name: string) {
 		if (!this.user) return;
-		const trimmed = name.trim().slice(0, 120);
+		const trimmed = cutText(name.trim(), 120);
 		this.displayName = trimmed;
 		try {
 			await apiFetch('/api/auth/me/', {

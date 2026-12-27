@@ -22,6 +22,7 @@ on:
       - frontend/package-lock.json
       - frontend/package.json
       - .github/workflows/dependency-audit.yml
+      - .github/scripts/audit_python.py
   schedule:
     - cron: '41 5 * * *'
   workflow_dispatch:
@@ -39,14 +40,16 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          sparse-checkout: backend
+          sparse-checkout: |
+            backend
+            .github/scripts
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       - name: Audit locked production packages
-        # --no-deps: the export is already the full resolved set, so pip-audit
-        # need not re-resolve (or install) anything.
+        # Fails on any advisory except the few allowed, each with its reason, in
+        # .github/scripts/audit_python.py.
         run: |
           uv export --frozen --no-dev --no-hashes --no-emit-project > "$RUNNER_TEMP/requirements.txt"
-          uvx pip-audit --requirement "$RUNNER_TEMP/requirements.txt" --disable-pip --no-deps --progress-spinner off
+          python3 ../.github/scripts/audit_python.py "$RUNNER_TEMP/requirements.txt"
 
   npm:
     runs-on: ubuntu-latest

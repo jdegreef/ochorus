@@ -18,7 +18,9 @@
 	 *
 	 * One line at every width, scrolling sideways with a faded edge (sermons
 	 * 30 ideas, #9): it used to wrap from sm and hide extras behind a dashed
-	 * "Show N more" chip, two rows between the toolbar and the list. A topic
+	 * "Show N more" chip, two rows between the toolbar and the list. On a desktop,
+	 * where a mouse has to work a scrollbar to see the rest, a "Show all" button
+	 * beside the row wraps it open on request. A topic
 	 * with curated art (TOPIC_META) wears its emblem and a wash of its accent,
 	 * as TopicPill does on the home page — the static file, not <Emblem>,
 	 * which would pull all of EMBLEM_ART into the page for 20px marks.
@@ -40,52 +42,74 @@
 	// The pressed chip may sit past the edge (a shared link, Back): bring it
 	// into view whenever the selection changes.
 	let row = $state<HTMLElement>();
+	let open = $state(false);
+	let overflows = $state(false);
+	// Opened, the row wraps and never overflows: keep what the line said.
+	const onoverflow = (now: boolean) => {
+		if (!open) overflows = now;
+	};
 	$effect(() => {
-		if (row && selected)
+		if (row && selected && !open)
 			revealInStrip(row, row.querySelector<HTMLElement>('[aria-pressed="true"]'));
 	});
 </script>
 
 {#if topics.length > 1}
-	<div
-		class="cover-rail one-line mb-6"
-		bind:this={row}
-		use:scrollEdges
-		aria-label={t('books.filterTopic')}
-		role="group"
-	>
-		<span class="eyebrow text-muted me-1">{t('common.topics')}</span>
-		<button
-			class="chip"
-			class:active={selected === ''}
-			onclick={() => onSelect('')}
-			aria-pressed={selected === ''}
+	<div class="filter mb-6">
+		<div
+			class="cover-rail one-line"
+			class:open
+			id="topic-filter"
+			bind:this={row}
+			use:scrollEdges={onoverflow}
+			aria-label={t('books.filterTopic')}
+			role="group"
 		>
-			{t('books.topicAll')}
-		</button>
-		{#each topics as tc (tc.slug)}
-			{@const meta = TOPIC_META[tc.slug]}
+			<span class="eyebrow text-muted me-1">{t('common.topics')}</span>
 			<button
 				class="chip"
-				class:has-emblem={meta}
-				class:active={selected === tc.slug}
-				style:--topic-accent={meta?.accent}
-				onclick={() => onSelect(selected === tc.slug ? '' : tc.slug)}
-				aria-pressed={selected === tc.slug}
+				class:active={selected === ''}
+				onclick={() => onSelect('')}
+				aria-pressed={selected === ''}
 			>
-				{#if meta}
-					<img
-						src="/emblems/{meta.emblem}.svg"
-						alt=""
-						width="20"
-						height="20"
-						loading="lazy"
-						use:hydrateSrc={{ src: `/emblems/${meta.emblem}.svg` }}
-					/>
-				{/if}
-				{tc.title}
+				{t('books.topicAll')}
 			</button>
-		{/each}
+			{#each topics as tc (tc.slug)}
+				{@const meta = TOPIC_META[tc.slug]}
+				<button
+					class="chip"
+					class:has-emblem={meta}
+					class:active={selected === tc.slug}
+					style:--topic-accent={meta?.accent}
+					onclick={() => onSelect(selected === tc.slug ? '' : tc.slug)}
+					aria-pressed={selected === tc.slug}
+				>
+					{#if meta}
+						<img
+							src="/emblems/{meta.emblem}.svg"
+							alt=""
+							width="20"
+							height="20"
+							loading="lazy"
+							use:hydrateSrc={{ src: `/emblems/${meta.emblem}.svg` }}
+						/>
+					{/if}
+					{tc.title}
+				</button>
+			{/each}
+		</div>
+		{#if overflows}
+			<button
+				type="button"
+				class="btn btn-ghost btn-sm show-all"
+				aria-expanded={open}
+				aria-controls="topic-filter"
+				aria-label={`${t(open ? 'search.showLess' : 'search.showAll')} · ${t('common.topics')}`}
+				onclick={() => (open = !open)}
+			>
+				{t(open ? 'search.showLess' : 'search.showAll')}
+			</button>
+		{/if}
 	</div>
 {/if}
 
@@ -97,9 +121,30 @@
 		display: flex;
 		align-items: center;
 		gap: 0.375rem;
+		flex: 1;
+		min-width: 0;
 	}
 	.one-line > * {
 		flex-shrink: 0;
+	}
+	.filter {
+		display: flex;
+		align-items: flex-start;
+		gap: 0.75rem;
+	}
+	/* A phone swipes the row; the button would take a third of it. The wrap goes
+	   with the button, so a narrowed window can't leave the row stuck open. */
+	.show-all {
+		display: none;
+		flex: none;
+	}
+	@media (min-width: 64rem) {
+		.one-line.open {
+			flex-wrap: wrap;
+		}
+		.show-all {
+			display: inline-flex;
+		}
 	}
 	/* The wash tints the ground and edge only, never the text (TopicPill). */
 	.has-emblem:not(.active) {

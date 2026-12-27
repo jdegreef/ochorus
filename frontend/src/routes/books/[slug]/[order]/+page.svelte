@@ -773,6 +773,8 @@
 	let footEl = $state<HTMLElement>();
 	let leadEl = $state<HTMLElement>();
 	let chapterEndEl = $state<HTMLElement>();
+	// The ending has a two-column spread to itself (see .end-centered).
+	let endCentered = $state(false);
 	// The footer's height, published as --foot-h for the article's bottom
 	// clearance and the return pill (hand-kept per-breakpoint constants had
 	// drifted three times). It varies with the phone action row — but NOT with
@@ -1010,6 +1012,15 @@
 		// Sign for the page transform: RTL pages advance to the right.
 		pager.style.setProperty('--page-dir', contentRtl ? '-1' : '1');
 		flowOrigin = titleEl ? titleEl.offsetLeft : 0;
+		// Whole in one column (one box, not a fragment per column) and in a
+		// spread's first: the facing page is blank. offsetLeft ignores the shift
+		// this turns on, so measuring again gives the same answer.
+		endCentered =
+			cols === 2 &&
+			!!chapterEndEl &&
+			chapterEndEl.getClientRects().length === 1 &&
+			// The column it opens, counted as pageOf counts pages.
+			pageOfOffset(chapterEndEl.offsetLeft + (contentRtl ? -1 : 1), flowOrigin, w / 2) % 2 === 0;
 		// Pages are `pageW`-wide windows over the column flow. ceil (with a small
 		// epsilon to absorb sub-pixel over-report) counts a trailing partial page —
 		// needed for a two-column spread whose last page may hold a single column.
@@ -2552,7 +2563,7 @@
 
 		<!-- The chapter's ending. In page mode it starts on a fresh column, so the
 		     last page of every chapter is where to go next (see .chapter-end). -->
-		<div class="chapter-end" bind:this={chapterEndEl}>
+		<div class="chapter-end" class:end-centered={endCentered} bind:this={chapterEndEl}>
 			<!-- The text is over: the same gold rule-and-lozenge that opened it, its
 			     lozenge the season's device through the church year. -->
 			<div class="end-ornament" aria-hidden="true">
@@ -3386,6 +3397,15 @@
 	   split across a page turn is two half-buttons. */
 	.paged .chapter-end {
 		break-before: column;
+	}
+	/* An ending that opens a spread of its own would sit on the first page with
+	   the facing one blank: half a column along, it is centred across both. A
+	   transform, so nothing re-flows and the page count stands. Screen only:
+	   paper has no spread to centre on. */
+	@media screen {
+		.paged .chapter-end.end-centered {
+			transform: translateX(calc(var(--page-dir, 1) * var(--page-w) / 4));
+		}
 	}
 	.paged .chapter-end > :global(*) {
 		break-inside: avoid;

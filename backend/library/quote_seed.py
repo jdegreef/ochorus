@@ -114,8 +114,8 @@ APPROVED = frozenset(
 #: empty rows on `/topics`. Membership is `TOPIC_MEMBERS` below.
 #:
 #: `title` is the standalone label ("Prayer", "The Holy Spirit"); the page
-#: composes "Quotes on …" from it. The Scripture epigraph is public-domain (KJV)
-#: wording, the same furniture the work-topic pages carry. `sort_order` is the
+#: composes "Quotes on …" from it. The Scripture epigraph is the Open Word
+#: Bible's wording (an excerpt of the verse), as on the work-topic pages. `sort_order` is the
 #: list order here.
 #:
 #: (slug, title, blurb, scripture_ref, scripture_text)
@@ -126,7 +126,7 @@ QUOTE_TOPICS = [
         "The classic writers on the life of prayer — the secret place, "
         "persevering intercession, and prayer that prevails.",
         "1 Thessalonians 5:17",
-        "Pray without ceasing.",
+        "Never stop praying.",
     ),
     (
         "faith",
@@ -134,7 +134,8 @@ QUOTE_TOPICS = [
         "Lines on believing God — resting on his promises, and walking by "
         "faith and not by sight.",
         "Hebrews 11:1",
-        "Now faith is the substance of things hoped for, the evidence of things not seen.",
+        "Now faith is the assurance of what we hope for, the proof of "
+        "realities we do not see.",
     ),
     (
         "grace",
@@ -142,7 +143,8 @@ QUOTE_TOPICS = [
         "The free favour of God to the undeserving — grace to save, and grace "
         "to keep.",
         "2 Corinthians 12:9",
-        "My grace is sufficient for thee: for my strength is made perfect in weakness.",
+        "My grace is enough for you, for power comes to its fullness in "
+        "weakness.",
     ),
     (
         "holy-spirit",
@@ -150,14 +152,15 @@ QUOTE_TOPICS = [
         "The Spirit's indwelling, filling and power — the promised presence for "
         "the Christian life.",
         "Acts 1:8",
-        "But ye shall receive power, after that the Holy Ghost is come upon you.",
+        "When the Holy Spirit comes upon you, you will receive power.",
     ),
     (
         "love-of-god",
         "The Love of God",
         "The love that sought us first, and the love it kindles in return.",
         "1 John 4:10",
-        "Herein is love, not that we loved God, but that he loved us.",
+        "This is where love is found: not in our having loved God, but in his "
+        "loving us.",
     ),
     (
         "humility",
@@ -165,7 +168,7 @@ QUOTE_TOPICS = [
         "The lowliness that makes room for grace — dying to self, and taking the "
         "lowest place.",
         "1 Peter 5:5",
-        "God resisteth the proud, and giveth grace unto the humble.",
+        "God stands against the arrogant, but he gives grace to the humble.",
     ),
     (
         "suffering",
@@ -173,8 +176,8 @@ QUOTE_TOPICS = [
         "Comfort and counsel for the hard road — affliction, sorrow, and the "
         "glory it works.",
         "2 Corinthians 4:17",
-        "For our light affliction, which is but for a moment, worketh for us a far "
-        "more exceeding and eternal weight of glory.",
+        "Our troubles are light and last only a moment, and they are bringing "
+        "about for us an eternal glory, weighty beyond all measure.",
     ),
     (
         "holiness",
@@ -182,7 +185,8 @@ QUOTE_TOPICS = [
         "The pursuit of a clean heart and a set-apart life — sanctification, and "
         "the beauty of holiness.",
         "Hebrews 12:14",
-        "Follow peace with all men, and holiness, without which no man shall see the Lord.",
+        "Seek peace with everyone, and go after holiness, since apart from it "
+        "no one will see the Lord.",
     ),
     (
         "the-cross",
@@ -190,14 +194,16 @@ QUOTE_TOPICS = [
         "The atoning death of Jesus — the blood that cleanses, and the glory of "
         "the cross.",
         "Galatians 6:14",
-        "But God forbid that I should glory, save in the cross of our Lord Jesus Christ.",
+        "Far be it from me to boast of anything except the cross of our Lord "
+        "Jesus Christ.",
     ),
     (
         "trusting-god",
         "Trusting God",
         "Resting in the providence and faithfulness of God when the way is dark.",
         "Proverbs 3:5",
-        "Trust in the LORD with all thine heart; and lean not unto thine own understanding.",
+        "Trust the LORD with your whole heart, and do not rely on your own "
+        "insight.",
     ),
     (
         "joy",
@@ -205,7 +211,7 @@ QUOTE_TOPICS = [
         "The gladness that is not built on circumstances — joy in the Lord, and "
         "the joy set before us.",
         "Nehemiah 8:10",
-        "The joy of the LORD is your strength.",
+        "The joy of the LORD is your stronghold.",
     ),
     (
         "hope",
@@ -213,14 +219,16 @@ QUOTE_TOPICS = [
         "The anchor of the soul — hope that does not disappoint, and looks beyond "
         "the grave.",
         "Hebrews 6:19",
-        "Which hope we have as an anchor of the soul, both sure and stedfast.",
+        "This hope is ours as an anchor for the soul, one that holds safe and "
+        "firm.",
     ),
     (
         "peace",
         "Peace",
         "Peace with God, and the peace of God — the quiet mind stayed on him.",
         "Isaiah 26:3",
-        "Thou wilt keep him in perfect peace, whose mind is stayed on thee.",
+        "The mind that is held steady you guard in peace, unbroken peace, for "
+        "it relies on you.",
     ),
     (
         "repentance",
@@ -228,14 +236,15 @@ QUOTE_TOPICS = [
         "The turning of the heart from sin to God — godly sorrow, and the "
         "contrite spirit he will not despise.",
         "Psalm 51:17",
-        "A broken and a contrite heart, O God, thou wilt not despise.",
+        "A heart that is broken and crushed, God, you will never reject.",
     ),
     (
         "scripture",
         "The Word of God",
         "The Bible as lamp and food — reading, loving and living by the Word.",
         "Psalm 119:105",
-        "Thy word is a lamp unto my feet, and a light unto my path.",
+        "Your word is a lamp to guide my feet and a light for the road I "
+        "travel.",
     ),
     (
         "salvation",
@@ -243,8 +252,8 @@ QUOTE_TOPICS = [
         "The good news of Christ crucified and risen — saved by grace through "
         "faith, the gift of God.",
         "Ephesians 2:8",
-        "For by grace are ye saved through faith; and that not of yourselves: it is "
-        "the gift of God.",
+        "For it is by this grace that you have been saved, through faith. "
+        "None of this comes from you; it is God's gift.",
     ),
     (
         "heaven",
@@ -252,7 +261,8 @@ QUOTE_TOPICS = [
         "The hope of glory — the Father's house, the life to come, and living in "
         "view of eternity.",
         "John 14:2",
-        "In my Father's house are many mansions: … I go to prepare a place for you.",
+        "There are many dwelling places in my Father's house. … I am going to "
+        "prepare a place for you.",
     ),
     (
         "surrender",
@@ -260,7 +270,8 @@ QUOTE_TOPICS = [
         "The consecrated life — presenting ourselves to God, and following where "
         "he leads.",
         "Romans 12:1",
-        "I beseech you therefore, brethren, … that ye present your bodies a living sacrifice.",
+        "I appeal to you by the mercies of God: offer your bodies to God as a "
+        "living sacrifice.",
     ),
     (
         "sin-and-temptation",
@@ -268,7 +279,8 @@ QUOTE_TOPICS = [
         "Honest words on the sin that entangles, and the God who is faithful in "
         "the hour of temptation.",
         "1 Corinthians 10:13",
-        "There hath no temptation taken you but such as is common to man: but God is faithful.",
+        "The testing that has gripped you is only what all people face. But "
+        "God is faithful.",
     ),
     (
         "contentment",
@@ -276,7 +288,7 @@ QUOTE_TOPICS = [
         "The rare and learned art of being content — godliness with contentment "
         "is great gain.",
         "Philippians 4:11",
-        "I have learned, in whatsoever state I am, therewith to be content.",
+        "However things stand with me, I have learned to be content.",
     ),
 ]
 

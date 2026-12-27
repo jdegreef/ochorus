@@ -249,10 +249,13 @@ CLIENT_CLOCK_SKEW = timedelta(days=1)
 
 
 def _client_dt(ms, now: datetime) -> datetime | None:
-    """A client write's stamp (epoch ms) as a datetime, held to at most
-    ``CLIENT_CLOCK_SKEW`` ahead of the server, or None when it has none."""
+    """A client write's stamp (epoch ms) as a datetime, or None when it has none.
+
+    One further ahead of the server than ``CLIENT_CLOCK_SKEW`` is a wrong clock,
+    so the write counts as made now: held to the skew's edge instead, it would
+    still beat every honest write for a day."""
     dt = _ms_to_dt(ms)
-    return min(dt, now + CLIENT_CLOCK_SKEW) if dt else None
+    return now if dt is not None and dt > now + CLIENT_CLOCK_SKEW else dt
 
 
 def _clean_schedule(data: dict) -> dict:
@@ -432,7 +435,8 @@ def _record_removal(
 
 def _removed_at(value) -> datetime:
     """The removing device's clock (epoch ms) for a live DELETE, else now."""
-    return _ms_to_dt(value) or datetime.now(UTC)
+    now = datetime.now(UTC)
+    return _client_dt(value, now) or now
 
 
 def _progress_extras(data: dict) -> dict:
@@ -474,23 +478,7 @@ def _is_later(a, b) -> bool:
     return a is not None and (b is None or a > b)
 
 
-def _upsert_progress(
-    profile,
-    kind,
-    slug,
-    *,
-    language,
-    chapter_order,
-    paragraph_index,
-    client_dt,
-    keep_server_when_unknown,
-    finished_at=None,
-    clear_finished=False,
-    furthest_order=None,
-    pct=None,
-    restarted_at=None,
-    last_finished_at=None,
-):
+def _upsert_progress(profile, kind, slug, *, client_dt, **incoming):
     """Upsert one reading-position row, keeping the server's when it is newer.
 
     The recency rule is SHARED by the live PUT and the sign-in merge so both
@@ -551,10 +539,44 @@ def _upsert_progress(
             return None
         tomb.delete()
 
-    existing = ReadingProgress.objects.filter(
-        profile=profile, kind=kind, book_slug=slug
-    ).first()
+    existing = ReadingProgress.objects.filter(profile=profile, kind=kind, book_slug=slug).first()
+    values = _resolve_progress(existing, client_dt=client_dt, **incoming)
+    if existing is not None and not values.keys() >= _POSITION_FIELDS:
+        # Only what is apart from the position changed, if anything.
+        if values:
+            for field, value in values.items():
+                setattr(existing, field, value)
+            existing.save(update_fields=list(values))
+        return existing
+    obj, _ = ReadingProgress.objects.update_or_create(
+        profile=profile, kind=kind, book_slug=slug, defaults=values
+    )
+    return obj
 
+
+#: What a write that wins the position always carries (see _resolve_progress).
+_POSITION_FIELDS = {"chapter_order", "paragraph_index"}
+
+
+def _resolve_progress(
+    existing: ReadingProgress | None,
+    *,
+    language,
+    chapter_order,
+    paragraph_index,
+    client_dt,
+    keep_server_when_unknown,
+    finished_at=None,
+    clear_finished=False,
+    furthest_order=None,
+    pct=None,
+    restarted_at=None,
+    last_finished_at=None,
+) -> dict:
+    """The column values a write should store, by the rules ``_upsert_progress``
+    documents: every column when its position wins (or there is no row yet), only
+    the changed ones apart from the position when it is stale, ``{}`` for nothing.
+    Touches no database, so the sign-in merge can decide a whole shelf at once."""
     # Resolve the finished state first, independently of the position below.
     server_finished = existing.finished_at if existing else None
     server_restarted = existing.restarted_at if existing else None
@@ -611,49 +633,43 @@ def _upsert_progress(
         # this case (a stale position must not rewind, yet the finish must land).
         # `position_stale` is only ever set inside `if existing:`, so it's here.
         # The furthest chapter unions the same way.
-        changed = []
-        for field, server_value, resolved in (
-            ("finished_at", server_finished, resolved_finished),
-            ("restarted_at", server_restarted, resolved_restarted),
-            ("last_finished_at", server_last_finished, resolved_last_finished),
-        ):
-            if resolved != server_value:
-                setattr(existing, field, resolved)
-                changed.append(field)
-        if resolved_furthest != server_furthest:
-            existing.furthest_order = resolved_furthest
-            changed.append("furthest_order")
+        values = {
+            field: resolved
+            for field, server_value, resolved in (
+                ("finished_at", server_finished, resolved_finished),
+                ("restarted_at", server_restarted, resolved_restarted),
+                ("last_finished_at", server_last_finished, resolved_last_finished),
+                ("furthest_order", server_furthest, resolved_furthest),
+            )
+            if resolved != server_value
+        }
         # The SAME position (same client clock), now measured: its percent is
         # news, not staleness.
-        if pct is not None and client_dt is not None and existing.client_updated_at == client_dt and pct != existing.pct:
-            existing.pct = pct
-            changed.append("pct")
-        if changed:
-            existing.save(update_fields=changed)
-        return existing
+        if (
+            pct is not None
+            and client_dt is not None
+            and existing.client_updated_at == client_dt
+            and pct != existing.pct
+        ):
+            values["pct"] = pct
+        return values
 
-    obj, _ = ReadingProgress.objects.update_or_create(
-        profile=profile,
-        kind=kind,
-        book_slug=slug,
-        defaults={
-            "language": language,
-            "chapter_order": chapter_order,
-            "paragraph_index": paragraph_index,
-            # A restart on an older clock (it lands anyway, above) doesn't move
-            # the clock back: else a stale retry from the old read-through
-            # would win on its clock.
-            "client_updated_at": _latest(existing.client_updated_at, client_dt)
-            if existing and starts_read
-            else client_dt,
-            "finished_at": resolved_finished,
-            "restarted_at": resolved_restarted,
-            "last_finished_at": resolved_last_finished,
-            "furthest_order": resolved_furthest,
-            "pct": pct,
-        },
-    )
-    return obj
+    return {
+        "language": language,
+        "chapter_order": chapter_order,
+        "paragraph_index": paragraph_index,
+        # A restart on an older clock (it lands anyway, above) doesn't move
+        # the clock back: else a stale retry from the old read-through
+        # would win on its clock.
+        "client_updated_at": _latest(existing.client_updated_at, client_dt)
+        if existing and starts_read
+        else client_dt,
+        "finished_at": resolved_finished,
+        "restarted_at": resolved_restarted,
+        "last_finished_at": resolved_last_finished,
+        "furthest_order": resolved_furthest,
+        "pct": pct,
+    }
 
 
 def _upsert_marks_locked(profile, kind, slug, order, *, language, marks, tombs, now_ms):
@@ -753,6 +769,7 @@ class ProgressView(APIView):
         kind = _kind_or_none(request.query_params.get("kind") or data.get("kind"))
         if kind is None:
             return Response({"detail": "Unknown kind."}, status=400)
+        now = datetime.now(UTC)
         obj = _upsert_progress(
             profile,
             kind,
@@ -760,12 +777,12 @@ class ProgressView(APIView):
             language=_lang(data.get("language")),
             chapter_order=clamp_int(data.get("chapter_order"), default=1, low=1, high=MAX_CHAPTER_ORDER),
             paragraph_index=clamp_int(data.get("paragraph_index"), default=0, high=MAX_CHAPTER_ORDER),
-            client_dt=_ms_to_dt(data.get("updated_at")),
+            client_dt=_client_dt(data.get("updated_at"), now),
             # An active write: an old client without a timestamp must still save.
             keep_server_when_unknown=False,
             # `finished_at` (epoch ms) marks the work finished; `unfinish` clears
             # it. A plain position save carries neither and leaves it untouched.
-            finished_at=_ms_to_dt(data.get("finished_at")),
+            finished_at=_client_dt(data.get("finished_at"), now),
             clear_finished=bool(data.get("unfinish")),
             **_progress_extras(data),
         )
@@ -1219,6 +1236,8 @@ def _clean_shelf_books(value) -> list[dict] | None:
     if not isinstance(value, list):
         return None
     out: dict[str, dict] = {}
+    now_ms = _now_ms()
+    latest_ok = now_ms + CLIENT_CLOCK_SKEW // timedelta(milliseconds=1)
     for b in value[: MAX_SHELF_BOOKS * 2]:
         if not isinstance(b, dict):
             continue
@@ -1231,6 +1250,8 @@ def _clean_shelf_books(value) -> list[dict] | None:
             or at <= 0
         ):
             continue
+        if at > latest_ok:
+            at = now_ms  # a wrong clock (see _client_dt)
         entry = {"slug": slug, "at": at, "removed": bool(b.get("removed"))}
         if slug not in out or out[slug]["at"] < at:
             out[slug] = entry
@@ -1255,8 +1276,9 @@ def _merge_shelf_books(server: list, incoming: list) -> list[dict]:
 
 def _shelf_fields(data) -> dict | None:
     """Validate a shelf body → model fields, or None when unusable."""
-    created = _ms_to_dt(data.get("created_at"))
-    updated = _ms_to_dt(data.get("updated_at"))
+    now = datetime.now(UTC)
+    created = _client_dt(data.get("created_at"), now)
+    updated = _client_dt(data.get("updated_at"), now)
     books = _clean_shelf_books(data.get("books", []))
     name = data.get("name", "")
     if created is None or updated is None or books is None or not isinstance(name, str):
@@ -1498,6 +1520,23 @@ class SessionsView(APIView):
         return Response({"ok": True, "count": saved})
 
 
+#: Rows per UPDATE in the merge's bulk writes.
+MERGE_BATCH = 200
+_PROGRESS_WRITABLE = [
+    "language",
+    "chapter_order",
+    "paragraph_index",
+    "client_updated_at",
+    "finished_at",
+    "restarted_at",
+    "last_finished_at",
+    "furthest_order",
+    "pct",
+    "updated_at",
+]
+_MARKS_WRITABLE = ["language", "marks", "deleted", "highlights", "notes", "updated_at"]
+
+
 class MergeView(APIView):
     """First-sign-in reconciliation of local (offline) state with the server.
 
@@ -1552,7 +1591,7 @@ class MergeView(APIView):
             if not isinstance(row, dict):
                 continue
             domain, kind, slug = row.get("domain"), row.get("kind"), row.get("slug")
-            removed_at = _ms_to_dt(row.get("at"))
+            removed_at = _client_dt(row.get("at"), datetime.now(UTC))
             if removed_at is None or not _valid_slug(slug):
                 continue
             if domain == Removal.Domain.PROGRESS:
@@ -1718,7 +1757,7 @@ class MergeView(APIView):
                 continue
             tomb = tombs.get((kind, slug))
             if tomb is not None:
-                if _is_stale_against(tomb, _ms_to_dt(row.get("saved_at"))):
+                if _is_stale_against(tomb, _client_dt(row.get("saved_at"), datetime.now(UTC))):
                     continue
                 tomb.delete()
                 del tombs[(kind, slug)]
@@ -1728,8 +1767,25 @@ class MergeView(APIView):
         Favorite.objects.bulk_create(list(favorites.values()), ignore_conflicts=True)
 
     def _merge_progress(self, profile, incoming):
+        """The live PUT's rule (``_resolve_progress``), batched: two reads and at
+        most two writes however many works the device sends. It runs at every
+        sign-in with the whole shelf, nearly all of it unchanged."""
         if not isinstance(incoming, list):
             return
+        now = datetime.now(UTC)
+        tombs = {
+            (t.kind, t.slug): t
+            for t in Removal.objects.filter(profile=profile, domain=Removal.Domain.PROGRESS)
+        }
+        # Locked: the update below writes whole rows, and must not undo a live PUT
+        # that lands in between.
+        rows = {
+            (r.kind, r.book_slug): r
+            for r in ReadingProgress.objects.select_for_update()
+            .filter(profile=profile)
+            .order_by("pk")
+        }
+        new, changed, lifted = {}, {}, []
         for row in incoming[:MAX_MERGE_ROWS]:
             if not isinstance(row, dict):
                 continue
@@ -1737,23 +1793,44 @@ class MergeView(APIView):
             kind = _kind_or_none(row.get("kind"))
             if not _valid_slug(slug) or kind is None:
                 continue
-            _upsert_progress(
-                profile,
-                kind,
-                slug,
+            key = (kind, slug)
+            client_dt = _client_dt(row.get("updated_at"), now)
+            if (tomb := tombs.get(key)) is not None:
+                if _is_stale_against(tomb, client_dt):
+                    continue
+                lifted.append(tombs.pop(key).pk)
+            existing = rows.get(key)
+            values = _resolve_progress(
+                existing,
                 language=_lang(row.get("language")),
                 chapter_order=clamp_int(row.get("chapter_order"), default=1, low=1, high=MAX_CHAPTER_ORDER),
                 paragraph_index=clamp_int(row.get("paragraph_index"), default=0, high=MAX_CHAPTER_ORDER),
-                client_dt=_ms_to_dt(row.get("updated_at")),
+                client_dt=client_dt,
                 # Stale local state must not overwrite a newer server position it
                 # can't out-date; an untimestamped row keeps the server's.
                 keep_server_when_unknown=True,
                 # Finishing unions in (earliest non-null wins); the merge never
                 # CLEARS — un-finish is a live-only signal, like un-favoriting.
-                finished_at=_ms_to_dt(row.get("finished_at")),
-                clear_finished=False,
+                finished_at=_client_dt(row.get("finished_at"), now),
                 **_progress_extras(row),
             )
+            if existing is None:
+                rows[key] = new[key] = ReadingProgress(
+                    profile=profile, kind=kind, book_slug=slug, **values
+                )
+            elif values:
+                for field, value in values.items():
+                    setattr(existing, field, value)
+                if key not in new:
+                    existing.updated_at = now  # bulk_update skips auto_now
+                    changed[key] = existing
+        if lifted:
+            Removal.objects.filter(pk__in=lifted).delete()
+        ReadingProgress.objects.bulk_update(
+            changed.values(), _PROGRESS_WRITABLE, batch_size=MERGE_BATCH
+        )
+        # A row a concurrent write created since the read above keeps that write.
+        ReadingProgress.objects.bulk_create(new.values(), ignore_conflicts=True)
 
     def _merge_bookmarks(self, profile, incoming):
         """Union offline bookmarks into the account in one INSERT … ON CONFLICT
@@ -1791,7 +1868,7 @@ class MergeView(APIView):
             spot = (kind, slug, order, p)
             tomb = tombs.get(spot)
             if tomb is not None:
-                if _is_stale_against(tomb, _ms_to_dt(row.get("saved_at"))):
+                if _is_stale_against(tomb, _client_dt(row.get("saved_at"), datetime.now(UTC))):
                     continue
                 tomb.delete()
                 del tombs[spot]
@@ -1808,7 +1885,7 @@ class MergeView(APIView):
     def _merge_marks(self, profile, incoming):
         if not isinstance(incoming, list):
             return
-        now_ms = _now_ms()
+        rows = []
         for row in incoming[:MAX_MERGE_ROWS]:
             if not isinstance(row, dict):
                 continue
@@ -1819,19 +1896,9 @@ class MergeView(APIView):
             # a junk chapter-0 row; require a real 1-based order instead.
             if not _valid_slug(slug) or kind is None or order is None:
                 continue
-            # The locked reconcile unions marks and applies tombstones (so a
-            # highlight deleted offline stays deleted) under a row lock — two
-            # devices merging at once can't lose each other's marks.
-            _upsert_marks_locked(
-                profile,
-                kind,
-                slug,
-                order,
-                language=_lang(row.get("language")),
-                marks=_marks_from_payload(row),
-                tombs=clean_tombstones(row.get("deleted")),
-                now_ms=now_ms,
-            )
+            tombs = clean_tombstones(row.get("deleted"))
+            rows.append(((kind, slug, order), row, _marks_from_payload(row), tombs))
+        self._reconcile_marks(profile, rows)
 
     def _merge_sermon_marks(self, profile, incoming):
         """COMPAT: old bundles send sermon marks in their own payload field —
@@ -1839,26 +1906,83 @@ class MergeView(APIView):
         non-list is ignored and non-dict rows skipped."""
         if not isinstance(incoming, list):
             return
-        now_ms = _now_ms()
-        for row in incoming[:MAX_MERGE_ROWS]:
-            if not isinstance(row, dict):
+        self._reconcile_marks(
+            profile,
+            [
+                # Old bundles carry no tombstones here, so this is a plain union.
+                ((WorkKind.SERMON, row["sermon_slug"], 1), row, _marks_from_payload(row), {})
+                for row in incoming[:MAX_MERGE_ROWS]
+                if isinstance(row, dict) and _valid_slug(row.get("sermon_slug"))
+            ],
+        )
+
+    def _reconcile_marks(self, profile, rows):
+        """``_upsert_marks_locked``'s create, lock, reconcile, for every chapter
+        the device sends at once: a handful of queries, and no write at all for a
+        chapter that already holds what the device has — nearly every one of
+        them, on nearly every sign-in. ``rows`` is ``(key, payload, marks,
+        tombstones)`` per chapter."""
+        rows = [r for r in rows if r[2] or r[3]]
+        if not rows:
+            return
+        keys = {key for key, *_ in rows}
+        mine = ChapterMarks.objects.filter(
+            profile=profile, book_slug__in={slug for _, slug, _ in keys}
+        )
+        held = set(mine.values_list("kind", "book_slug", "chapter_order"))
+        # Created empty first, so there is a row to lock (see _upsert_marks_locked).
+        ChapterMarks.objects.bulk_create(
+            [
+                ChapterMarks(profile=profile, kind=kind, book_slug=slug, chapter_order=order)
+                for kind, slug, order in sorted(keys - held)
+            ],
+            ignore_conflicts=True,
+        )
+        locked = {
+            (m.kind, m.book_slug, m.chapter_order): m
+            for m in mine.select_for_update().order_by("pk")
+        }
+        now, now_ms = datetime.now(UTC), _now_ms()
+        changed = {}
+        for key, payload, marks, tombs in rows:
+            obj = locked.get(key)
+            if obj is None:
+                # A concurrent write emptied it between the read and the lock.
+                # The client replaces its copy with our answer, so it can't be
+                # left out: take the one-chapter path, which creates it again.
+                kind, slug, order = key
+                _upsert_marks_locked(
+                    profile,
+                    kind,
+                    slug,
+                    order,
+                    language=_lang(payload.get("language")),
+                    marks=marks,
+                    tombs=tombs,
+                    now_ms=now_ms,
+                )
                 continue
-            slug = row.get("sermon_slug")
-            if not _valid_slug(slug):
-                continue
-            # Old bundles carry no tombstones here, so this is a plain union —
-            # but routed through the same locked reconcile as every other mark
-            # write, so a concurrent merge can't drop a sermon highlight either.
-            _upsert_marks_locked(
-                profile,
-                WorkKind.SERMON,
-                slug,
-                1,
-                language=_lang(row.get("language")),
-                marks=_marks_from_payload(row),
-                tombs={},
-                now_ms=now_ms,
+            server_marks = obj.marks or from_legacy(obj.highlights, obj.notes)
+            merged, merged_tombs = reconcile_marks(
+                server_marks, obj.deleted or {}, marks, tombs, now_ms
             )
+            if merged == obj.marks and merged_tombs == obj.deleted:
+                continue
+            obj.marks, obj.deleted = merged, merged_tombs
+            obj.highlights, obj.notes = [], {}
+            if payload.get("language"):
+                obj.language = _lang(payload["language"])
+            obj.updated_at = now  # bulk_update skips auto_now
+            changed[key] = obj
+        # An empty row stays only while it still carries tombstones.
+        empty = {key for key in keys if (o := locked.get(key)) and not o.marks and not o.deleted}
+        if empty:
+            ChapterMarks.objects.filter(pk__in=[locked[key].pk for key in empty]).delete()
+        ChapterMarks.objects.bulk_update(
+            [obj for key, obj in changed.items() if key not in empty],
+            _MARKS_WRITABLE,
+            batch_size=MERGE_BATCH,
+        )
 
 
 def _legacy_sermon_shape(m) -> dict:

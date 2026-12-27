@@ -33,6 +33,7 @@
 	import { readingActivity } from '$lib/readingActivity.svelte';
 	import { readingGoal } from '$lib/readingGoal.svelte';
 	import { offlineBooks } from '$lib/offlineBooks.svelte';
+	import { partialLabel } from '$lib/offlinePartial';
 	import { currentStreak, longestStreak, localToday } from '$lib/streak';
 	import { weekReadCount } from '$lib/heatmap';
 	import { weekStart } from '$lib/planSchedule';
@@ -336,6 +337,16 @@
 					<button class="btn btn-ghost mt-5" disabled={auth.signingOut} onclick={() => auth.signOut()}
 						>{auth.signingOut ? t('settings.syncing') : t('account.signOut')}</button
 					>
+					<button
+						class="btn btn-ghost mt-5"
+						disabled={auth.signingOut}
+						onclick={() => auth.signOut({ everywhere: true })}>{t('account.signOutEverywhere')}</button
+					>
+					{#if auth.signOutEverywhereFailed}
+						<p class="mt-2 text-small text-danger" role="alert">
+							{t('account.signOutEverywhereFailed')}
+						</p>
+					{/if}
 				{:else if auth.enabled}
 					<!-- A real button, not "Sign in (top right)": on a phone the top
 					     bar's sign-in button gives way to the tab bar's More sheet. -->
@@ -805,8 +816,13 @@
 									<!-- The language is named because a book downloaded in two of
 									     them is now two rows, and without it they read as duplicates. -->
 									<span class="block truncate text-small text-muted">
-										{#if b.author}{b.author} · {/if}{localeName(b.language)} · {b.chapterCount}
-										{t('settings.downloadsChapters')}
+										{#if b.author}{b.author} · {/if}{localeName(b.language)} ·
+										{#if b.missing}
+											{partialLabel(b)}
+										{:else}
+											{b.chapterCount}
+											{t('settings.downloadsChapters')}
+										{/if}
 									</span>
 								</a>
 								<button

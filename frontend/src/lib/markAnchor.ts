@@ -1,5 +1,6 @@
 import type { Mark } from './reading-schema';
 import { foldQuotes } from './smartQuotes';
+import { cutText } from './strings';
 
 /**
  * Keeping a highlight on its words when the chapter's text is repaired.
@@ -35,7 +36,7 @@ export function textRange(text: string, s: number, e: number): string {
 
 /** The anchor text for a segment of block text `text`. */
 export function quoteOf(text: string, s: number, e: number): string {
-	return textRange(text, s, e).slice(0, QUOTE_MAX);
+	return cutText(textRange(text, s, e), QUOTE_MAX);
 }
 
 /**

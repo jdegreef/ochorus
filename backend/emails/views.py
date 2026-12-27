@@ -11,22 +11,25 @@ from __future__ import annotations
 
 import json
 import logging
+from pathlib import Path
 
 from django.http import HttpResponse, JsonResponse
 from django.utils import timezone
 from django.utils.dateparse import parse_datetime
 from django.utils.decorators import method_decorator
+from django.utils.html import escape
 from django.views import View
 from django.views.decorators.csrf import csrf_exempt
 from rest_framework import status
-from rest_framework.parsers import JSONParser
 from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
+from common.parsers import CleanJSONParser
 from library.languages import entry as language_entry
 from library.languages import live_codes
 
+from .copy import DEFAULT_LOCALE, base_lang
 from .models import (
     SUPPRESSING_EVENTS,
     EmailEvent,
@@ -34,6 +37,7 @@ from .models import (
     EmailSubscription,
     EventType,
 )
+from .rendering import email_language
 from .resend_client import verify_webhook
 from .streams import LIVE_STREAM_KEYS, LIVE_STREAMS, STEP_STREAM
 
@@ -137,39 +141,36 @@ class UnsubscribeView(View):
     CONFIRM_FIELD = "confirm"
 
     def post(self, request, token: str):
-        found = self._opt_out(token)
+        subscription = self._find(token)
+        if subscription is not None:
+            subscription.unsubscribe()
         if self.CONFIRM_FIELD not in request.POST:
             return JsonResponse({"ok": True})
-        if found:
-            body = (
-                "<p>You've been unsubscribed. You will no longer receive emails "
-                "from Ochorus.</p>"
-            )
-        else:
-            body = "<p>This unsubscribe link is no longer valid.</p>"
-        return HttpResponse(_page(body), content_type="text/html; charset=utf-8")
+        lang, words = _unsubscribe_words(request, subscription)
+        return _page(lang, words, f"<p>{escape(words['done' if subscription else 'invalid'])}</p>")
 
     def get(self, request, token: str):
-        # The form posts back to this same URL; the token never leaves it.
-        body = (
-            "<p>Unsubscribe from all Ochorus emails?</p>"
+        # The form posts back to this same URL; the token never leaves it. An
+        # unknown token is asked the same question rather than told it is unknown.
+        lang, words = _unsubscribe_words(request, self._find(token))
+        return _page(
+            lang,
+            words,
+            f"<p>{escape(words['question'])}</p>"
             "<form method='post'>"
             f"<button type='submit' name='{self.CONFIRM_FIELD}' value='1' "
             "style=\"font:inherit; padding:.6rem 1.2rem; border:1px solid #6b5b3e; "
             "background:#6b5b3e; color:#fff; border-radius:6px; cursor:pointer;\">"
-            "Unsubscribe</button></form>"
+            f"{escape(words['button'])}</button></form>",
         )
-        return HttpResponse(_page(body), content_type="text/html; charset=utf-8")
 
     @staticmethod
-    def _opt_out(token: str) -> bool:
-        subscription = EmailSubscription.objects.filter(
-            unsubscribe_token=token
-        ).first()
-        if subscription is None:
-            return False
-        subscription.unsubscribe()
-        return True
+    def _find(token: str) -> EmailSubscription | None:
+        return (
+            EmailSubscription.objects.select_related("profile")
+            .filter(unsubscribe_token=token)
+            .first()
+        )
 
 
 @method_decorator(csrf_exempt, name="dispatch")
@@ -325,7 +326,7 @@ class MyEmailPreferencesView(APIView):
     """
 
     permission_classes = [IsAuthenticated]
-    parser_classes = [JSONParser]
+    parser_classes = [CleanJSONParser]
 
     @staticmethod
     def _subscription(request) -> EmailSubscription:
@@ -360,13 +361,33 @@ class MyEmailPreferencesView(APIView):
         return self._respond(subscription, live)
 
 
-def _page(body: str) -> str:
-    return (
-        "<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'>"
+#: The unsubscribe page's words, per language.
+_UNSUBSCRIBE_COPY: dict[str, dict[str, str]] = json.loads(
+    Path(__file__).with_name("unsubscribe_copy.json").read_text("utf-8")
+)
+
+
+def _unsubscribe_words(request, subscription) -> tuple[str, dict[str, str]]:
+    """The language to answer in, and its words: the one the reader's emails come
+    in, or (for a token we don't know) the browser's first choice we have."""
+    if subscription is not None:
+        wanted = [email_language(subscription.profile, subscription)]
+    else:
+        header = request.headers.get("Accept-Language", "")
+        wanted = [base_lang(part.split(";")[0].strip()) for part in header.split(",")]
+    lang = next((code for code in wanted if code in _UNSUBSCRIBE_COPY), DEFAULT_LOCALE)
+    return lang, _UNSUBSCRIBE_COPY[lang]
+
+
+def _page(lang: str, words: dict[str, str], body: str) -> HttpResponse:
+    direction = "rtl" if language_entry(lang).get("rtl") else "ltr"
+    return HttpResponse(
+        f"<!DOCTYPE html><html lang='{lang}' dir='{direction}'><head><meta charset='utf-8'>"
         "<meta name='viewport' content='width=device-width, initial-scale=1'>"
-        "<title>Ochorus email preferences</title></head>"
+        f"<title>{escape(words['title'])} · Ochorus</title></head>"
         "<body style=\"font-family:Georgia,serif; max-width:32rem; margin:12vh auto; "
         "padding:0 1.5rem; color:#2b2b2b; line-height:1.6;\">"
         "<h1 style='color:#6b5b3e; font-size:1.4rem;'>Ochorus</h1>"
-        f"{body}</body></html>"
+        f"{body}</body></html>",
+        content_type="text/html; charset=utf-8",
     )

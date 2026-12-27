@@ -4,11 +4,11 @@ from datetime import timedelta
 from django.conf import settings
 from rest_framework import status
 from rest_framework.decorators import api_view, permission_classes
-from rest_framework.parsers import JSONParser
 from rest_framework.permissions import AllowAny, IsAuthenticated
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
+from common.parsers import CleanJSONParser
 from common.throttling import ScopedCacheThrottle
 
 from . import apple, supabase_admin
@@ -276,7 +276,7 @@ class PromptEventView(APIView):
     """
 
     permission_classes = [AllowAny]
-    parser_classes = [JSONParser]
+    parser_classes = [CleanJSONParser]
     throttle_classes = [_PromptEventThrottle]
 
     def post(self, request):
@@ -325,7 +325,7 @@ class AppleRevokeView(APIView):
     """
 
     permission_classes = [IsAuthenticated]
-    parser_classes = [JSONParser]
+    parser_classes = [CleanJSONParser]
     throttle_classes = [_AppleRevokeThrottle]
 
     def post(self, request):

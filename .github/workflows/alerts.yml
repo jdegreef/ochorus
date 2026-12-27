@@ -1,0 +1,72 @@
+name: Alerts
+
+# One open issue per scheduled workflow that is failing, closed when it passes.
+#
+# A scheduled run that goes red tells nobody. The dependency audit failed every
+# day from Dec 22, 2026 and was found by a code review on the 26th; the deploy
+# train's red runs (production frozen) and a failed backup were just as quiet.
+# Uptime already opens its own issue (uptime.yml), so it isn't listed here.
+#
+# Watching from outside, rather than a last step in each workflow, also catches a
+# run that timed out, was cancelled or never got as far as its last step.
+#
+# ADDING A SCHEDULED WORKFLOW? Add its `name:` below.
+# (.github/scripts/test_alerts.py fails until you do.)
+on:
+  workflow_run:
+    workflows:
+      - Back up reader data
+      - Dependency audit
+      - Deploy train
+      - IndexNow
+      - Prerender audit
+    types: [completed]
+
+concurrency:
+  group: alerts-${{ github.event.workflow_run.name }}
+  cancel-in-progress: false
+
+permissions:
+  issues: write
+
+jobs:
+  issue:
+    # Only main's own runs: a red audit on a pull request is that PR's business.
+    if: >-
+      github.event.workflow_run.event != 'pull_request' &&
+      github.event.workflow_run.head_branch == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Open or close the issue
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NAME: ${{ github.event.workflow_run.name }}
+          RESULT: ${{ github.event.workflow_run.conclusion }}
+          RUN: ${{ github.event.workflow_run.html_url }}
+        run: |
+          set -euo pipefail
+          title="Scheduled check failing: $NAME"
+          now="$(date -u '+%Y-%m-%d %H:%M UTC')"
+          open=$(gh issue list --label scheduled-check --state open --limit 100 --json number,title \
+            | jq -r --arg t "$title" 'map(select(.title == $t))[0].number // empty')
+          case "$RESULT" in
+            success)
+              if [[ -n "$open" ]]; then
+                gh issue comment "$open" --body "Passing again at $now ([run]($RUN))."
+                gh issue close "$open" --reason completed
+              fi
+              ;;
+            skipped | neutral) ;;
+            *)
+              # Already open: say nothing more. The issue is the to-do, and a
+              # comment per run would bury it.
+              if [[ -z "$open" ]]; then
+                gh label create scheduled-check --color B60205 --description 'A scheduled workflow is failing (alerts.yml)' --force >/dev/null
+                gh issue create --label scheduled-check --title "$title" \
+                  --body "$(printf '**%s** ended with "%s" at %s ([run](%s)). The run summary says why.\n\nThis closes itself when the check passes again.' "$NAME" "$RESULT" "$now" "$RUN")"
+              fi
+              ;;
+          esac

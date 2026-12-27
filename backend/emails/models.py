@@ -257,6 +257,9 @@ class Broadcast(models.Model):
     # each batch, so two cron runs (or a cron run and a manual one) never walk
     # the same audience at once.
     send_lease_until = models.DateTimeField(null=True, blank=True)
+    # On while an admin's "Retry failed" runs: the worker walks only the readers
+    # whose copy failed, not the whole audience again.
+    retrying_failed = models.BooleanField(default=False)
     # Why the system (or an admin) put the broadcast in its current state — a
     # pause, a guardrail stop, a schedule that fell back to DRAFT. Shown in the
     # admin; cleared when sending (re)starts.

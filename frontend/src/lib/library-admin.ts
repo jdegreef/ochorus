@@ -1794,6 +1794,8 @@ export interface AdminBroadcast {
 	content?: Record<string, BroadcastBlock>;
 	languages?: LanguagesOverview;
 	stats?: EmailMetricRow;
+	/** A finished send's failed emails that "Retry failed" can send again. */
+	retryable?: number;
 	checks?: BroadcastCheck[];
 }
 
@@ -1884,7 +1886,14 @@ export const broadcastTranslation = (
 		body: JSON.stringify({ action, language, source })
 	});
 
-export type BroadcastActionName = 'send' | 'schedule' | 'cancel' | 'test' | 'pause' | 'resume';
+export type BroadcastActionName =
+	| 'send'
+	| 'schedule'
+	| 'cancel'
+	| 'test'
+	| 'pause'
+	| 'resume'
+	| 'retry_failed';
 
 export const broadcastAction = (
 	id: number,

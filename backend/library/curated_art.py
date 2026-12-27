@@ -1803,6 +1803,14 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "doorway standing on its own under a starry night, not set in any building, "
         "and a small figure on the path that bends toward it. No likeness.",
     ),
+    # A cracked clay jar lit from inside (2026-12-27).
+    # Generator: scripts/original_grounds/christ_in_you.py.
+    "christ-in-you": Original(
+        "16d2e7ffd9c25e3348eb0cf80b0511851e2040def62791693ee71a26156fe513",
+        "2 Corinthians 4:7, 'treasure in jars of clay', and the book's lessons on "
+        "the breaking of the outer man: a clay jar on a dark table, light coming "
+        "out through its cracks. No likeness.",
+    ),
     "the-prayers-jesus-learned": Original(
         "6e3d4ee0c352435e30f9a937a45ae70bb59540b47ea028afae3e7ea9ed6f863d",
         "A Cloud of Praying Witnesses (2026-12-07): a spine and ribbon on a cream page.",

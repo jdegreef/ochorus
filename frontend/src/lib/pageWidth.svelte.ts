@@ -21,14 +21,49 @@ import { storageHealth } from './storageHealth.svelte';
  */
 export const WIDTH_STEPS = [48, 62, 76, 90, 104]; // rem
 const DEFAULT_IDX = 2; // 76rem ≈ 1216px — close to today's Books/Topics feel
+/**
+ * The default on a big screen, widest first: 76rem filled under two thirds of a
+ * 1920px screen and under half of a 2560px one. A reader who has chosen a width
+ * keeps it. The first paint must already be right, so app.css sets the same
+ * steps on `--pw` by media query (`pageWidth.svelte.test.ts` keeps the two in step);
+ * these only tell the stepper where it starts from.
+ */
+export const WIDE_DEFAULTS = [
+	{ minRem: 160, idx: 4 },
+	{ minRem: 120, idx: 3 }
+];
 const LS_KEY = 'ochorus:page-width';
 
 class PageWidth {
-	idx = $state(DEFAULT_IDX);
+	/** The reader's own choice; null while they are on the screen's default. */
+	#chosen = $state<number | null>(null);
+	#auto = $state(DEFAULT_IDX);
+	#watching = false;
 
-	/** Adopt any stored preference. Called once from the root layout on mount. */
+	get idx() {
+		return this.#chosen ?? this.#auto;
+	}
+	set idx(i: number) {
+		this.#chosen = i;
+	}
+
+	/** Follow the window: it may be resized, or moved to another monitor. */
+	#watchScreen() {
+		if (this.#watching || !window.matchMedia) return;
+		this.#watching = true;
+		const steps = WIDE_DEFAULTS.map((d) => ({
+			...d,
+			mq: window.matchMedia(`(min-width: ${d.minRem}rem)`)
+		}));
+		const sync = () => (this.#auto = steps.find((s) => s.mq.matches)?.idx ?? DEFAULT_IDX);
+		for (const s of steps) s.mq.addEventListener('change', sync);
+		sync();
+	}
+
+	/** Adopt any stored preference. Called from the root layout on mount. */
 	init() {
 		if (!browser) return;
+		this.#watchScreen();
 		// Only adopt a *stored* value — `Number(null)` is 0, so reading the key
 		// unconditionally would pin a first-time visitor to the narrowest step
 		// instead of DEFAULT_IDX.
@@ -43,9 +78,10 @@ class PageWidth {
 		if (Number.isInteger(i) && i >= 0 && i < WIDTH_STEPS.length) this.idx = i;
 	}
 
-	/** Current width in rem — feed into `style="--pw:{…}rem"`. */
-	get rem() {
-		return WIDTH_STEPS[this.idx];
+	/** The `--pw` declaration for an inline style: empty until the reader has
+	 *  chosen a width, so app.css's default for the screen applies. */
+	get css() {
+		return this.#chosen === null ? '' : `--pw: ${WIDTH_STEPS[this.#chosen]}rem;`;
 	}
 	get atMin() {
 		return this.idx === 0;

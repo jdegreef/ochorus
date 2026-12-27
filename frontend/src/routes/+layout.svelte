@@ -55,6 +55,8 @@
 	import { localizeHref as localizeSlashed } from '$lib/href';
 	import type { NavSection } from '$lib/contentNav';
 	import { BIBLE_PATH, isBibleBook } from '$lib/bible';
+	import LibrarySections from '$lib/components/LibrarySections.svelte';
+	import { openSearchKeyboard } from '$lib/searchKeyboard';
 	import BrandMark from '$lib/components/BrandMark.svelte';
 	import BrandSprite from '$lib/components/BrandSprite.svelte';
 	import SiteFooter from '$lib/components/SiteFooter.svelte';
@@ -366,6 +368,12 @@
 		return route.startsWith(href) || (href === '/books' && route.startsWith(SERIES_DEST.href));
 	};
 
+	/** The library section whose front page this is, if it is one: phones get
+	 *  the row of sections there (LibrarySections). Not on an error. */
+	const sectionFront = $derived(
+		$page.error ? undefined : primaryNav(lang.current).find((d) => d.href === $page.route.id)?.href
+	);
+
 	// Tablet "More ▾" (768–1023px only, by app.css): the destinations the
 	// one-row bar has no room for — the sections whose links are hidden there
 	// (the Bible where it is in the bar, and Biographies), then Originals and
@@ -509,7 +517,7 @@
 	class="app-root flex min-h-screen flex-col"
 	style="--reading-scale: {readerPrefs.own.scale}; --reading-measure: {MEASURE[
 		readerPrefs.own.measure
-	]}; --pw: {pageWidth.rem}rem; {appnavH}padding-bottom: var(--tabbar-h, 0px)"
+	]}; {pageWidth.css} {appnavH}padding-bottom: var(--tabbar-h, 0px)"
 >
 	<a href="#main" class="skip-link">{t('a11y.skipToContent')}</a>
 	<!-- Defines the logo <symbol>s once; every BrandMark / BrandGlyph <use>s one. -->
@@ -591,8 +599,12 @@
 							// recent searches and suggestions, no keyboard-hint row. The
 							// palette (a desktop pop-over, still ⌘K) hid its results under
 							// the keyboard there (phone review 2026-12-18).
-							if (window.matchMedia('(max-width: 639.98px)').matches) goto(localizeSlashed('/search'));
-							else paletteUi.openPalette();
+							if (window.matchMedia('(max-width: 639.98px)').matches) {
+								// The keyboard opens with the tap ($lib/searchKeyboard);
+								// keepFocus, or arriving would close it again.
+								if (($page.route.id ?? '') !== '/search') openSearchKeyboard(t('nav.search'));
+								goto(localizeSlashed('/search'), { keepFocus: true });
+							} else paletteUi.openPalette();
 						}}
 						onpointerenter={() => commandPalette.load()}
 						onfocus={() => commandPalette.load()}
@@ -626,6 +638,7 @@
 		</nav>
 	{/if}
 
+	{#if siteChrome && sectionFront}<LibrarySections current={sectionFront} />{/if}
 	<main id="main" class="flex-1" class:fold-main={siteChrome}>
 		{@render children()}
 	</main>

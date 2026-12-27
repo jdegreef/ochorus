@@ -23,6 +23,9 @@
 	import Icon from '$lib/components/Icon.svelte';
 	import Portrait from '$lib/components/Portrait.svelte';
 	import FilterBar from '$lib/components/FilterBar.svelte';
+	import PhoneShowMore from '$lib/components/PhoneShowMore.svelte';
+	import { phonePager } from '$lib/phonePager.svelte';
+	import { pagedSnapshot } from '$lib/paging.svelte';
 	import AzRail from '$lib/components/AzRail.svelte';
 	import Arrow from '$lib/components/Arrow.svelte';
 	import AuthorsFaceWall from '$lib/components/AuthorsFaceWall.svelte';
@@ -131,6 +134,20 @@
 	const anchor = (letter: string) => `letter-${letter === '#' ? 'other' : letter}`;
 	const present = $derived(new Set(listedGroups.map((g) => g.letter)));
 	const rail = $derived(railLetters(present));
+	// Twenty writers at a time on a phone ($lib/phonePager): the whole index is
+	// still in the HTML, and a letter on the rail shows the list as far as its
+	// writers. `starts` is where each letter begins.
+	const flat = $derived(listedGroups.flatMap((g) => g.entries));
+	const starts = $derived(
+		listedGroups.map((_, i) => listedGroups.slice(0, i).reduce((n, g) => n + g.entries.length, 0))
+	);
+	const phone = phonePager(
+		() => flat,
+		() => `${query}|${hub ?? ''}`,
+		{ at: (id) => starts[listedGroups.findIndex((g) => anchor(g.letter) === id)] }
+	);
+	export const snapshot = pagedSnapshot(() => phone.pages);
+
 	// Joined so the effect below re-binds only when the SET of letters changes,
 	// not on every keystroke that rebuilds `shownGroups`.
 	const letterIds = $derived(listedGroups.map((g) => anchor(g.letter)).join(' '));
@@ -157,8 +174,9 @@
 			const line = (controlsEl?.getBoundingClientRect().bottom ?? 0) + 24;
 			let current = ids[0] ?? '';
 			for (const id of ids) {
-				const top = document.getElementById(id)?.getBoundingClientRect().top;
-				if (top !== undefined && top <= line) current = id;
+				const el = document.getElementById(id);
+				// A letter still behind "Show more" has no box, and would measure 0.
+				if (el?.getClientRects().length && el.getBoundingClientRect().top <= line) current = id;
 			}
 			active = current;
 		};
@@ -353,17 +371,17 @@
 			<EmptyState art="search" message={t('bios.noResults')} action={clearAction} />
 		{/if}
 
-		{#each listedGroups as g (g.letter)}
-			<section id={anchor(g.letter)} class="az-group mb-10">
+		{#each listedGroups as g, gi (g.letter)}
+			<section id={anchor(g.letter)} class="az-group mb-10" class:phone-later={phone.later(starts[gi])}>
 				<GroupHeading name={g.letter} count={g.entries.length} />
 				<!-- Columns, not a grid: a grid row is as tall as its longest writer,
 				     so one long list left blank cells beside it. Each writer flows
 				     straight under the one above, reading down then across. -->
 				<ul class="gap-x-10 sm:columns-2 lg:columns-3">
-					{#each g.entries as entry ('author' in entry ? entry.author.slug : ' bible')}
+					{#each g.entries as entry, i ('author' in entry ? entry.author.slug : ' bible')}
 						{#if !('author' in entry)}
 							<!-- The Bible's pinned entry: the hub, and how many books it holds. -->
-							<li class="mb-5 flex break-inside-avoid gap-3">
+							<li class="mb-5 flex break-inside-avoid gap-3" class:phone-later={phone.later(starts[gi] + i)}>
 								<span class="emblem-chip" style="--chip-size: 2rem; --chip-hue: var(--section-bible)" aria-hidden="true"
 									><img src="/marks/emblem-bible.svg" alt="" width="21" height="21" /></span
 								>
@@ -385,7 +403,7 @@
 						     alt="" because the name link beside it already says who. A
 						     writer added from a book has a photo_url too (the book's author
 						     carries one) — blank means no free image: initials instead. -->
-						<li class="mb-5 flex break-inside-avoid gap-3">
+						<li class="mb-5 flex break-inside-avoid gap-3" class:phone-later={phone.later(starts[gi] + i)}>
 							<Portrait
 								slug={author.slug}
 								name={author.name}
@@ -476,6 +494,8 @@
 				</ul>
 			</section>
 		{/each}
+
+		<PhoneShowMore pager={phone.pages} />
 
 		<!-- Browse by era — at the foot, as on Biographies, not above the list as
 		     a second filter row. Load-bearing for the build: this page is the

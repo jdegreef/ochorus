@@ -13,6 +13,8 @@ import {
 	splitSeriesTitle,
 	type BookStage,
 	seriesLabel,
+	seriesPosition,
+	volumeTitle,
 	groupByAudience,
 	seriesAges,
 	volumeName,
@@ -31,6 +33,25 @@ const rooted: BookSeries = {
 	previous: null,
 	next: null
 };
+
+describe('volumeTitle', () => {
+	it('drops the series name a title opens with', () => {
+		expect(volumeTitle('Rooted – 30 Days – Book 2', 'Rooted – 30 Days')).toBe('Book 2');
+		expect(volumeTitle('Anchored: Book 2', 'Anchored')).toBe('Book 2');
+	});
+	it('leaves a title that only begins with the same words', () => {
+		const t = 'John Ploughman’s Pictures';
+		expect(volumeTitle(t, 'John Ploughman')).toBe(t);
+		expect(volumeTitle('Rooted', 'Rooted')).toBe('Rooted');
+	});
+});
+
+describe('seriesPosition', () => {
+	it('says the place without the series, or the series when there is no place', () => {
+		expect(seriesPosition(rooted, 'en')).toBe('Book 2 of 6');
+		expect(seriesPosition({ ...rooted, slug: 'the-bible', title: 'The Bible' }, 'en')).toBe('Part of The Bible');
+	});
+});
 
 describe('seriesLabel', () => {
 	it('numbers an ordered series', () => {

@@ -31,3 +31,13 @@ export function initials(name: string): string {
 export function unslug(slug: string): string {
 	return slug.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
 }
+
+/**
+ * The first `max` UTF-16 units of `text`, without splitting a character. A plain
+ * `.slice` through an emoji leaves half of it behind: it shows as a box, and the
+ * account's database can't store it.
+ */
+export function cutText(text: string, max: number): string {
+	const cut = text.slice(0, max);
+	return cut.length < text.length && /[\uD800-\uDBFF]$/.test(cut) ? cut.slice(0, -1) : cut;
+}

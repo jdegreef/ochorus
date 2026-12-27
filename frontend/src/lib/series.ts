@@ -40,6 +40,32 @@ export function seriesLabel(series: BookSeriesLine, language: string): string {
 	});
 }
 
+/**
+ * The same line where the series is already named beside it, as on a phone's
+ * book page: "Book 2 of 6". Falls back to `seriesLabel` for a book with no
+ * number, whose line is nothing but the series' name.
+ */
+export function seriesPosition(series: BookSeriesLine, language: string): string {
+	const position = UNNUMBERED_SERIES.has(series.slug)
+		? null
+		: volumeNumeral(series.position, language);
+	if (!position || series.total < (series.position ?? 0)) return seriesLabel(series, language);
+	return m.book_series_position({
+		position,
+		total: volumeNumeral(series.total, language) ?? String(series.total)
+	});
+}
+
+/** A volume's title without the series name it opens with: "Rooted – 30 Days
+ *  with God for Youth – Book 2" in that series is "Book 2". */
+export function volumeTitle(title: string, series: string): string {
+	if (!title.startsWith(series)) return title;
+	// Only at a real separator (a dash, colon, comma or stop): "John Ploughman’s
+	// Pictures" opens with "John Ploughman" and must stay whole.
+	const rest = /^\s*[\p{Pd}:：,،.。·]\s*(.+)$/u.exec(title.slice(series.length));
+	return rest ? rest[1] : title;
+}
+
 /** "2 of 6 read", its numbers in the page language's digits (as `seriesLabel`). */
 export function seriesProgressLabel(done: number, total: number, language: string): string {
 	return m.series_progress({

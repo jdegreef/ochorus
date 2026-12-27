@@ -9,10 +9,12 @@ here gives the backend one definition of "the reader's verified email".
 
 from __future__ import annotations
 
+import hashlib
 import logging
 
 import requests
 from django.conf import settings
+from django.core.cache import cache
 
 logger = logging.getLogger(__name__)
 
@@ -56,15 +58,75 @@ def verified_email(profile) -> str | None:
     if not (is_configured() and uid):
         return None
     try:
-        resp = _admin_user_request("get", uid, timeout=_TIMEOUT)
-        resp.raise_for_status()
-        data = resp.json()
+        return _confirmed_email(uid)
     except (requests.RequestException, ValueError):
         logger.warning("Supabase admin email lookup failed for %s", uid, exc_info=True)
         return None
+
+
+def _confirmed_email(uid) -> str | None:
+    """The auth user's confirmed address, or ``None`` when Supabase says there is
+    none. Raises when Supabase could not be asked."""
+    resp = _admin_user_request("get", uid, timeout=_TIMEOUT)
+    if _is_user_not_found(resp):
+        return None
+    resp.raise_for_status()
+    data = resp.json()
     email = (data.get("email") or "").strip()
     confirmed = data.get("email_confirmed_at") or data.get("confirmed_at")
     return email if (email and confirmed) else None
+
+
+#: How long Supabase's answer about an admin's address is reused.
+_OWNS_EMAIL_SECONDS = 600
+
+
+def owns_email(uid, email: str) -> bool | None:
+    """Does Supabase itself say auth user ``uid`` has ``email``, confirmed?
+
+    ``None`` when it can't be asked (not configured, unreachable): the caller
+    decides what that means. For the few accounts whose address grants them
+    admin access, whose token alone is weak proof — ``user_metadata`` in it is
+    the user's own to edit (``supabase.auth.updateUser``).
+    """
+    if not (is_configured() and uid):
+        return None
+    key = f"supabase-owns-email:{uid}:{hashlib.sha256(email.encode()).hexdigest()}"
+    known = cache.get(key)
+    if known is not None:
+        return known
+    try:
+        owned = (_confirmed_email(uid) or "").lower() == email
+    except (requests.RequestException, ValueError):
+        logger.warning("Supabase could not confirm an admin address for %s", uid, exc_info=True)
+        return None
+    cache.set(key, owned, _OWNS_EMAIL_SECONDS)
+    return owned
+
+
+def confirms_emails() -> bool | None:
+    """Is the project's "Confirm email" setting on? ``None`` if it can't be read.
+    With it off, anyone can sign up as an address they don't own."""
+    if not is_configured():
+        return None
+    key = "supabase-confirms-emails"
+    known = cache.get(key)
+    if known is not None:
+        return known
+    try:
+        resp = requests.get(
+            f"{settings.SUPABASE_URL.strip().rstrip('/')}/auth/v1/settings",
+            headers={"apikey": settings.SUPABASE_SERVICE_ROLE_KEY},
+            timeout=_TIMEOUT,
+        )
+        resp.raise_for_status()
+        auto = resp.json().get("mailer_autoconfirm")
+    except (requests.RequestException, ValueError, AttributeError):
+        return None
+    if not isinstance(auto, bool):
+        return None
+    cache.set(key, not auto, _OWNS_EMAIL_SECONDS)
+    return not auto
 
 
 class SupabaseDeleteError(Exception):

@@ -59,6 +59,7 @@
 	import GroupHeading from '$lib/components/GroupHeading.svelte';
 	import { churchCalendar } from '$lib/churchCalendar.svelte';
 	import { seasonSearchKey, seasonTerms } from '$lib/seasonSearch';
+	import { takeSearchFocus } from '$lib/searchKeyboard';
 
 	const t = i18n.t;
 
@@ -188,6 +189,7 @@
 	 */
 	const top = $derived(typeFilter === 'all' ? topResult(rows, rowCtx.query) : null);
 
+	const SIDE_TYPES = new Set<SearchType>(['author', 'topic', 'plan', 'article']);
 	const shownGroups = $derived.by(() => {
 		if (typeFilter === 'all') {
 			if (!top) return groups;
@@ -205,6 +207,20 @@
 		const merged = groups.find((x) => x.type === typeFilter)?.rows ?? [];
 		return [{ type: g.type, labelKey: g.labelKey, rows: typeRows ? typeGroupRows : merged }];
 	});
+	// On a wide screen the kinds that name a person or a subject move to a column
+	// beside the works and passages, so the room to the right of the results is
+	// used and nobody scrolls past them to reach the text. Only in the mixed
+	// list, only when both columns have something, and never the kind a pinned
+	// or quoted match has brought to the front.
+	// The results' own width, not the window's: the reader sets the page width.
+	let resultsW = $state(0);
+	const SPLIT_MIN = 1120; // px: the 48rem list, the gap, and 18rem beside it
+	const wide = $derived(resultsW >= SPLIT_MIN);
+	const sideGroups = $derived.by(() => {
+		if (!wide || typeFilter !== 'all') return [];
+		return shownGroups.filter((g, i) => i > 0 && SIDE_TYPES.has(g.type));
+	});
+	const mainGroups = $derived(shownGroups.filter((g) => !sideGroups.includes(g)));
 	const shownCount = $derived(
 		shownGroups.reduce((n, g) => n + g.rows.length, 0) + (top ? 1 : 0)
 	);
@@ -254,8 +270,9 @@
 	// Flatten the *visible* results (the top card, then every row in display
 	// order) so ↑/↓ walk them and Enter opens the active one.
 	let activeIndex = $state(-1);
+	const ordered = $derived([...mainGroups, ...sideGroups]);
 	const nav = $derived(
-		navList(top ? [{ type: top.type, labelKey: '', rows: [top] }, ...shownGroups] : shownGroups)
+		navList(top ? [{ type: top.type, labelKey: '', rows: [top] }, ...ordered] : ordered)
 	);
 	/**
 	 * Tell the server a result was opened — anonymously, and never in the way.
@@ -670,7 +687,15 @@
 		//
 		// After a frame, not during mount: SvelteKit moves focus itself once
 		// navigation settles, and a focus() call in the same tick is simply undone.
-		if (window.matchMedia?.('(pointer: fine)').matches) {
+		// The exception is a phone reader who tapped the header's search button to
+		// type: the tap opened the keyboard ($lib/searchKeyboard), and the box
+		// takes it over, with anything typed on the way.
+		const typed = input && takeSearchFocus(input);
+		if (typed && !q.trim()) {
+			q = typed;
+			onInput();
+		}
+		if (typed === null && window.matchMedia?.('(pointer: fine)').matches) {
 			requestAnimationFrame(() => {
 				if (!q.trim() && input && document.activeElement !== input) input.focus();
 			});
@@ -800,6 +825,126 @@
 			style={boxStyle || undefined}
 		/>
 	{/if}
+{/snippet}
+
+<!-- One kind's results: its heading, its rows, and the way to the rest. -->
+{#snippet section(g: ResultGroup)}
+	{@const loaded = g.rows.length + (top?.type === g.type ? 1 : 0)}
+	{@const total = totalFor(g.type, loaded)}
+	{@const more = total - loaded}
+	<section
+		id="group-{g.type}"
+		style="scroll-margin-top: calc(var(--pinned-offset, 5rem) + 0.5rem)"
+	>
+		<GroupHeading name={t(g.labelKey)}>
+			{#snippet detail()}
+				<!-- The per-group number distinguishes one section from the next.
+				     With a single section AND the running total already on
+				     screen there is nothing to distinguish and it repeats that
+				     total verbatim. With no tabs it is the only count there is,
+				     so it stays.
+
+				     Dropped, not hidden: sr-only would leave it in the heading's
+				     accessible name, so a screen reader would still hear the
+				     duplicate this exists to remove. -->
+				{#if !(hasFacets && shownGroups.length === 1)}
+					<span class="text-small font-normal count">
+						{#if more > 0}{loaded} {t('search.of')} {total}{isCapped(g.type)
+								? '+'
+								: ''}{:else}{total}{/if}
+					</span>
+				{/if}
+			{/snippet}
+		</GroupHeading>
+		<ul class="divide-y divide-border">
+			{#each g.rows as row (row.key)}
+				<li>
+					{#if row.type === 'chapter' || row.type === 'quote' || row.type === 'answer'}
+						<!-- A passage: where it is, then the words that matched.
+						     The snippet is the result — it is why the row is here. -->
+						<a
+							href={localizeHref(row.href)}
+							id="res-{row.key}"
+							class="-mx-2 block rounded-sm px-2 py-3 hover:no-underline"
+							class:bg-surface-2={row.key === activeKey}
+							onclick={() => recordClick(row.key)}
+						>
+							<div class="truncate text-small font-medium text-text">{row.location}</div>
+							{#if row.snippet}
+								<p class="snippet-measure mt-0.5 line-clamp-2 text-small text-muted">
+									{@render marked(row.snippet)}
+								</p>
+							{/if}
+						</a>
+					{:else}
+						<!-- A short row: title, and one line of context — the
+						     byline when there is one, else the matching words. -->
+						<a
+							href={localizeHref(row.href)}
+							id="res-{row.key}"
+							class="-mx-2 flex items-center gap-3 rounded-sm px-2 py-2.5 hover:no-underline"
+							class:bg-surface-2={row.key === activeKey}
+							onclick={() => recordClick(row.key)}
+						>
+							{@render thumb(row)}
+							<div class="min-w-0 flex-1">
+								<div class="truncate text-body font-semibold text-text">
+									{row.title}{#if row.pinned}<span
+											class="ms-2 inline-block rounded-full bg-accent-soft px-2 py-0.5 align-middle text-micro font-semibold text-accent"
+											>{t('search.bestMatch')}</span
+										>{/if}
+								</div>
+								{#if row.meta}
+									<div class="truncate text-small text-muted">{row.meta}</div>
+								{/if}
+								<!-- The matched words, when there are any: for a book or
+								     sermon found by its text they are the only clue why. -->
+								{#if row.snippet && (!row.meta || hasServerMarks(row.snippet))}
+									<div class="truncate text-small text-muted">{@render marked(row.snippet)}</div>
+								{/if}
+							</div>
+						</a>
+					{/if}
+				</li>
+			{/each}
+		</ul>
+
+		<!-- The way past the cap. In the mixed list this hands the section
+		     over to the server (which can order and page it); once a type is
+		     selected it appends the next page. Before this the reader had no
+		     signal that anything had been left out at all. -->
+		{#if more > 0}
+			<div class="mt-3">
+				{#if typeFilter === 'all'}
+					<button
+						type="button"
+						class="tap text-small font-semibold text-accent hover:underline"
+						onclick={() => selectType(g.type)}
+					>
+						{t('search.showAll')}
+						{total}{isCapped(g.type) ? '+' : ''} <Arrow />
+					</button>
+				{:else}
+					<!-- Same affordance as the Biographies shelf's Show more: a
+					     load-more is a button you press, and a bare accent link
+					     read as navigation to somewhere else. -->
+					<button
+						type="button"
+						class="btn btn-ghost btn-sm"
+						disabled={typeLoading}
+						aria-busy={typeLoading ? 'true' : undefined}
+						onclick={() => loadType(g.type, { append: true })}
+					>
+						<!-- Keep the label; never swap it for "…", which leaves the
+						     button announcing as "…, dimmed, button" (STYLE_GUIDE §6).
+						     Spinner + aria-busy, the login/reset pattern. -->
+						{#if typeLoading}<QuillLoader />{/if}
+						{t('search.showMore')}
+					</button>
+				{/if}
+			</div>
+		{/if}
+	</section>
 {/snippet}
 
 <!-- A snippet with the words that matched marked. Rendered as text runs, never
@@ -1223,131 +1368,27 @@
 				</a>
 			{/if}
 
-			<div class="space-y-8 lg:max-w-3xl">
-				{#each shownGroups as g (g.type)}
-					{@const loaded = g.rows.length + (top?.type === g.type ? 1 : 0)}
-					{@const total = totalFor(g.type, loaded)}
-					{@const more = total - loaded}
-					<section
-						id="group-{g.type}"
-						style="scroll-margin-top: calc(var(--pinned-offset, 5rem) + 0.5rem)"
-					>
-						<GroupHeading name={t(g.labelKey)}>
-							{#snippet detail()}
-								<!-- The per-group number distinguishes one section from the next.
-								     With a single section AND the running total already on
-								     screen there is nothing to distinguish and it repeats that
-								     total verbatim. With no tabs it is the only count there is,
-								     so it stays.
-
-								     Dropped, not hidden: sr-only would leave it in the heading's
-								     accessible name, so a screen reader would still hear the
-								     duplicate this exists to remove. -->
-								{#if !(hasFacets && shownGroups.length === 1)}
-									<span class="text-small font-normal count">
-										{#if more > 0}{loaded} {t('search.of')} {total}{isCapped(g.type)
-												? '+'
-												: ''}{:else}{total}{/if}
-									</span>
-								{/if}
-							{/snippet}
-						</GroupHeading>
-						<ul class="divide-y divide-border">
-							{#each g.rows as row (row.key)}
-								<li>
-									{#if row.type === 'chapter' || row.type === 'quote' || row.type === 'answer'}
-										<!-- A passage: where it is, then the words that matched.
-										     The snippet is the result — it is why the row is here. -->
-										<a
-											href={localizeHref(row.href)}
-											id="res-{row.key}"
-											class="-mx-2 block rounded-sm px-2 py-3 hover:no-underline"
-											class:bg-surface-2={row.key === activeKey}
-											onclick={() => recordClick(row.key)}
-										>
-											<div class="truncate text-small font-medium text-text">{row.location}</div>
-											{#if row.snippet}
-												<p class="snippet-measure mt-0.5 line-clamp-2 text-small text-muted">
-													{@render marked(row.snippet)}
-												</p>
-											{/if}
-										</a>
-									{:else}
-										<!-- A short row: title, and one line of context — the
-										     byline when there is one, else the matching words. -->
-										<a
-											href={localizeHref(row.href)}
-											id="res-{row.key}"
-											class="-mx-2 flex items-center gap-3 rounded-sm px-2 py-2.5 hover:no-underline"
-											class:bg-surface-2={row.key === activeKey}
-											onclick={() => recordClick(row.key)}
-										>
-											{@render thumb(row)}
-											<div class="min-w-0 flex-1">
-												<div class="truncate text-body font-semibold text-text">
-													{row.title}{#if row.pinned}<span
-															class="ms-2 inline-block rounded-full bg-accent-soft px-2 py-0.5 align-middle text-micro font-semibold text-accent"
-															>{t('search.bestMatch')}</span
-														>{/if}
-												</div>
-												{#if row.meta}
-													<div class="truncate text-small text-muted">{row.meta}</div>
-												{/if}
-												<!-- The matched words, when there are any: for a book or
-												     sermon found by its text they are the only clue why. -->
-												{#if row.snippet && (!row.meta || hasServerMarks(row.snippet))}
-													<div class="truncate text-small text-muted">{@render marked(row.snippet)}</div>
-												{/if}
-											</div>
-										</a>
-									{/if}
-								</li>
-							{/each}
-						</ul>
-
-						<!-- The way past the cap. In the mixed list this hands the section
-						     over to the server (which can order and page it); once a type is
-						     selected it appends the next page. Before this the reader had no
-						     signal that anything had been left out at all. -->
-						{#if more > 0}
-							<div class="mt-3">
-								{#if typeFilter === 'all'}
-									<button
-										type="button"
-										class="tap text-small font-semibold text-accent hover:underline"
-										onclick={() => selectType(g.type)}
-									>
-										{t('search.showAll')}
-										{total}{isCapped(g.type) ? '+' : ''} <Arrow />
-									</button>
-								{:else}
-									<!-- Same affordance as the Biographies shelf's Show more: a
-									     load-more is a button you press, and a bare accent link
-									     read as navigation to somewhere else. -->
-									<button
-										type="button"
-										class="btn btn-ghost btn-sm"
-										disabled={typeLoading}
-										aria-busy={typeLoading ? 'true' : undefined}
-										onclick={() => loadType(g.type, { append: true })}
-									>
-										<!-- Keep the label; never swap it for "…", which leaves the
-										     button announcing as "…, dimmed, button" (STYLE_GUIDE §6).
-										     Spinner + aria-busy, the login/reset pattern. -->
-										{#if typeLoading}<QuillLoader />{/if}
-										{t('search.showMore')}
-									</button>
-								{/if}
-							</div>
-						{/if}
-					</section>
-				{/each}
+			<div class="results" class:split={sideGroups.length > 0} bind:clientWidth={resultsW}>
+				<div class="space-y-8 lg:max-w-3xl">
+					{#each mainGroups as g (g.type)}{@render section(g)}{/each}
+				</div>
+				{#if sideGroups.length}
+					<div class="space-y-8">
+						{#each sideGroups as g (g.type)}{@render section(g)}{/each}
+					</div>
+				{/if}
 			</div>
 		{/if}
 	</div>
 </div>
 
 <style>
+	.results.split {
+		display: grid;
+		grid-template-columns: minmax(0, 48rem) minmax(0, 1fr);
+		align-items: start;
+		column-gap: 3.5rem;
+	}
 	:global(.text-muted mark) {
 		background: color-mix(in srgb, var(--gold) 30%, transparent);
 		color: var(--text);

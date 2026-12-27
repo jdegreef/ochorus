@@ -10791,6 +10791,40 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"christ-in-you": {
+			"ground": "491053b1c2a1c19d3e004b00eb897704344114bc8099bb67eb1f8792eb33d1e9",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[107, 300, 493, 376]
+				],
+				"subtitle": [
+					[126, 434, 474, 462],
+					[134, 462, 466, 490]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				305,
+				490
+			]
+		},
 		"christ-the-healer": {
 			"ground": "f5df876fa65a27ae7b09910fe32a716991ac8bf5aa6bafdb323ba554f2498083",
 			"style": "revival",

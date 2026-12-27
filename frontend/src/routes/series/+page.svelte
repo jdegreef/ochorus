@@ -202,7 +202,7 @@
 		{#each groups as g (g.audience ?? 'more')}
 			{@const blurb = audienceBlurb(g.audience)}
 			{@const hub = hubFor(g.audience)}
-			<section id={groupId(g.audience)} class="jump-anchor mb-12">
+			<section id={groupId(g.audience)} class="jump-anchor mb-12 card-rows-room">
 				{#if grouped}
 					<GroupHeading name={audienceName(g.audience)} count={g.series.length} />
 					{#if blurb}
@@ -230,7 +230,7 @@
 						</ParentsNote>
 					{/if}
 				{/if}
-				<div class="grid items-stretch gap-5 sm:grid-cols-2 lg:grid-cols-3">
+				<div class="grid items-stretch gap-5 sm:grid-cols-2 card-rows">
 					{#each g.series as s (s.slug)}
 						<SeriesCard
 							series={s}

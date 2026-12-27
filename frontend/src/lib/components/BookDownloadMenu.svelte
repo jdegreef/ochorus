@@ -4,6 +4,7 @@
 	import { API_BASE_URL } from '$lib/config';
 	import type { BookDetail } from '$lib/library-public';
 	import { offlineBooks } from '$lib/offlineBooks.svelte';
+	import { partialLabel } from '$lib/offlinePartial';
 	import { pwa } from '$lib/pwa.svelte';
 	import { dismissable } from '$lib/actions/dismissable';
 	import { menuShift } from '$lib/menuShift';
@@ -31,6 +32,18 @@
 	const menuId = $props.id();
 
 	const savedOffline = $derived(offlineBooks.has(book.slug, book.language));
+	const entry = $derived(offlineBooks.entry(book.slug, book.language));
+	const partial = $derived(entry?.missing ? entry : null);
+	let failed = $state(false);
+	async function download() {
+		open = false;
+		failed = false;
+		if (await offlineBooks.download(book)) return;
+		// Open again to say so: the menu closed on the tap, and a failure the
+		// reader doesn't see is found out offline.
+		failed = true;
+		if (root && !open) toggle();
+	}
 	const downloading = $derived(
 		offlineBooks.active?.slug === book.slug && offlineBooks.active?.language === book.language
 			? offlineBooks.active
@@ -61,6 +74,7 @@
 	let width = $state(288);
 	let shift = $state(0);
 	function toggle() {
+		if (!open) void offlineBooks.verify(book.slug, book.language);
 		if (!open && !isPhone && root) ({ width, shift } = menuShift(root, 288, 'end'));
 		open = !open;
 	}
@@ -94,13 +108,23 @@
 			class="account-item dl-item"
 			disabled={!pwa.online}
 			title={pwa.online ? undefined : t('offline.needsConnection')}
-			onclick={() => {
-				offlineBooks.download(book);
-				open = false;
-			}}
+			onclick={download}
 		>
 			<Icon name="download" size={15} />
-			<span class="dl-text"><span class="dl-label">{t('offline.download')}</span></span>
+			<span class="dl-text">
+				<span class="dl-label" role={partial || failed ? 'status' : undefined}>
+					{#if partial}
+						{partialLabel(partial)}
+					{:else}
+						{t('offline.download')}
+					{/if}
+				</span>
+				{#if partial}
+					<span class="hint">{t('offline.finish')}</span>
+				{:else if failed}
+					<span class="hint">{t('offline.failed')}</span>
+				{/if}
+			</span>
 		</button>
 	{/if}
 	{#if book.epub_url}
