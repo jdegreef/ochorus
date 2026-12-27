@@ -127,6 +127,7 @@ TOPICS = [
             "power-from-on-high-new-testament",
             "power-from-on-high-old-testament",
             "the-practice-of-the-presence-of-god",
+            "christ-in-you",
         ],
     ),
     (
@@ -402,6 +403,7 @@ TOPICS = [
             "the-saint-and-his-saviour",
             "coram-deo",
             "1-john",
+            "christ-in-you",
         ],
     ),
     (

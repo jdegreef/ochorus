@@ -35,6 +35,7 @@ export const GROUND_BARS: Record<string, number> = {
 	'catena-on-romans': 0.110,
 	'catena-on-the-psalms': 0.110,
 	'cheque-book': 0.025,
+	'christ-in-you': 0.110,
 	'christ-the-healer': 0.030,
 	'church-history': 0.015,
 	'communion-with-god': 0.110,
