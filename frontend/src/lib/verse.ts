@@ -59,17 +59,18 @@ const SENTENCE_END = /[.?!][\s"'”’)\]»]*$/;
 const OPEN_QUOTE = /^[“"]/;
 const CLOSE_QUOTE = /[”"][\s.,;:!?—-]*$/;
 
-function plain(inner: string): string {
+/** The words of an inline run of HTML: no Bible verse numbers, no tags, entities decoded. */
+export function inlineText(inner: string): string {
 	return inner
-		// A Bible verse number (`<sup class="v">16</sup>`) is not part of the line.
 		.replace(VERSE_NUMBER, '')
 		.replace(TAG, '')
 		.replace(/&(#x[\da-f]+|#\d+|\w+);/gi, (m, e: string) =>
 			e[0] === '#' ? String.fromCodePoint(Number('0' + e.slice(1))) : (ENTITY[e] ?? m)
 		)
-		.trim()
-		.replace(CITATION, '');
+		.trim();
 }
+
+const plain = (inner: string): string => inlineText(inner).replace(CITATION, '');
 
 const words = (line: string) => line.split(/\s+/).length;
 

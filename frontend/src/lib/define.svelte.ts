@@ -60,7 +60,7 @@ class Define {
 	/** The word's own height, so the popover can open above it. */
 	height = $state(0);
 
-	async show(rawWord: string, top: number, left: number, height = 0) {
+	async show(rawWord: string, top: number, left: number, height: number) {
 		if (!browser) return;
 		// \p{L}, not [a-z]: the old class treated an accented letter as
 		// punctuation, so "él" was trimmed to "l" before the lookup ran.

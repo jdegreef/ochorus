@@ -245,7 +245,7 @@ export class ReaderText {
 		return id ? marks.getColor(id) : null;
 	};
 
-	onDefine = (word: string, top: number, left: number, height = 0): void => {
+	onDefine = (word: string, top: number, left: number, height: number): void => {
 		void define.show(word, top, left, height);
 	};
 

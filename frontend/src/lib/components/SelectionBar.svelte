@@ -54,7 +54,7 @@
 		onNote?: (segments: Segment[]) => void;
 		/** Current highlight colour of the selection, or null if not highlighted. */
 		highlightColor?: (segments: Segment[]) => string | null;
-		onDefine?: (word: string, top: number, left: number, height?: number) => void;
+		onDefine?: (word: string, top: number, left: number, height: number) => void;
 		/** Retire a definition opened for a word the selection has since outgrown. */
 		onDefineClose?: () => void;
 		/** Start a Notebook note or prayer about the selected passage. */

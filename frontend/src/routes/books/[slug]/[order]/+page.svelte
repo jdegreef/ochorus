@@ -5,7 +5,7 @@
 	import BrandGlyph from '$lib/components/BrandGlyph.svelte';
 	import { glossaryLinkHref, glossaryTermsIn, titleCase } from '$lib/glossary';
 	import { assetHtml } from '$lib/assetUrl';
-	import { hasVerseNumbers, markVerse, VERSE_NUMBER } from '$lib/verse';
+	import { hasVerseNumbers, inlineText, markVerse, VERSE_NUMBER } from '$lib/verse';
 	import { markTitleEcho } from '$lib/titleEcho';
 	import { anchorParagraphs, paragraphFromHash } from '$lib/paragraphAnchor';
 	import { alignHeadingLevels } from '$lib/headingLevels';
@@ -232,6 +232,7 @@
 	const metaDescription = $derived(
 		chapter.summary ||
 		chapter.body_html
+			.replace(VERSE_NUMBER, '')
 			.replace(/<[^>]+>/g, ' ')
 			// Decode the entities the sanitized body uses, else they double-escape
 			// into the meta text ("&quot;Then he said..." in search snippets).
@@ -395,17 +396,7 @@
 	 *  sanitizer leaves in prose are unescaped; anything else is rare enough. */
 	function openingLine(html: string): string {
 		const m = /<p\b[^>]*>([\s\S]*?)<\/p>/i.exec(html.slice(0, 8000));
-		return (m?.[1] ?? '')
-			// Verse numbers first: tags off, "1So the heavens" is what is left.
-			.replace(VERSE_NUMBER, '')
-			.replace(/<[^>]+>/g, '')
-			.replace(/&amp;/g, '&')
-			.replace(/&quot;/g, '"')
-			.replace(/&#39;/g, "'")
-			.replace(/&nbsp;/g, ' ')
-			.replace(/\s+/g, ' ')
-			.trim()
-			.slice(0, 120);
+		return inlineText(m?.[1] ?? '').replace(/\s+/g, ' ').slice(0, 120);
 	}
 
 	// "Back to where you were": the resume point a ?p= deep-link (a bookmark,
@@ -1596,6 +1587,7 @@
 
 	/** Something is open over the page: keys and wheel are its, not a page turn. */
 	const panelOpen = () =>
+		moreOpen ||
 		reader.open ||
 		define.open ||
 		scripture.open ||
@@ -1719,7 +1711,7 @@
 		// controls in page mode — brings them back (or folds them again). The
 		// outer thirds stay inert here: no chapter turns off a stray edge tap.
 		// A tap that closes an open menu or popover only closes it.
-		const overlayOpen = moreOpen || readerUi.panelOpen || reader.open || define.open || scripture.open;
+		const overlayOpen = panelOpen();
 		if (coarse && isPhone && !overlayOpen && tapZone(e) === 'none') {
 			barHidden = !hideChrome;
 		}

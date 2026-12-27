@@ -40,7 +40,6 @@ export function createWheelTurn() {
 			peak = Math.max(peak, size);
 			if (dir === held && !driven) return 0;
 			held = 0;
-			sum = 0;
 		}
 		if (sum * dir < 0) sum = 0;
 		sum += d;

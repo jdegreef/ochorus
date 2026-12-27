@@ -72,7 +72,7 @@ class Scripture {
 	height = $state(0);
 	#token = 0;
 
-	async show(ref: string, top: number, left: number, href = '', height = 0) {
+	async show(ref: string, top: number, left: number, href: string, height: number) {
 		if (!browser || !ref) return;
 		this.ref = ref;
 		this.href = href;
