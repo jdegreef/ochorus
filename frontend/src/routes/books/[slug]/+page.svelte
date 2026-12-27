@@ -51,7 +51,7 @@
 	import { localizeHref } from '$lib/href';
 	import { getLang, localeName } from '$lib/lang.svelte';
 	import { scopedSearchHref } from '$lib/searchState';
-	import { seriesAges, seriesLabel } from '$lib/series';
+	import { seriesAges, seriesLabel, seriesPosition, volumeTitle } from '$lib/series';
 	import { scrollSpy, elementVisible, realignHashOnMeasure, subnavOffset } from '$lib/scrollSpy.svelte';
 	import { tabStrip } from '$lib/actions/tabStrip';
 	import { CONTENTS_COLLAPSE_AT, contentsWindow } from '$lib/contentsWindow';
@@ -799,25 +799,32 @@
 				{/if}
 			</div>
 
+			<!-- The series link, and the way on to the next volume. Drawn twice, one
+			     hidden: in the title block from sm, under the read button on a phone. -->
+			{#snippet seriesLine(series: NonNullable<typeof book.series>, label: string, next?: string | null)}
+				<a
+					href={localizeHref(`/series/${series.slug}`)}
+					class="font-medium hover:text-text hover:underline">{label}</a
+				>{#if series.next}<span class="sep px-1.5">·</span><a
+						href={localizeHref(`/books/${series.next.slug}`)}
+						class="text-accent hover:underline">{t('book.seriesNext')}: {next} <Arrow /></a
+					>{/if}
+			{/snippet}
 			<div class="book-hero-head title-fit-host min-w-0">
 				<p class="eyebrow mb-1 text-muted">{t('search.typeBook')}</p>
 				<h1 class="text-h1 title-fit" style:--title-word={longestWordEm(book.title) || undefined} dir="auto" lang={contentLang(book.language)}>{book.title}</h1>
-				{#if book.subtitle}<p class="mt-1 text-h3 text-muted">{book.subtitle}</p>{/if}
+				{#if book.subtitle}<p class="mt-1 text-body text-muted sm:text-h3">{book.subtitle}</p>{/if}
 				<!-- Where this book sits in its series, and the way on to the next
 				     volume in this language. Absent outside a series and where the series
 				     has no name in this edition's language (the API's no-fallback rule).
 				     Numbers in the edition's digits, as the cover's ring sets them. -->
 				{#if book.series}
-					<p class="mt-2 text-small text-muted" dir="auto">
-						<a
-							href={localizeHref(`/series/${book.series.slug}`)}
-							class="font-medium hover:text-text hover:underline"
-							>{seriesLabel(book.series, contentLang(book.language))}</a
-						>{#if book.series.next}<span class="sep px-1.5">·</span><a
-								href={localizeHref(`/books/${book.series.next.slug}`)}
-								class="text-accent hover:underline"
-								>{t('book.seriesNext')}: {book.series.next.title} <Arrow /></a
-							>{/if}
+					<p class="mt-2 text-small text-muted max-sm:hidden" dir="auto">
+						{@render seriesLine(
+							book.series,
+							seriesLabel(book.series, contentLang(book.language)),
+							book.series.next?.title
+						)}
 					</p>
 				{/if}
 				<!-- The space as an expression, not literal text: at an {#if} boundary a
@@ -1057,6 +1064,22 @@
 						{/if}
 					</div>
 				</div>
+
+				<!-- A phone's series line: under the button, not above it, and without
+				     the series' name, which the title beside the cover opens with. In
+				     the hero's narrow column the full line ran to nine rows and pushed
+				     Begin reading off the first screen. -->
+				{#if book.series}
+					<p class="mt-3 text-small text-muted sm:hidden" dir="auto">
+						{@render seriesLine(
+							book.series,
+							book.title.startsWith(book.series.title)
+								? seriesPosition(book.series, contentLang(book.language))
+								: seriesLabel(book.series, contentLang(book.language)),
+							book.series.next && volumeTitle(book.series.next.title, book.series.title)
+						)}
+					</p>
+				{/if}
 
 				<!-- Everything else is one quiet row of six: keep it (Save, a shelf),
 				     take it away (one Download menu for offline / EPUB / PDF), pass it on
@@ -1899,6 +1922,21 @@
 	}
 	.book-hero-actions {
 		grid-column: 1 / -1;
+	}
+	/* The smallest phones: a slimmer cover, so the title beside it runs to
+	   fewer lines and the read button sits higher. */
+	@media (max-width: 359.98px) {
+		.book-hero {
+			column-gap: 0.75rem;
+		}
+		.book-hero-cover {
+			width: 5.5rem;
+		}
+		/* The ceiling `.title-fit` sizes to: one step down, or the room the slim
+		   cover gives back goes to larger type rather than fewer lines. */
+		.book-hero h1 {
+			--fs-h1: 1.55rem;
+		}
 	}
 	@media (min-width: 640px) {
 		/* A last row takes up the cover's spare height, so the title and the

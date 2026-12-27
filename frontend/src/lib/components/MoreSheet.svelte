@@ -9,7 +9,7 @@
 	import { loginHref, withSignup } from '$lib/loginHref';
 	import { seenOnView, withSource } from '$lib/signupSource';
 	import { openFrom } from '$lib/signInSheet.svelte';
-	import { PRIMARY_NAV, BIBLE_NAV, ORIGINALS_DEST, hubDests, newFaithDests, primaryNav } from '$lib/contentNav';
+	import { ORIGINALS_DEST, hubDests, newFaithDests, primaryNav } from '$lib/contentNav';
 	import { AUDIENCE_HUBS } from '$lib/audienceHub';
 	import { ACCOUNT_NAV } from '$lib/accountNav';
 	import { theme, THEME_OPTIONS } from '$lib/theme.svelte';
@@ -32,22 +32,10 @@
 		withSource(localizeHref(loginHref($page.url.pathname, $page.url.search)), 'menu')
 	);
 
-	// The hub row: the Bible where its books have shipped, then the English-only
-	// hubs (`contentNav.hubDests`). The Bible is a primary section on the wider
-	// menus (`primaryNav`), but here it stays in this row, labelled in full ("The
-	// Bible"): the Explore grid above is two across, and an odd ninth tile would
-	// end it on a lone one. Two across for an even count and three for an odd
-	// one, so no row ends on a lone tile; a single tile takes the row.
+	// The English-only hubs, in a row of plain tiles under Explore. Two across for
+	// an even count and three for an odd one, so no row ends on a lone tile.
 	const hubTiles = $derived(
-		// Gated by `primaryNav`, the one list the other menus read, so the sheet
-		// offers the Bible exactly where they do.
-		[
-			...(primaryNav(lang.current).includes(BIBLE_NAV) ? [{ href: BIBLE_NAV.href, labelKey: 'nav.bible' }] : []),
-			...hubDests(lang.current),
-			...newFaithDests(lang.current)
-		].map(
-			(d) => ({ href: localizeHref(d.href), labelKey: d.labelKey })
-		)
+		hubDests(lang.current).map((d) => ({ href: localizeHref(d.href), labelKey: d.labelKey }))
 	);
 
 	/** Every link in the sheet navigates, so any link tap closes it — one
@@ -60,6 +48,36 @@
 <DrawerShell bind:open title={t('nav.more')} placement="bottom">
 	<!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
 	<div class="more-body" onclick={closeOnLink}>
+		<h3 class="more-heading">{t('footer.explore')}</h3>
+		<div class="more-explore grid grid-cols-2 gap-2">
+			<!-- `primaryNav`, the one list the other menus read, so the sheet offers
+			     the Bible exactly where they do. -->
+			{#each primaryNav(lang.current) as d (d.href)}
+				<a href={localizeHref(d.href)} class="more-tile" data-section={d.section}><Icon name={d.icon} size={20} />{t(d.labelKey)}</a>
+			{/each}
+			<a href={localizeHref(ORIGINALS_DEST.href)} class="more-tile" data-section="originals"
+				><Icon name="sparkle" size={20} />{t(ORIGINALS_DEST.labelKey)}</a
+			>
+			{#each AUDIENCE_HUBS as h (h.href)}
+				<a href={localizeHref(h.href)} class="more-tile"
+					><Icon name={h.icon} size={20} />{t(h.labelKey)}</a
+				>
+			{/each}
+			{#each newFaithDests(lang.current) as d (d.href)}
+				<a href={localizeHref(d.href)} class="more-tile"
+					><Icon name="heart" size={20} />{t(d.labelKey)}</a
+				>
+			{/each}
+		</div>
+		{#if hubTiles.length}
+			<div class="mt-2 grid gap-2" class:grid-cols-2={hubTiles.length % 2 === 0} class:grid-cols-3={hubTiles.length > 1 && hubTiles.length % 2 === 1}>
+				{#each hubTiles as d (d.href)}
+					<a href={d.href} class="more-tile justify-center">{t(d.labelKey)}</a>
+				{/each}
+			</div>
+		{/if}
+
+		<h3 class="more-heading">{t('account.title')}</h3>
 		{#if auth.enabled && !auth.user}
 			<!-- The site's account-band copy (see AccountCta), plus sign-in: the
 			     top bar's Sign in button is hidden where this sheet exists. -->
@@ -77,41 +95,6 @@
 				</div>
 			</div>
 		{/if}
-
-		<h3 class="more-heading" id="more-theme">{t('nav.theme')}</h3>
-		<div class="seg more-theme" role="group" aria-labelledby="more-theme">
-			{#each THEME_OPTIONS as o (o.v)}
-				<button
-					class:active={theme.preference === o.v}
-					aria-pressed={theme.preference === o.v}
-					onclick={() => theme.set(o.v)}>{t(o.k)}</button
-				>
-			{/each}
-		</div>
-
-		<h3 class="more-heading">{t('footer.explore')}</h3>
-		<div class="grid grid-cols-2 gap-2">
-			{#each PRIMARY_NAV as d (d.href)}
-				<a href={localizeHref(d.href)} class="more-tile" data-section={d.section}><Icon name={d.icon} size={20} />{t(d.labelKey)}</a>
-			{/each}
-			<a href={localizeHref(ORIGINALS_DEST.href)} class="more-tile" data-section="originals"
-				><Icon name="sparkle" size={20} />{t(ORIGINALS_DEST.labelKey)}</a
-			>
-			{#each AUDIENCE_HUBS as h (h.href)}
-				<a href={localizeHref(h.href)} class="more-tile"
-					><Icon name={h.icon} size={20} />{t(h.labelKey)}</a
-				>
-			{/each}
-		</div>
-		{#if hubTiles.length}
-			<div class="mt-2 grid gap-2" class:grid-cols-2={hubTiles.length % 2 === 0} class:grid-cols-3={hubTiles.length > 1 && hubTiles.length % 2 === 1}>
-				{#each hubTiles as d (d.href)}
-					<a href={d.href} class="more-tile justify-center">{t(d.labelKey)}</a>
-				{/each}
-			</div>
-		{/if}
-
-		<h3 class="more-heading">{t('account.title')}</h3>
 		<!-- Straight to each page, signed in or out — they all work signed out
 		     (device-local first), and the tab bar's Bookshelf goes straight there
 		     too. The footer's login detour is its sign-up funnel, not a gate. -->
@@ -126,6 +109,17 @@
 				>{localeName(lang.current)}</span
 			></a
 		>
+
+		<h3 class="more-heading" id="more-theme">{t('nav.theme')}</h3>
+		<div class="seg more-theme" role="group" aria-labelledby="more-theme">
+			{#each THEME_OPTIONS as o (o.v)}
+				<button
+					class:active={theme.preference === o.v}
+					aria-pressed={theme.preference === o.v}
+					onclick={() => theme.set(o.v)}>{t(o.k)}</button
+				>
+			{/each}
+		</div>
 
 		<div class="mt-3 flex gap-5">
 			<a href={localizeHref('/about')} class="more-link">{t('nav.about')}</a>
@@ -161,17 +155,23 @@
 	.more-tile {
 		display: flex;
 		align-items: center;
-		gap: 0.6rem;
+		gap: 0.5rem;
+		min-width: 0;
 		min-height: 3rem;
-		padding-inline: 0.8rem;
+		padding-inline: 0.65rem;
+		overflow-wrap: anywhere;
 		border: 1px solid var(--border);
 		border-radius: var(--radius-sm);
 		font-size: var(--fs-body);
 		color: var(--text);
 		text-decoration: none;
 	}
+	/* An odd count ends on one wide tile rather than a gap. */
+	.more-explore > :global(:last-child:nth-child(odd)) {
+		grid-column: span 2;
+	}
 	/* Each destination's icon wears its section hue (app.css, data-section);
-	   the language tiles below carry no section and keep the accent. */
+	   the hub tiles below carry no section and keep the accent. */
 	.more-tile :global(svg) {
 		color: var(--section-hue, var(--accent));
 		flex-shrink: 0;

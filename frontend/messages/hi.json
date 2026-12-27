@@ -769,6 +769,7 @@
   "book_chapter_range": "प्रति अध्याय %min%–%max% मिनट",
   "book_modern_explainer": "आधुनिक संस्करण “thee” और “hath” जैसे पुराने शब्दों को बदलता है। अर्थ और लेखक की आवाज़ वही रहती है।",
   "book_series_volume": "{series} की {total} में से पुस्तक {position}",
+  "book_series_position": "{total} में से पुस्तक {position}",
   "book_series_member": "{series} का हिस्सा",
   "book_series_next": "शृंखला में अगली",
   "series_progress": "{total} में से {done} पढ़ी गईं",

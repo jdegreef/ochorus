@@ -11,6 +11,8 @@
 	 */
 	import { page } from '$app/stores';
 	import { untrack } from 'svelte';
+	import { SvelteSet } from 'svelte/reactivity';
+	import Icon from '$lib/components/Icon.svelte';
 	import { lang } from '$lib/lang.svelte';
 	import { auth } from '$lib/auth.svelte';
 	import { WHATSAPP_CHANNEL_URL } from '$lib/config';
@@ -125,6 +127,10 @@
 	// same FeedbackDialog the account dropdown does; signed out, it needs an
 	// account first, so it routes to /login with a redirect back here.
 	let feedbackOpen = $state(false);
+	// Phones fold the link lists into tap-to-open rows (CSS, below 640px): the
+	// footer is under every page, and open it ran to two screens.
+	const unfolded = new SvelteSet<string>();
+
 	const feedbackSignedOutHref = $derived(
 		withSource(localizeHref(loginHref($page.url.pathname, $page.url.search)), 'feedback')
 	);
@@ -161,11 +167,35 @@
 	     every page, so it is how the crawl reaches each locale's Series,
 	     young-reader hubs, Originals, A–Z and the /for/ hub. -->
 	{#snippet linkColumn(id: string, heading: string, list: Snippet)}
-		<nav aria-labelledby={id} class="footer-col">
-			<h2 {id} class="footer-heading">{heading}</h2>
-			{@render list()}
+		<nav aria-labelledby={id} class="footer-col footer-fold" class:is-open={unfolded.has(id)}>
+			{@render foldHeading(id, heading)}
+			<div id="{id}-list" class="footer-fold-body">{@render list()}</div>
 		</nav>
 	{/snippet}
+	<!-- A heading that is a button on a phone, opening the list under it, and
+	     plain text from sm, where the list is always open. CSS shows one of the
+	     two, so the other is out of the accessibility tree as well. -->
+	{#snippet foldHeading(id: string, heading: string)}
+		<h2 {id} class="footer-heading">
+			<span class="max-sm:hidden">{heading}</span>
+			<button
+				type="button"
+				class="footer-fold-btn sm:hidden"
+				aria-expanded={unfolded.has(id)}
+				aria-controls="{id}-list"
+				onclick={() => (unfolded.has(id) ? unfolded.delete(id) : unfolded.add(id))}
+				>{heading}<Icon name="chevron-right" size={16} mirror={false} class="footer-fold-chev" /></button
+			>
+		</h2>
+	{/snippet}
+	<!-- Without JavaScript nothing can open a row, so they all are. -->
+	<noscript
+		><style>
+			.site-footer .footer-fold-body {
+				display: block !important;
+			}
+		</style></noscript
+	>
 	<div class="footer-band chrome-col px-5 py-8 sm:py-10" bind:this={band}>
 		<!-- The logo itself signs off at the very bottom (.footer-signoff), not
 		     here: one logo per footer, at a size its name can be read. -->
@@ -292,10 +322,14 @@
 	<!-- The family of sites: Ochorus's sister projects from the same studio,
 	     each named (a brand, so never translated) with one line on what it is
 	     for. The Open Word Bible first: it is the Bible Ochorus quotes. -->
-	<nav class="border-t border-border" aria-labelledby="footer-family-heading">
-		<div class="chrome-col px-5 py-6">
-			<h2 class="footer-heading" id="footer-family-heading">{t('footer.familyHeading')}</h2>
-			<ul class="footer-family">
+	<nav
+		class="footer-fold border-t border-border"
+		class:is-open={unfolded.has('footer-family-heading')}
+		aria-labelledby="footer-family-heading"
+	>
+		<div class="chrome-col px-5 py-1 sm:py-6">
+			{@render foldHeading('footer-family-heading', t('footer.familyHeading'))}
+			<ul class="footer-family footer-fold-body" id="footer-family-heading-list">
 				{#each FAMILY_SITES as site (site.href)}
 					<li>
 						<a class="footer-family-name" href={site.href} rel="external noopener">{site.name}</a>
@@ -365,14 +399,13 @@
 		   layout and paint until it nears the viewport, so a long page's
 		   recalcs (every tap that changes state) don't pay for a footer nobody
 		   is looking at (INP). `auto` remembers the real height once rendered;
-		   the figure is the measured band (≈760px stacked on a phone, ≈620px
-		   stacked from sm, ≈420px in its one row from lg), plus the family of
-		   sites under it (≈410px / ≈250px / ≈180px).
+		   the figure is the measured whole: ≈850px on a phone with its lists
+		   folded, ≈870px stacked from sm, ≈600px in its one row from lg.
 		   Nothing in it is sticky or overflows its box (paint containment would
 		   clip it), and its IntersectionObservers (the resume card's 600px
 		   prefetch, the feedback hand-off) fire as before. */
 		content-visibility: auto;
-		contain-intrinsic-block-size: auto 1170px;
+		contain-intrinsic-block-size: auto 850px;
 	}
 	@media (min-width: 640px) {
 		.site-footer {
@@ -417,6 +450,64 @@
 		.footer-brand,
 		.footer-meta {
 			grid-column: auto;
+		}
+	}
+
+	/* A phone: Library, More and the family of sites as rows that open. */
+	@media (max-width: 639.98px) {
+		.footer-band {
+			row-gap: 0;
+		}
+		.footer-brand {
+			margin-block-end: 1rem;
+		}
+		.footer-meta {
+			margin-block-start: 1.5rem;
+		}
+		.footer-col {
+			grid-column: 1 / -1;
+			border-block-end: 1px solid var(--border);
+		}
+		.footer-fold .footer-heading {
+			margin: 0;
+		}
+		.footer-fold-btn {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			inline-size: 100%;
+			min-block-size: 3rem;
+			font: inherit;
+			letter-spacing: inherit;
+			text-transform: inherit;
+			text-align: start;
+			color: inherit;
+			cursor: pointer;
+		}
+		.footer-fold-btn :global(.footer-fold-chev) {
+			transform: rotate(90deg);
+			color: var(--muted);
+			transition: transform var(--duration-base) ease;
+		}
+		.footer-fold.is-open .footer-fold-btn :global(.footer-fold-chev) {
+			transform: rotate(-90deg);
+		}
+		.footer-fold-body {
+			padding-block-end: 1rem;
+		}
+		/* Two across: a finger-sized row each made one column of them a screen. */
+		.footer-col :global(.footer-links) {
+			display: grid;
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+			column-gap: 1rem;
+		}
+		.footer-fold:not(.is-open) .footer-fold-body {
+			display: none;
+		}
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.footer-fold-btn :global(.footer-fold-chev) {
+			transition: none;
 		}
 	}
 

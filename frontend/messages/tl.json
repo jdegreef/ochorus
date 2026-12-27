@@ -769,6 +769,7 @@
   "book_chapter_range": "%min%–%max% min bawat kabanata",
   "book_modern_explainer": "Binabago ng Moderno ang mga lumang salita tulad ng “thee” at “hath”. Nananatili ang kahulugan at ang tinig ng may-akda.",
   "book_series_volume": "Aklat {position} sa {total} ng {series}",
+  "book_series_position": "Aklat {position} sa {total}",
   "book_series_member": "Bahagi ng {series}",
   "book_series_next": "Susunod sa serye",
   "series_progress": "{done} sa {total} ang nabasa",

@@ -769,6 +769,7 @@
   "book_chapter_range": "%min%–%max% хв на розділ",
   "book_modern_explainer": "Сучасна версія оновлює застарілі слова на кшталт «thee» і «hath». Зміст і голос автора залишаються.",
   "book_series_volume": "Книга {position} з {total} у серії «{series}»",
+  "book_series_position": "Книга {position} з {total}",
   "book_series_member": "Частина серії «{series}»",
   "book_series_next": "Наступна в серії",
   "series_progress": "Прочитано {done} з {total}",

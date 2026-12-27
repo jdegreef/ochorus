@@ -769,6 +769,7 @@
   "book_chapter_range": "1章あたり%min%–%max%分",
   "book_modern_explainer": "現代版は「thee」や「hath」などの古い言葉を改めます。意味と著者の語り口はそのままです。",
   "book_series_volume": "{series}（全{total}巻）の第{position}巻",
+  "book_series_position": "全{total}巻の第{position}巻",
   "book_series_member": "{series}の一冊",
   "book_series_next": "シリーズの次の巻",
   "series_progress": "{total}冊中{done}冊を読了",

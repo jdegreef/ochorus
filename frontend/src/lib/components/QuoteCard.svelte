@@ -18,13 +18,15 @@
 	// `cite` is passed in because it differs by context: on the author page the
 	// work is the group heading, so the card need not repeat it; on a theme page
 	// the works are mixed, so the citation names the work (see citeLine).
+	// `later`: past the first page of a long list on a phone ($lib/phonePager).
 	// `featured` sets the quotation larger — the /quotes index's lead line.
 	let {
 		quote,
 		authorName,
 		cite,
-		featured = false
-	}: { quote: Quote; authorName: string; cite: string; featured?: boolean } = $props();
+		featured = false,
+		later = false
+	}: { quote: Quote; authorName: string; cite: string; featured?: boolean; later?: boolean } = $props();
 
 	// "In context": the paragraph the line was taken from, opened in place.
 	// Mounted on first open and then only hidden, so it fetches once.
@@ -100,7 +102,7 @@
 	}
 </script>
 
-<li class="quote" class:featured>
+<li class="quote" class:featured class:phone-later={later}>
 	<blockquote><QuoteText text={quote.text} /></blockquote>
 	<div class="foot">
 		<!-- The citation IS the product: an unsourced card is what the aggregators

@@ -769,6 +769,7 @@
   "book_chapter_range": "Dakika %min%–%max% kwa sura",
   "book_modern_explainer": "Kisasa husasisha maneno ya zamani kama “thee” na “hath”. Maana na sauti ya mwandishi hubaki.",
   "book_series_volume": "Kitabu cha {position} kati ya {total} katika {series}",
+  "book_series_position": "Kitabu cha {position} kati ya {total}",
   "book_series_member": "Sehemu ya {series}",
   "book_series_next": "Kinachofuata katika mfululizo",
   "series_progress": "Umesoma {done} kati ya {total}",

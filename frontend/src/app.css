@@ -3316,6 +3316,15 @@ nav.appnav .navsearch.navsearch-away {
 	}
 }
 
+/* An item past the first page of a long list, on a phone only: in the HTML
+   everywhere, hidden here until "Show more" takes the class off
+   ($lib/phonePager). */
+@media (max-width: 639.98px) {
+	.phone-later {
+		display: none !important;
+	}
+}
+
 /* A horizontal shelf of covers (Continue reading, an
    author's book rail). Unlike .chip-scroller it never wraps — a rail always
    scrolls — so it keeps overflow at every width; but the end-edge fade that

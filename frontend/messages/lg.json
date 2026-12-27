@@ -769,6 +769,7 @@
   "book_chapter_range": "Eddakiika %min%–%max% buli ssuula",
   "book_modern_explainer": "Ekipya kikyusa ebigambo eby'edda nga “thee” ne “hath”. Amakulu n'eddoboozi ly'omuwandiisi bisigala.",
   "book_series_volume": "Ekitabo {position} ku {total} mu {series}",
+  "book_series_position": "Ekitabo {position} ku {total}",
   "book_series_member": "Kiri mu {series}",
   "book_series_next": "Ekiddako mu lunyiriri",
   "series_progress": "Osomye {done} ku {total}",
