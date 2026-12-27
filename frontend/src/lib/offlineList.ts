@@ -17,6 +17,12 @@ export interface OfflineBook {
 	chapterCount: number;
 	at: number;
 	/**
+	 * How many of the book's responses (its own and its chapters') this device
+	 * does NOT hold, when some failed. Absent = complete. Such an entry is kept,
+	 * so what did arrive can be finished or removed, but it isn't "downloaded".
+	 */
+	missing?: number;
+	/**
 	 * App only: the API paths (path + query, exactly as $lib/api requests them)
 	 * and the site image paths this download stored on the phone — what
 	 * $lib/appOffline serves, and what `remove()` deletes. The website's

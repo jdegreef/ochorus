@@ -76,8 +76,17 @@ function chapterPictures(text: string): string[] {
 	return typeof body === 'string' ? illustrationSrcs(body) : [];
 }
 
-/** What a download recorded it stored (app only; see OfflineBook). */
-type Stored = Pick<OfflineBook, 'apiKeys' | 'images'>;
+/** What a download left on the device: how many of its responses, and (app
+ *  only; see OfflineBook) which files. */
+interface Stored {
+	texts: number;
+	files: Pick<OfflineBook, 'apiKeys' | 'images'>;
+}
+
+/** Is `url` one of this edition's API responses? */
+const isEditionUrl = (url: URL, slug: string, language: string) =>
+	url.pathname.includes(`/api/library/books/${slug}/`) &&
+	url.searchParams.get('language') === language;
 
 /** What the app saves of a picture: a site path it would otherwise load from
  *  the website (`$lib/assetUrl`), with a safe file name. Bundled marks and
@@ -151,7 +160,8 @@ class OfflineBooks {
 		for (const k of old?.apiKeys ?? []) if (paths.includes(k)) stored.add(k);
 		for (const p of old?.images ?? []) if (wanted.includes(p)) saved.add(p);
 		// In the order the book has them, not the order they arrived in.
-		return { apiKeys: paths.filter((p) => stored.has(p)), images: wanted.filter((p) => saved.has(p)) };
+		const apiKeys = paths.filter((p) => stored.has(p));
+		return { texts: apiKeys.length, files: { apiKeys, images: wanted.filter((p) => saved.has(p)) } };
 	}
 
 	/**
@@ -180,12 +190,49 @@ class OfflineBooks {
 		return supported();
 	}
 
-	has(slug: string, language: string): boolean {
+	/** This edition's download, complete or not. */
+	entry(slug: string, language: string): OfflineBook | undefined {
 		this.ticks;
-		return this.#load().some((b) => sameEdition(b, slug, language));
+		return this.#load().find((b) => sameEdition(b, slug, language));
 	}
 
-	/** Precache a book. Requires a connection; a no-op if already downloading. */
+	/** Is the WHOLE book on this device? A partial download is not (see `entry`). */
+	has(slug: string, language: string): boolean {
+		const b = this.entry(slug, language);
+		return !!b && !b.missing;
+	}
+
+	/**
+	 * Correct an entry that claims more than the website's cache holds: a
+	 * download from before failures were counted, or one the browser has since
+	 * evicted to free space. The app needs none of this — it lists its files.
+	 */
+	async verify(slug: string, language: string): Promise<void> {
+		if (IS_APP || !supported() || this.active || !this.has(slug, language)) return;
+		try {
+			const cache = await caches.open(OFFLINE_CACHE);
+			const held = (await cache.keys()).filter((req) =>
+				isEditionUrl(new URL(req.url), slug, language)
+			).length;
+			// Read again: a download or removal may have finished meanwhile.
+			const list = this.#load();
+			const b = list.find((e) => sameEdition(e, slug, language));
+			if (this.active || !b) return;
+			const missing = b.chapterCount + 1 - held;
+			if (missing <= 0) return;
+			this.#save(held ? list.map((e) => (e === b ? { ...b, missing } : e)) : list.filter((e) => e !== b));
+		} catch {
+			/* storage unavailable — leave the entry as it is */
+		}
+	}
+
+	/**
+	 * Precache a book. Requires a connection; a no-op if already downloading.
+	 * True only when all of it is on the device: a reader finds out about a
+	 * missing chapter on the plane, where it can't be fixed. A partial download
+	 * is recorded as one (`OfflineBook.missing`), and downloading again
+	 * completes it.
+	 */
 	async download(book: DownloadableBook): Promise<boolean> {
 		if (!supported() || this.active || !navigator.onLine) return false;
 		const orders = book.chapters.map((c) => c.order);
@@ -207,10 +254,16 @@ class OfflineBooks {
 			// the other language's metadata while its cached bytes stayed behind —
 			// an untracked download that nothing could then remove.
 			const list = this.#load().filter((b) => !sameEdition(b, book.slug, book.language));
+			const missing = paths.length - stored.texts;
+			// Not one piece arrived: there is nothing to finish or remove.
+			if (missing === paths.length) {
+				if (old) this.#save(list);
+				return false;
+			}
 			// Downloading an edition again (app): what the old copy stored and the
 			// book no longer has (a chapter since dropped, a redrawn cover's old
 			// name) would otherwise stay on the phone with nothing to remove it.
-			if (IS_APP && old) await this.#deleteFiles(old, [...list, { ...old, ...stored }]);
+			if (IS_APP && old) await this.#deleteFiles(old, [...list, { ...old, ...stored.files }]);
 			list.push({
 				slug: book.slug,
 				title: book.title,
@@ -219,10 +272,11 @@ class OfflineBooks {
 				language: book.language,
 				chapterCount: orders.length,
 				at: Date.now(),
-				...stored
+				...(missing ? { missing } : {}),
+				...stored.files
 			});
 			this.#save(list);
-			return true;
+			return !missing;
 		} catch {
 			// Storage refused: a private window or blocked site data, where
 			// `caches` exists but `open` throws a SecurityError (Sentry
@@ -244,17 +298,22 @@ class OfflineBooks {
 		// cached after it — into the same durable cache, or an illustrated book
 		// would read offline with a broken image wherever a plate stood.
 		const pictures = new Set<string>();
+		let texts = 0;
 		for (const [i, url] of urls.entries()) {
+			let stored = false;
 			try {
 				const res = await fetch(url);
 				if (res.ok) {
 					await cache.put(url, res.clone());
+					stored = true;
 					// urls[0] is the book itself; only chapters carry a body.
 					if (i > 0) for (const src of chapterPictures(await res.text())) pictures.add(src);
 				}
 			} catch {
 				/* one chapter failed — keep going; the rest still download */
 			}
+			// A piece that failed this time may be here from the last download.
+			if (stored || (await cache.match(url).catch(() => undefined))) texts += 1;
 			this.#progress(book, urls.length);
 		}
 		// The chapter route's own MODULE, not just its data.
@@ -304,7 +363,7 @@ class OfflineBooks {
 				if (res.ok) await cache.put(url, res);
 			})
 		);
-		return {};
+		return { texts, files: {} };
 	}
 
 	/** Remove one downloaded EDITION: drop its cached entries and untrack it. */
@@ -323,18 +382,11 @@ class OfflineBooks {
 		}
 		try {
 			const cache = await caches.open(OFFLINE_CACHE);
-			const marker = `/api/library/books/${slug}/`;
 			for (const req of await cache.keys()) {
-				const url = new URL(req.url);
 				// The language too: matching the path alone would delete the OTHER
 				// edition's chapters as collateral, leaving it tracked as downloaded
 				// with nothing cached behind it.
-				if (
-					url.pathname.includes(marker) &&
-					url.searchParams.get('language') === language
-				) {
-					await cache.delete(req);
-				}
+				if (isEditionUrl(new URL(req.url), slug, language)) await cache.delete(req);
 			}
 			// The VARIANTS too, not just the original. `download()` caches all
 			// three (BookCover's srcset only ever asks for a variant), so deleting

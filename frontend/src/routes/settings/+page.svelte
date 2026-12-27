@@ -33,6 +33,7 @@
 	import { readingActivity } from '$lib/readingActivity.svelte';
 	import { readingGoal } from '$lib/readingGoal.svelte';
 	import { offlineBooks } from '$lib/offlineBooks.svelte';
+	import { partialLabel } from '$lib/offlinePartial';
 	import { currentStreak, longestStreak, localToday } from '$lib/streak';
 	import { weekReadCount } from '$lib/heatmap';
 	import { weekStart } from '$lib/planSchedule';
@@ -805,8 +806,13 @@
 									<!-- The language is named because a book downloaded in two of
 									     them is now two rows, and without it they read as duplicates. -->
 									<span class="block truncate text-small text-muted">
-										{#if b.author}{b.author} · {/if}{localeName(b.language)} · {b.chapterCount}
-										{t('settings.downloadsChapters')}
+										{#if b.author}{b.author} · {/if}{localeName(b.language)} ·
+										{#if b.missing}
+											{partialLabel(b)}
+										{:else}
+											{b.chapterCount}
+											{t('settings.downloadsChapters')}
+										{/if}
 									</span>
 								</a>
 								<button

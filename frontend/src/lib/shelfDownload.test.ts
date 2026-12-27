@@ -10,6 +10,7 @@ vi.mock('./offlineBooks.svelte', () => ({
 	offlineBooks: {
 		active: null,
 		has: (slug: string, lang: string) => saved.has(`${slug}:${lang}`),
+		entry: (slug: string, lang: string) => (saved.has(`${slug}:${lang}`) ? {} : undefined),
 		download: async (b: { slug: string; language: string }) => {
 			downloadCalls.push(b.slug);
 			onDownload?.(b.slug);
