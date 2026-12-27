@@ -317,6 +317,33 @@ class UnsubscribeViewTests(TestCase):
         self.sub.refresh_from_db()
         self.assertTrue(self.sub.unsubscribed_all)
 
+    def test_the_page_speaks_the_readers_email_language(self):
+        url = f"/api/emails/unsubscribe/{self.sub.unsubscribe_token}/"
+        self.sub.email_locale = "ar"
+        self.sub.save()
+        asked = self.client.get(url).content.decode()
+        self.assertIn("<html lang='ar' dir='rtl'>", asked)
+        self.assertIn("إلغاء الاشتراك", asked)
+        self.assertIn("تم إلغاء اشتراكك", self.client.post(url, {"confirm": "1"}).content.decode())
+
+    def test_unknown_token_uses_the_browsers_language(self):
+        res = self.client.post(
+            "/api/emails/unsubscribe/nope/",
+            {"confirm": "1"},
+            headers={"accept-language": "xx, fr-CA;q=0.8"},
+        )
+        self.assertIn("n’est plus valide", res.content.decode())
+
+    def test_every_language_has_every_line(self):
+        from library.languages import known_codes
+
+        from .views import _UNSUBSCRIBE_COPY
+
+        for code, words in _UNSUBSCRIBE_COPY.items():
+            self.assertEqual(words.keys(), _UNSUBSCRIBE_COPY["en"].keys(), code)
+            self.assertTrue(all(words.values()), code)
+        self.assertLessEqual(known_codes(), _UNSUBSCRIBE_COPY.keys())
+
     def test_unknown_token_is_neutral(self):
         res = self.client.post("/api/emails/unsubscribe/not-a-real-token/", {"confirm": "1"})
         self.assertEqual(res.status_code, 200)

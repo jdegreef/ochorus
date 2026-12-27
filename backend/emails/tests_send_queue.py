@@ -28,6 +28,7 @@ from .models import (
     SendStatus,
 )
 from .preflight import run as run_checks
+from .resend_client import ResendError
 from .tests import SENDING, _broadcast, _make_profile
 
 
@@ -92,6 +93,45 @@ class BatchedSendTests(_AdminClientMixin, TestCase):
         self.assertEqual(len(calls), 5)
         self.assertEqual(len(set(calls)), 5)
         self.assertEqual(b.send_tally, {"sent": 5, "skipped": 0, "failed": 0})
+
+    def _send_with_failures(self, *failing):
+        def send(**kw):
+            if kw["to"] in failing:
+                raise ResendError("provider down")
+            return "rid"
+
+        b = _broadcast()
+        start_send(b)
+        with mock.patch("emails.sending.send_email", side_effect=send):
+            run_send(b)
+        b.refresh_from_db()
+        return b
+
+    def test_retry_reaches_only_the_readers_it_failed(self):
+        b = self._send_with_failures("r1@example.com", "r3@example.com")
+        self.assertEqual(b.send_tally, {"sent": 3, "skipped": 0, "failed": 2})
+        EmailSubscription.objects.get(profile=self.profiles[3]).unsubscribe()
+        _make_profile(email="new@example.com")  # joined since: not in this send
+
+        res = self._act(b, "retry_failed")
+        self.assertEqual((res.status_code, res.json()["status"]), (200, "sending"))
+        with mock.patch("emails.sending.send_email", return_value="rid") as send:
+            run_send(b)
+        self.assertEqual([c.kwargs["to"] for c in send.call_args_list], ["r1@example.com"])
+        b.refresh_from_db()
+        self.assertEqual(b.status, BroadcastStatus.SENT)
+        self.assertFalse(b.retrying_failed)
+        self.assertEqual(b.send_tally, {"sent": 4, "skipped": 1, "failed": 0})
+        # Nothing left to retry.
+        self.assertEqual(self._act(b, "retry_failed").status_code, 409)
+
+    def test_canceling_a_retry_leaves_it_sent(self):
+        b = self._send_with_failures("r1@example.com")
+        self._act(b, "retry_failed")
+        self.assertEqual(self._act(b, "cancel").json()["status"], "sent")
+        b.refresh_from_db()
+        self.assertFalse(b.retrying_failed)
+        self.assertEqual(self._act(b, "retry_failed").status_code, 200)
 
     def test_cancel_mid_send_stops_and_stays_canceled(self):
         b = _broadcast()
