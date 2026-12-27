@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import type { SavedQuote } from '$lib/library-public';
-	import { citeLine, quoteHref } from '$lib/library-public';
-	import { assetUrl } from '$lib/assetUrl';
-	import QuoteText from '$lib/components/QuoteText.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { dayIndex } from '$lib/quoteText';
-	import { i18n } from '$lib/i18n.svelte';
+	import type { SavedQuote } from '#lib/library-public.ts';
+	import { citeLine, quoteHref } from '#lib/library-public.ts';
+	import { assetUrl } from '#lib/assetUrl.ts';
+	import QuoteText from '#lib/components/QuoteText.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { dayIndex } from '#lib/quoteText.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	// The /quotes index opens on one quotation, fully cited, instead of a list
 	// of names: the thing the page promises, shown before anything else — set

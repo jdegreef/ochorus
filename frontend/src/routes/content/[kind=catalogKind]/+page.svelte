@@ -1,5 +1,5 @@
 <script lang="ts">
-	import AdminCatalog from '$lib/components/admin/AdminCatalog.svelte';
+	import AdminCatalog from '#lib/components/admin/AdminCatalog.svelte';
 
 	let { data } = $props();
 </script>

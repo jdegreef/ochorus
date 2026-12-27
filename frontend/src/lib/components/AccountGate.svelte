@@ -11,18 +11,18 @@
 -->
 <script lang="ts">
 	import type { Snippet } from 'svelte';
-	import { page } from '$app/stores';
+	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
-	import { auth } from '$lib/auth.svelte';
-	import { localizeHref } from '$lib/href';
-	import { loginHref, withSignup } from '$lib/loginHref';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { loginHref, withSignup } from '#lib/loginHref.ts';
 
 	let { children }: { children: Snippet } = $props();
 
 	$effect(() => {
 		if (auth.enabled && auth.initialized && !auth.user) {
-			const href = withSignup(loginHref($page.url.pathname, $page.url.search));
-			void goto(localizeHref(href), { replaceState: true });
+			const href = withSignup(loginHref(page.url.pathname, page.url.search));
+			void goto(localizeHref(href), { replace: true });
 		}
 	});
 </script>

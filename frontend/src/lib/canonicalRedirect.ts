@@ -1,4 +1,4 @@
-import { locales } from '$lib/paraglide/runtime';
+import { locales } from '#lib/paraglide/runtime.js';
 
 /**
  * The production static service's own Render hostname. It serves the whole
@@ -51,7 +51,7 @@ const BIOGRAPHY_GROUPS = new Set(['era', 'tradition', 'place']);
  * Whether a path (locale prefix and all) belongs to a route that prerenders to
  * `<path>/index.html` — i.e. exports `trailingSlash = 'always'`. Any such
  * route's no-slash URL has no file behind it. The one rule behind the link
- * builder (`$lib/href`), this redirect and the Cloudflare 301
+ * builder (`#lib/href`), this redirect and the Cloudflare 301
  * (docs/seo-edge-rules.md, pinned by edgeRules.test.ts);
  * `canonicalRedirect.test.ts` walks the route tree so a new slashed route
  * can't be missed.
@@ -76,7 +76,7 @@ export function isSlashedPath(path: string): boolean {
  * no-slash rule would loop, and it cannot tell hosts apart):
  *
  *   * `/books/<slug>` — the no-slash twin of a prerendered page. It matches no
- *     file and gets the 404.html shell (`noindex`, $lib/fallbackShell) unless
+ *     file and gets the 404.html shell (`noindex`, #lib/fallbackShell) unless
  *     the edge 301 in docs/seo-edge-rules.md catches it first. Old index
  *     entries and backlinks still point at it.
  *   * `ochorus-web.onrender.com/...` — the production service's default host.

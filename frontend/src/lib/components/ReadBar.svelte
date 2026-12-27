@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { portal } from '$lib/actions/portal';
-	import { publishHeight } from '$lib/actions/publishHeight';
-	import { holdFlag } from '$lib/presenceFlag';
+	import { portal } from '#lib/actions/portal.ts';
+	import { publishHeight } from '#lib/actions/publishHeight.ts';
+	import { holdFlag } from '#lib/presenceFlag.ts';
 
 	/**
 	 * The read verb pinned to the foot of the screen, once the page's own

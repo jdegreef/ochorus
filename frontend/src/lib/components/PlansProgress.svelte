@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { listPlans, type PlanSummary } from '$lib/library-public';
-	import { buildPlanRows, type PlanRow } from '$lib/planRows';
-	import { getLang } from '$lib/lang.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import SectionHeader from '$lib/components/SectionHeader.svelte';
-	import PlanCard from '$lib/components/PlanCard.svelte';
+	import { listPlans, type PlanSummary } from '#lib/library-public.ts';
+	import { buildPlanRows, type PlanRow } from '#lib/planRows.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import SectionHeader from '#lib/components/SectionHeader.svelte';
+	import PlanCard from '#lib/components/PlanCard.svelte';
 
 	/**
 	 * Cross-plan progress overview: every plan the reader has started, each with

@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { EMPTY_SHELF_DATA, FOR_PAGES, FOR_PAGES_BY_LOCALE, type ForShelfData } from '$lib/forPages';
-import type { BookDetail, BookSummary, PlanSummary } from '$lib/library-public';
+import { EMPTY_SHELF_DATA, FOR_PAGES, FOR_PAGES_BY_LOCALE, type ForShelfData } from '#lib/forPages.ts';
+import type { BookDetail, BookSummary, PlanSummary } from '#lib/library-public.ts';
 
 /**
  * The "Ochorus for …" pages' two halves of one contract, on the home page's
@@ -9,7 +9,7 @@ import type { BookDetail, BookSummary, PlanSummary } from '$lib/library-public';
  * loudly while building, quietly at runtime.
  */
 const env = vi.hoisted(() => ({ building: false }));
-vi.mock('$app/environment', () => ({
+vi.mock('$app/env', () => ({
 	browser: true,
 	dev: false,
 	version: 'test',
@@ -27,8 +27,8 @@ const api = vi.hoisted(() => ({
 	listAuthors: vi.fn(),
 	getQuotePage: vi.fn()
 }));
-vi.mock('$lib/library-public', async (orig) => ({
-	...(await orig<typeof import('$lib/library-public')>()),
+vi.mock('#lib/library-public.ts', async (orig) => ({
+	...(await orig<typeof import('#lib/library-public.ts')>()),
 	...api
 }));
 

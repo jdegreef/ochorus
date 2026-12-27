@@ -11,8 +11,8 @@
 	keeps MIN_W and scrolls inside its own box, never the page.
 -->
 <script lang="ts">
-	import type { ChapterLengths } from '$lib/library-admin';
-	import { edgeSlot, lengthBuckets } from '$lib/chapterLengths';
+	import type { ChapterLengths } from '#lib/library-admin.ts';
+	import { edgeSlot, lengthBuckets } from '#lib/chapterLengths.ts';
 
 	let { data }: { data: ChapterLengths } = $props();
 

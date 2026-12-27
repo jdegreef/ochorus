@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { assetSrcset, assetUrl } from '$lib/assetUrl';
-	import { scrollEdges } from '$lib/actions/scrollEdges';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import { initials } from '$lib/strings';
-	import { portraitPosition, portraitSrcset } from '$lib/portraits';
+	import { assetSrcset, assetUrl } from '#lib/assetUrl.ts';
+	import { scrollEdges } from '#lib/actions/scrollEdges.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import { initials } from '#lib/strings.ts';
+	import { portraitPosition, portraitSrcset } from '#lib/portraits.ts';
 
 	/**
 	 * Jump to a writer's section on a long shelf grouped by writer — Books "By

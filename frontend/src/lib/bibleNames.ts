@@ -18,9 +18,9 @@
  * with the abbreviations Amharic Bibles use (ዘፍ, ዘጸ … መዝ … ማቴ, ዮሐ, ሐዋ … ራእ);
  * its Psalms are "መዝሙረ ዳዊት" as a book and "መዝሙር" for one psalm.
  */
-import { CANON } from '$lib/sermonCanon';
-import { divisionOf } from '$lib/bible';
-import type { BibleLocale } from '$lib/bibleLocales';
+import { CANON } from '#lib/sermonCanon.ts';
+import { divisionOf } from '#lib/bible.ts';
+import type { BibleLocale } from '#lib/bibleLocales.ts';
 
 type Canon = readonly (readonly [name: string, abbr: string])[];
 

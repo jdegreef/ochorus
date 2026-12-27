@@ -12,7 +12,7 @@ import org.json.JSONObject;
 
 /**
  * The web view's way to the home-screen widgets: {@code setSnapshot({ json })}
- * from $lib/platform (setWidgetSnapshot) stores what the widgets draw and
+ * from #lib/platform (setWidgetSnapshot) stores what the widgets draw and
  * redraws them. The app's own plugin — no npm package — registered in
  * MainActivity.
  */

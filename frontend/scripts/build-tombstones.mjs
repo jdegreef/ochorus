@@ -68,9 +68,7 @@ import {
 } from 'node:fs';
 import { dirname, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-// Node strips the types at runtime (as for local-api.mjs's buildApi.ts); only
-// the type-check, which reaches this file through tombstones.test.ts, objects.
-// @ts-expect-error -- a .ts import from a .mjs script
+// Node strips the types at runtime (as for local-api.mjs's buildApi.ts).
 import { BIBLE_CHAPTER_COUNTS } from '../src/lib/reading-schema.ts';
 
 export const MANIFEST = 'published-pages.txt';

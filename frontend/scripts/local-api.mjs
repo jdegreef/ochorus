@@ -37,7 +37,7 @@
  * cannot reach a real database.
  *
  * The site itself keeps PUBLIC_API_BASE_URL (production): hooks.server.ts moves
- * only the build's network hop here ($lib/buildApi).
+ * only the build's network hop here (#lib/buildApi).
  */
 
 import { spawn, spawnSync } from 'node:child_process';

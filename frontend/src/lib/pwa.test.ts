@@ -1,15 +1,12 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
-vi.mock('$app/environment', () => ({
+vi.mock('$app/env', () => ({
 	browser: true,
 	dev: false,
 	building: false,
 	version: 'test'
 }));
-vi.mock('$app/stores', async () => {
-	const { readable } = await import('svelte/store');
-	return { page: readable({ route: { id: '/books' } }) };
-});
+vi.mock('$app/state', () => ({ page: { route: { id: '/books' } } }));
 
 /**
  * The service worker claims its clients when it activates, so a page no worker

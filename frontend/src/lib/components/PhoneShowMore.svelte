@@ -5,8 +5,8 @@
 	hides them below 640px, and this button takes the class off.
 -->
 <script lang="ts">
-	import type { Pager } from '$lib/paging.svelte';
-	import ShowMore from '$lib/components/ShowMore.svelte';
+	import type { Pager } from '#lib/paging.svelte.ts';
+	import ShowMore from '#lib/components/ShowMore.svelte';
 
 	let { pager }: { pager: Pager } = $props();
 </script>

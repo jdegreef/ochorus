@@ -6,7 +6,7 @@
 	 * edition there. "Translate the missing" asks for every AI draft at once;
 	 * nothing AI-written goes out until it is approved. Review state is admin-only.
 	 */
-	import type { LanguageRow, LanguagesOverview, LanguageStatus } from '$lib/library-admin';
+	import type { LanguageRow, LanguagesOverview, LanguageStatus } from '#lib/library-admin.ts';
 
 	let {
 		overview,

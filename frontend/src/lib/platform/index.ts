@@ -30,7 +30,7 @@ export const IS_APP: boolean = __APP__;
 
 /**
  * The website origin (e.g. `https://ochorus.com`) the app loads the images it
- * does not bundle from — read only by `$lib/assetUrl`. '' on the website. A
+ * does not bundle from — read only by `#lib/assetUrl`. '' on the website. A
  * build-time constant (`__APP_ASSET_ORIGIN__`, vite.config.ts) from the same
  * reading of PUBLIC_SITE_URL that the app's CSP img-src admits.
  */
@@ -97,7 +97,7 @@ export async function openExternal(url: string): Promise<void> {
 /**
  * Sign in with the Google account on the phone (Android's Credential
  * Manager; on iOS Google's own sheet, with the app's iOS client
- * `iOSClientId`), for $lib/auth to trade for a session. `webClientId` is the
+ * `iOSClientId`), for #lib/auth to trade for a session. `webClientId` is the
  * OAuth WEB client (Android's token audience);
  * `hashedNonce` is the SHA-256 Google signs into the token. Always `failed`
  * on the website, which signs in with Google its own way.
@@ -139,7 +139,7 @@ export function startAppShell(hooks: AppShellHooks): void {
 
 /**
  * Hand the home-screen widgets (Today, Continue) their data: the JSON of a
- * `WidgetSnapshot` ($lib/widgetSnapshot), kept by the phone where its widgets
+ * `WidgetSnapshot` (#lib/widgetSnapshot), kept by the phone where its widgets
  * read it, which redraw from it. Whether the phone took it — false on the
  * website, and on a build whose native side has no widgets yet.
  */
@@ -151,8 +151,8 @@ export async function setWidgetSnapshot(json: string): Promise<boolean> {
  * The app's downloaded books ("Download for offline") on the phone's own
  * storage — the app runs no service worker, so its downloads cannot live in
  * the Cache API as the website's do. `file` is a path inside the app's
- * offline folder (./offlineFiles.ts says which); $lib/offlineBooks writes
- * them, $lib/appOffline reads them. Nothing is stored on the website.
+ * offline folder (./offlineFiles.ts says which); #lib/offlineBooks writes
+ * them, #lib/appOffline reads them. Nothing is stored on the website.
  */
 
 /** A downloaded API response, or null when there is none. */

@@ -1,7 +1,7 @@
 /**
  * `sitemap.xml` — now a `<sitemapindex>` over per-type children.
  *
- * The assembly all lives in `$lib/sitemap`; this route only decides which
+ * The assembly all lives in `#lib/sitemap`; this route only decides which
  * children exist and links them. See that module for why the split happened
  * (per-sitemap coverage reporting in Search Console — NOT the 50,000-URL
  * limit, which this site is two orders of magnitude away from).
@@ -21,7 +21,7 @@ import {
 	sections,
 	sectionUrl,
 	sitemapData
-} from '$lib/sitemap';
+} from '#lib/sitemap.ts';
 
 export const prerender = true;
 

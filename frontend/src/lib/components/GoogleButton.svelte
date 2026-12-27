@@ -1,6 +1,6 @@
 <script lang="ts">
-	import GoogleMark from '$lib/components/GoogleMark.svelte';
-	import { i18n } from '$lib/i18n.svelte';
+	import GoogleMark from '#lib/components/GoogleMark.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	/** "Continue with Google" — one button for /login and the sign-up panel. */
 	let { onclick, disabled = false }: { onclick: () => void; disabled?: boolean } = $props();

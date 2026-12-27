@@ -1,6 +1,6 @@
 // New to the Faith's keepsakes (/new/): a verse drawn as a phone lock screen,
 // and the milestone cards ("One week with Jesus"). Pure canvas, like the quote
-// card ($lib/quoteCard), whose wrapping, fonts and hand-off they share.
+// card (#lib/quoteCard), whose wrapping, fonts and hand-off they share.
 //
 // hex-ok-file: these render PNGs that leave the site — a lock screen and a
 // card someone sends on. They have no theme to follow, so their grounds are

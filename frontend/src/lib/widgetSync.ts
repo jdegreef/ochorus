@@ -2,31 +2,31 @@
 // root layout imports this behind `IS_APP` (a dynamic import of a
 // build-time-dead branch), so the website ships none of it.
 //
-// It builds the snapshot ($lib/widgetSnapshot) from what the reader already
+// It builds the snapshot (#lib/widgetSnapshot) from what the reader already
 // has on the device — the day's verse as the Today card picks it, and the book
 // the home hero resumes — and hands it to the native side through
-// $lib/platform, but only when it changed. The native widgets redraw from it,
+// #lib/platform, but only when it changed. The native widgets redraw from it,
 // and roll the verse over at midnight on their own (see MOBILE.md).
 
-import { setWidgetSnapshot } from '$lib/platform';
-import { SITE_URL } from '$lib/config';
-import { getLang } from '$lib/lang.svelte';
-import { i18n } from '$lib/i18n.svelte';
-import { localizeHref } from '$lib/href';
-import { getLocale, getTextDirection } from '$lib/paraglide/runtime';
-import { allProgress } from '$lib/progress';
-import { resumeBookOf, type ResumeBook } from '$lib/resumeItems';
-import { cachedResumeBooks, currentBookSlug, knownAbsent, libraryBooks } from '$lib/resumeBooks';
-import { localToday } from '$lib/streak';
-import { loadDayVerse } from '$lib/todayPicks';
-import { watchToday } from '$lib/today';
+import { setWidgetSnapshot } from '#lib/platform/index.ts';
+import { SITE_URL } from '#lib/config.ts';
+import { getLang } from '#lib/lang.svelte.ts';
+import { i18n } from '#lib/i18n.svelte.ts';
+import { localizeHref } from '#lib/href.ts';
+import { getLocale, getTextDirection } from '#lib/paraglide/runtime.js';
+import { allProgress } from '#lib/progress.ts';
+import { resumeBookOf, type ResumeBook } from '#lib/resumeItems.ts';
+import { cachedResumeBooks, currentBookSlug, knownAbsent, libraryBooks } from '#lib/resumeBooks.ts';
+import { localToday } from '#lib/streak.ts';
+import { loadDayVerse } from '#lib/todayPicks.ts';
+import { watchToday } from '#lib/today.ts';
 import {
 	buildWidgetSnapshot,
 	dateOfKey,
 	dayKeys,
 	mergeVerses,
 	type WidgetVerse
-} from '$lib/widgetSnapshot';
+} from '#lib/widgetSnapshot.ts';
 
 /** The verses already fetched, per language: no personal data, so not in the sign-out wipe. */
 export const WIDGET_VERSES_KEY = 'ochorus:widget-verses';

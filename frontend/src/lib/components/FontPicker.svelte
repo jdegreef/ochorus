@@ -1,15 +1,15 @@
 <script lang="ts">
-	import { readerPrefs, fontLabel, FONT_STACK, READER_FONTS, type ReaderFont } from '$lib/readerPrefs.svelte';
-	import { READER_FONTS_SHEET, linkSheet } from '$lib/fontSheets';
-	import { i18n } from '$lib/i18n.svelte';
-	import { radioKeys } from '$lib/radioKeys';
+	import { readerPrefs, fontLabel, FONT_STACK, READER_FONTS, type ReaderFont } from '#lib/readerPrefs.svelte.ts';
+	import { READER_FONTS_SHEET, linkSheet } from '#lib/fontSheets.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { radioKeys } from '#lib/radioKeys.ts';
 	import { onMount } from 'svelte';
 
 	/**
 	 * The reading face as cards, each an "Aa" set in that face with its name
 	 * beneath: a typeface is chosen by looking at it (ReaderControls' typeface
 	 * buttons do the same). Most faces live in their own sheet
-	 * ($lib/fontSheets), linked as this mounts — nothing loads until Settings'
+	 * (#lib/fontSheets), linked as this mounts — nothing loads until Settings'
 	 * Appearance section is open, and each face's latin file only once drawn.
 	 */
 	let { label }: { label: string } = $props();

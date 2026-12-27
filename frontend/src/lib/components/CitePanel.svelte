@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { CITATION_STYLES, cite, type Citable, type CitationStyle } from '$lib/citation';
-	import { i18n } from '$lib/i18n.svelte';
+	import { CITATION_STYLES, cite, type Citable, type CitationStyle } from '#lib/citation.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	/**
 	 * "Cite this book" / "Cite this sermon": a quiet disclosure under the page's

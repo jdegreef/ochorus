@@ -2,7 +2,7 @@
 	// Test fixture: a DrawerShell inside a transformed column, fenced by
 	// siblings, under an outer {#if} — so DrawerShell.test.ts can open, close
 	// and tear down the drawer and see that nothing else moves or goes missing.
-	import DrawerShell from '$lib/components/DrawerShell.svelte';
+	import DrawerShell from '#lib/components/DrawerShell.svelte';
 
 	let open = $state(false);
 	let shown = $state(true);

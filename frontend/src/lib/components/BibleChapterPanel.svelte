@@ -1,10 +1,10 @@
 <script lang="ts">
-	import type { BookSummary } from '$lib/library-public';
-	import { type BiblePlace } from '$lib/bible';
-	import { bibleChapters } from '$lib/bibleHub';
-	import { i18n } from '$lib/i18n.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { localizeHref } from '$lib/href';
+	import type { BookSummary } from '#lib/library-public.ts';
+	import { type BiblePlace } from '#lib/bible.ts';
+	import { bibleChapters } from '#lib/bibleHub.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
 
 	/**
 	 * What an opened book shows on the /bible hub, in either view: its short

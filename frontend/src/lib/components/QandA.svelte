@@ -1,5 +1,5 @@
 <script lang="ts">
-	import Icon from '$lib/components/Icon.svelte';
+	import Icon from '#lib/components/Icon.svelte';
 
 	// The shared "Questions and Answers" section (book and topic pages; the
 	// sermon <dl> and bio accordion are not yet converged — see

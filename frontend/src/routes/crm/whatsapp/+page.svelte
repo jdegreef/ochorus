@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { SITE_URL, WHATSAPP_CHANNEL_URL } from '$lib/config';
-	import { tIn } from '$lib/i18n.svelte';
-	import { localeName } from '$lib/lang.svelte';
-	import { locales } from '$lib/paraglide/runtime';
-	import { loadTodayPicks } from '$lib/todayPicks';
-	import { whatsappPost } from '$lib/whatsappPost';
+	import { SITE_URL, WHATSAPP_CHANNEL_URL } from '#lib/config.ts';
+	import { tIn } from '#lib/i18n.svelte.ts';
+	import { localeName } from '#lib/lang.svelte.ts';
+	import { locales } from '#lib/paraglide/runtime.js';
+	import { loadTodayPicks } from '#lib/todayPicks.ts';
+	import { whatsappPost } from '#lib/whatsappPost.ts';
 
 	/**
 	 * Today's WhatsApp post: the day's verse, reading and sermon (the home

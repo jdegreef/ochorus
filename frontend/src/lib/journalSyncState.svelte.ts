@@ -1,4 +1,4 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { readJSON } from './persisted';
 import { JOURNAL_DIRTY_KEY } from './reading-schema';
 import { JOURNAL_PENDING_EVENT } from './readingSync';

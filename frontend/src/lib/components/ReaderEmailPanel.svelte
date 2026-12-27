@@ -4,14 +4,14 @@
 	 * what happened to it), and a form to write to them directly. Super-admin
 	 * only — the backend gates it with IsAdminEmail, like the Emails section.
 	 */
-	import { ApiError, apiErrorDetail } from '$lib/api';
+	import { ApiError, apiErrorDetail } from '#lib/api.ts';
 	import {
 		formatDateTime,
 		getReaderEmails,
 		sendDirectEmail,
 		type ReaderEmailRow,
 		type ReaderEmails
-	} from '$lib/library-admin';
+	} from '#lib/library-admin.ts';
 
 	let { uid, name }: { uid: string; name: string } = $props();
 

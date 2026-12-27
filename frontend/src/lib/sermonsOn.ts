@@ -1,6 +1,6 @@
-import type { SermonSummary } from '$lib/library-public';
-import { BIBLE_CHAPTER_COUNTS } from '$lib/reading-schema';
-import { CANON } from '$lib/sermonCanon';
+import type { SermonSummary } from '#lib/library-public.ts';
+import { BIBLE_CHAPTER_COUNTS } from '#lib/reading-schema.ts';
+import { CANON } from '#lib/sermonCanon.ts';
 
 /**
  * "Sermons on <book of the Bible>" — one crawlable page per book that enough

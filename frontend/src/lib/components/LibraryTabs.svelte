@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { i18n } from '$lib/i18n.svelte';
-	import { tabStrip } from '$lib/actions/tabStrip';
-	import { localizeHref } from '$lib/href';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { tabStrip } from '#lib/actions/tabStrip.ts';
+	import { localizeHref } from '#lib/href.ts';
 
 	/**
 	 * The three ways into the library — every book, the series, the A–Z of

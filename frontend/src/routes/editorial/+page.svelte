@@ -1,11 +1,11 @@
 <script lang="ts">
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import { CONTACT_EMAIL, SITE_URL } from '$lib/config';
-	import { hreflangAll, jsonLd } from '$lib/seo';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import Seo from '$lib/components/Seo.svelte';
-	import { TEAM, roleKey } from '$lib/team';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import { CONTACT_EMAIL, SITE_URL } from '#lib/config.ts';
+	import { hreflangAll, jsonLd } from '#lib/seo.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import Seo from '#lib/components/Seo.svelte';
+	import { TEAM, roleKey } from '#lib/team.ts';
 
 	const t = i18n.t;
 
@@ -14,7 +14,7 @@
 
 	// How the texts are chosen, sourced, edited and translated — the trust story
 	// of a site that republishes public-domain works, and the page the home and
-	// About pages' Organization names as its `publishingPrinciples` ($lib/seo).
+	// About pages' Organization names as its `publishingPrinciples` (#lib/seo).
 	const sections = [
 		'choosing',
 		'sources',
@@ -62,7 +62,7 @@
 			<h2 id={s} class="text-h2 text-text pt-2 scroll-mt-24">{t(`editorial.${s}Heading`)}</h2>
 			<p>{t(`editorial.${s}P`)}</p>
 			{#if s === 'team'}
-				<!-- The people, by name ($lib/team: as the founder gave them). -->
+				<!-- The people, by name (#lib/team: as the founder gave them). -->
 				<ul class="list-none space-y-1 ps-0">
 					{#each TEAM as person (person.name)}
 						<li><span class="text-text">{person.name}</span>, {t(roleKey(person.role))}</li>

@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { theme, THEME_OPTIONS, type ThemePref } from '$lib/theme.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { radioKeys } from '$lib/radioKeys';
+	import { theme, THEME_OPTIONS, type ThemePref } from '#lib/theme.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { radioKeys } from '#lib/radioKeys.ts';
 
 	/**
 	 * The theme choice as little pages: each card is drawn in its own

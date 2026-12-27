@@ -1,6 +1,6 @@
 /* Arabic — linked ONLY on Arabic documents by the root layout (and by the pages
    that draw every language's content: /for's languages band, admin; see
-   $lib/fontSheets.ts), not @imported from app.css, which every reader in every
+   #lib/fontSheets.ts), not @imported from app.css, which every reader in every
    language waits on.
    The families stay NAMED in app.css's stacks; off an Arabic page they are
    simply undeclared and the browser skips them.

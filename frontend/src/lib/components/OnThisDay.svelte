@@ -1,30 +1,30 @@
 <script lang="ts">
-	import { authorPath } from '$lib/originals';
-	import type { Anniversary } from '$lib/authorDays';
-	import { localizeHref } from '$lib/href';
-	import { anniversaryYear } from '$lib/anniversaryFormat';
-	import { getLang } from '$lib/lang.svelte';
-	import { watchToday } from '$lib/today';
-	import * as m from '$lib/paraglide/messages.js';
-	import Candle from '$lib/components/Candle.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { churchCalendar } from '$lib/churchCalendar.svelte';
-	import { churchDaysOn, type ChurchDay } from '$lib/churchDays';
+	import { authorPath } from '#lib/originals.ts';
+	import type { Anniversary } from '#lib/authorDays.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { anniversaryYear } from '#lib/anniversaryFormat.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { watchToday } from '#lib/today.ts';
+	import * as m from '#lib/paraglide/messages.js';
+	import Candle from '#lib/components/Candle.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { churchCalendar } from '#lib/churchCalendar.svelte.ts';
+	import { churchDaysOn, type ChurchDay } from '#lib/churchDays.ts';
 
 	/**
 	 * The home dashboard's birthday candles: a writer of the library born, or
 	 * gone home, on this day — "Augustine of Hippo was born on this day in
 	 * 354" — each a way to their page. Nothing at all on the many days that
-	 * are nobody's (`$lib/authorDays` keeps the days).
+	 * are nobody's (`#lib/authorDays` keeps the days).
 	 *
-	 * The church's own days lead the line ($lib/churchDays): a day in church
+	 * The church's own days lead the line (#lib/churchDays): a day in church
 	 * history one of the writers made, All Saints, Reformation Day, the
 	 * reader's Thanksgiving, the Ethiopian feasts and the smaller feasts.
 	 *
-	 * The reader's own day, re-read as it turns ($lib/today). The table of
+	 * The reader's own day, re-read as it turns (#lib/today). The table of
 	 * days loads after the dashboard's first paint, not in its bundle.
 	 */
-	const table = import('$lib/authorDays').catch(() => null);
+	const table = import('#lib/authorDays.ts').catch(() => null);
 	let days = $state<Anniversary[]>([]);
 	let church = $state<ChurchDay[]>([]);
 	$effect(() => {

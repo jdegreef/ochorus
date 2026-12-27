@@ -1,10 +1,10 @@
 <script lang="ts">
-	import ModalShell from '$lib/components/ModalShell.svelte';
-	import { passageHref } from '$lib/bible';
-	import { localizeHref } from '$lib/href';
-	import { HARD_DAY_VERSES, type HardDayKey, hardDayGroup } from '$lib/newFaith';
-	import type { AskingGroup, NewFaithCopy } from '$lib/newFaith';
-	import { HOLD_VERSES } from '$lib/newFaithVerses';
+	import ModalShell from '#lib/components/ModalShell.svelte';
+	import { passageHref } from '#lib/bible.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { HARD_DAY_VERSES, type HardDayKey, hardDayGroup } from '#lib/newFaith.ts';
+	import type { AskingGroup, NewFaithCopy } from '#lib/newFaith.ts';
+	import { HOLD_VERSES } from '#lib/newFaithVerses.ts';
 
 	/**
 	 * New to the Faith's "Having a hard day?" (/new/): one question, "What's

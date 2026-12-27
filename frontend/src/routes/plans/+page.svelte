@@ -1,29 +1,29 @@
 <script lang="ts">
-	import type { PlanSummary } from '$lib/library-public';
-	import { planProgress } from '$lib/planProgress.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { SITE_URL } from '$lib/config';
-	import { itemList, hreflangAll } from '$lib/seo';
-	import { localizeHref } from '$lib/href';
-	import ForPromo from '$lib/components/ForPromo.svelte';
-	import PlanShelfCard from '$lib/components/PlanShelfCard.svelte';
-	import GroupHeading from '$lib/components/GroupHeading.svelte';
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import EmptyState from '$lib/components/EmptyState.svelte';
-	import ProgressBar from '$lib/components/ProgressBar.svelte';
-	import ContinueShelf from '$lib/components/ContinueShelf.svelte';
-	import ContinueRow from '$lib/components/ContinueRow.svelte';
-	import FilterSummary from '$lib/components/FilterSummary.svelte';
-	import FilterSheet from '$lib/components/FilterSheet.svelte';
-	import SheetChoices from '$lib/components/SheetChoices.svelte';
-	import { planMeta } from '$lib/emblemNames';
-	import { queryChip, type FilterChip } from '$lib/filterChips';
-	import { SHELF_SEARCH_MIN, matchesQuery } from '$lib/shelfSearch';
-	import { inTheme, PLAN_THEMES, PLAN_THEME_LABEL, type PlanTheme } from '$lib/planThemes';
-	import { scrollEdges } from '$lib/actions/scrollEdges';
-	import { urlFilters } from '$lib/urlFilters.svelte';
-	import { page } from '$app/stores';
+	import type { PlanSummary } from '#lib/library-public.ts';
+	import { planProgress } from '#lib/planProgress.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { itemList, hreflangAll } from '#lib/seo.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import ForPromo from '#lib/components/ForPromo.svelte';
+	import PlanShelfCard from '#lib/components/PlanShelfCard.svelte';
+	import GroupHeading from '#lib/components/GroupHeading.svelte';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import EmptyState from '#lib/components/EmptyState.svelte';
+	import ProgressBar from '#lib/components/ProgressBar.svelte';
+	import ContinueShelf from '#lib/components/ContinueShelf.svelte';
+	import ContinueRow from '#lib/components/ContinueRow.svelte';
+	import FilterSummary from '#lib/components/FilterSummary.svelte';
+	import FilterSheet from '#lib/components/FilterSheet.svelte';
+	import SheetChoices from '#lib/components/SheetChoices.svelte';
+	import { planMeta } from '#lib/emblemNames.ts';
+	import { queryChip, type FilterChip } from '#lib/filterChips.ts';
+	import { SHELF_SEARCH_MIN, matchesQuery } from '#lib/shelfSearch.ts';
+	import { inTheme, PLAN_THEMES, PLAN_THEME_LABEL, type PlanTheme } from '#lib/planThemes.ts';
+	import { scrollEdges } from '#lib/actions/scrollEdges.ts';
+	import { urlFilters } from '#lib/urlFilters.svelte.ts';
+	import { page } from '$app/state';
 
 	let { data } = $props();
 	const plans = $derived<PlanSummary[]>(data.plans);
@@ -43,7 +43,7 @@
 	// (up to 14 days), "About a month" (15–40), "Longer journeys" — and the same
 	// three buckets are the length filter's chips, so a chip and a group heading
 	// never disagree about where a plan sits. The query and length live in the
-	// URL (shareable/reloadable/Back-able) via $lib/urlFilters, like every shelf.
+	// URL (shareable/reloadable/Back-able) via #lib/urlFilters, like every shelf.
 	type LengthBucket = 'short' | 'medium' | 'long';
 	const BUCKETS: LengthBucket[] = ['short', 'medium', 'long'];
 	const bucketOf = (days: number): LengthBucket =>
@@ -56,7 +56,7 @@
 	const filters = urlFilters({
 		defaults: { q: '', length: '', theme: '' },
 		allowed: { length: BUCKETS, theme: PLAN_THEMES },
-		url: () => $page.url
+		url: () => page.url
 	});
 	const countIn = (list: PlanSummary[]) => {
 		const c: Record<LengthBucket, number> = { short: 0, medium: 0, long: 0 };

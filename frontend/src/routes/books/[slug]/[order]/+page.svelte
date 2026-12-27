@@ -1,31 +1,31 @@
 <script lang="ts">
-	import { scriptureLinkHref } from '$lib/scriptureLink';
-	import { isCrawler } from '$lib/crawler';
-	import EndOrnament from '$lib/components/EndOrnament.svelte';
-	import BrandGlyph from '$lib/components/BrandGlyph.svelte';
-	import { glossaryLinkHref, glossaryTermsIn, titleCase } from '$lib/glossary';
-	import { assetHtml } from '$lib/assetUrl';
-	import { hasVerseNumbers, inlineText, markVerse, VERSE_NUMBER } from '$lib/verse';
-	import { markTitleEcho } from '$lib/titleEcho';
-	import { anchorParagraphs, paragraphFromHash } from '$lib/paragraphAnchor';
-	import { alignHeadingLevels } from '$lib/headingLevels';
-	import { smartQuotes, smartQuotesHtml } from '$lib/smartQuotes';
-	import { bibleChapterMeta, bibleChapterTitle, chapterMeta, isBibleChapter } from '$lib/bookSeo';
-	import { OWB_SLUG } from '$lib/openWordBible';
-	import { partQualified } from '$lib/bookParts';
-	import { onPageHidden } from '$lib/pageHidden';
-	import { mediaFlag } from '$lib/mediaFlag.svelte';
-	import { PHONE, WIDE } from '$lib/breakpoints';
-	import { parallelActive, parallelOffered } from '$lib/parallelReading';
-	import { readingSync } from '$lib/readingSync';
-	import { childrensReading, splitEdition } from '$lib/edition';
+	import { scriptureLinkHref } from '#lib/scriptureLink.ts';
+	import { isCrawler } from '#lib/crawler.ts';
+	import EndOrnament from '#lib/components/EndOrnament.svelte';
+	import BrandGlyph from '#lib/components/BrandGlyph.svelte';
+	import { glossaryLinkHref, glossaryTermsIn, titleCase } from '#lib/glossary.ts';
+	import { assetHtml } from '#lib/assetUrl.ts';
+	import { hasVerseNumbers, inlineText, markVerse, VERSE_NUMBER } from '#lib/verse.ts';
+	import { markTitleEcho } from '#lib/titleEcho.ts';
+	import { anchorParagraphs, paragraphFromHash } from '#lib/paragraphAnchor.ts';
+	import { alignHeadingLevels } from '#lib/headingLevels.ts';
+	import { smartQuotes, smartQuotesHtml } from '#lib/smartQuotes.ts';
+	import { bibleChapterMeta, bibleChapterTitle, chapterMeta, isBibleChapter } from '#lib/bookSeo.ts';
+	import { OWB_SLUG } from '#lib/openWordBible.ts';
+	import { partQualified } from '#lib/bookParts.ts';
+	import { onPageHidden } from '#lib/pageHidden.ts';
+	import { mediaFlag } from '#lib/mediaFlag.svelte.ts';
+	import { PHONE, WIDE } from '#lib/breakpoints.ts';
+	import { parallelActive, parallelOffered } from '#lib/parallelReading.ts';
+	import { readingSync } from '#lib/readingSync.ts';
+	import { childrensReading, splitEdition } from '#lib/edition.ts';
 	import { onMount, onDestroy, tick, untrack } from 'svelte';
-	import { holdFlag, READING_FLAG } from '$lib/presenceFlag';
-	import { authorLdType, authorPath } from '$lib/originals';
-	import { browser } from '$app/environment';
-	import { chapterSeedTag } from '$lib/chapterSeed';
-	import { page } from '$app/stores';
-	import { goto, invalidateAll } from '$app/navigation';
+	import { holdFlag, READING_FLAG } from '#lib/presenceFlag.ts';
+	import { authorLdType, authorPath } from '#lib/originals.ts';
+	import { browser } from '$app/env';
+	import { chapterSeedTag } from '#lib/chapterSeed.ts';
+	import { page } from '$app/state';
+	import { goto, refreshAll } from '$app/navigation';
 	import {
 		getBook,
 		getPlan,
@@ -34,12 +34,12 @@
 		type BookDetail,
 		type Chapter,
 		type PlanDetail
-	} from '$lib/library-public';
-	import { completePlanDay } from '$lib/planProgress.svelte';
-	import { planDayCovering, runStep } from '$lib/planRun';
-	import PlanDayDone from '$lib/components/PlanDayDone.svelte';
-	import PlanDayStrip from '$lib/components/PlanDayStrip.svelte';
-	import { PLAN_QUESTIONS, QUESTION_PLANS, reflectPrompt } from '$lib/journal';
+	} from '#lib/library-public.ts';
+	import { completePlanDay } from '#lib/planProgress.svelte.ts';
+	import { planDayCovering, runStep } from '#lib/planRun.ts';
+	import PlanDayDone from '#lib/components/PlanDayDone.svelte';
+	import PlanDayStrip from '#lib/components/PlanDayStrip.svelte';
+	import { PLAN_QUESTIONS, QUESTION_PLANS, reflectPrompt } from '#lib/journal.ts';
 	import {
 		saveProgress,
 		getScrollAnchor,
@@ -49,19 +49,19 @@
 		getProgressRecord,
 		isNewGround,
 		offerFinish
-	} from '$lib/progress';
-	import { readerPrefs, MARGIN } from '$lib/readerPrefs.svelte';
-	import { readerUi } from '$lib/readerUi.svelte';
-	import { paletteUi } from '$lib/paletteUi.svelte';
-	import { nextBarHidden } from '$lib/readerAutohide';
-	import { createWheelTurn, wheelBelongsElsewhere } from '$lib/wheelTurn';
-	import FocusExit from '$lib/components/FocusExit.svelte';
-	import { marks } from '$lib/marks.svelte';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
-	import { bookmarks } from '$lib/bookmarks.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { rememberResumeBook } from '$lib/resumeBooks';
+	} from '#lib/progress.ts';
+	import { readerPrefs, MARGIN } from '#lib/readerPrefs.svelte.ts';
+	import { readerUi } from '#lib/readerUi.svelte.ts';
+	import { paletteUi } from '#lib/paletteUi.svelte.ts';
+	import { nextBarHidden } from '#lib/readerAutohide.ts';
+	import { createWheelTurn, wheelBelongsElsewhere } from '#lib/wheelTurn.ts';
+	import FocusExit from '#lib/components/FocusExit.svelte';
+	import { marks } from '#lib/marks.svelte.ts';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
+	import { bookmarks } from '#lib/bookmarks.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { rememberResumeBook } from '#lib/resumeBooks.ts';
 	import {
 		chapterName,
 		chapterNameIn,
@@ -77,24 +77,24 @@
 		placeAfterLayout,
 		prefersReducedMotion,
 		scrollBehavior
-	} from '$lib/reading';
-	import { pageOfOffset, pagedFraction } from '$lib/pageMath';
-	import { EARLY_RESUME_TAG } from '$lib/earlyResume';
-	import { tapTurn, swipeTurn, dampDrag } from '$lib/pageGestures';
-	import { fetchSyncedProgress } from '$lib/progress';
-	import { auth } from '$lib/auth.svelte';
-	import { syncedAhead, type Position } from '$lib/resumeSync';
-	import { paceDelta, paragraphWordCounts, type PaceSample } from '$lib/pace';
-	import { readingPace } from '$lib/readingPace.svelte';
-	import { readingTimer } from '$lib/readingTime.svelte';
-	import { listen, GENTLE_RATE } from '$lib/listen.svelte';
-	import { takeBookListen } from '$lib/listenBook';
-	import { define } from '$lib/define.svelte';
-	import { scripture } from '$lib/scripture.svelte';
-	import { createReaderText } from '$lib/readerText.svelte';
-	import ReaderOverlays from '$lib/components/ReaderOverlays.svelte';
-	import FootFeedback from '$lib/components/FootFeedback.svelte';
-	import { API_BASE_URL, SITE_URL } from '$lib/config';
+	} from '#lib/reading.ts';
+	import { pageOfOffset, pagedFraction } from '#lib/pageMath.ts';
+	import { EARLY_RESUME_TAG } from '#lib/earlyResume.ts';
+	import { tapTurn, swipeTurn, dampDrag } from '#lib/pageGestures.ts';
+	import { fetchSyncedProgress } from '#lib/progress.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { syncedAhead, type Position } from '#lib/resumeSync.ts';
+	import { paceDelta, paragraphWordCounts, type PaceSample } from '#lib/pace.ts';
+	import { readingPace } from '#lib/readingPace.svelte.ts';
+	import { readingTimer } from '#lib/readingTime.svelte.ts';
+	import { listen, GENTLE_RATE } from '#lib/listen.svelte.ts';
+	import { takeBookListen } from '#lib/listenBook.ts';
+	import { define } from '#lib/define.svelte.ts';
+	import { scripture } from '#lib/scripture.svelte.ts';
+	import { createReaderText } from '#lib/readerText.svelte.ts';
+	import ReaderOverlays from '#lib/components/ReaderOverlays.svelte';
+	import FootFeedback from '#lib/components/FootFeedback.svelte';
+	import { API_BASE_URL, SITE_URL } from '#lib/config.ts';
 	import {
 		jsonLd,
 		breadcrumbLd,
@@ -109,35 +109,35 @@
 		chapterHreflang,
 		MODERN_EDITIONS_INDEXED,
 		BIBLE_CHAPTERS_INDEXED
-	} from '$lib/seo';
-	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH, coverVariants, isArtCover, landscapeUrl, shareImage } from '$lib/coverArt';
-	import { baseEdition, bookChapterPath, chapterNumber, chapterTotal, isBibleBookSlug, modernChapterPath } from '$lib/reading-schema';
-	import { localizeHref } from '$lib/href';
-	import ReaderControls from '$lib/components/ReaderControls.svelte';
-	import ReaderSiteLinks from '$lib/components/ReaderSiteLinks.svelte';
-	import { dismissable } from '$lib/actions/dismissable';
-	import Seo from '$lib/components/Seo.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import CatenaPanel from '$lib/components/CatenaPanel.svelte';
-	import SermonCard from '$lib/components/SermonCard.svelte';
-	import { BIBLE_SERIES } from '$lib/bible';
-	import ShareButton from '$lib/components/ShareButton.svelte';
-	import ProgressBar from '$lib/components/ProgressBar.svelte';
-	import GoalPips from '$lib/components/GoalPips.svelte';
-	import { readingActivity } from '$lib/readingActivity.svelte';
-	import { currentStreak, localToday } from '$lib/streak';
-	import TocDrawer, { LONG_CHAPTER_WORDS } from '$lib/components/TocDrawer.svelte';
-	import SearchDrawer from '$lib/components/SearchDrawer.svelte';
-	import NotesDrawer from '$lib/components/NotesDrawer.svelte';
-	import LanguageFallbackNotice from '$lib/components/LanguageFallbackNotice.svelte';
-	import ChapterEndAsk from '$lib/components/ChapterEndAsk.svelte';
-	import PlanDayRemind from '$lib/components/PlanDayRemind.svelte';
-	import QandA from '$lib/components/QandA.svelte';
-	import { midBook } from '$lib/midBook.svelte';
-	import { editionSeo, languageFallback } from '$lib/languageFallback';
+	} from '#lib/seo.ts';
+	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH, coverVariants, isArtCover, landscapeUrl, shareImage } from '#lib/coverArt.ts';
+	import { baseEdition, bookChapterPath, chapterNumber, chapterTotal, isBibleBookSlug, modernChapterPath } from '#lib/reading-schema.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import ReaderControls from '#lib/components/ReaderControls.svelte';
+	import ReaderSiteLinks from '#lib/components/ReaderSiteLinks.svelte';
+	import { dismissable } from '#lib/actions/dismissable.ts';
+	import Seo from '#lib/components/Seo.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import CatenaPanel from '#lib/components/CatenaPanel.svelte';
+	import SermonCard from '#lib/components/SermonCard.svelte';
+	import { BIBLE_SERIES } from '#lib/bible.ts';
+	import ShareButton from '#lib/components/ShareButton.svelte';
+	import ProgressBar from '#lib/components/ProgressBar.svelte';
+	import GoalPips from '#lib/components/GoalPips.svelte';
+	import { readingActivity } from '#lib/readingActivity.svelte.ts';
+	import { currentStreak, localToday } from '#lib/streak.ts';
+	import TocDrawer, { LONG_CHAPTER_WORDS } from '#lib/components/TocDrawer.svelte';
+	import SearchDrawer from '#lib/components/SearchDrawer.svelte';
+	import NotesDrawer from '#lib/components/NotesDrawer.svelte';
+	import LanguageFallbackNotice from '#lib/components/LanguageFallbackNotice.svelte';
+	import ChapterEndAsk from '#lib/components/ChapterEndAsk.svelte';
+	import PlanDayRemind from '#lib/components/PlanDayRemind.svelte';
+	import QandA from '#lib/components/QandA.svelte';
+	import { midBook } from '#lib/midBook.svelte.ts';
+	import { editionSeo, languageFallback } from '#lib/languageFallback.ts';
 
-	// A page of reading text is open (app.css CANDLELIGHT; $lib/presenceFlag).
+	// A page of reading text is open (app.css CANDLELIGHT; #lib/presenceFlag).
 	$effect(() => holdFlag(document.documentElement, READING_FLAG));
 
 	let { data } = $props();
@@ -196,7 +196,7 @@
 	const canonical = $derived(
 		edition === 'modern' ? absUrl(modernChapterPath(slug, chapter.order)) : seo.canonical
 	);
-	// A Bible chapter is out of the index (and the sitemap) while $lib/seo's
+	// A Bible chapter is out of the index (and the sitemap) while #lib/seo's
 	// BIBLE_CHAPTERS_INDEXED is off: noindex, and so no hreflang either.
 	const bibleNoindex = $derived(edition === null && isBibleChapter(chapter) && !BIBLE_CHAPTERS_INDEXED);
 	const headHreflang = $derived(
@@ -248,7 +248,7 @@
 	// char cut fed search snippets a mid-word truncation.
 	// Book and chapter lead, so two editions that open alike stay distinct.
 	// A chapter of the Bible itself ("Psalm 23", not its book's introduction):
-	// named as it is searched for, by chapter and translation (`$lib/bookSeo`).
+	// named as it is searched for, by chapter and translation (`#lib/bookSeo`).
 	const bibleChapter = $derived(edition === null && isBibleChapter(chapter));
 	const metaText = $derived(
 		truncateMeta(
@@ -373,7 +373,7 @@
 	// load with the live URL, re-run it once so the redirect fires.
 	onMount(() => {
 		const wantsModern = new URLSearchParams(location.search).get('edition') === 'modern';
-		if (wantsModern && edition !== 'modern') invalidateAll();
+		if (wantsModern && edition !== 'modern') refreshAll();
 		// Mounted: the article now has its real layout (page mode's spread, if
 		// it is on). Release the boot flag's hold (app.html data-reader-paged,
 		// app.css) a frame later, once this render is on the page.
@@ -452,7 +452,7 @@
 
 	// "Continue where you left off on your other device": the account's synced
 	// position when it is newer than, and meaningfully ahead of, where this
-	// device is opening (see $lib/resumeSync). One ask per book per page-life:
+	// device is opening (see #lib/resumeSync). One ask per book per page-life:
 	// taken, dismissed, or left alone for a while, it is not asked again — a
 	// fresh pill on every chapter turn would be a nag, and once taken the
 	// reader is where the other device was.
@@ -521,7 +521,7 @@
 	// This chapter's pages have been counted. Until then pageIndex/pageTotal are
 	// the last chapter's (or the initial 1), which read as "finished".
 	let pagesMeasured = $state(false);
-	// "Side by side" ($lib/parallelReading): the Original beside its Modern
+	// "Side by side" (#lib/parallelReading): the Original beside its Modern
 	// English edition, paragraph by paragraph. Wide screens only, and a scroll
 	// layout — it takes over from page mode while on, so the paging maths never
 	// has to lay out two texts. `wide` is false in the prerendered markup, so
@@ -619,7 +619,7 @@
 		const s2 = slug;
 		const lang = getLang();
 		bookForProgress = null;
-		// A crawler has no progress to show (see $lib/crawler) — except on a
+		// A crawler has no progress to show (see #lib/crawler) — except on a
 		// book's last chapter, where this fetch is what draws the links on to the
 		// next book in the series or the canon, which a crawler should follow.
 		// Untracked, so chapter turns still don't refetch.
@@ -631,7 +631,7 @@
 				bookForProgress = b;
 				// So the next visit to home can draw this book in "Continue
 				// reading" at once — a reader who arrived here from search may
-				// never have opened home this visit (see `$lib/resumeBooks`).
+				// never have opened home this visit (see `#lib/resumeBooks`).
 				rememberResumeBook(lang, b);
 			})
 			.catch(() => {});
@@ -1291,7 +1291,7 @@
 		// THIS is the chapter read-aloud asked to continue into, not one the
 		// reader picked by hand in the meantime.
 		// Or the book page's "Listen to the whole book" opened this chapter to
-		// start it ($lib/listenBook) — the same pick-up, from its first chapter.
+		// start it (#lib/listenBook) — the same pick-up, from its first chapter.
 		const fromBookPage = takeBookListen(s, order);
 		const rollInto = autoContinueOrder === order || fromBookPage;
 		autoContinueOrder = null;
@@ -1301,9 +1301,9 @@
 		// records paragraph N. Without this, saveProgress ran with no anchor yet
 		// and stored paragraph 0 — leaving the chapter before scrolling threw the
 		// bookmarked spot away.
-		// A `#p-N` paragraph anchor ($lib/paragraphAnchor) is the same jump.
-		const hashP = paragraphFromHash($page.url.hash);
-		const pParam = hashP !== null ? String(hashP) : $page.url.searchParams.get('p');
+		// A `#p-N` paragraph anchor (#lib/paragraphAnchor) is the same jump.
+		const hashP = paragraphFromHash(page.url.hash);
+		const pParam = hashP !== null ? String(hashP) : page.url.searchParams.get('p');
 		const jumpP = pParam !== null ? Number(pParam) : NaN;
 		// A deep-link jump strands the reader: saveProgress below moves the book's
 		// resume point to the target, so the spot they left is gone. Read it FIRST
@@ -1346,7 +1346,7 @@
 
 		// Landed mid-book from outside the site (search, a shared link) with no
 		// place in this book yet: say where they are and offer the beginning
-		// ($lib/midBook). Only on the page the visit entered on — a chapter
+		// (#lib/midBook). Only on the page the visit entered on — a chapter
 		// picked from the contents or turned to is the reader's own choice —
 		// and not on chapter 1 (by number: a Bible book's is stored second,
 		// after its Introduction), a plan day, or a deliberate jump. The record
@@ -1381,7 +1381,7 @@
 		breakPace();
 
 		// A backward chapter turn in page mode asks to land on the last page.
-		const wantLast = $page.url.searchParams.get('pg') === 'last';
+		const wantLast = page.url.searchParams.get('pg') === 'last';
 
 		(async () => {
 			await tick();
@@ -1531,7 +1531,7 @@
 	});
 
 	/** The plan day covering a chapter of THIS book, when following a plan —
-	 *  a day of several chapters covers each of them (`$lib/planRun`). */
+	 *  a day of several chapters covers each of them (`#lib/planRun`). */
 	function planDayFor(order: number): number | null {
 		return (plan && planDayCovering(plan.days, slug, order, planDay)?.day) || null;
 	}
@@ -1655,7 +1655,7 @@
 	}
 
 	/** The wheel turns pages in paged mode, where there is nothing to scroll
-	 *  ($lib/wheelTurn). Sideways travel is the browser's own back gesture, and
+	 *  (#lib/wheelTurn). Sideways travel is the browser's own back gesture, and
 	 *  with Ctrl it zooms: both are left alone, as is anything open on top. */
 	const wheelTurn = createWheelTurn();
 	function onWheel(e: WheelEvent) {
@@ -1737,7 +1737,7 @@
 		const next = chapter.next;
 		const s = slug;
 		const language = editionLang(edition);
-		// A crawler never taps Next: don't spend an API read on it ($lib/crawler).
+		// A crawler never taps Next: don't spend an API read on it (#lib/crawler).
 		if (!next || isCrawler()) return;
 		const url = `${API_BASE_URL}/api/library/books/${s}/chapters/${next.order}/?language=${language}`;
 		// timeout guarantees the prefetch even when idle never comes (busy or
@@ -1776,8 +1776,8 @@
 	// Reading-plan context (?plan=<slug>&day=<n>): show the Day N of M strip and
 	// a mark-done action. The plan is fetched lazily — only when the params are
 	// present — and cached across day navigations within the same plan.
-	const planSlug = $derived($page.url.searchParams.get('plan'));
-	const planDay = $derived(Number($page.url.searchParams.get('day')) || 0);
+	const planSlug = $derived(page.url.searchParams.get('plan'));
+	const planDay = $derived(Number(page.url.searchParams.get('day')) || 0);
 	let plan = $state<PlanDetail | null>(null);
 	$effect(() => {
 		const s = planSlug;
@@ -1814,7 +1814,7 @@
 	 * The paragraph this chapter reopens at, or null for the top: this device's
 	 * anchor, else the synced resume point when it names this chapter (so
 	 * "continue reading" lands right on a fresh device too). Only a paragraph
-	 * past the first that exists — the same rule `$lib/earlyResume` applies
+	 * past the first that exists — the same rule `#lib/earlyResume` applies
 	 * before paint, so the two always agree on what counts as a resume.
 	 */
 	function savedParagraph(s: string, order: number): number | null {
@@ -1840,7 +1840,7 @@
 	}
 
 	// The reader's pace, fed from the same samples the resume point already
-	// produces — "the top paragraph moved from 4 to 7 in 51 s" (see $lib/pace).
+	// produces — "the top paragraph moved from 4 to 7 in 51 s" (see #lib/pace).
 	// A pair must be two rest points in one stretch of READING, so it is broken
 	// (`lastSample = null`) by anything else that moves the top: a chapter
 	// open, a scrub, read-aloud's playback, the tab going away — a backgrounded
@@ -1934,7 +1934,7 @@
 		author: chapter.author_name,
 		book: chapter.book_title,
 		chapter: chapterName(chapter.order, chapter.title),
-		url: $page.url.href,
+		url: page.url.href,
 		// The postcard's stamp colour and postmark year, once the book has loaded.
 		color: bookForProgress?.cover_color,
 		year: bookForProgress?.publication_year,
@@ -1975,7 +1975,7 @@
 				? [shareImage(bookForProgress)?.url, ...coverVariants(bookForProgress.cover_url).reverse()]
 				: [],
 		cite: () => cite,
-		searchQuery: () => $page.url.searchParams.get('q') ?? '',
+		searchQuery: () => page.url.searchParams.get('q') ?? '',
 		// Audiobook roll-over: when a chapter finishes reading itself, continue
 		// into the next one. Only when there is a next chapter — the last chapter
 		// simply stops. gotoChapter navigates; the per-chapter effect resumes.
@@ -2041,7 +2041,7 @@
 	// "A question for the table" (Brave for God): one for a parent to ask at
 	// dinner after the story. Only the original text (a modern edition is
 	// another wording of it, and its load sends none) and only where this
-	// language has one ($lib/tableQuestions, read in +page.ts).
+	// language has one (#lib/tableQuestions, read in +page.ts).
 	const tableQ = $derived(edition === 'modern' ? null : data.tableQ);
 	$effect.pre(() => {
 		readerPrefs.scripture = verseNumbered;
@@ -2114,16 +2114,16 @@
 </script>
 
 <!-- A Modern English edition is AI-rewritten text: kept out of the index as well
-     as the sitemap while $lib/sitemap's MODERN_EDITIONS_INDEXED is off. -->
+     as the sitemap while #lib/sitemap's MODERN_EDITIONS_INDEXED is off. -->
 <svelte:head>
 	{#if (edition === 'modern' && !MODERN_EDITIONS_INDEXED) || bibleNoindex}
 		<meta name="robots" content="noindex" />
 	{/if}
 	<!-- The payload minus its body, for the hydration load: the body is read back
-	     from the prose below instead of shipping twice ($lib/chapterSeed). A data
-	     block, not markup: JSON, `<`-escaped, as $lib/seo's jsonLd() is. -->
+	     from the prose below instead of shipping twice (#lib/chapterSeed). A data
+	     block, not markup: JSON, `<`-escaped, as #lib/seo's jsonLd() is. -->
 	<!-- eslint-disable-next-line svelte/no-at-html-tags -->
-	{@html chapterSeedTag(chapter, language, $page.url.pathname)}
+	{@html chapterSeedTag(chapter, language, page.url.pathname)}
 </svelte:head>
 <Seo
 	title={titleTag}
@@ -2340,7 +2340,7 @@
 								<a
 									class="account-item more-item"
 									href={editionToggleHref()}
-									data-sveltekit-noscroll
+									data-sveltekit-reset="false"
 									onclick={() => (moreOpen = false)}
 									><Icon name="layers" size={20} />{editionLabel}</a
 								>
@@ -2353,7 +2353,7 @@
 									<a
 										class="account-item more-item"
 										href={editionToggleHref()}
-										data-sveltekit-noscroll
+										data-sveltekit-reset="false"
 										title={t('reader.sideBySideHint')}
 										onclick={() => {
 											moreOpen = false;
@@ -2541,12 +2541,12 @@
 				</p>
 			{/if}
 			<!-- Body HTML is cleaned server-side to a safe tag subset on ingest. Quotes
-			     are curled at render time, length-preserving ($lib/smartQuotes). -->
+			     are curled at render time, length-preserving (#lib/smartQuotes). -->
 			<!-- eslint-disable-next-line svelte/no-at-html-tags -->
 			<div class="reading" class:story={childrens} class:no-verse-numbers={!readerPrefs.verseNumbers} class:ink-in={inkIn} onanimationend={inkDried} bind:this={body} dir="auto" lang={contentLang(language)} data-order={chapter.order} data-chapter-body>{@html alignHeadingLevels(anchorParagraphs(assetHtml(markTitleEcho(markVerse(smartQuotesHtml(chapter.body_html, language)), chapter.title))))}</div>
 			<!-- Parsed straight after the body — its previousElementSibling, so it
 			     stays INSIDE .par-wrap, next to the body — so it can put a returning
-			     reader at their paragraph before first paint (see $lib/earlyResume).
+			     reader at their paragraph before first paint (see #lib/earlyResume).
 			     A script has no box, so it takes no cell of the side-by-side grid.
 			     Runs from the prerendered HTML only: on hydration and client
 			     navigation an @html script does not execute, and the effect's
@@ -2555,7 +2555,7 @@
 			{@html EARLY_RESUME_TAG}
 			{#if parallel}
 				<!-- Loaded on demand: only wide-screen readers who turn it on need it. -->
-				{#await import('$lib/components/ParallelModern.svelte') then { default: ParallelModern }}
+				{#await import('#lib/components/ParallelModern.svelte') then { default: ParallelModern }}
 					<ParallelModern {slug} order={chapter.order} originalHtml={chapter.body_html} original={body} />
 				{/await}
 			{/if}
@@ -2605,7 +2605,7 @@
 							{#each PLAN_QUESTIONS as q (q)}<li>{t(q)}</li>{/each}
 						</ul>
 					{/if}
-					{#await import('$lib/components/notebook/ReflectBox.svelte') then { default: ReflectBox }}
+					{#await import('#lib/components/notebook/ReflectBox.svelte') then { default: ReflectBox }}
 						<ReflectBox
 							prompt={QUESTION_PLANS.has(plan.slug) ? t('notebook.reflectAttention') : t(`notebook.reflectPrompt${reflectPrompt(planDay)}`)}
 							title={`${t('plans.day')} ${planDay}: ${chapterName(chapter.order, chapter.title)}`}
@@ -3002,7 +3002,7 @@
 			     children of .chapter-end, so page mode keeps each one whole. Loaded
 			     on demand: most chapters are not a book's last. -->
 			{#if !chapter.next && endMounted && bookForProgress}
-				{#await import('$lib/components/BookFinished.svelte') then { default: BookFinished }}
+				{#await import('#lib/components/BookFinished.svelte') then { default: BookFinished }}
 					<BookFinished
 						celebrate={bookJustFinished}
 						book={bookForProgress}
@@ -3667,7 +3667,7 @@
 			var(--foot-h, var(--listenbar-h, calc(3.1rem + env(safe-area-inset-bottom)))) + 1.4rem
 		);
 	}
-	/* Side by side ($lib/parallelReading): the labels on row 1, the Original
+	/* Side by side (#lib/parallelReading): the labels on row 1, the Original
 	   (this page's body) and the Modern English column on row 2. Without the
 	   mode the wrapper has no box, so the body sits where it always did. */
 	.par-wrap {

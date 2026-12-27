@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { onDestroy } from 'svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import { listen, RATES } from '$lib/listen.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { portal } from '$lib/actions/portal';
+	import Icon from '#lib/components/Icon.svelte';
+	import { listen, RATES } from '#lib/listen.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { portal } from '#lib/actions/portal.ts';
 
 	let barEl = $state<HTMLElement>();
 

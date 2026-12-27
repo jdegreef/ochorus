@@ -1,27 +1,27 @@
 <script lang="ts">
-	import SealsEarned from '$lib/components/SealsEarned.svelte';
+	import SealsEarned from '#lib/components/SealsEarned.svelte';
 	import { onMount } from 'svelte';
-	import type { BookDetail, BookSummary, PlanSummary } from '$lib/library-public';
-	import { listPlans } from '$lib/library-public';
-	import { libraryBooks } from '$lib/resumeBooks';
-	import { allProgress, bookProgressReader, isFinished } from '$lib/progress';
-	import { elementVisible } from '$lib/scrollSpy.svelte';
-	import { yearStats } from '$lib/yearInBooks';
-	import { marks } from '$lib/marks.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { localizeHref } from '$lib/href';
-	import { authorPath } from '$lib/originals';
-	import { i18n } from '$lib/i18n.svelte';
-	import { finishedPicks } from '$lib/bookFinished';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import BookCard from '$lib/components/BookCard.svelte';
-	import CoverStrip from '$lib/components/CoverStrip.svelte';
-	import ShareButton from '$lib/components/ShareButton.svelte';
-	import BookDownloadMenu from '$lib/components/BookDownloadMenu.svelte';
-	import BookQuiz from '$lib/components/BookQuiz.svelte';
-	import BookplatePanel from '$lib/components/BookplatePanel.svelte';
-	import { playableQuiz } from '$lib/bookQuiz';
-	import { contentLang } from '$lib/reading';
+	import type { BookDetail, BookSummary, PlanSummary } from '#lib/library-public.ts';
+	import { listPlans } from '#lib/library-public.ts';
+	import { libraryBooks } from '#lib/resumeBooks.ts';
+	import { allProgress, bookProgressReader, isFinished } from '#lib/progress.ts';
+	import { elementVisible } from '#lib/scrollSpy.svelte.ts';
+	import { yearStats } from '#lib/yearInBooks.ts';
+	import { marks } from '#lib/marks.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { authorPath } from '#lib/originals.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { finishedPicks } from '#lib/bookFinished.ts';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import BookCard from '#lib/components/BookCard.svelte';
+	import CoverStrip from '#lib/components/CoverStrip.svelte';
+	import ShareButton from '#lib/components/ShareButton.svelte';
+	import BookDownloadMenu from '#lib/components/BookDownloadMenu.svelte';
+	import BookQuiz from '#lib/components/BookQuiz.svelte';
+	import BookplatePanel from '#lib/components/BookplatePanel.svelte';
+	import { playableQuiz } from '#lib/bookQuiz.ts';
+	import { contentLang } from '#lib/reading.ts';
 
 	/**
 	 * The end of a book, once it is finished: an arrival worth marking, and
@@ -189,7 +189,7 @@
 	     and the way back to what they marked on the way through. -->
 	<section class="mt-10" aria-labelledby="finished-reflect-heading">
 		<h2 id="finished-reflect-heading" class="section-heading">{t('finished.reflectHeading')}</h2>
-		{#await import('$lib/components/notebook/ReflectBox.svelte') then { default: ReflectBox }}
+		{#await import('#lib/components/notebook/ReflectBox.svelte') then { default: ReflectBox }}
 			<ReflectBox
 				prompt={t('finished.reflectPrompt')}
 				title={book.title}

@@ -1,11 +1,11 @@
 import { error } from '@sveltejs/kit';
-import { BIBLE_SERIES, bibleIn } from '$lib/bible';
-import { STORY_BOOK, STORY_PLAN_SLUG } from '$lib/bibleStory';
-import { getBook, getSeries, listPlans } from '$lib/library-public';
-import { getLang } from '$lib/lang.svelte';
+import { BIBLE_SERIES, bibleIn } from '#lib/bible.ts';
+import { STORY_BOOK, STORY_PLAN_SLUG } from '#lib/bibleStory.ts';
+import { getBook, getSeries, listPlans } from '#lib/library-public.ts';
+import { getLang } from '#lib/lang.svelte.ts';
 import type { PageLoad } from './$types';
 
-// The Bible walked in story order ($lib/bibleStory). Prerenders to
+// The Bible walked in story order (#lib/bibleStory). Prerenders to
 // bible/story/index.html (isSlashedPath), reached from the /bible hub. Its
 // prose is in each hub locale: a language with no Bible has no page
 // (BIBLE_LOCALES), as it has no hub, so nothing links it there and the crawl

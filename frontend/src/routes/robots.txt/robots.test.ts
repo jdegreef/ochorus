@@ -4,7 +4,7 @@ import { GET } from './+server';
 /**
  * The whole robots.txt as Google reads it. A broken robots.txt is the one file
  * that can take every page out of Google at once, so these check the file the
- * build ships rather than its parts ($lib/robots.test.ts covers those).
+ * build ships rather than its parts (#lib/robots.test.ts covers those).
  */
 const body = await GET().text();
 

@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { computeSeals, shelfOrder, type Seal } from '$lib/seals';
-	import { loadSealInput, sealName } from '$lib/sealData';
-	import { sealsPref } from '$lib/sealsPref.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import SealMark from '$lib/components/SealMark.svelte';
-	import SealSheet from '$lib/components/SealSheet.svelte';
+	import { computeSeals, shelfOrder, type Seal } from '#lib/seals.ts';
+	import { loadSealInput, sealName } from '#lib/sealData.ts';
+	import { sealsPref } from '#lib/sealsPref.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import SealMark from '#lib/components/SealMark.svelte';
+	import SealSheet from '#lib/components/SealSheet.svelte';
 
 	/**
 	 * "Your seals" on the Bookshelf: every seal, earned first (newest first),

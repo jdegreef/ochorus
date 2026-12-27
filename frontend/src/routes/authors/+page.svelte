@@ -1,43 +1,43 @@
 <script lang="ts">
-	import { formatLifespan } from '$lib/library-public';
-	import { SITE_URL } from '$lib/config';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import { lang } from '$lib/lang.svelte';
-	import { hreflangAll, itemList } from '$lib/seo';
-	import { authorIndex, filingKey, filterIndex, indexRows, railLetters, withPin } from '$lib/authorIndex';
-	import { BIBLE_PATH, bibleIn, isBibleBook } from '$lib/bible';
-	import { foldText } from '$lib/searchNormalize';
+	import { formatLifespan } from '#lib/library-public.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { lang } from '#lib/lang.svelte.ts';
+	import { hreflangAll, itemList } from '#lib/seo.ts';
+	import { authorIndex, filingKey, filterIndex, indexRows, railLetters, withPin } from '#lib/authorIndex.ts';
+	import { BIBLE_PATH, bibleIn, isBibleBook } from '#lib/bible.ts';
+	import { foldText } from '#lib/searchNormalize.ts';
 	import { SvelteSet } from 'svelte/reactivity';
 	import { tick } from 'svelte';
-	import { scrollEdges } from '$lib/actions/scrollEdges';
-	import { ORIGINALS_SLUG } from '$lib/originals';
-	import { OWB_SLUG } from '$lib/openWordBible';
+	import { scrollEdges } from '#lib/actions/scrollEdges.ts';
+	import { ORIGINALS_SLUG } from '#lib/originals.ts';
+	import { OWB_SLUG } from '#lib/openWordBible.ts';
 	import type { PageData } from './$types';
-	import Seo from '$lib/components/Seo.svelte';
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import LibraryTabs from '$lib/components/LibraryTabs.svelte';
-	import GroupHeading from '$lib/components/GroupHeading.svelte';
-	import EmptyState from '$lib/components/EmptyState.svelte';
-	import FilterSummary from '$lib/components/FilterSummary.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import Portrait from '$lib/components/Portrait.svelte';
-	import FilterBar from '$lib/components/FilterBar.svelte';
-	import PhoneShowMore from '$lib/components/PhoneShowMore.svelte';
-	import { phonePager } from '$lib/phonePager.svelte';
-	import { pagedSnapshot } from '$lib/paging.svelte';
-	import AzRail from '$lib/components/AzRail.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import AuthorsFaceWall from '$lib/components/AuthorsFaceWall.svelte';
-	import { meetFirst, timeline } from '$lib/authorsMeet';
-	import { ERA_HUE } from '$lib/eras';
+	import Seo from '#lib/components/Seo.svelte';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import LibraryTabs from '#lib/components/LibraryTabs.svelte';
+	import GroupHeading from '#lib/components/GroupHeading.svelte';
+	import EmptyState from '#lib/components/EmptyState.svelte';
+	import FilterSummary from '#lib/components/FilterSummary.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import Portrait from '#lib/components/Portrait.svelte';
+	import FilterBar from '#lib/components/FilterBar.svelte';
+	import PhoneShowMore from '#lib/components/PhoneShowMore.svelte';
+	import { phonePager } from '#lib/phonePager.svelte.ts';
+	import { pagedSnapshot } from '#lib/paging.svelte.ts';
+	import AzRail from '#lib/components/AzRail.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import AuthorsFaceWall from '#lib/components/AuthorsFaceWall.svelte';
+	import { meetFirst, timeline } from '#lib/authorsMeet.ts';
+	import { ERA_HUE } from '#lib/eras.ts';
 
 	// The library A–Z: every writer and, under each, every book of theirs in
-	// this language — see $lib/authorIndex for why this page exists. It used to
+	// this language — see #lib/authorIndex for why this page exists. It used to
 	// be a hidden, noindexed crawl anchor that redirected to /biographies on
 	// mount; the same complete link set is now the page itself, visible and
 	// indexable. Deliberately NOT paginated: it must stay complete, for readers
-	// and for the prerender crawl (svelte.config.js seeds it per locale).
+	// and for the prerender crawl (kit.config.js seeds it per locale).
 	let { data }: { data: PageData } = $props();
 	const t = i18n.t;
 
@@ -96,7 +96,7 @@
 
 	// The Bible: its books have no writer here (the translation is skipped, like
 	// the imprint), so its place in the A–Z is ONE pinned entry, filed as "Bible,
-	// The" among the writers, opening the hub ($lib/bible splitBible — the /books
+	// The" among the writers, opening the hub (#lib/bible splitBible — the /books
 	// shelf keeps them out the same way). Only where the hub exists (`bibleIn`);
 	// the filter keeps it for a query its name matches.
 	const bibleCount = $derived(bibleIn(lang.current) ? data.books.filter(isBibleBook).length : 0);
@@ -134,7 +134,7 @@
 	const anchor = (letter: string) => `letter-${letter === '#' ? 'other' : letter}`;
 	const present = $derived(new Set(listedGroups.map((g) => g.letter)));
 	const rail = $derived(railLetters(present));
-	// Twenty writers at a time on a phone ($lib/phonePager): the whole index is
+	// Twenty writers at a time on a phone (#lib/phonePager): the whole index is
 	// still in the HTML, and a letter on the rail shows the list as far as its
 	// writers. `starts` is where each letter begins.
 	const flat = $derived(listedGroups.flatMap((g) => g.entries));

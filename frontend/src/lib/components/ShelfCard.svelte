@@ -1,15 +1,15 @@
 <script lang="ts">
-	import { assetSrcset, assetUrl } from '$lib/assetUrl';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import { coverGradient, coverSrcset } from '$lib/coverArt';
+	import { assetSrcset, assetUrl } from '#lib/assetUrl.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import { coverGradient, coverSrcset } from '#lib/coverArt.ts';
 	import type { Snippet } from 'svelte';
-	import { isSermonTile, tileFace, type TopicCover } from '$lib/library-public';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import Emblem from '$lib/components/Emblem.svelte';
-	import Monogram from '$lib/components/Monogram.svelte';
-	import SermonMonogram from '$lib/components/SermonMonogram.svelte';
-	import { sermonArt } from '$lib/sermonArt';
-	import type { EmblemName } from '$lib/emblems';
+	import { isSermonTile, tileFace, type TopicCover } from '#lib/library-public.ts';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import Emblem from '#lib/components/Emblem.svelte';
+	import Monogram from '#lib/components/Monogram.svelte';
+	import SermonMonogram from '#lib/components/SermonMonogram.svelte';
+	import { sermonArt } from '#lib/sermonArt.ts';
+	import type { EmblemName } from '#lib/emblems.ts';
 
 	/**
 	 * The shared browse-page card: a colour-washed band carrying an illustrated

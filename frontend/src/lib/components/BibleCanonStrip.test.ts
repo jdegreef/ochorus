@@ -2,8 +2,8 @@ import { flushSync, mount, unmount } from 'svelte';
 import { afterEach, describe, expect, it } from 'vitest';
 
 import BibleCanonStrip from './BibleCanonStrip.svelte';
-import { BIBLE_DIVISIONS } from '$lib/bible';
-import type { BookSummary } from '$lib/library-public';
+import { BIBLE_DIVISIONS } from '#lib/bible.ts';
+import type { BookSummary } from '#lib/library-public.ts';
 
 /**
  * Each division's name under the canon strip jumps to that division's books

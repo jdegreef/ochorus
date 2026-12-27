@@ -1,13 +1,13 @@
 <script lang="ts">
-	import { bookChapterPath } from '$lib/reading-schema';
-	import { assetUrl } from '$lib/assetUrl';
-	import { ApiError } from '$lib/api';
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import QueueFixButton from '$lib/components/QueueFixButton.svelte';
-	import ReachCurve from '$lib/components/ReachCurve.svelte';
-	import PublishToggle from '$lib/components/PublishToggle.svelte';
-	import { SOURCE_LABELS } from '$lib/adminCatalog';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
+	import { assetUrl } from '#lib/assetUrl.ts';
+	import { ApiError } from '#lib/api.ts';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import QueueFixButton from '#lib/components/QueueFixButton.svelte';
+	import ReachCurve from '#lib/components/ReachCurve.svelte';
+	import PublishToggle from '#lib/components/PublishToggle.svelte';
+	import { SOURCE_LABELS } from '#lib/adminCatalog.ts';
 	import {
 		adminChapterId,
 		adminEditionId,
@@ -16,11 +16,11 @@
 		setBookPublished,
 		fileRetitleJob,
 		fileBodyFixJob
-	} from '$lib/library-admin';
-	import UntranslatedPanel from '$lib/components/admin/UntranslatedPanel.svelte';
-	import FieldEditButtons from '$lib/components/admin/FieldEditButtons.svelte';
-	import { hrefInLocale } from '$lib/editionHref';
-	import { lang } from '$lib/lang.svelte';
+	} from '#lib/library-admin.ts';
+	import UntranslatedPanel from '#lib/components/admin/UntranslatedPanel.svelte';
+	import FieldEditButtons from '#lib/components/admin/FieldEditButtons.svelte';
+	import { hrefInLocale } from '#lib/editionHref.ts';
+	import { lang } from '#lib/lang.svelte.ts';
 	import { tick } from 'svelte';
 	import { page } from '$app/state';
 

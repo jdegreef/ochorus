@@ -1,9 +1,9 @@
 /**
- * The pure half of $lib/appNav: the in-app history ledger the installed app's
+ * The pure half of #lib/appNav: the in-app history ledger the installed app's
  * Back / Forward controls read, kept free of the DOM and of Svelte so it is
  * unit-tested directly (appNavCore.test.ts).
  *
- * SvelteKit numbers every history entry it makes (`history.state['sveltekit:history']`):
+ * SvelteKit numbers every history entry it makes (`history.state['sveltekit:metadata'].historyIndex`):
  * a push is the previous index + 1, a popstate restores the entry's own
  * index. The ledger notes the index the visit STARTED on — anything below it
  * belongs to whatever was open before the app (or nothing, in a home-screen
@@ -53,7 +53,7 @@ export function begin(l: Ledger, index: number): Ledger {
 
 /** A navigation landed on `index`, from `from` (a push) or by popstate. */
 export function arrive(l: Ledger, from: number, index: number, push: boolean): Ledger {
-	// A popstate, or a replaceState goto (same index): no new entry.
+	// A popstate, or a `replace` goto (same index): no new entry.
 	if (!push || index === from) return { ...l, last: index };
 	// A push drops every forward entry the browser just dropped.
 	const kept = ([k]: [string, unknown]) => Number(k) <= from;

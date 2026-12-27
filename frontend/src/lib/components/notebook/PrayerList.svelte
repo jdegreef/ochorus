@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { i18n } from '$lib/i18n.svelte';
-	import * as m from '$lib/paraglide/messages.js';
-	import type { PersonGroup } from '$lib/journal';
-	import { initials } from '$lib/strings';
-	import { remindLabel } from '$lib/prayerRemind';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import * as m from '#lib/paraglide/messages.js';
+	import type { PersonGroup } from '#lib/journal.ts';
+	import { initials } from '#lib/strings.ts';
+	import { remindLabel } from '#lib/prayerRemind.ts';
 
 	/**
 	 * The prayer list, by person: one card for each person or place the reader

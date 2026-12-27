@@ -1,4 +1,4 @@
-import { canShare, share } from '$lib/platform';
+import { canShare, share } from '#lib/platform/index.ts';
 
 /**
  * Sharing a page, in one place — ShareButton and the readers' "⋯" menus both
@@ -39,7 +39,7 @@ export function messageShareLinks(subject: string, message: string, emailLabel: 
 
 /** Whether `nativeShare` will try the OS sheet here (decides the menu's
  *  first row before any click): always in the app, and in a browser whose
- *  sheet works ($lib/platform `canShare`, which leaves out desktop Chromium). */
+ *  sheet works (#lib/platform `canShare`, which leaves out desktop Chromium). */
 export const hasNativeShare = canShare;
 
 /** Try the OS share sheet. `aborted` = the reader dismissed it (do nothing);

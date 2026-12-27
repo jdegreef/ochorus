@@ -4,7 +4,7 @@
  * Bible books that tell it and a key chapter or two.
  *
  * The prose is in each hub locale (`BibleText`, like `BIBLE_STARTS` in
- * $lib/bible): the page exists only where the Bible does (BIBLE_LOCALES), and
+ * #lib/bible): the page exists only where the Bible does (BIBLE_LOCALES), and
  * it is imported by that route alone, so it loads with the page instead of
  * riding in every locale's catalogue. Its headings and link labels are chrome
  * and go through the catalogue.
@@ -19,11 +19,11 @@
  * `library/plan_seed.py`), so the page and the plan read the same story.
  */
 
-import { bibleChapterOrder, bibleText, type BibleText } from '$lib/bible';
-import { canonName, chapterLabel } from '$lib/bibleNames';
-import { bookChapterPath } from '$lib/reading-schema';
+import { bibleChapterOrder, bibleText, type BibleText } from '#lib/bible.ts';
+import { canonName, chapterLabel } from '#lib/bibleNames.ts';
+import { bookChapterPath } from '#lib/reading-schema.ts';
 
-export { BIBLE_STORY_PATH } from '$lib/bible';
+export { BIBLE_STORY_PATH } from '#lib/bible.ts';
 
 /** The 60-day reading plan that reads the same story, a chapter a day. */
 export const STORY_PLAN_SLUG = 'the-story-of-the-bible';

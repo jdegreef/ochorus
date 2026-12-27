@@ -5,8 +5,8 @@
 	 * editor state, debounced. The HTML is shown in a fully sandboxed iframe — no
 	 * scripts, no same-origin access — though it is server-escaped text anyway.
 	 */
-	import { apiErrorDetail } from '$lib/api';
-	import { previewEmail, type BroadcastBlock, type PreviewReader } from '$lib/library-admin';
+	import { apiErrorDetail } from '#lib/api.ts';
+	import { previewEmail, type BroadcastBlock, type PreviewReader } from '#lib/library-admin.ts';
 
 	let { locale, subject, content }: { locale: string; subject: string; content: BroadcastBlock } =
 		$props();

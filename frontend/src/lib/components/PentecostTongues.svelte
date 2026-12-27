@@ -1,15 +1,15 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { LOCALE_NAMES } from '$lib/lang.svelte';
-	import { locales, getTextDirection } from '$lib/paraglide/runtime';
-	import { feastVerse, type FeastVerseText } from '$lib/holyDays';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { LOCALE_NAMES } from '#lib/lang.svelte.ts';
+	import { locales, getTextDirection } from '#lib/paraglide/runtime.js';
+	import { feastVerse, type FeastVerseText } from '#lib/holyDays.ts';
 
 	/**
 	 * Whit Sunday, under the home hero's greeting (seasonal idea #15): "each one
 	 * heard them speaking in their own language" (Acts 2:6) in every language
 	 * the library speaks, each in that language's own Bible. Loaded on the day
-	 * only (fourteen small files, $lib/feast-verses).
+	 * only (fourteen small files, #lib/feast-verses).
 	 */
 	const t = i18n.t;
 	let tongues = $state<{ lang: string; verse: FeastVerseText }[]>([]);

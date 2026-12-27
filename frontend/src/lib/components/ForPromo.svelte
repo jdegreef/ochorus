@@ -1,16 +1,16 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { track } from '$lib/analytics';
-	import { FOR_EYEBROW, forIndexPath, forPath } from '$lib/forLinks';
-	import { forPhrase } from '$lib/forMeta';
-	import { FOR_PROMOS, PROMO_LEAD, PROMO_WORDS, promoLocale, type ForPlace } from '$lib/forPromos';
-	import { FOR_EVENT, type ForSection } from '$lib/forSections';
-	import { lang } from '$lib/lang.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { track } from '#lib/analytics.ts';
+	import { FOR_EYEBROW, forIndexPath, forPath } from '#lib/forLinks.ts';
+	import { forPhrase } from '#lib/forMeta.ts';
+	import { FOR_PROMOS, PROMO_LEAD, PROMO_WORDS, promoLocale, type ForPlace } from '#lib/forPromos.ts';
+	import { FOR_EVENT, type ForSection } from '#lib/forSections.ts';
+	import { lang } from '#lib/lang.svelte.ts';
 
 	/**
 	 * One quiet line pointing a leader at their "Ochorus for …" page from
 	 * wherever they are — "Reading this with a group? See Ochorus for small
-	 * groups or churches →" — from the table in $lib/forPromos. `place` picks
+	 * groups or churches →" — from the table in #lib/forPromos. `place` picks
 	 * the question and the pages; a topic or a search passes its own `slugs`.
 	 * With `index`, it points at the page listing every group instead. Shown
 	 * only where the pages are written (English, French), like the footer row.

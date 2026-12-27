@@ -22,19 +22,7 @@ const BLOCKING = new Set(['high', 'critical']);
  * GHSA id → why it does not apply here, and what retires it.
  * @type {Record<string, { package: string, reason: string, retire: string }>}
  */
-export const ALLOWED = {
-	'GHSA-3r8g-jcqq-3p5j': {
-		package: '@sveltejs/kit',
-		reason:
-			'DoS while parsing form data from a remote functions `form`. Ochorus uses no ' +
-			'remote functions (nothing imports $app/server; no *.remote.* modules), and ' +
-			'the site is a static build (adapter-static): no SvelteKit server runs in ' +
-			'production to receive a form.',
-		retire:
-			'Fixed only in @sveltejs/kit 3.x — the planned Kit 3 migration (#5329, #5330; ' +
-			'see .github/dependabot.yml). Remove this entry in that PR.'
-	}
-};
+export const ALLOWED = {};
 
 /** @param {unknown} url */
 const ghsaOf = (url) =>

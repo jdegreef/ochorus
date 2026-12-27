@@ -1,16 +1,16 @@
 <script lang="ts">
-	import Icon from '$lib/components/Icon.svelte';
-	import PrintFlyer, { type Flyer } from '$lib/components/PrintFlyer.svelte';
-	import QrPanel from '$lib/components/QrPanel.svelte';
-	import type { ForChrome } from '$lib/forChrome';
-	import { messageShareLinks } from '$lib/share';
+	import Icon from '#lib/components/Icon.svelte';
+	import PrintFlyer, { type Flyer } from '#lib/components/PrintFlyer.svelte';
+	import QrPanel from '#lib/components/QrPanel.svelte';
+	import type { ForChrome } from '#lib/forChrome.ts';
+	import { messageShareLinks } from '#lib/share.ts';
 
 	/**
 	 * An "Ochorus for …" page's "pass it on" kit: the ready-made message a
 	 * leader drops into a bulletin, a group chat or an email, shown in full so
 	 * they can see exactly what they would send, with one tap to copy it, send
 	 * it on WhatsApp (how this content travels) or open it in their mail app.
-	 * Its words come with the page's copy ($lib/forChrome), not the catalogues.
+	 * Its words come with the page's copy (#lib/forChrome), not the catalogues.
 	 *
 	 * For a room rather than a chat, the same link as a QR code (for the
 	 * projector slide or the noticeboard) and as a printed bulletin insert.

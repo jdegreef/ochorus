@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
-import { locales } from '$lib/paraglide/runtime';
+import { locales } from '#lib/paraglide/runtime.js';
 import { homeShareCardUrl } from './homeShareCard';
 
 const STATIC = path.resolve(__dirname, '../../static');

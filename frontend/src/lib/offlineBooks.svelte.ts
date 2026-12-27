@@ -1,4 +1,4 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { preloadCode } from '$app/navigation';
 import { reindexOffline } from './appOffline.svelte';
 import { apiFetchText } from './api';
@@ -12,7 +12,6 @@ import { newestFirst, OFFLINE_BOOKS_KEY, readOfflineList, type OfflineBook } fro
 import { writeJSON } from './persisted';
 import { APP_ASSET_ORIGIN, IS_APP, offlineDelete, offlineSaveFile, offlineWriteText } from './platform';
 import { apiFile, imageFile } from './platform/offlineFiles';
-import { chapterSegment } from '$lib/reading-schema';
 
 export type { OfflineBook };
 
@@ -28,12 +27,12 @@ export type { OfflineBook };
  * capability (like theme), not identity data — it isn't wiped on sign-out.
  *
  * The native app has no service worker (iOS's app web view runs none), so
- * there a download goes to the phone's own storage instead ($lib/platform's
+ * there a download goes to the phone's own storage instead (#lib/platform's
  * offline files): the same book and chapter API responses, stored under the
- * very path $lib/api requests them by, and the same pictures, saved by their
+ * very path #lib/api requests them by, and the same pictures, saved by their
  * site path. The metadata entry records both (`apiKeys`, `images`), and
- * $lib/appOffline answers from them — API reads before the network, images
- * through $lib/assetUrl. See MOBILE.md, "Offline books in the app".
+ * #lib/appOffline answers from them — API reads before the network, images
+ * through #lib/assetUrl. See MOBILE.md, "Offline books in the app".
  */
 
 export const OFFLINE_CACHE = 'ochorus-offline';
@@ -89,18 +88,13 @@ const isEditionUrl = (url: URL, slug: string, language: string) =>
 	url.searchParams.get('language') === language;
 
 /** What the app saves of a picture: a site path it would otherwise load from
- *  the website (`$lib/assetUrl`), with a safe file name. Bundled marks and
+ *  the website (`#lib/assetUrl`), with a safe file name. Bundled marks and
  *  absolute URLs are left alone. */
 const appSavesImage = (path: string) =>
 	!!path && remoteAsset(path, APP_ASSET_ORIGIN) !== path && imageFile(path) !== null;
 
-/**
- * An in-app path matching the chapter route, for `preloadCode`. Trailing slash
- * because the route declares `trailingSlash = 'always'`; not localized, because
- * the module is the same one whatever locale prefixes the URL.
- */
-const chapterPath = (slug: string, order: number) => `/books/${slug}/${chapterSegment(slug, order)}/`;
-
+/** The chapter page's route id, for `preloadCode`: one module, whatever the book or language. */
+const CHAPTER_ROUTE = '/books/[slug]/[order]';
 
 class OfflineBooks {
 	/** Bumped on any change so `list()` / `has()` re-derive. */
@@ -236,7 +230,7 @@ class OfflineBooks {
 	async download(book: DownloadableBook): Promise<boolean> {
 		if (!supported() || this.active || !navigator.onLine) return false;
 		const orders = book.chapters.map((c) => c.order);
-		// The very paths $lib/api asks for (getBook, getChapterWithLang), so a
+		// The very paths #lib/api asks for (getBook, getChapterWithLang), so a
 		// stored response answers the reader's own request.
 		const paths = [
 			bookApiPath(book.slug, book.language),
@@ -333,7 +327,7 @@ class OfflineBooks {
 		// any chapter of any book already has this module.
 		if (orders.length) {
 			try {
-				await preloadCode(chapterPath(book.slug, orders[0]));
+				await preloadCode(CHAPTER_ROUTE);
 			} catch {
 				/* route module unavailable — the text is still downloaded */
 			}

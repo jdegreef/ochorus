@@ -2,8 +2,8 @@ import {
 	getScripturePage,
 	listScripturePages,
 	type ScriptureNeighbour
-} from '$lib/library-public';
-import { orNotFound } from '$lib/loadHelpers';
+} from '#lib/library-public.ts';
+import { orNotFound } from '#lib/loadHelpers.ts';
 import type { EntryGenerator, PageLoad } from './$types';
 
 export const prerender = true;

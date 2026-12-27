@@ -8,7 +8,7 @@
  * first page, and the rest of the library was reached by crawlers only through
  * other books. With this page in the footer, any work is two clicks from
  * anywhere. It is also the prerender's crawl anchor for the localized author
- * and era pages — see svelte.config.js — so it must stay complete and
+ * and era pages — see kit.config.js — so it must stay complete and
  * unpaginated.
  */
 

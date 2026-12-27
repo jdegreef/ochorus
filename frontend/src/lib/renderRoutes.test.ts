@@ -124,7 +124,7 @@ describe('render.yaml routing rules', () => {
 		// A wildcard or placeholder rewrite turns every miss under it into a 200 —
 		// the soft-404 pile this file used to create (`/* -> /200.html`). Misses
 		// belong to Render's /404.html (scripts/build-404.mjs). The only rules onto
-		// the 200 shell are the client-only app routes ($lib/shellRoutes), bare and
+		// the 200 shell are the client-only app routes (#lib/shellRoutes), bare and
 		// under `/:lang`; the only other pattern is `/:lang/<page>` onto that
 		// locale's own index file. Anything else here is a leak.
 		const shell = new Set(SHELL_ROUTES.flatMap((r) => [r, `/:lang${r}`]));

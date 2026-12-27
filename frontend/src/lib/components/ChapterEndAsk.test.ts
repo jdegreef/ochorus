@@ -1,27 +1,26 @@
 import { flushSync, mount, unmount } from 'svelte';
-import { readable } from 'svelte/store';
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 
 /**
  * The end-of-chapter card for signed-out readers, and its plan-day variant:
  * the plan's daily email, held while the sign-up panel opens.
  */
-vi.mock('$app/stores', () => ({
-	page: readable({ url: new URL('https://ochorus.test/books/humility/3/?plan=humility&day=3') })
+vi.mock('$app/state', () => ({
+	page: { url: new URL('https://ochorus.test/books/humility/3/?plan=humility&day=3') }
 }));
-vi.mock('$lib/auth.svelte', () => ({ auth: { enabled: true, initialized: true, user: null } }));
+vi.mock('#lib/auth.svelte.ts', () => ({ auth: { enabled: true, initialized: true, user: null } }));
 const schedules = vi.hoisted(() => {
 	const store: Record<string, Record<string, unknown>> = {};
 	return { store, get: (slug: string) => store[slug] ?? {}, set: vi.fn() };
 });
-vi.mock('$lib/planSchedules.svelte', () => ({ planSchedules: schedules }));
+vi.mock('#lib/planSchedules.svelte.ts', () => ({ planSchedules: schedules }));
 const askForPlanEmail = vi.hoisted(() => vi.fn());
 const declinePlanEmail = vi.hoisted(() => vi.fn());
 const planEmailDeclined = vi.hoisted(() => vi.fn(() => false));
-vi.mock('$lib/planEmail', () => ({ askForPlanEmail, declinePlanEmail, planEmailDeclined }));
+vi.mock('#lib/planEmail.ts', () => ({ askForPlanEmail, declinePlanEmail, planEmailDeclined }));
 
 const { default: ChapterEndAsk } = await import('./ChapterEndAsk.svelte');
-const { snoozeAsk } = await import('$lib/chapterAsk');
+const { snoozeAsk } = await import('#lib/chapterAsk.ts');
 
 // jsdom has no layout: report the chapter end as reached at once.
 beforeAll(() => {

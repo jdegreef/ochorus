@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { ledger } from '$lib/appNavHistory.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { IS_APP, canShare, share } from '$lib/platform';
-	import { SITE_URL } from '$lib/config';
-	import { dismissable } from '$lib/actions/dismissable';
-	import Icon from '$lib/components/Icon.svelte';
+	import { ledger } from '#lib/appNavHistory.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { IS_APP, canShare, share } from '#lib/platform/index.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { dismissable } from '#lib/actions/dismissable.ts';
+	import Icon from '#lib/components/Icon.svelte';
 
 	/**
 	 * The installed app's "•••" page menu (app-navigation idea #6): what the

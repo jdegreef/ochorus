@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import ProgressBar from '$lib/components/ProgressBar.svelte';
-	import type { PlanRow } from '$lib/planRows';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import ProgressBar from '#lib/components/ProgressBar.svelte';
+	import type { PlanRow } from '#lib/planRows.ts';
 
 	/**
 	 * One reading-plan card: the title, a percent (or a ✓ "Finished"), a progress

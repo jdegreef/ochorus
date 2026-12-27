@@ -1,6 +1,6 @@
 /**
  * The admin's sections — one list, read by the rail
- * (`$lib/components/admin/AdminFrame.svelte`), the command palette and the Help page's
+ * (`#lib/components/admin/AdminFrame.svelte`), the command palette and the Help page's
  * "Where things live" map, so the three can't disagree about what a grant opens.
  *
  * The admin is split into four systems (Admin, Content, Languages, CRM), each
@@ -57,7 +57,7 @@ export const ADMIN_SECTIONS: AdminSection[] = [
 	{ href: '/admin/help', label: 'Help & roles', system: 'admin', group: 'Access', anyAccess: true },
 
 	// ── Content: the catalogue ──
-	// The inventory lists ($lib/adminCatalog): reporting views, like the book
+	// The inventory lists (#lib/adminCatalog): reporting views, like the book
 	// and sermon admin pages they open.
 	{ href: '/content/books', label: 'Books', system: 'content', group: 'Library', capability: 'reporting' },
 	{ href: '/content/sermons', label: 'Sermons', system: 'content', group: 'Library', capability: 'reporting' },

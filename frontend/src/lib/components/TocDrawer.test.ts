@@ -1,7 +1,7 @@
 import { flushSync, mount, tick, unmount } from 'svelte';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
-vi.mock('$lib/library-public', () => ({
+vi.mock('#lib/library-public.ts', () => ({
 	getBook: vi.fn(async () => ({
 		slug: 'against-marcion',
 		language: 'en',

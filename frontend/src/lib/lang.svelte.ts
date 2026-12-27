@@ -1,8 +1,8 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import type { Language } from './library-public';
-import { LIVE_LOCALE_NAMES } from '$lib/live-locales.generated';
+import { LIVE_LOCALE_NAMES } from '#lib/live-locales.generated.ts';
 import { nameOfLanguage } from './languageNames';
-import { getLocale, setLocale, locales } from '$lib/paraglide/runtime';
+import { getLocale, setLocale, locales } from '#lib/paraglide/runtime.js';
 
 // Set when the reader explicitly picks a language on this device, so a synced
 // account profile (see auth.#pullProfile) can't override that choice on the next

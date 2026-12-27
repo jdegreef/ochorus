@@ -1,18 +1,18 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { dailyHighlight, type DailyHighlight } from '$lib/dailyHighlight';
-	import { localDayNumber } from '$lib/dailyArticles';
-	import { libraryBooks } from '$lib/resumeBooks';
-	import { unslug } from '$lib/workTitles';
-	import { workPath } from '$lib/editionHref';
-	import { localizeHref } from '$lib/href';
-	import { getLang } from '$lib/lang.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { QUOTE_MAX } from '$lib/markAnchor';
+	import { dailyHighlight, type DailyHighlight } from '#lib/dailyHighlight.ts';
+	import { localDayNumber } from '#lib/dailyArticles.ts';
+	import { libraryBooks } from '#lib/resumeBooks.ts';
+	import { unslug } from '#lib/workTitles.ts';
+	import { workPath } from '#lib/editionHref.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { QUOTE_MAX } from '#lib/markAnchor.ts';
 
 	/**
 	 * One of the reader's own highlights, met again on the dashboard — a
-	 * different passage each day ($lib/dailyHighlight), as a card that opens
+	 * different passage each day (#lib/dailyHighlight), as a card that opens
 	 * the chapter it came from. Read from this device's marks on mount (the
 	 * sign-in sync keeps them whole, and fires `ochorus:sync` when it lands),
 	 * so it renders nothing until there is something to show. A book's title

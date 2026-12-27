@@ -1,6 +1,6 @@
-import { getAudienceShelf, getBookGuide, guideSlugs } from '$lib/library-public';
-import { getLang } from '$lib/lang.svelte';
-import { orNotFound } from '$lib/loadHelpers';
+import { getAudienceShelf, getBookGuide, guideSlugs } from '#lib/library-public.ts';
+import { getLang } from '#lib/lang.svelte.ts';
+import { orNotFound } from '#lib/loadHelpers.ts';
 import type { EntryGenerator, PageLoad } from './$types';
 
 // A printable leader's guide for a young-reader edition. Prerendered like the

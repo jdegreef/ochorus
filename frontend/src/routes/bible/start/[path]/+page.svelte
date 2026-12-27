@@ -1,17 +1,17 @@
 <script lang="ts">
-	import { SITE_URL } from '$lib/config';
-	import { breadcrumbLd, hreflangExact, itemList } from '$lib/seo';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import { BIBLE_PATH } from '$lib/bible';
-	import { BIBLE_PATHS, biblePathSteps, bibleStartPath } from '$lib/bibleHub';
-	import { bibleText, type BibleText } from '$lib/bibleLocales';
-	import { getLang } from '$lib/lang.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
+	import { SITE_URL } from '#lib/config.ts';
+	import { breadcrumbLd, hreflangExact, itemList } from '#lib/seo.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { BIBLE_PATH } from '#lib/bible.ts';
+	import { BIBLE_PATHS, biblePathSteps, bibleStartPath } from '#lib/bibleHub.ts';
+	import { bibleText, type BibleText } from '#lib/bibleLocales.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import Seo from '#lib/components/Seo.svelte';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
 
 	/**
 	 * One "Where to start" path on a page of its own: the hub's switcher shows

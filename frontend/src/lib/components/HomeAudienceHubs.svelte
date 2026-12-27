@@ -1,11 +1,11 @@
 <script lang="ts">
-	import { toBookTile, type CoverFace, type HubAudience } from '$lib/library-public';
-	import CoverStrip from '$lib/components/CoverStrip.svelte';
-	import { AUDIENCE_HUBS } from '$lib/audienceHub';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
+	import { toBookTile, type CoverFace, type HubAudience } from '#lib/library-public.ts';
+	import CoverStrip from '#lib/components/CoverStrip.svelte';
+	import { AUDIENCE_HUBS } from '#lib/audienceHub.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import Icon from '#lib/components/Icon.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
 
 	/**
 	 * The home page's way in to the young-reader hubs — one row card each,

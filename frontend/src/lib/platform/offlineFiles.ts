@@ -2,7 +2,7 @@
  * Where a downloaded book's pieces live on the phone, as paths relative to the
  * app's `offline/` folder (native.ts resolves that folder). Pure, so the rule
  * is testable without a device, and shared by both sides that need it: the
- * writer (native.ts) and the reader of image URLs ($lib/appOffline).
+ * writer (native.ts) and the reader of image URLs (#lib/appOffline).
  *
  * Only RELATIVE paths are ever recorded. The folder's absolute location is
  * asked for at each launch (`offlineFileBase`): on iOS the app's container
@@ -33,6 +33,6 @@ export function imageFile(path: string): string | null {
 export const offlineFileUrl = (base: string, file: string): string =>
 	`${base.replace(/\/+$/, '')}/${file.split('/').map(encodeURIComponent).join('/')}`;
 
-/** A downloaded font slice (`noto-sans-jp-12-400-normal.woff2`, $lib/cjkFonts):
+/** A downloaded font slice (`noto-sans-jp-12-400-normal.woff2`, #lib/cjkFonts):
  *  its @fontsource file name under `fonts/`. The web view loads it by URL. */
 export const fontFile = (file: string): string => `fonts/${file}`;

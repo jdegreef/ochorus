@@ -1,17 +1,17 @@
 <script lang="ts">
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { getLang } from '$lib/lang.svelte';
-	import { readingTime } from '$lib/reading';
-	import { splitEdition } from '$lib/edition';
-	import { shelfHref, type ShelfBook } from '$lib/bookshelf';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { readingTime } from '#lib/reading.ts';
+	import { splitEdition } from '#lib/edition.ts';
+	import { shelfHref, type ShelfBook } from '#lib/bookshelf.ts';
 	import { chapterMeter } from './WorkCard.svelte';
 	import BookCover from './BookCover.svelte';
 	import Icon from './Icon.svelte';
 	import ProgressBar from './ProgressBar.svelte';
 	import ShelfBookActions from './ShelfBookActions.svelte';
-	import { offlineBooks } from '$lib/offlineBooks.svelte';
-	import { dismissable } from '$lib/actions/dismissable';
+	import { offlineBooks } from '#lib/offlineBooks.svelte.ts';
+	import { dismissable } from '#lib/actions/dismissable.ts';
 
 	/**
 	 * One cell of a Bookshelf row: a strip of the case's back wall with the book

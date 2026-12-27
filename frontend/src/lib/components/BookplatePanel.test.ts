@@ -1,14 +1,14 @@
 import { flushSync, mount, unmount } from 'svelte';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import type { BookDetail } from '$lib/library-public';
+import type { BookDetail } from '#lib/library-public.ts';
 
 /**
  * The finish panel's bookplate: made out to the account's name; for a reader
  * signed out, left blank with an offer to sign in to keep it — the plate
  * itself is never withheld.
  */
-vi.mock('$lib/lang.svelte', () => ({ getLang: () => 'en' }));
-vi.mock('$lib/progress', () => ({
+vi.mock('#lib/lang.svelte.ts', () => ({ getLang: () => 'en' }));
+vi.mock('#lib/progress.ts', () => ({
 	getProgressRecord: () => ({ finished_at: Date.UTC(2026, 10, 11, 12) })
 }));
 const auth = vi.hoisted(() => ({
@@ -18,9 +18,9 @@ const auth = vi.hoisted(() => ({
 	user: null as { email: string } | null,
 	setDisplayName: () => {}
 }));
-vi.mock('$lib/auth.svelte', () => ({ auth }));
-vi.mock('$lib/signupSource', async (orig) => ({
-	...(await orig<typeof import('$lib/signupSource')>()),
+vi.mock('#lib/auth.svelte.ts', () => ({ auth }));
+vi.mock('#lib/signupSource.ts', async (orig) => ({
+	...(await orig<typeof import('#lib/signupSource.ts')>()),
 	seenOnView: () => ({})
 }));
 

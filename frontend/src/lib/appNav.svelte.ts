@@ -1,5 +1,5 @@
-import { browser } from '$app/environment';
-import { IS_APP } from '$lib/platform';
+import { browser } from '$app/env';
+import { IS_APP } from '#lib/platform/index.ts';
 
 /**
  * Finding your way around the INSTALLED app — the Capacitor build, or the
@@ -10,7 +10,7 @@ import { IS_APP } from '$lib/platform';
  *
  * Deliberately lean: it is on every page's critical path (the root layout,
  * TabBar, Breadcrumb). The history ledger behind Back / Forward
- * ($lib/appNavHistory) loads only where `enabled` — never in a browser tab,
+ * (#lib/appNavHistory) loads only where `enabled` — never in a browser tab,
  * which has its own Back.
  */
 

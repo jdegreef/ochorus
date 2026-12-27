@@ -1,14 +1,14 @@
 <script lang="ts">
-	import { GLOSSARY_TERMS_INDEXED } from '$lib/thinPages';
-	import { SITE_URL } from '$lib/config';
-	import { jsonLd, breadcrumbLd, hreflangFor, absUrl } from '$lib/seo';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import { definitionOf, glossaryHref, headOf, relatedTerms, titleCase, wordFamily } from '$lib/glossary';
-	import type { WordPassage, WordVerse } from '$lib/library-public';
-	import Portrait from '$lib/components/Portrait.svelte';
-	import { i18n } from '$lib/i18n.svelte';
+	import { GLOSSARY_TERMS_INDEXED } from '#lib/thinPages.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { jsonLd, breadcrumbLd, hreflangFor, absUrl } from '#lib/seo.ts';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import { definitionOf, glossaryHref, headOf, relatedTerms, titleCase, wordFamily } from '#lib/glossary.ts';
+	import type { WordPassage, WordVerse } from '#lib/library-public.ts';
+	import Portrait from '#lib/components/Portrait.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	let { data } = $props();
 	const t = i18n.t;

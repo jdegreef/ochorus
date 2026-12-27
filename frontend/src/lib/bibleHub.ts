@@ -1,7 +1,7 @@
 /**
  * The /bible hub's own data and the helpers only its pages draw with: the
  * canon strip, the chapter picker, "Where to start" and its paths, and the
- * "Passages on…" row. Apart from $lib/bible (which the root layout imports for
+ * "Passages on…" row. Apart from #lib/bible (which the root layout imports for
  * the chrome), so the hub's prose, in every hub locale, loads with the hub
  * rather than with every page.
  */
@@ -14,17 +14,17 @@ import {
 	divisionOf,
 	type CanonSlot,
 	type CanonTestament
-} from '$lib/bible';
-import { canonIn, canonName, chapterLabel } from '$lib/bibleNames';
-import { bibleText, type BibleText } from '$lib/bibleLocales';
-import { bookChapterPath } from '$lib/reading-schema';
+} from '#lib/bible.ts';
+import { canonIn, canonName, chapterLabel } from '#lib/bibleNames.ts';
+import { bibleText, type BibleText } from '#lib/bibleLocales.ts';
+import { bookChapterPath } from '#lib/reading-schema.ts';
 
 /**
  * The hub's canon strip: ALL 66 books in canonical order, by testament and
  * division, each slot holding the library's edition or null. Unlike
  * `groupBible`, nothing is dropped — the strip's point is the whole shape of the
  * canon, with the books a language lacks shown as gaps. The names are the
- * canon's short names in `lang` ($lib/bibleNames).
+ * canon's short names in `lang` (#lib/bibleNames).
  */
 export function canonStrip<
 	T extends { series_position?: number | null; word_count?: number | null; chapter_count?: number }
@@ -614,5 +614,5 @@ export function biblePathSteps<
 	});
 }
 
-// The paths' own pages: in $lib/bible, so a page can link one cheaply.
-export { BIBLE_START_PATH, bibleStartPath } from '$lib/bibleStart';
+// The paths' own pages: in #lib/bible, so a page can link one cheaply.
+export { BIBLE_START_PATH, bibleStartPath } from '#lib/bibleStart.ts';

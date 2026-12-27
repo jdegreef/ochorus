@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { i18n } from '$lib/i18n.svelte';
-	import { customShelves } from '$lib/customShelves.svelte';
-	import { dismissable } from '$lib/actions/dismissable';
-	import { menuShift } from '$lib/menuShift';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { customShelves } from '#lib/customShelves.svelte.ts';
+	import { dismissable } from '#lib/actions/dismissable.ts';
+	import { menuShift } from '#lib/menuShift.ts';
 	import Icon from './Icon.svelte';
 	import ShelfPicker from './ShelfPicker.svelte';
 

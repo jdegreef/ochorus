@@ -1,59 +1,59 @@
 <script lang="ts">
-	import { hubPath } from '$lib/hubs';
-	import { resumeOrderOf } from '$lib/reading-schema';
-	import { chapterPath } from '$lib/editionHref';
-	import { readerBookmark } from '$lib/readerBookmark.svelte';
-	import FloatingBookmark from '$lib/components/FloatingBookmark.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
+	import { hubPath } from '#lib/hubs.ts';
+	import { resumeOrderOf } from '#lib/reading-schema.ts';
+	import { chapterPath } from '#lib/editionHref.ts';
+	import { readerBookmark } from '#lib/readerBookmark.svelte.ts';
+	import FloatingBookmark from '#lib/components/FloatingBookmark.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
 	import {
 		type AuthorDetail,
 		type AuthorBio,
 		listAuthors,
 		formatLifespan,
 		hasOwnContent
-	} from '$lib/library-public';
-	import { SITE_URL } from '$lib/config';
-	import { cssString } from '$lib/cssString';
-	import { absUrl, jsonLd, breadcrumbLd, faqPage, hreflangAll, hreflangExact, stripHtml, truncateMeta, itemList, topicThings, personId } from '$lib/seo';
-	import { i18n } from '$lib/i18n.svelte';
-	import { firstSentence } from '$lib/firstSentence';
-	import { smartQuotes } from '$lib/smartQuotes';
-	import { readingTime, readingMinutes } from '$lib/reading';
-	import { foldBio } from '$lib/bioFold';
-	import { scrollSpy, realignHashOnMeasure, subnavOffset } from '$lib/scrollSpy.svelte';
-	import { tabStrip } from '$lib/actions/tabStrip';
-	import { localizeHref } from '$lib/href';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
-	import { scopedSearchHref } from '$lib/searchState';
-	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH } from '$lib/coverArt';
-	import { authorCardUrl } from '$lib/authorCard';
-	import AuthorHero from '$lib/components/AuthorHero.svelte';
-	import AuthorCandle from '$lib/components/AuthorCandle.svelte';
-	import { listen } from '$lib/listen.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { page } from '$app/stores';
-	import { readerPrefs } from '$lib/readerPrefs.svelte';
-	import { readerUi } from '$lib/readerUi.svelte';
-	import FocusExit from '$lib/components/FocusExit.svelte';
-	import { BIO_CHAPTER_ORDER } from '$lib/reading-schema';
-	import BookCard from '$lib/components/BookCard.svelte';
-	import PersonCard from '$lib/components/PersonCard.svelte';
-	import ArticleLinkCard from '$lib/components/ArticleLinkCard.svelte';
-	import FavoriteButton from '$lib/components/FavoriteButton.svelte';
-	import ShareButton from '$lib/components/ShareButton.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import LifeTimeline from '$lib/components/LifeTimeline.svelte';
-	import Reader from '$lib/components/Reader.svelte';
-	import ReaderControls from '$lib/components/ReaderControls.svelte';
-	import SermonCard from '$lib/components/SermonCard.svelte';
-	import EmptyState from '$lib/components/EmptyState.svelte';
+	} from '#lib/library-public.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { cssString } from '#lib/cssString.ts';
+	import { absUrl, jsonLd, breadcrumbLd, faqPage, hreflangAll, hreflangExact, stripHtml, truncateMeta, itemList, topicThings, personId } from '#lib/seo.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { firstSentence } from '#lib/firstSentence.ts';
+	import { smartQuotes } from '#lib/smartQuotes.ts';
+	import { readingTime, readingMinutes } from '#lib/reading.ts';
+	import { foldBio } from '#lib/bioFold.ts';
+	import { scrollSpy, realignHashOnMeasure, subnavOffset } from '#lib/scrollSpy.svelte.ts';
+	import { tabStrip } from '#lib/actions/tabStrip.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
+	import { scopedSearchHref } from '#lib/searchState.ts';
+	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH } from '#lib/coverArt.ts';
+	import { authorCardUrl } from '#lib/authorCard.ts';
+	import AuthorHero from '#lib/components/AuthorHero.svelte';
+	import AuthorCandle from '#lib/components/AuthorCandle.svelte';
+	import { listen } from '#lib/listen.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { page } from '$app/state';
+	import { readerPrefs } from '#lib/readerPrefs.svelte.ts';
+	import { readerUi } from '#lib/readerUi.svelte.ts';
+	import FocusExit from '#lib/components/FocusExit.svelte';
+	import { BIO_CHAPTER_ORDER } from '#lib/reading-schema.ts';
+	import BookCard from '#lib/components/BookCard.svelte';
+	import PersonCard from '#lib/components/PersonCard.svelte';
+	import ArticleLinkCard from '#lib/components/ArticleLinkCard.svelte';
+	import FavoriteButton from '#lib/components/FavoriteButton.svelte';
+	import ShareButton from '#lib/components/ShareButton.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import LifeTimeline from '#lib/components/LifeTimeline.svelte';
+	import Reader from '#lib/components/Reader.svelte';
+	import ReaderControls from '#lib/components/ReaderControls.svelte';
+	import SermonCard from '#lib/components/SermonCard.svelte';
+	import EmptyState from '#lib/components/EmptyState.svelte';
 	import { onMount, tick } from 'svelte';
-	import { holdFlag, READING_FLAG } from '$lib/presenceFlag';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import ProgressBar from '$lib/components/ProgressBar.svelte';
-	import { allProgress, isFinished } from '$lib/progress';
-	import type { BookSummary } from '$lib/library-public';
+	import { holdFlag, READING_FLAG } from '#lib/presenceFlag.ts';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import ProgressBar from '#lib/components/ProgressBar.svelte';
+	import { allProgress, isFinished } from '#lib/progress.ts';
+	import type { BookSummary } from '#lib/library-public.ts';
 
 	// A page of reading text is open — here, only with a life to read (the
 	// reader's Aa mounts on the same condition). app.css CANDLELIGHT.
@@ -108,7 +108,7 @@
 		author: author.name,
 		book: t('bios.eyebrow'),
 		chapter: '',
-		url: $page.url.href
+		url: page.url.href
 	});
 
 	const years = $derived(
@@ -370,7 +370,7 @@
 
 	// The biography's opening (design #14): about three paragraphs, then
 	// "Continue reading the biography", which opens the rest in place. See
-	// $lib/bioFold — the rest stays in the HTML, only hidden. Opened per
+	// #lib/bioFold — the rest stays in the HTML, only hidden. Opened per
 	// author (client navigation between authors reuses this component, and the
 	// next life should open on its own opening). A `?p=` deep link (a Notebook
 	// highlight) points into the text, so it opens — on every navigation, not
@@ -383,7 +383,7 @@
 	const openBio = () => (bioOpenFor = author.slug);
 	const bioFolded = $derived(bioFold.folded && bioOpenFor !== author.slug && !readerUi.focus);
 	$effect(() => {
-		if ($page.url.searchParams.get('p')) openBio();
+		if (page.url.searchParams.get('p')) openBio();
 	});
 	// "Continue reading" unmounts itself: hand focus to the first paragraph it
 	// revealed, so a keyboard or screen-reader user carries on from there

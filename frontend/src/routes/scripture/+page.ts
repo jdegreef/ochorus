@@ -1,4 +1,4 @@
-import { listScriptureHub, type ScripturePageEntry } from '$lib/library-public';
+import { listScriptureHub, type ScripturePageEntry } from '#lib/library-public.ts';
 import type { PageLoad } from './$types';
 
 // The hub for the scripture graph, and the reason its pages are not orphans: a

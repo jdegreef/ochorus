@@ -1,23 +1,23 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
-	import SermonCard from '$lib/components/SermonCard.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import { canonName, chapterLabel } from '$lib/bibleNames';
-	import { bibleIn } from '$lib/bibleLocales';
-	import { SITE_URL } from '$lib/config';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import type { SermonSummary } from '$lib/library-public';
-	import { bookChapterPath } from '$lib/reading-schema';
-	import { breadcrumbLd, collectionPage, hreflangFor } from '$lib/seo';
-	import { bibleBookSlug, sermonsOnGroups, sermonsOnPath } from '$lib/sermonsOn';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
+	import SermonCard from '#lib/components/SermonCard.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import { canonName, chapterLabel } from '#lib/bibleNames.ts';
+	import { bibleIn } from '#lib/bibleLocales.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import type { SermonSummary } from '#lib/library-public.ts';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
+	import { breadcrumbLd, collectionPage, hreflangFor } from '#lib/seo.ts';
+	import { bibleBookSlug, sermonsOnGroups, sermonsOnPath } from '#lib/sermonsOn.ts';
 
 	const t = i18n.t;
 
 	/**
-	 * Sermons on one book of the Bible (/sermons/on/<book>/, $lib/sermonsOn):
+	 * Sermons on one book of the Bible (/sermons/on/<book>/, #lib/sermonsOn):
 	 * the sermons shelf's book facet as a page of its own, grouped by chapter,
 	 * with a way into the book's text and to the other books' pages. A leaf
 	 * page in the hub pages' anatomy (breadcrumb, eyebrow, h1, counts, lede).

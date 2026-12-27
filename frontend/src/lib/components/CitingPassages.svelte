@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { bookChapterPath } from '$lib/reading-schema';
-	import type { CitingPassage } from '$lib/library-public';
-	import { markSnippet } from '$lib/highlight';
-	import { i18n } from '$lib/i18n.svelte';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
+	import type { CitingPassage } from '#lib/library-public.ts';
+	import { markSnippet } from '#lib/highlight.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	const t = i18n.t;
 

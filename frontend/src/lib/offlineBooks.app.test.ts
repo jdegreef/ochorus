@@ -2,7 +2,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 // This file runs the downloads as the native app's bundle sees them: no
 // service worker, so a download goes to the phone's storage (the platform
-// functions, stood in for here) and is read back by $lib/appOffline. The rest
+// functions, stood in for here) and is read back by #lib/appOffline. The rest
 // of the suite runs the website's (vitest.config.ts pins `__APP__` to false).
 const p = vi.hoisted(() => ({
 	files: new Map<string, string>(),
@@ -83,7 +83,7 @@ describe('downloading in the app', () => {
 		expect(offlineBooks.supported).toBe(true);
 	});
 
-	it('stores each response under the path $lib/api requests it by', async () => {
+	it('stores each response under the path #lib/api requests it by', async () => {
 		stubApi();
 		expect(await offlineBooks.download(book('en'))).toBe(true);
 		const keys = [
@@ -201,7 +201,7 @@ describe('downloading in the app', () => {
 	});
 });
 
-describe('reading a download in the app ($lib/api)', () => {
+describe('reading a download in the app (#lib/api)', () => {
 	const key = bookApiPath('humility', 'en');
 
 	async function downloaded() {
@@ -287,7 +287,7 @@ describe('reading a download in the app ($lib/api)', () => {
 	});
 });
 
-describe('downloaded images in the app ($lib/assetUrl)', () => {
+describe('downloaded images in the app (#lib/assetUrl)', () => {
 	it('loads a saved picture from the phone, anything else from the website', async () => {
 		stubApi();
 		await appOfflineReady();

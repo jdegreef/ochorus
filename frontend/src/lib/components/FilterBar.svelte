@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
-	import { mediaFlag } from '$lib/mediaFlag.svelte';
-	import { SHORT_TOUCH } from '$lib/breakpoints';
+	import { mediaFlag } from '#lib/mediaFlag.svelte.ts';
+	import { SHORT_TOUCH } from '#lib/breakpoints.ts';
 
 	/**
 	 * A shelf's controls, pinned under the app nav so they come WITH you down a

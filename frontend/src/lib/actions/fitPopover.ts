@@ -1,4 +1,4 @@
-import { HEADER_OFFSET, popoverPlacement } from '$lib/reading';
+import { HEADER_OFFSET, popoverPlacement } from '#lib/reading.ts';
 
 /** The line a reading popover hangs from: its bottom edge in page coordinates
  *  (what the popover stores keep) and its height. */

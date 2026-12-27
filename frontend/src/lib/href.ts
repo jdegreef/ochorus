@@ -1,5 +1,5 @@
-import { localizeHref as paraglideLocalizeHref } from '$lib/paraglide/runtime';
-import { isSlashedPath } from '$lib/canonicalRedirect';
+import { localizeHref as paraglideLocalizeHref } from '#lib/paraglide/runtime.js';
+import { isSlashedPath } from '#lib/canonicalRedirect.ts';
 
 /**
  * Trailing-slash-correct link building.

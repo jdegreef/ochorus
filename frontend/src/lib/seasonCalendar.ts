@@ -348,7 +348,7 @@ const shelves = new Map<string, Promise<Shelf>>();
 const doorSermons = (entries: readonly CalendarEntry[]): Set<string> =>
 	new Set(entries.flatMap((e) => [e.reading, e.alt].flatMap((r) => (r?.kind === 'sermon' ? [r.slug] : []))));
 
-/** A stored shelf ($lib/todaySnapshot) as `resolveDoors` reads it. */
+/** A stored shelf (#lib/todaySnapshot) as `resolveDoors` reads it. */
 export const shelfFrom = (s: SnapshotShelf): Shelf => ({
 	sermons: new Map(s.sermons.map((x) => [x.slug, x])),
 	books: new Map(s.books.map((b) => [b.slug, b]))

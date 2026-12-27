@@ -1,15 +1,15 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
 	import { onMount } from 'svelte';
-	import { todaysPlan, type PlanToday } from '$lib/todaysPlan';
-	import { getLang } from '$lib/lang.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
+	import { todaysPlan, type PlanToday } from '#lib/todaysPlan.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
 
 	/**
 	 * "Today's reading" — the next unread day of the reader's most recently
 	 * started plan, or the first plan as an invitation to start
-	 * (`$lib/todaysPlan`). Fetched CLIENT-SIDE (not in the page load): the
+	 * (`#lib/todaysPlan`). Fetched CLIENT-SIDE (not in the page load): the
 	 * homepage is prerendered, and this block is personal — baking it at build
 	 * time would show every visitor the same non-personal state and require the
 	 * plans API during the web build. Renders nothing until loaded, and nothing

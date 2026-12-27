@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { BLESSINGS } from './benediction.generated';
 import { blessingBible, blessingFor, SEASON_BLESSING, type BlessingKey } from './benediction';
 import { bibleCredit } from './bibleCredit';
-import { locales } from '$lib/paraglide/runtime';
+import { locales } from '#lib/paraglide/runtime.js';
 
 const KEYS: BlessingKey[] = ['aaronic', 'hope', 'keep', 'shepherd', 'grace'];
 const table = BLESSINGS as unknown as Record<string, Record<string, { book: string; passage: string; text: string }>>;

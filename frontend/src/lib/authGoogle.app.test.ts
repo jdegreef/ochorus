@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 
 /**
  * Google sign-in in the Android app: the phone's own Google account sheet
- * ($lib/platform's googleIdToken) hands back an ID token, traded with Supabase
+ * (#lib/platform's googleIdToken) hands back an ID token, traded with Supabase
  * exactly as One Tap's credential is. authApp.app.test.ts covers iOS, where
  * Google stays off.
  */

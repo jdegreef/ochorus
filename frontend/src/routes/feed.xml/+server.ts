@@ -1,7 +1,7 @@
-import { SITE_URL } from '$lib/config';
-import { FEED_EPOCH, isoOrEpoch } from '$lib/feedDate';
-import { listArticles, listBooks, listSermons } from '$lib/library-public';
-import { xmlEscape as xml } from '$lib/xml';
+import { SITE_URL } from '#lib/config.ts';
+import { FEED_EPOCH, isoOrEpoch } from '#lib/feedDate.ts';
+import { listArticles, listBooks, listSermons } from '#lib/library-public.ts';
+import { xmlEscape as xml } from '#lib/xml.ts';
 
 export const prerender = true;
 

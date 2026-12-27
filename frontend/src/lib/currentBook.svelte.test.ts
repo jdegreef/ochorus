@@ -3,7 +3,7 @@ import type { BookSummary } from './library-public';
 import { PROGRESS_KEY } from './reading-schema';
 
 const listBooks = vi.hoisted(() => vi.fn());
-vi.mock('$lib/library-public', async (importOriginal) => ({
+vi.mock('#lib/library-public.ts', async (importOriginal) => ({
 	...(await importOriginal<typeof import('./library-public')>()),
 	listBooks
 }));

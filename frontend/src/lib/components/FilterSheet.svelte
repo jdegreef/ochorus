@@ -1,8 +1,8 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
-	import { mediaFlag } from '$lib/mediaFlag.svelte';
-	import DrawerShell from '$lib/components/DrawerShell.svelte';
-	import { i18n } from '$lib/i18n.svelte';
+	import { mediaFlag } from '#lib/mediaFlag.svelte.ts';
+	import DrawerShell from '#lib/components/DrawerShell.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	/**
 	 * A shelf's phone filters: the "Filters" button that sits beside the search

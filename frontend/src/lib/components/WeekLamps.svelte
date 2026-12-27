@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { weekLamps } from '$lib/heatmap';
-	import { FLAME_PATH } from '$lib/flamePath';
+	import { weekLamps } from '#lib/heatmap.ts';
+	import { FLAME_PATH } from '#lib/flamePath.ts';
 
 	/**
 	 * This week as seven small oil lamps, from the reader's own first day of the

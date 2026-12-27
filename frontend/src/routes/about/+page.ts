@@ -1,6 +1,6 @@
-import { building } from '$app/environment';
-import { readHomeSnapshot } from '$lib/homeSnapshot';
-import { getLang } from '$lib/lang.svelte';
+import { building } from '$app/env';
+import { readHomeSnapshot } from '#lib/homeSnapshot.ts';
+import { getLang } from '#lib/lang.svelte.ts';
 import type { PageLoad } from './$types';
 
 // The library's totals for the stats band — the home page's own snapshot, so

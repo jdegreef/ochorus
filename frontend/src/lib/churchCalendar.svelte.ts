@@ -1,10 +1,10 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { getLang } from './lang.svelte';
 import { storageHealth } from './storageHealth.svelte';
 import { defaultTradition, TRADITIONS, type Tradition } from './liturgical';
 
 /**
- * The reader's church calendar ($lib/liturgical `Tradition`): the one their
+ * The reader's church calendar (#lib/liturgical `Tradition`): the one their
  * language's readers mostly keep, unless they chose another in Settings. One
  * choice for the device, kept apart from the language so a Russian reader who
  * keeps the Western calendar (or an Arabic-reading Copt who keeps 7 January)

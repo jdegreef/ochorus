@@ -1,6 +1,6 @@
 /**
  * The reader's place on a journey map (`journeyMaps.ts`), from the reading
- * position this device already keeps (`$lib/progress`, read by the book page),
+ * position this device already keeps (`#lib/progress`, read by the book page),
  * and the road drawn through the stops. Pure, so both are tested beside it.
  */
 

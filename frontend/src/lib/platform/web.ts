@@ -1,5 +1,5 @@
 /**
- * The website's side of each $lib/platform function: plain browser APIs. The
+ * The website's side of each #lib/platform function: plain browser APIs. The
  * app's side is ./native.ts. index.ts picks one by `IS_APP`.
  */
 
@@ -52,7 +52,7 @@ export async function openExternal(url: string): Promise<void> {
 /*
  * Downloaded books' files on the phone (native.ts). The website keeps its
  * downloads in the Cache API, served by the service worker
- * ($lib/offlineBooks), so it stores nothing here.
+ * (#lib/offlineBooks), so it stores nothing here.
  */
 export async function offlineReadText(_file: string): Promise<string | null> {
 	return null;

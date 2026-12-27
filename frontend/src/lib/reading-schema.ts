@@ -51,24 +51,24 @@ export const PACE_KEY = 'ochorus:reading-pace';
 // wiped on sign-out like the rest. See readingTime.svelte.ts.
 export const SESSION_KEY = 'ochorus:reading-session';
 // Device-local, never synced: what "Continue reading" needs to draw at
-// hydration instead of after a round-trip (see `$lib/resumeBooks`) — the
+// hydration instead of after a round-trip (see `#lib/resumeBooks`) — the
 // summaries of the books the reader has in progress, AND which in-progress
 // books and sermons each language lacks. Named for books, its first contents;
 // kept rather than renamed, since a new key would orphan every reader's copy
 // of this one outside the sign-out wipe. It says what someone is reading, so
 // it is wiped on sign-out with the rest.
 export const RESUME_BOOKS_KEY = 'ochorus:resume-books';
-// The reader's "Whose words?" results, by local date (see $lib/quoteGame).
+// The reader's "Whose words?" results, by local date (see #lib/quoteGame).
 // Device-local, never synced, like the pace — but it says what someone has
 // played and guessed, so it is wiped on sign-out with the rest.
 export const QUOTE_GAME_KEY = 'ochorus:whose-words';
 // New to the Faith's first-week ticks and the words it has learned
-// ($lib/newFaithSteps). Device-local, never synced, but they say what someone
+// (#lib/newFaithSteps). Device-local, never synced, but they say what someone
 // has done, so wiped on sign-out too.
 export const NEW_FAITH_STEPS_KEY = 'ochorus:new-faith-steps';
 export const NEW_FAITH_WORDS_KEY = 'ochorus:new-faith-words';
 // The day they believed, the milestones already celebrated and who sent them
-// the page ($lib/newFaithLife). Device-local and personal: wiped on sign-out.
+// the page (#lib/newFaithLife). Device-local and personal: wiped on sign-out.
 export const NEW_FAITH_LIFE_KEY = 'ochorus:new-faith-life';
 // Legacy device-local sermon stores, folded into MARKS_KEY / ANCHOR_KEY under
 // `sermon:`-prefixed keys when sermons joined the synced reading layer
@@ -270,7 +270,7 @@ export interface Mark {
 	/**
 	 * The text this segment covered when it was made (first QUOTE_MAX chars) —
 	 * how it is found again after a repair shifts the chapter's text. Absent on
-	 * marks made before this was stored. See `$lib/markAnchor`.
+	 * marks made before this was stored. See `#lib/markAnchor`.
 	 */
 	q?: string;
 }

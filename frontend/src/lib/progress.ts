@@ -1,4 +1,4 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { readingSync } from './readingSync';
 import { readingActivity } from './readingActivity.svelte';
 import { storageHealth } from './storageHealth.svelte';

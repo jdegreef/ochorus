@@ -53,7 +53,7 @@ export const ERAS: Era[] = [
  * apart, and that is the rule rather than a slip.
  *
  * Values sit in the same register as the topic
- * palette in $lib/emblems — used only through color-mix() for tints and icon
+ * palette in #lib/emblems — used only through color-mix() for tints and icon
  * colour, never as body text, so contrast holds in both themes.
  */
 export const ERA_HUE: Record<EraId, string> = {

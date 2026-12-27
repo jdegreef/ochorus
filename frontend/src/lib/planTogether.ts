@@ -10,9 +10,10 @@
  * tested apart from the page.
  *
  * A leader may also turn on the group's TOTALS ("7 of 12 have read Day 4"):
- * the link then carries a group code too (`&group=…`, $lib/readingGroups),
+ * the link then carries a group code too (`&group=…`, #lib/readingGroups),
  * and readers who choose to be counted are — as numbers, never by name.
  */
+import type { ReadonlyURLSearchParams } from '$app/state';
 import { READING_DAYS, parseIsoDay, schedulePlan, type ReadingDays } from './planSchedule';
 import { localToday } from './streak';
 
@@ -35,7 +36,7 @@ export const isGroupCode = (s: unknown): s is string => typeof s === 'string' &&
 
 /** A link's group, or null when it carries none (or a malformed one). An
  *  unknown reading-days rule reads as daily rather than voiding the invite. */
-export function togetherFromQuery(params: URLSearchParams): Together | null {
+export function togetherFromQuery(params: ReadonlyURLSearchParams): Together | null {
 	const start = params.get(START) ?? '';
 	if (!parseIsoDay(start)) return null;
 	const days = params.get(DAYS);

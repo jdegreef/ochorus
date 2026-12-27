@@ -1,16 +1,16 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
-	import Emblem from '$lib/components/Emblem.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import { SITE_URL } from '$lib/config';
-	import { FOR_CHROME } from '$lib/forChrome';
-	import { FOR_EYEBROW, FOR_INDEX, FOR_LINKS, FOR_LOCALES, forIndexPath, forLabel, forLocale, forPath } from '$lib/forLinks';
-	import { FOR_META, forIndexCard, forPhrase, forTagline } from '$lib/forMeta';
-	import { lang } from '$lib/lang.svelte';
-	import { track } from '$lib/analytics';
-	import { PICKER_GOALS, pickerHref, type ForGoal } from '$lib/forPicker';
-	import { FOR_EVENT } from '$lib/forSections';
-	import { collectionPage, hreflangFor } from '$lib/seo';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import Emblem from '#lib/components/Emblem.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import { SITE_URL } from '#lib/config.ts';
+	import { FOR_CHROME } from '#lib/forChrome.ts';
+	import { FOR_EYEBROW, FOR_INDEX, FOR_LINKS, FOR_LOCALES, forIndexPath, forLabel, forLocale, forPath } from '#lib/forLinks.ts';
+	import { FOR_META, forIndexCard, forPhrase, forTagline } from '#lib/forMeta.ts';
+	import { lang } from '#lib/lang.svelte.ts';
+	import { track } from '#lib/analytics.ts';
+	import { PICKER_GOALS, pickerHref, type ForGoal } from '#lib/forPicker.ts';
+	import { FOR_EVENT } from '#lib/forSections.ts';
+	import { collectionPage, hreflangFor } from '#lib/seo.ts';
 
 	/**
 	 * Who Ochorus is for: one card per "Ochorus for …" page, each in its group's
@@ -20,7 +20,7 @@
 	 *
 	 * Above the cards, two questions do the sorting for a visitor who would
 	 * rather not read nine: who they read with, then what they want to do —
-	 * and one link to that page's section that does it ($lib/forPicker).
+	 * and one link to that page's section that does it (#lib/forPicker).
 	 */
 	const locale = $derived(forLocale(lang.current));
 	const c = $derived(FOR_CHROME[locale]);

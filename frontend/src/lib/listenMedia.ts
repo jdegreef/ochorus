@@ -16,7 +16,7 @@
  * Android's app web view has no `navigator.mediaSession` at all. See the
  * "Listen outside the page" note in MOBILE.md for the per-platform picture.
  */
-import { assetUrl } from '$lib/assetUrl';
+import { assetUrl } from '#lib/assetUrl.ts';
 
 /** What Listen is reading, as the OS should name it. Image paths are SITE
  *  paths (`/covers/…`, `/og/…`); they are resolved for the app here. */

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { CONTACT_EMAIL, SITE_URL } from '$lib/config';
+	import { CONTACT_EMAIL, SITE_URL } from '#lib/config.ts';
 	import {
 		OG_LOCALES,
 		WEBSITE_ID,
@@ -8,19 +8,19 @@
 		hreflangTag,
 		organizationLd,
 		publisherLd
-	} from '$lib/seo';
-	import { getLocale } from '$lib/paraglide/runtime';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import { lang } from '$lib/lang.svelte';
-	import { homeShareCardUrl } from '$lib/homeShareCard';
+	} from '#lib/seo.ts';
+	import { getLocale } from '#lib/paraglide/runtime.js';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { lang } from '#lib/lang.svelte.ts';
+	import { homeShareCardUrl } from '#lib/homeShareCard.ts';
 	import { onMount } from 'svelte';
-	import { auth } from '$lib/auth.svelte';
-	import HomeMarketing from '$lib/components/HomeMarketing.svelte';
-	import HomeDashboard from '$lib/components/HomeDashboard.svelte';
-	import { editionHref } from '$lib/editionHref';
-	import { newestFirst, readOfflineList } from '$lib/offlineList';
-	import { pwa } from '$lib/pwa.svelte';
+	import { auth } from '#lib/auth.svelte.ts';
+	import HomeMarketing from '#lib/components/HomeMarketing.svelte';
+	import HomeDashboard from '#lib/components/HomeDashboard.svelte';
+	import { editionHref } from '#lib/editionHref.ts';
+	import { newestFirst, readOfflineList } from '#lib/offlineList.ts';
+	import { pwa } from '#lib/pwa.svelte.ts';
 
 	let { data } = $props();
 
@@ -36,7 +36,7 @@
 			name: 'Ochorus',
 			url: `${SITE_URL}/`,
 			// The same organisation every book, chapter and sermon names as
-			// publisher — one entity, linked by @id ($lib/seo publisherLd).
+			// publisher — one entity, linked by @id (#lib/seo publisherLd).
 			publisher: publisherLd()
 			// No SearchAction: Google retired the sitelinks search box it fed
 			// (Nov 2024), and its target, /search?q=, is disallowed in robots.txt
@@ -45,7 +45,7 @@
 		{
 			'@context': 'https://schema.org',
 			// The full entity (founding, address, languages, sameAs) lives here
-			// and on /about; other pages name it by @id ($lib/seo).
+			// and on /about; other pages name it by @id (#lib/seo).
 			...organizationLd(t('home.qa.whatA'), CONTACT_EMAIL)
 		}
 	]);

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { BookSummary, Hub } from '$lib/library-public';
+import type { BookSummary, Hub } from '#lib/library-public.ts';
 import {
 	BOOK_HUB_FLOOR,
 	eraBooks,

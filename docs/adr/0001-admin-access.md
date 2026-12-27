@@ -103,7 +103,7 @@ not a table — the rows are the truth.
 ## Frontend navigation (Phase 1, PR2)
 
 The admin rail (`routes/admin/+layout.svelte`) shows only the sections a user's
-grants open, via `auth.can(capability)` (the pure mirror in `$lib/adminAccess.ts`;
+grants open, via `auth.can(capability)` (the pure mirror in `#lib/adminAccess.ts`;
 UX only — the API still authorises every request). The "Admin" entry link is
 gated on `auth.hasAdminAccess` (super **or** any grant), not `is_admin` (which is
 super-only), so scoped grantees can reach the area.

@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import * as m from '$lib/paraglide/messages.js';
-	import type { SeriesSummary } from '$lib/library-public';
-	import { bookProgressReader } from '$lib/progress';
+	import * as m from '#lib/paraglide/messages.js';
+	import type { SeriesSummary } from '#lib/library-public.ts';
+	import { bookProgressReader } from '#lib/progress.ts';
 	import {
 		nextInSeries,
 		seriesCardProgressLabel,
@@ -12,14 +12,14 @@
 		seriesOrder,
 		numeral,
 		volumeLabel
-	} from '$lib/series';
-	import { contentLang, readingMinutes } from '$lib/reading';
-	import { getLang, localeName } from '$lib/lang.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { seriesMeta } from '$lib/emblemNames';
-	import { UNNUMBERED_SERIES } from '$lib/coverStyles';
-	import { seriesAges } from '$lib/series';
+	} from '#lib/series.ts';
+	import { contentLang, readingMinutes } from '#lib/reading.ts';
+	import { getLang, localeName } from '#lib/lang.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { seriesMeta } from '#lib/emblemNames.ts';
+	import { UNNUMBERED_SERIES } from '#lib/coverStyles.ts';
+	import { seriesAges } from '#lib/series.ts';
 	import SeriesSegments from './SeriesSegments.svelte';
 	import ShelfCard from './ShelfCard.svelte';
 	import Arrow from './Arrow.svelte';

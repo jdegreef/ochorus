@@ -7,12 +7,12 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
  */
 // Static and dynamic public env share one test module (vitest.config.ts), so
 // the static API base the api module reads has to be here too.
-vi.mock('$env/dynamic/public', () => ({
-	PUBLIC_API_BASE_URL: '',
-	env: { PUBLIC_GOOGLE_CLIENT_ID: 'test-client.apps.googleusercontent.com' }
+vi.mock('$app/env/public', async (original) => ({
+	...(await original<object>()),
+	PUBLIC_GOOGLE_CLIENT_ID: 'test-client.apps.googleusercontent.com'
 }));
 const auth = vi.hoisted(() => ({ signInWithGoogleIdToken: vi.fn().mockResolvedValue(null) }));
-vi.mock('$lib/auth.svelte', () => ({ auth }));
+vi.mock('#lib/auth.svelte.ts', () => ({ auth }));
 
 const { makeNonce } = await import('./nonce');
 const { ONE_TAP_ENABLED, oneTapAllowedOn, promptOneTap, signInWithCredential } =

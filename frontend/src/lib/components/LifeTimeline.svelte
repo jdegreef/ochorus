@@ -12,7 +12,7 @@
 	 * Pure computation from the props — renders nothing without at least the two
 	 * years.
 	 */
-	import type { Milestone } from '$lib/library-public';
+	import type { Milestone } from '#lib/library-public.ts';
 
 	interface Props {
 		birthYear: number | null;

@@ -1,21 +1,21 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import type { AudienceShelf, BookSummary, SeriesSummary } from '$lib/library-public';
-	import { hubBooks } from '$lib/audienceHub';
-	import { allProgress, bookProgressReader, bookReadTimes } from '$lib/progress';
-	import { isFinishedNow, resumeOrderOf } from '$lib/reading-schema';
-	import { chapterPath } from '$lib/editionHref';
+	import type { AudienceShelf, BookSummary, SeriesSummary } from '#lib/library-public.ts';
+	import { hubBooks } from '#lib/audienceHub.ts';
+	import { allProgress, bookProgressReader, bookReadTimes } from '#lib/progress.ts';
+	import { isFinishedNow, resumeOrderOf } from '#lib/reading-schema.ts';
+	import { chapterPath } from '#lib/editionHref.ts';
 	import {
 		seriesCardProgressLabel,
 		seriesToContinue,
 		splitSeriesTitle,
 		type BookStage
-	} from '$lib/series';
-	import { seriesMeta } from '$lib/emblemNames';
-	import { contentLang } from '$lib/reading';
-	import { getLang } from '$lib/lang.svelte';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
+	} from '#lib/series.ts';
+	import { seriesMeta } from '#lib/emblemNames.ts';
+	import { contentLang } from '#lib/reading.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 	import ContinueShelf from './ContinueShelf.svelte';
 	import ContinueRow from './ContinueRow.svelte';
 	import SeriesSegments from './SeriesSegments.svelte';

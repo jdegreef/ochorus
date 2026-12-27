@@ -1,15 +1,15 @@
 <script lang="ts">
-	import { assetUrl } from '$lib/assetUrl';
-	import { i18n } from '$lib/i18n.svelte';
-	import { API_BASE_URL } from '$lib/config';
-	import type { BookDetail } from '$lib/library-public';
-	import { offlineBooks } from '$lib/offlineBooks.svelte';
-	import { partialLabel } from '$lib/offlinePartial';
-	import { pwa } from '$lib/pwa.svelte';
-	import { dismissable } from '$lib/actions/dismissable';
-	import { menuShift } from '$lib/menuShift';
-	import { mediaFlag } from '$lib/mediaFlag.svelte';
-	import { PHONE } from '$lib/breakpoints';
+	import { assetUrl } from '#lib/assetUrl.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { API_BASE_URL } from '#lib/config.ts';
+	import type { BookDetail } from '#lib/library-public.ts';
+	import { offlineBooks } from '#lib/offlineBooks.svelte.ts';
+	import { partialLabel } from '#lib/offlinePartial.ts';
+	import { pwa } from '#lib/pwa.svelte.ts';
+	import { dismissable } from '#lib/actions/dismissable.ts';
+	import { menuShift } from '#lib/menuShift.ts';
+	import { mediaFlag } from '#lib/mediaFlag.svelte.ts';
+	import { PHONE } from '#lib/breakpoints.ts';
 	import DrawerShell from './DrawerShell.svelte';
 	import Icon from './Icon.svelte';
 

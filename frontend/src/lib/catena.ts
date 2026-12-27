@@ -6,8 +6,8 @@
  * Pure, so the panel's two decisions are tested without a page.
  */
 
-import type { CatenaPassage } from '$lib/library-public';
-import { bookChapterPath } from '$lib/reading-schema';
+import type { CatenaPassage } from '#lib/library-public.ts';
+import { bookChapterPath } from '#lib/reading-schema.ts';
 
 /** The catena's chapter, opened at the block that quotes the span — the
  *  reader's `?p=` deep link (a block at the very top needs none). */

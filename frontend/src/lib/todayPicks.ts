@@ -13,22 +13,22 @@
 // `pickDailySermon`'s. Chosen with the caller's LOCAL date: every caller is
 // client-side for that reason.
 
-import { getBook, getDailyShelf, listSermonPicks, type DailyEntry, type SermonPick } from '$lib/library-public';
-import { bibleIn } from '$lib/bible';
-import { pickDailyChapter, type DailyChapter } from '$lib/dailyChapter';
-import { dateKey } from '$lib/dailyDate';
-import { pickDailySermon } from '$lib/dailySermon';
-import { pickToday, startsMidSentence, trimUnpairedQuotes, type Verse } from '$lib/todayCard';
-import { lookupScripture } from '$lib/scripture.svelte';
-import { contentLang } from '$lib/reading';
-import { readTodaySnapshot } from '$lib/todaySnapshot';
+import { getBook, getDailyShelf, listSermonPicks, type DailyEntry, type SermonPick } from '#lib/library-public.ts';
+import { bibleIn } from '#lib/bible.ts';
+import { pickDailyChapter, type DailyChapter } from '#lib/dailyChapter.ts';
+import { dateKey } from '#lib/dailyDate.ts';
+import { pickDailySermon } from '#lib/dailySermon.ts';
+import { pickToday, startsMidSentence, trimUnpairedQuotes, type Verse } from '#lib/todayCard.ts';
+import { lookupScripture } from '#lib/scripture.svelte.ts';
+import { contentLang } from '#lib/reading.ts';
+import { readTodaySnapshot } from '#lib/todaySnapshot.ts';
 
 export type TodayPicks = {
 	reading: DailyEntry | null;
 	/** The verse, and the language its words are in. */
 	verse: (Verse & { lang: string }) | null;
 	sermon: SermonPick | null;
-	/** The chapter of the day ($lib/dailyChapter), where the language has the
+	/** The chapter of the day (#lib/dailyChapter), where the language has the
 	 *  Bible (`bibleIn`); `word_count` when the book's contents could be fetched. */
 	chapter: (DailyChapter & { word_count?: number }) | null;
 };
@@ -65,7 +65,7 @@ async function verseOf(verses: (Verse & { from: DailyEntry })[], lang: string): 
 
 /**
  * The verse alone for the local date of `day` — what the home-screen widget
- * stores for the next few days ($lib/widgetSync), chosen exactly as
+ * stores for the next few days (#lib/widgetSync), chosen exactly as
  * `loadTodayPicks` chooses it, so the widget and the Today card agree. Null
  * when the language has none, or the fetch failed.
  */
@@ -95,7 +95,7 @@ export async function loadTodayPicks(now: Date, lang: string): Promise<TodayPick
 async function chapterOf(now: Date, lang: string): Promise<TodayPicks['chapter']> {
 	if (!bibleIn(lang)) return null;
 	const pick = pickDailyChapter(now, lang);
-	// The build's lengths ($lib/todaySnapshot) spare the page a whole Bible
+	// The build's lengths (#lib/todaySnapshot) spare the page a whole Bible
 	// book's record from the API for one number.
 	const stored = (await readTodaySnapshot(lang))?.chapterWords?.[pick.slug];
 	const word_count = stored

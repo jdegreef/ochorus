@@ -1,13 +1,13 @@
 <script lang="ts">
-	import { apiFetchRaw } from '$lib/api';
-	import { auth } from '$lib/auth.svelte';
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import FunnelBars from '$lib/components/FunnelBars.svelte';
-	import TrendChip from '$lib/components/TrendChip.svelte';
-	import ColumnChart from '$lib/components/ColumnChart.svelte';
-	import SectionBar from '$lib/components/SectionBar.svelte';
-	import { relativeTime } from '$lib/relativeTime';
+	import { apiFetchRaw } from '#lib/api.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import FunnelBars from '#lib/components/FunnelBars.svelte';
+	import TrendChip from '#lib/components/TrendChip.svelte';
+	import ColumnChart from '#lib/components/ColumnChart.svelte';
+	import SectionBar from '#lib/components/SectionBar.svelte';
+	import { relativeTime } from '#lib/relativeTime.ts';
 	import {
 		adminUserDirectoryCsvUrl,
 		formatDuration,
@@ -21,7 +21,7 @@
 		type AdminUserSort,
 		type AdminUserStatus,
 		type Trend
-	} from '$lib/library-admin';
+	} from '#lib/library-admin.ts';
 
 	// The team's own accounts (super admins and grantees) are left out of every
 	// count unless this is on, so test sign-ups don't read as readers. One switch

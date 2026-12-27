@@ -3,7 +3,7 @@ import { ADMIN_ROOTS } from './adminRoutes';
 /**
  * For the source guards (type scale, colour tokens, RTL…), which exempt the
  * admin, an internal, English-only surface. Test-side only: kept out of
- * `$lib/adminRoutes` so reader pages don't ship it.
+ * `#lib/adminRoutes` so reader pages don't ship it.
  */
 
 /** The route folders the admin roots are served from (`src/routes/<dir>`). */

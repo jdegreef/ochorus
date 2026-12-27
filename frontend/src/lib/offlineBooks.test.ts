@@ -230,9 +230,8 @@ describe('a download brings the code that renders it (#1140)', () => {
 		const ok = await offlineBooks.download(book);
 
 		expect(ok).toBe(true);
-		// A concrete path matching `/books/[slug]/[order]`, with the trailing
-		// slash the route declares.
-		expect(preloaded).toEqual(['/books/godliness/3/']);
+		// Kit 3 takes the route's id, not a path that matches it.
+		expect(preloaded).toEqual(['/books/[slug]/[order]']);
 	});
 
 	it('still records the download when the preload fails', async () => {

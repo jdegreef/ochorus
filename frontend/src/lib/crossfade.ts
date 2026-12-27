@@ -9,7 +9,7 @@
  * in app.css.
  *
  * Import-free on purpose: theme.svelte.ts loads on every page, and
- * `$lib/reading`'s prefersReducedMotion would bring the reader's modules with it.
+ * `#lib/reading`'s prefersReducedMotion would bring the reader's modules with it.
  */
 export function crossfade(change: () => void): void {
 	if (!canViewTransition()) {
@@ -34,7 +34,7 @@ export function ignoreSkip(t: ViewTransition | undefined): void {
 
 /** Whether a view transition may run now: the browser has the API, the tab is
  *  being looked at, and the reader hasn't asked for less motion. The one rule
- *  for the site's transitions (this crossfade, $lib/coverFlight). */
+ *  for the site's transitions (this crossfade, #lib/coverFlight). */
 export function canViewTransition(): boolean {
 	const doc = typeof document === 'undefined' ? null : document;
 	return (

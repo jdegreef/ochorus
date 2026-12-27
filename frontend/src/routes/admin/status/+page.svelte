@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
 	import {
 		deployNow,
 		getAdminStatus,
@@ -12,9 +12,9 @@
 		type JobState,
 		type PrCheck,
 		type StatusJob
-	} from '$lib/library-admin';
-	import { auth } from '$lib/auth.svelte';
-	import { relativeTime } from '$lib/relativeTime';
+	} from '#lib/library-admin.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { relativeTime } from '#lib/relativeTime.ts';
 
 	const res = adminResource(getAdminStatus, 'Something went wrong loading the system status.');
 	// Each GitHub-backed panel loads on its own, so a slow GitHub never holds up

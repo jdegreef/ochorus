@@ -8,6 +8,7 @@
  * Pure: no Svelte, no fetch — so the columns, labels and links are unit-tested
  * (`adminCatalog.test.ts`). Admin copy is English-only.
  */
+import type { ReadonlyURLSearchParams } from '$app/state';
 import { adminWorkHref } from './adminLinks';
 import type { SourceType } from './library-public';
 
@@ -235,7 +236,7 @@ export const catalogPath = (kind: CatalogKind, query: CatalogQuery): string =>
 
 /** The query a list page's URL carries (`?q=&language=&status=&source=&sort=&page=`),
  *  so a filtered list can be bookmarked, shared and returned to with Back. */
-export function queryFromUrl(params: URLSearchParams): CatalogQuery {
+export function queryFromUrl(params: ReadonlyURLSearchParams): CatalogQuery {
 	const page = Number(params.get('page'));
 	return {
 		q: params.get('q') ?? '',

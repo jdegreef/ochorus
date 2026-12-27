@@ -219,7 +219,7 @@ class AuthorEraPresenceView(PublicContentCacheMixin, APIView):
 
     For the era pages' hreflang: an era page has writers only where that
     locale's shelf has someone born in the era. The eras are drawn in the
-    frontend (`$lib/eras`), so the API hands over the years and leaves the
+    frontend (`#lib/eras`), so the API hands over the years and leaves the
     bucketing to the one place that defines it.
 
     One query per live language, so it is cached per content revision and live
@@ -510,7 +510,7 @@ class ChapterBatchView(PublicContentCacheMixin, APIView):
     serves it: ``?language=xx&from=N&limit=M`` returns chapters N..N+M-1.
 
     For the web build, which prerenders every chapter page and now fetches them
-    a run at a time (frontend ``$lib/chapterBatch.ts``). Same 404 as the single
+    a run at a time (frontend ``#lib/chapterBatch.ts``). Same 404 as the single
     endpoint when the edition isn't published, so the build's English fallback
     still keys on it.
     """

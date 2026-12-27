@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { appNav } from '$lib/appNav.svelte';
-	import { backTarget, goBack, ledger } from '$lib/appNavHistory.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import Icon from '$lib/components/Icon.svelte';
-	import { EDGE, COMMIT, edgeSide, swipeProgress } from '$lib/edgeSwipe';
+	import { appNav } from '#lib/appNav.svelte.ts';
+	import { backTarget, goBack, ledger } from '#lib/appNavHistory.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import Icon from '#lib/components/Icon.svelte';
+	import { EDGE, COMMIT, edgeSide, swipeProgress } from '#lib/edgeSwipe.ts';
 
 	/**
 	 * Swipe in from the screen's edge to go back — or, from the other edge,

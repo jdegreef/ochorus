@@ -1,12 +1,12 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import { glossaryHref } from '$lib/glossary';
-	import { define } from '$lib/define.svelte';
-	import { focusTrap } from '$lib/actions/focusTrap';
-	import { fitPopover } from '$lib/actions/fitPopover';
-	import { portal } from '$lib/actions/portal';
-	import { i18n } from '$lib/i18n.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import { glossaryHref } from '#lib/glossary.ts';
+	import { define } from '#lib/define.svelte.ts';
+	import { focusTrap } from '#lib/actions/focusTrap.ts';
+	import { fitPopover } from '#lib/actions/fitPopover.ts';
+	import { portal } from '#lib/actions/portal.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	const t = i18n.t;
 	let card = $state<HTMLDivElement>();

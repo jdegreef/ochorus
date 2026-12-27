@@ -8,15 +8,15 @@
 	 * in the text.
 	 *
 	 * The chips come with the chapter (prerendered); the excerpts are fetched
-	 * once, when a reader first opens one ($lib/catena).
+	 * once, when a reader first opens one (#lib/catena).
 	 */
 	import { tick } from 'svelte';
-	import { getChapterCatena, type CatenaPassage, type CatenaPointer } from '$lib/library-public';
-	import { catenaPassageHref, passageFor, spanId } from '$lib/catena';
-	import { localizeHref } from '$lib/href';
-	import { prefersReducedMotion } from '$lib/reading';
-	import { i18n } from '$lib/i18n.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
+	import { getChapterCatena, type CatenaPassage, type CatenaPointer } from '#lib/library-public.ts';
+	import { catenaPassageHref, passageFor, spanId } from '#lib/catena.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { prefersReducedMotion } from '#lib/reading.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import Arrow from '#lib/components/Arrow.svelte';
 
 	const t = i18n.t;
 

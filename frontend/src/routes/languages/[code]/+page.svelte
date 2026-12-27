@@ -1,20 +1,20 @@
 <script lang="ts">
 	import { tick } from 'svelte';
-	import { ApiError } from '$lib/api';
-	import { auth } from '$lib/auth.svelte';
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import JobBatchControls from '$lib/components/admin/JobBatchControls.svelte';
-	import { batchId, jobOptions, loadPerPr, type BatchSettings } from '$lib/jobBatch';
-	import ProgressBar from '$lib/components/ProgressBar.svelte';
-	import LanguageSettingsCard from '$lib/components/LanguageSettingsCard.svelte';
-	import GoLiveSteps from '$lib/components/admin/GoLiveSteps.svelte';
-	import { checkLabels } from '$lib/languageHealth';
-	import { workPath } from '$lib/editionHref';
-	import type { WorkKind } from '$lib/reading-schema';
+	import { ApiError } from '#lib/api.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import JobBatchControls from '#lib/components/admin/JobBatchControls.svelte';
+	import { batchId, jobOptions, loadPerPr, type BatchSettings } from '#lib/jobBatch.ts';
+	import ProgressBar from '#lib/components/ProgressBar.svelte';
+	import LanguageSettingsCard from '#lib/components/LanguageSettingsCard.svelte';
+	import GoLiveSteps from '#lib/components/admin/GoLiveSteps.svelte';
+	import { checkLabels } from '#lib/languageHealth.ts';
+	import { workPath } from '#lib/editionHref.ts';
+	import type { WorkKind } from '#lib/reading-schema.ts';
 	import {
 		type SourceType
-	} from '$lib/library-public';
+	} from '#lib/library-public.ts';
 	import {
 		getAdminLanguageDetail,
 		getAdminTranslationJobs,
@@ -35,7 +35,7 @@
 		goLiveAdminLanguage,
 		checkAdminLanguageDeploy,
 		type GoLiveResult
-	} from '$lib/library-admin';
+	} from '#lib/library-admin.ts';
 
 	let { data } = $props();
 

@@ -24,8 +24,8 @@
  * surfaces as a raw API error string in the upload form.
  */
 import { untrack } from 'svelte';
-import { ApiError, takeLastGetPath } from '$lib/api';
-import { auth } from '$lib/auth.svelte';
+import { ApiError, takeLastGetPath } from '#lib/api.ts';
+import { auth } from '#lib/auth.svelte.ts';
 
 /**
  * The last response each admin GET returned, per signed-in admin, kept for the

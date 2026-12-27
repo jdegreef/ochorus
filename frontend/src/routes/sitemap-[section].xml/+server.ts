@@ -2,7 +2,7 @@
  * The child sitemaps — one route serving every section.
  *
  * One dynamic route rather than a file per section: the sections are one list
- * (`$lib/sitemap`), and splitting them across routes would mean a new directory
+ * (`#lib/sitemap`), and splitting them across routes would mean a new directory
  * every time the set changes. This way whatever `sections()` returns is served
  * with no hand-edit — and were the per-locale `chapters-<code>` children ever
  * restored (see `sections()`), a launch would add its child on the next build
@@ -17,7 +17,7 @@ import {
 	sections,
 	sitemapData,
 	urlsetXml
-} from '$lib/sitemap';
+} from '#lib/sitemap.ts';
 
 export const prerender = true;
 

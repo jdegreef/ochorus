@@ -1,13 +1,13 @@
 <script lang="ts">
-	import { bookChapterPath } from '$lib/reading-schema';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
 	import { onMount } from 'svelte';
-	import { getTimeFit, type TimeFit } from '$lib/library-public';
-	import { getLang } from '$lib/lang.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { editionHref } from '$lib/editionHref';
-	import { allProgress } from '$lib/progress';
-	import { readingPace } from '$lib/readingPace.svelte';
-	import { chapterNameIn, contentLang, readingTime } from '$lib/reading';
+	import { getTimeFit, type TimeFit } from '#lib/library-public.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { editionHref } from '#lib/editionHref.ts';
+	import { allProgress } from '#lib/progress.ts';
+	import { readingPace } from '#lib/readingPace.svelte.ts';
+	import { chapterNameIn, contentLang, readingTime } from '#lib/reading.ts';
 	import {
 		DEFAULT_TIME,
 		TIME_CHOICES,
@@ -17,15 +17,15 @@
 		readingPlaces,
 		wordWindow,
 		type TimeChoice
-	} from '$lib/timeFit';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import SermonCard from '$lib/components/SermonCard.svelte';
+	} from '#lib/timeFit.ts';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import SermonCard from '#lib/components/SermonCard.svelte';
 
 	const t = i18n.t;
 
 	/**
 	 * "How long do you have?" — pick 5, 15, 30 or 60 minutes and get a chapter
-	 * and a sermon that fit, at the reader's own pace (`$lib/timeFit`, the API's
+	 * and a sermon that fit, at the reader's own pace (`#lib/timeFit`, the API's
 	 * `/api/library/fit/`). The chapter carries on a book the reader is in the
 	 * middle of where one fits, else opens a well-known one. Fetched on mount
 	 * with the reader's places, pace and day, so it renders the same in the

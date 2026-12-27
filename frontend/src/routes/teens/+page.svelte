@@ -1,5 +1,5 @@
 <script lang="ts">
-	import AudienceHub from '$lib/components/AudienceHub.svelte';
+	import AudienceHub from '#lib/components/AudienceHub.svelte';
 
 	let { data } = $props();
 </script>

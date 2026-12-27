@@ -1,5 +1,5 @@
-import type { BookSummary, Hub } from '$lib/library-public';
-import { ERAS, eraOf, type EraId } from '$lib/eras';
+import type { BookSummary, Hub } from '#lib/library-public.ts';
+import { ERAS, eraOf, type EraId } from '#lib/eras.ts';
 
 /**
  * Book hubs: the library's books by tradition (/books/tradition/<slug>/) and by
@@ -8,7 +8,7 @@ import { ERAS, eraOf, type EraId } from '$lib/eras';
  *
  * A book belongs where its AUTHOR does: a tradition hub's members
  * (`library/data/hubs/members.json`, the same list /biographies/tradition/
- * reads) or the era of the author's birth year (`$lib/eras`, as
+ * reads) or the era of the author's birth year (`#lib/eras`, as
  * /biographies/era/ files them). A house imprint is no one's tradition or era,
  * and a young-reader edition (`-children`, `-teens`) stays on its own hub, so
  * neither is listed here.

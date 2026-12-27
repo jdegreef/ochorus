@@ -6,7 +6,7 @@
  * The page still asks for its own URL through load's `fetch` and gets the same
  * JSON the API would send, so it renders exactly what a per-chapter request
  * would. (The chapter routes read it without inlining it — hydration takes the
- * chapter from the page's own seed and prose, see $lib/chapterSeed.) Anything
+ * chapter from the page's own seed and prose, see #lib/chapterSeed.) Anything
  * unexpected — a failed or 404 batch, a chapter missing from its run — falls
  * through to the real request.
  */

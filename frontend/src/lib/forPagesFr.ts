@@ -595,7 +595,7 @@ export const FOR_PAGES_FR: ForPage[] = [
 		],
 		invite: {
 			text: 'Nouveau dans la foi ? Ochorus propose des premiers livres gratuits et un court plan de lecture quotidien pour vos premières semaines, sur n’importe quel téléphone. Sans inscription.',
-			// La page écrite pour le nouveau croyant lui-même ($lib/newFaith).
+			// La page écrite pour le nouveau croyant lui-même (#lib/newFaith).
 			href: '/new'
 		},
 		questions: [

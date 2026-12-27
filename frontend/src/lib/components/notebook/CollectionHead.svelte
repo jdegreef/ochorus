@@ -1,11 +1,11 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import * as m from '$lib/paraglide/messages.js';
-	import { localizeHref } from '$lib/href';
-	import { COLLECTION_MAX, inCollection, type Collection } from '$lib/journal';
-	import { journal } from '$lib/journal.svelte';
-	import { collectionFileName, collectionMarkdown, downloadFile } from '$lib/dataExport';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import * as m from '#lib/paraglide/messages.js';
+	import { localizeHref } from '#lib/href.ts';
+	import { COLLECTION_MAX, inCollection, type Collection } from '#lib/journal.ts';
+	import { journal } from '#lib/journal.svelte.ts';
+	import { collectionFileName, collectionMarkdown, downloadFile } from '#lib/dataExport.ts';
 
 	/**
 	 * An open collection's heading: its name and size, and what can be done with

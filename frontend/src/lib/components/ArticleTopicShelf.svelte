@@ -1,16 +1,16 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
-	import type { ArticleSummary } from '$lib/library-public';
-	import { SITE_URL } from '$lib/config';
-	import { breadcrumbLd, hreflangFor } from '$lib/seo';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import type { PagerState } from '$lib/paging.svelte';
-	import ArticleShelf, { articleFilters } from '$lib/components/ArticleShelf.svelte';
-	import AccountCta from '$lib/components/AccountCta.svelte';
-	import { articleTopicSeo, articleHasTopic, articleCollectionLd } from '$lib/articleTopics';
-	import { i18n } from '$lib/i18n.svelte';
-	import { page } from '$app/stores';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import type { ArticleSummary } from '#lib/library-public.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { breadcrumbLd, hreflangFor } from '#lib/seo.ts';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import type { PagerState } from '#lib/paging.svelte.ts';
+	import ArticleShelf, { articleFilters } from '#lib/components/ArticleShelf.svelte';
+	import AccountCta from '#lib/components/AccountCta.svelte';
+	import { articleTopicSeo, articleHasTopic, articleCollectionLd } from '#lib/articleTopics.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { page } from '$app/state';
 
 	const t = i18n.t;
 
@@ -34,9 +34,9 @@
 	} = $props();
 
 	// The shelf's text query and kind live in the URL, as on the index.
-	const filters = articleFilters(() => $page.url);
+	const filters = articleFilters(() => page.url);
 
-	// The inner shelf's pager, passed up for the route's snapshot ($lib/paging).
+	// The inner shelf's pager, passed up for the route's snapshot (#lib/paging).
 	let shelf = $state<ArticleShelf>();
 	export const pages = {
 		capture: () => shelf?.pages.capture(),

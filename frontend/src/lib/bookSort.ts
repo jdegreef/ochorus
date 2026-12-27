@@ -62,7 +62,7 @@ export function sortBooks<T extends SortableBook>(books: readonly T[], sort: Boo
  * reading time its card and list row print (`readingMinutes`, at the reader's
  * pace), so a book shown as "3 hr read" never filters as long. Pure: minutes
  * in, bucket out; the caller supplies the minutes. The sermons' buckets
- * (`$lib/sermonLength`) are minutes, not hours, so they are their own.
+ * (`#lib/sermonLength`) are minutes, not hours, so they are their own.
  */
 export const BOOK_LENGTHS = ['short', 'mid', 'long'] as const;
 export type BookLength = (typeof BOOK_LENGTHS)[number];

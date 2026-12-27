@@ -1,11 +1,11 @@
 <script lang="ts">
-	import { assetHtml } from '$lib/assetUrl';
-	import { markVerse } from '$lib/verse';
-	import { anchorParagraphs, paragraphFromHash } from '$lib/paragraphAnchor';
-	import { alignHeadingLevels } from '$lib/headingLevels';
-	import { smartQuotesHtml } from '$lib/smartQuotes';
-	import { onPageHidden } from '$lib/pageHidden';
-	import { readingSync } from '$lib/readingSync';
+	import { assetHtml } from '#lib/assetUrl.ts';
+	import { markVerse } from '#lib/verse.ts';
+	import { anchorParagraphs, paragraphFromHash } from '#lib/paragraphAnchor.ts';
+	import { alignHeadingLevels } from '#lib/headingLevels.ts';
+	import { smartQuotesHtml } from '#lib/smartQuotes.ts';
+	import { onPageHidden } from '#lib/pageHidden.ts';
+	import { readingSync } from '#lib/readingSync.ts';
 	/**
 	 * The reading machinery every long-form work shares — the prose itself, and
 	 * everything that has to know about it.
@@ -38,24 +38,24 @@
 	 *
 	 * WHAT LIVES WHERE. This component is scroll-position plus a place to put the
 	 * prose. Everything attached to the TEXT — marks, notes, the selection bar,
-	 * listen follow-along, search hits — lives in `$lib/readerText.svelte.ts`, and
+	 * listen follow-along, search hits — lives in `#lib/readerText.svelte.ts`, and
 	 * the floating chrome in `ReaderOverlays.svelte`. That split is what lets the
 	 * chapter reader share this machinery, with its own layout around the prose.
 	 */
 	import { onMount, tick } from 'svelte';
-	import { page } from '$app/stores';
-	import { contentLang, HEADER_OFFSET, placeAfterLayout, seenFraction } from '$lib/reading';
+	import { page } from '$app/state';
+	import { contentLang, HEADER_OFFSET, placeAfterLayout, seenFraction } from '#lib/reading.ts';
 	import {
 		getScrollAnchor,
 		saveScrollAnchor,
 		saveProgress,
 		getProgressRecord,
 		offerFinish
-	} from '$lib/progress';
-	import { listen } from '$lib/listen.svelte';
-	import { type WorkKind } from '$lib/reading-schema';
-	import { createReaderText, type Cite } from '$lib/readerText.svelte';
-	import ReaderOverlays from '$lib/components/ReaderOverlays.svelte';
+	} from '#lib/progress.ts';
+	import { listen } from '#lib/listen.svelte.ts';
+	import { type WorkKind } from '#lib/reading-schema.ts';
+	import { createReaderText, type Cite } from '#lib/readerText.svelte.ts';
+	import ReaderOverlays from '#lib/components/ReaderOverlays.svelte';
 
 	interface Props {
 		/** Namespaces every stored key (position, anchors, marks). */
@@ -230,8 +230,8 @@
 		// Seed a ?p= deep link into the anchor FIRST so the progress record (and
 		// the resume point that syncs to the account) starts at the jumped-to
 		// paragraph.
-		// `#p-N` (a paragraph anchor, `$lib/paragraphAnchor`) is the same jump.
-		const fromUrl = paragraphFromHash($page.url.hash) ?? Number($page.url.searchParams.get('p'));
+		// `#p-N` (a paragraph anchor, `#lib/paragraphAnchor`) is the same jump.
+		const fromUrl = paragraphFromHash(page.url.hash) ?? Number(page.url.searchParams.get('p'));
 		if (Number.isFinite(fromUrl) && fromUrl > 0) {
 			saveScrollAnchor(slug, order, fromUrl, kind, language);
 		}
@@ -275,7 +275,7 @@
 		listenArtist: () => listenArtist,
 		listenArtwork: () => listenArtwork ?? [],
 		cite: () => cite,
-		searchQuery: () => $page.url.searchParams.get('q') ?? ''
+		searchQuery: () => page.url.searchParams.get('q') ?? ''
 	});
 
 	/** Read aloud, starting from the paragraph you're reading. */
@@ -288,7 +288,7 @@
 
 <!-- Body HTML is cleaned server-side to a safe tag subset on ingest; Bible
      references are wrapped as tappable spans (scripture popover). Quotes are
-     curled here, at render time and length-preserving ($lib/smartQuotes). -->
+     curled here, at render time and length-preserving (#lib/smartQuotes). -->
 <!-- svelte-ignore a11y_no_noninteractive_element_interactions, a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
 <!-- eslint-disable-next-line svelte/no-at-html-tags -->
 <div class="reading {className}" bind:this={body} onclick={reader.onScriptureClick} dir="auto" lang={contentLang(language)}>{@html alignHeadingLevels(anchorParagraphs(assetHtml(markVerse(smartQuotesHtml(html, language)))))}</div>

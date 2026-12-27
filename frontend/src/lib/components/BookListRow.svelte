@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { type BookSummary } from '$lib/library-public';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { readingTime } from '$lib/reading';
-	import { cardSeriesLine } from '$lib/series';
+	import { type BookSummary } from '#lib/library-public.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { readingTime } from '#lib/reading.ts';
+	import { cardSeriesLine } from '#lib/series.ts';
 	import BookCover from './BookCover.svelte';
 
 	// `anchor`: when set, this row is the first of its author's run and carries

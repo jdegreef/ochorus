@@ -76,7 +76,7 @@ In this order, and nothing else at the top level:
    sort `<select>` · ONE Filters button (`<FilterSheet everywhere>`, a count
    of what it narrows) · view toggle, on one line, pinned at every width
    (`<FilterBar>` without `pin="compact"`). Its facets — topic, length
-   (`len`, `bookLength` in `$lib/bookSort`), grouping — live ONLY in the
+   (`len`, `bookLength` in `#lib/bookSort`), grouping — live ONLY in the
    panel (a bottom sheet on a phone, a side sheet from sm), with no topic
    chip row under the bar; every active filter shows as a removable chip in
    `<FilterSummary chips>` under it. On a phone sort and view move into the
@@ -90,7 +90,7 @@ In this order, and nothing else at the top level:
    A flat list over ~30 items pages **24 at a time** with a "Show %n% more"
    button (Articles, Biographies, Sermons' "All sermons"; Books opens on 56 and adds 48, sized for its
    seven-across `.book-grid--library` — `pager()`'s `first` argument), keyed to the filter/sort state so a
-   new filter starts over — use `pager()` from `$lib/paging.svelte`, and export
+   new filter starts over — use `pager()` from `#lib/paging.svelte`, and export
    `snapshot = pagedSnapshot(() => shelf)` from the route so Back lands where
    the reader was (SvelteKit restores a snapshot AFTER scroll on popstate, so a
    plain snapshot comes back clamped to the page bottom — the helper re-applies
@@ -338,7 +338,7 @@ build it with `breadcrumbLd(crumbs)` (§ leaf-page step 9).
    chips over a list publish their measured height into `--pinned-offset`
    (`bind:clientHeight`), never a guessed rem.
    Any dropdown (trigger + menu) closes via `use:dismissable={{ open,
-   onDismiss }}` (`$lib/actions/dismissable`) on the wrapper — click-away,
+   onDismiss }}` (`#lib/actions/dismissable`) on the wrapper — click-away,
    Escape, focus back to the trigger. Don't hand-roll a `<svelte:window>`
    handler, and don't `stopPropagation` on the trigger (it stops opening one
    menu from closing another); a full overlay uses `focusTrap` instead.
@@ -378,7 +378,7 @@ build it with `breadcrumbLd(crumbs)` (§ leaf-page step 9).
    (`public_domain` + the Terms link). A row only where the API has a value.
 9. **`<Seo>`** with `ogImage` (the cover twin, a portrait, or the section's
    `/og/<section>.png`) and both the item's LD and the BreadcrumbList. Build the
-   BreadcrumbList with `breadcrumbLd(crumbs)` from `$lib/seo` (feeds off the same
+   BreadcrumbList with `breadcrumbLd(crumbs)` from `#lib/seo` (feeds off the same
    `{name, href}` array as the visible `<Breadcrumb>`) — never hand-write
    `jsonLd(breadcrumb(crumbs.map(...)))`, whose `c.href`→`c.url` retype ships a
    broken trail with no error.
@@ -489,7 +489,7 @@ Two reader gotchas (both fixed in #2906, both scroll-vs-paged specific):
     focus trap + Escape; the note, journal, testimony, feedback and unsynced
     sign-out dialogs all are one — make the dialog's ONLY root `<ModalShell>`);
   - anything else (an anchored popover, a dock, the palette) → `use:portal`
-    (`$lib/actions/portal`) on ONE element that is its block's sole root, or a
+    (`#lib/actions/portal`) on ONE element that is its block's sole root, or a
     component's only root.
   Add it to `overlayPortal.test.ts` either way.
 - **Phone reader chrome (below `sm`) is its own layout.** Top: Back · book/
@@ -570,7 +570,7 @@ A card directly under the `<h1>` titles itself with `<h2>`; a card under a
 group `<h2>` uses `<h3>`. Home shelves, the error page's "three to try" and the
 plans-progress panel must use these same components, not re-drawn tiles.
 
-**A writer's face is always `<Portrait>`** (`$lib/components/Portrait.svelte`):
+**A writer's face is always `<Portrait>`** (`#lib/components/Portrait.svelte`):
 srcset + `hydrateSrc` + per-writer crop + alt + initials fallback in one place.
 Pass the box size in `class`, the largest rendered size in `px`, and pick
 `tone` (`gray` / `hover` with a parent `.group` / `color`) and `decorative`
@@ -741,7 +741,7 @@ file mark each slot. Rules:
 - **Today is one card** (design #20): `TodayCard` — the day's verse, the
   devotional reading for this date and the sermon of the day as three short
   columns (stacked under 48rem), "All of today's readings →" to `/today/`.
-  The verse and reading come from `getDailyShelf` (`$lib/todayCard`: the
+  The verse and reading come from `getDailyShelf` (`#lib/todayCard`: the
   verse is split off a devotional's opening quotation, so outside English it
   is in the locale's own Bible; in English the reference is looked up and
   shown in the OWB, tagged OWB), the sermon from `pickDailySermon`. All picked at mount
@@ -752,10 +752,10 @@ file mark each slot. Rules:
   signed-in dashboard keeps all three).
 - **A returning reader gets "Continue reading" in the hero's place**
   (design #10): with a book in progress on this device, `HomeResume` replaces
-  `HomeIntro` — the book (`$lib/currentBook.svelte`, the store the signed-in
+  `HomeIntro` — the book (`#lib/currentBook.svelte`, the store the signed-in
   `HomeHero` wears), "Chapter N of M", a `ProgressBar` and one solid Resume
   to the chapter (the reader restores the paragraph), and a STARTED plan's day
-  beside it (`$lib/todaysPlan`, shared with `TodaysReading`; never an
+  beside it (`#lib/todaysPlan`, shared with `TodaysReading`; never an
   invitation). Its eyebrow is then the page's `<h1>`. The `ContinueReading`
   strip under it leaves that book out (`exclude`). The swap is at mount; the
   baked HTML keeps the hero for everyone, and app.html's boot flag
@@ -770,7 +770,7 @@ file mark each slot. Rules:
 - **"Tonight, under 20 minutes"** (idea #27): `TonightShelf`, evening only
   (19:00–04:00 on the reader's clock, decided at mount), under the book row —
   below the first screen, so its client-side arrival shifts nothing in view.
-  Pool built into the home snapshot (`$lib/tonightShelf` `tonightPool`: short
+  Pool built into the home snapshot (`#lib/tonightShelf` `tonightPool`: short
   books, sermons, long bios via `bio_word_count`, this language only); the
   browser re-times at the reader's pace and hides under 4. Every card is a
   `BookCard` with `link` (sermon and bio wear plates). On the dashboard it
@@ -863,7 +863,7 @@ green in CI but never went live because two of its three books were unpublished
 ## Copy conventions
 
 - **A "more →" / "← back" arrow in markup is `<Arrow />` / `<Arrow back />`
-  (`$lib/components/Arrow.svelte`), never the literal glyph.** Arrows aren't
+  (`#lib/components/Arrow.svelte`), never the literal glyph.** Arrows aren't
   bidi-mirrored, so a literal "→" points backwards in Arabic; `arrows.test.ts`
   fails on one. Chevron `<Icon>`s mirror on their own; `‹ ›` are bidi-mirrored
   and must NOT be flipped. An arrow inside a catalogue string is the
@@ -1332,7 +1332,7 @@ relevant group.
   Flip to `[x]` once the palette-`COMMANDS` half
   (`claude/ochorus-dev-c3b9a9-reachability`) also lands on main._
 - [x] **F2** _(shipped `claude/ochorus-dev-f2-chrome-order`)_ nav, footer and
-  palette now derive their content-type order from one list (`$lib/contentNav`:
+  palette now derive their content-type order from one list (`#lib/contentNav`:
   `PRIMARY_NAV` + the English-only `ENGLISH_HUBS`), so the three can't drift;
   `contentNav.test.ts` pins the order. The three already **agreed** by the time
   this ran — the fix removes the triple-hardcoding that let them drift. The

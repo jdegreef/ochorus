@@ -1,7 +1,7 @@
 import { error } from '@sveltejs/kit';
-import { listSermons } from '$lib/library-public';
-import { getLang } from '$lib/lang.svelte';
-import { sermonsOnBooks, sermonsOnPosition, sermonsOnSlug } from '$lib/sermonsOn';
+import { listSermons } from '#lib/library-public.ts';
+import { getLang } from '#lib/lang.svelte.ts';
+import { sermonsOnBooks, sermonsOnPosition, sermonsOnSlug } from '#lib/sermonsOn.ts';
 import type { EntryGenerator, PageLoad } from './$types';
 
 // Trailing-slash canonical -> prerenders to sermons/on/<book>/index.html, served
@@ -9,7 +9,7 @@ import type { EntryGenerator, PageLoad } from './$types';
 export const trailingSlash = 'always';
 
 // One page per book of the Bible that at least SERMONS_ON_FLOOR English sermons
-// preach from ($lib/sermonsOn). Another locale's pages are reached by the crawl,
+// preach from (#lib/sermonsOn). Another locale's pages are reached by the crawl,
 // through links that check the same floor against that locale's sermons. An API
 // lagging this deploy degrades to no pages rather than failing the build.
 export const entries: EntryGenerator = async () => {

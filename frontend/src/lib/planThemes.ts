@@ -1,4 +1,4 @@
-import { biblePlans } from '$lib/bible';
+import { biblePlans } from '#lib/bible.ts';
 
 /**
  * The Plans page's quick filters beside its lengths: plans that read the Bible

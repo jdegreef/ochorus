@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import type { ScripturePageEntry } from '$lib/library-public';
+import type { ScripturePageEntry } from '#lib/library-public.ts';
 import {
 	BIBLE_SECTIONS,
 	citedAuthors,

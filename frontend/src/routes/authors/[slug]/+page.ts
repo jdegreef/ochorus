@@ -223,13 +223,13 @@
 // richard-baxter, thomas-watson, amy-carmichael (jobs #780/#781/#782/#785/#805/#806/
 // #807/#808/#809/#810, and their duplicates #882/#883/#884/#885)
 // prerender refresh 2026-08-20: hi bios: jonathan-edwards, john-wesley, frederick-brotherton-meyer (jobs #704/#705/#706, PRs #1005/#1003/#1002)
-import { getAuthorWithLang, listAuthors, listBooks } from '$lib/library-public';
-import { getLang } from '$lib/lang.svelte';
-import { orNotFound } from '$lib/loadHelpers';
-import { localizeHref } from '$lib/href';
-import { authorPath, hasBylinePage } from '$lib/originals';
-import { OWB_SLUG } from '$lib/openWordBible';
-import { bibleIn } from '$lib/bible';
+import { getAuthorWithLang, listAuthors, listBooks } from '#lib/library-public.ts';
+import { getLang } from '#lib/lang.svelte.ts';
+import { orNotFound } from '#lib/loadHelpers.ts';
+import { localizeHref } from '#lib/href.ts';
+import { authorPath, hasBylinePage } from '#lib/originals.ts';
+import { OWB_SLUG } from '#lib/openWordBible.ts';
+import { bibleIn } from '#lib/bible.ts';
 import { redirect } from '@sveltejs/kit';
 import type { EntryGenerator, PageLoad } from './$types';
 

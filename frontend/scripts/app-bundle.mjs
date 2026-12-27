@@ -8,7 +8,7 @@
  *   * the static folders the app loads from the website (app-assets.js
  *     REMOTE_DIRS — covers, portraits, illustrations, share cards, PDFs), less
  *     the few files it `fetch`es (KEEP_LOCAL);
- *   * the website's service worker (the app never registers one — $lib/pwa);
+ *   * the website's service worker (the app never registers one — #lib/pwa);
  *   * the legacy `.woff` fallback of every webfont that also ships a `.woff2`.
  *     Every web view the app runs in (WKWebView, Android System WebView)
  *     takes woff2, and a browser stops at the first `src` it supports, so the

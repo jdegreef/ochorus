@@ -1,11 +1,11 @@
 <script lang="ts">
-	import { page } from '$app/stores';
-	import { auth } from '$lib/auth.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/paraglide/runtime';
-	import { loginHref as buildLoginHref } from '$lib/loginHref';
-	import { seenOnView, withSource } from '$lib/signupSource';
-	import { dismissable } from '$lib/actions/dismissable';
+	import { page } from '$app/state';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import { loginHref as buildLoginHref } from '#lib/loginHref.ts';
+	import { seenOnView, withSource } from '#lib/signupSource.ts';
+	import { dismissable } from '#lib/actions/dismissable.ts';
 
 	const t = i18n.t;
 
@@ -20,9 +20,9 @@
 	let manualLoading = $state(false);
 	// The admin API client loads only when a manual is asked for: every page
 	// mounts this menu, and almost no reader is an admin.
-	const adminManual = () => import('$lib/library-admin').then((m) => m.fetchAdminManualUrl());
+	const adminManual = () => import('#lib/library-admin.ts').then((m) => m.fetchAdminManualUrl());
 	const languageAdminManual = () =>
-		import('$lib/library-admin').then((m) => m.fetchLanguageAdminManualUrl());
+		import('#lib/library-admin.ts').then((m) => m.fetchLanguageAdminManualUrl());
 	async function openManual(fetchUrl: () => Promise<string>) {
 		if (manualLoading) return;
 		const tab = window.open('', '_blank');
@@ -48,8 +48,8 @@
 	);
 
 	// Preserve where the user was, so sign-in returns them there. The locale
-	// handling is subtle enough to be worth testing — see $lib/loginHref.
-	const loginHref = $derived(buildLoginHref($page.url.pathname, $page.url.search));
+	// handling is subtle enough to be worth testing — see #lib/loginHref.
+	const loginHref = $derived(buildLoginHref(page.url.pathname, page.url.search));
 </script>
 
 {#if auth.enabled}
@@ -130,7 +130,7 @@
 			{/if}
 			{#if feedbackOpen}
 				<!-- Loaded on first open: most visits never send feedback. -->
-				{#await import('$lib/components/FeedbackDialog.svelte') then { default: FeedbackDialog }}
+				{#await import('#lib/components/FeedbackDialog.svelte') then { default: FeedbackDialog }}
 					<FeedbackDialog onClose={() => (feedbackOpen = false)} />
 				{/await}
 			{/if}

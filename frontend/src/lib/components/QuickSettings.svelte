@@ -1,18 +1,18 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { page } from '$app/stores';
-	import { theme, THEME_OPTIONS } from '$lib/theme.svelte';
-	import { palette } from '$lib/palette.svelte';
-	import { PALETTES, swatchOf } from '$lib/palettes';
-	import { siteFont, SITE_FONTS, SITE_FONT_LABEL_KEY, type SiteFont } from '$lib/siteFont.svelte';
-	import { FONT_STACK } from '$lib/readerPrefs.svelte';
-	import { radioKeys } from '$lib/radioKeys';
-	import { localizeHref } from '$lib/href';
-	import { pageWidth } from '$lib/pageWidth.svelte';
-	import { isReaderRoute } from '$lib/readerRoutes';
-	import { i18n } from '$lib/i18n.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import { dismissable } from '$lib/actions/dismissable';
+	import { page } from '$app/state';
+	import { theme, THEME_OPTIONS } from '#lib/theme.svelte.ts';
+	import { palette } from '#lib/palette.svelte.ts';
+	import { PALETTES, swatchOf } from '#lib/palettes.ts';
+	import { siteFont, SITE_FONTS, SITE_FONT_LABEL_KEY, type SiteFont } from '#lib/siteFont.svelte.ts';
+	import { FONT_STACK } from '#lib/readerPrefs.svelte.ts';
+	import { radioKeys } from '#lib/radioKeys.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { pageWidth } from '#lib/pageWidth.svelte.ts';
+	import { isReaderRoute } from '#lib/readerRoutes.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import Icon from '#lib/components/Icon.svelte';
+	import { dismissable } from '#lib/actions/dismissable.ts';
 
 	// Take Root's quick-settings popover: the gear opens a small menu with the
 	// look of the site — brightness (system / light / sepia / dark), library
@@ -28,7 +28,7 @@
 	// new value and moved nothing: a width control sitting a few pixels from the
 	// width control that does something. Hide the row rather than leave it lying;
 	// the theme, colour and style groups below still apply everywhere.
-	const inReader = $derived(isReaderRoute($page.route.id));
+	const inReader = $derived(isReaderRoute(page.route.id));
 
 	onMount(() => pageWidth.init());
 

@@ -1,19 +1,19 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
 	import { onMount } from 'svelte';
-	import WeekLamps from '$lib/components/WeekLamps.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { lang } from '$lib/lang.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import ReadingHeatmap from '$lib/components/ReadingHeatmap.svelte';
-	import StatTiles from '$lib/components/StatTiles.svelte';
-	import { readingActivity } from '$lib/readingActivity.svelte';
-	import { readingGoal } from '$lib/readingGoal.svelte';
-	import { currentStreak, longestStreak, localToday, streakTier } from '$lib/streak';
-	import { weekReadCount } from '$lib/heatmap';
-	import { weekStart } from '$lib/planSchedule';
-	import { readingCounts } from '$lib/readingStats';
+	import WeekLamps from '#lib/components/WeekLamps.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { lang } from '#lib/lang.svelte.ts';
+	import Icon from '#lib/components/Icon.svelte';
+	import ReadingHeatmap from '#lib/components/ReadingHeatmap.svelte';
+	import StatTiles from '#lib/components/StatTiles.svelte';
+	import { readingActivity } from '#lib/readingActivity.svelte.ts';
+	import { readingGoal } from '#lib/readingGoal.svelte.ts';
+	import { currentStreak, longestStreak, localToday, streakTier } from '#lib/streak.ts';
+	import { weekReadCount } from '#lib/heatmap.ts';
+	import { weekStart } from '#lib/planSchedule.ts';
+	import { readingCounts } from '#lib/readingStats.ts';
 
 	/**
 	 * The signed-in dashboard's "your reading" panel: streak, weekly goal, a

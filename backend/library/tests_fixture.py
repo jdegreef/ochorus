@@ -581,7 +581,7 @@ class DistinctBookTitleTests(SimpleTestCase):
 
     The book page's title tag is the book's title, except that a volume whose
     series bears its own name adds its subtitle (`distinctTitle` in
-    $lib/bookSeo) — the only way Simpson's two "Power from on High" volumes
+    #lib/bookSeo) — the only way Simpson's two "Power from on High" volumes
     differ. Two same-titled books that are NOT that shape would ship one
     <title> on two pages, and Google folds one into the other.
     """

@@ -1,14 +1,14 @@
 <script lang="ts">
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import ProgressBar from '$lib/components/ProgressBar.svelte';
-	import TrendChip from '$lib/components/TrendChip.svelte';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import ProgressBar from '#lib/components/ProgressBar.svelte';
+	import TrendChip from '#lib/components/TrendChip.svelte';
 	import {
 		getAdminLanguageHealth,
 		type AdminLanguageHealth,
 		type HealthScoreKey,
 		type HealthWeights
-	} from '$lib/library-admin';
+	} from '#lib/library-admin.ts';
 	import {
 		BAND_FAIR,
 		BAND_STRONG,
@@ -25,7 +25,7 @@
 		trendDays,
 		weekTrend,
 		type CoverageShelf
-	} from '$lib/languageHealth';
+	} from '#lib/languageHealth.ts';
 
 	const res = adminResource(getAdminLanguageHealth, 'Something went wrong loading language health.');
 

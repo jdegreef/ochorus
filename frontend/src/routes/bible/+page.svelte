@@ -1,16 +1,16 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import type { BookSummary, PlanSummary, SeriesDetail } from '$lib/library-public';
-	import { allProgress } from '$lib/progress';
-	import { planProgress } from '$lib/planProgress.svelte';
-	import { planMeta } from '$lib/emblemNames';
-	import { chapterPath } from '$lib/editionHref';
-	import { workPercent } from '$lib/reading';
-	import { SITE_URL } from '$lib/config';
-	import { breadcrumbLd, hreflangExact, itemList } from '$lib/seo';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { getLang } from '$lib/lang.svelte';
+	import type { BookSummary, PlanSummary, SeriesDetail } from '#lib/library-public.ts';
+	import { allProgress } from '#lib/progress.ts';
+	import { planProgress } from '#lib/planProgress.svelte.ts';
+	import { planMeta } from '#lib/emblemNames.ts';
+	import { chapterPath } from '#lib/editionHref.ts';
+	import { workPercent } from '#lib/reading.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { breadcrumbLd, hreflangExact, itemList } from '#lib/seo.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
 	import {
 		BIBLE_PATH,
 		BIBLE_SERIES,
@@ -27,28 +27,28 @@
 		mayBePassage,
 		passageHref,
 		testamentKey
-	} from '$lib/bible';
-	import { BIBLE_PATHS, bibleStarts, biblePathSteps, bibleStartPath } from '$lib/bibleHub';
+	} from '#lib/bible.ts';
+	import { BIBLE_PATHS, bibleStarts, biblePathSteps, bibleStartPath } from '#lib/bibleHub.ts';
 	import { goto } from '$app/navigation';
-	import { lookupScripture } from '$lib/scripture.svelte';
-	import { passageSuggestions, quickPassages } from '$lib/biblePassage';
-	import { searchHref } from '$lib/searchState';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import { OWB_PATH } from '$lib/openWordBible';
-	import Seo from '$lib/components/Seo.svelte';
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import EmptyState from '$lib/components/EmptyState.svelte';
-	import GroupHeading from '$lib/components/GroupHeading.svelte';
-	import BibleCoverGrid from '$lib/components/BibleCoverGrid.svelte';
-	import BibleCanonStrip from '$lib/components/BibleCanonStrip.svelte';
-	import BibleTodayHero from '$lib/components/BibleTodayHero.svelte';
-	import BibleBookList from '$lib/components/BibleBookList.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import PlanShelfCard from '$lib/components/PlanShelfCard.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import ContinueShelf from '$lib/components/ContinueShelf.svelte';
-	import ContinueRow from '$lib/components/ContinueRow.svelte';
-	import ProgressBar from '$lib/components/ProgressBar.svelte';
+	import { lookupScripture } from '#lib/scripture.svelte.ts';
+	import { passageSuggestions, quickPassages } from '#lib/biblePassage.ts';
+	import { searchHref } from '#lib/searchState.ts';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import { OWB_PATH } from '#lib/openWordBible.ts';
+	import Seo from '#lib/components/Seo.svelte';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import EmptyState from '#lib/components/EmptyState.svelte';
+	import GroupHeading from '#lib/components/GroupHeading.svelte';
+	import BibleCoverGrid from '#lib/components/BibleCoverGrid.svelte';
+	import BibleCanonStrip from '#lib/components/BibleCanonStrip.svelte';
+	import BibleTodayHero from '#lib/components/BibleTodayHero.svelte';
+	import BibleBookList from '#lib/components/BibleBookList.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import PlanShelfCard from '#lib/components/PlanShelfCard.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import ContinueShelf from '#lib/components/ContinueShelf.svelte';
+	import ContinueRow from '#lib/components/ContinueRow.svelte';
+	import ProgressBar from '#lib/components/ProgressBar.svelte';
 
 	/**
 	 * The Bible hub: the Open Word Bible's books in the library, in canonical

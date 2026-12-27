@@ -1,27 +1,27 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import type { CoverBook } from '$lib/library-public';
-	import { formatLifespan } from '$lib/library-public';
-	import { i18n } from '$lib/i18n.svelte';
-	import { readingMinutes, readingTime } from '$lib/reading';
-	import { sermonArt, sermonCoverFace } from '$lib/sermonArt';
-	import { platePortrait, type PlatePortrait } from '$lib/portraits';
-	import { inkSafe } from '$lib/coverArt';
-	import { scrollEdges } from '$lib/actions/scrollEdges';
-	import BookCard from '$lib/components/BookCard.svelte';
-	import SectionHeader from '$lib/components/SectionHeader.svelte';
+	import type { CoverBook } from '#lib/library-public.ts';
+	import { formatLifespan } from '#lib/library-public.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { readingMinutes, readingTime } from '#lib/reading.ts';
+	import { sermonArt, sermonCoverFace } from '#lib/sermonArt.ts';
+	import { platePortrait, type PlatePortrait } from '#lib/portraits.ts';
+	import { inkSafe } from '#lib/coverArt.ts';
+	import { scrollEdges } from '#lib/actions/scrollEdges.ts';
+	import BookCard from '#lib/components/BookCard.svelte';
+	import SectionHeader from '#lib/components/SectionHeader.svelte';
 	import {
 		TONIGHT_MAX_MINUTES,
 		tonightKey,
 		tonightShelf,
 		wordsOf,
 		type TonightItem
-	} from '$lib/tonightShelf';
+	} from '#lib/tonightShelf.ts';
 
 	/**
 	 * "Tonight, under 20 minutes" (idea #27): whole works to finish in one
 	 * evening — short books, single sermons, one-sitting biographies — from the
-	 * home snapshot's pool (`$lib/tonightShelf`).
+	 * home snapshot's pool (`#lib/tonightShelf`).
 	 *
 	 * Evening only (19:00–04:00 on the reader's clock), and decided at MOUNT:
 	 * the page is prerendered, so the baked HTML has no shelf and the clock is

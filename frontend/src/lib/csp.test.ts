@@ -6,7 +6,7 @@
  * and everything passes locally (no CSP on the dev server) and in CI (same),
  * then that one feature is dead on the live site.
  *
- * The policy now lives in `svelte.config.js` (`kit.csp`, hash mode) and ships as
+ * The policy now lives in `kit.config.js` (`csp`, hash mode) and ships as
  * a <meta> on every prerendered page — NOT as a render.yaml header any more, so
  * that `script-src` can drop `'unsafe-inline'` (a static header cannot carry the
  * hash of SvelteKit's per-build inline bootstrap). This test asserts the policy
@@ -32,7 +32,7 @@ import { EARLY_RESUME_JS } from './earlyResume';
 const REPO_ROOT = path.resolve(__dirname, '../../..');
 const RENDER_YAML = path.join(REPO_ROOT, 'render.yaml');
 const APP_HTML = path.resolve(__dirname, '../app.html');
-const SVELTE_CONFIG = path.resolve(__dirname, '../../svelte.config.js');
+const SVELTE_CONFIG = path.resolve(__dirname, '../../kit.config.js');
 const SRC = path.resolve(__dirname, '..');
 
 /**
@@ -138,17 +138,17 @@ describe('render.yaml non-CSP security headers', () => {
 		expect(headers['Permissions-Policy']).toBeTruthy();
 	});
 
-	it('no longer carries the CSP as a header (it moved to kit.csp)', () => {
+	it('no longer carries the CSP as a header (it moved to csp)', () => {
 		// A leftover header CSP would enforce a second, stale policy alongside the
 		// meta one — most confusingly, re-introducing 'unsafe-inline'.
 		expect(headers['Content-Security-Policy']).toBeUndefined();
 	});
 });
 
-describe('kit.csp Content-Security-Policy (svelte.config.js)', () => {
-	it('is actually wired into kit.csp in hash mode', () => {
+describe('csp Content-Security-Policy (kit.config.js)', () => {
+	it('is actually wired into csp in hash mode', () => {
 		// This suite asserts the directives object; that only ships a CSP if
-		// svelte.config.js still feeds it to `kit.csp` in hash mode. Without this
+		// kit.config.js still feeds it to `csp` in hash mode. Without this
 		// check, deleting the `csp:` line (or switching off hash mode) would drop
 		// the policy from the built pages while every other test stayed green —
 		// the exact silent-in-production failure this file exists to prevent.
@@ -199,7 +199,7 @@ describe('kit.csp Content-Security-Policy (svelte.config.js)', () => {
 		expect(
 			script,
 			`script-src is missing the app.html theme-boot hash. app.html changed — ` +
-				`update the hash in svelte.config.js to ${bootScriptHash()}`
+				`update the hash in kit.config.js to ${bootScriptHash()}`
 		).toContain(bootScriptHash());
 	});
 
@@ -218,7 +218,7 @@ describe('kit.csp Content-Security-Policy (svelte.config.js)', () => {
 	it("scopes Google One Tap to Google's /gsi/ paths, not the whole host", () => {
 		// accounts.google.com also serves sign-in pages for any Google account,
 		// so a bare host in frame-src or script-src would admit far more than the
-		// One Tap prompt ($lib/oneTap) needs.
+		// One Tap prompt (#lib/oneTap) needs.
 		for (const dir of ['script-src', 'style-src', 'connect-src', 'frame-src']) {
 			const google = csp[dir].filter((s) => s.includes('accounts.google.com'));
 			expect(google.length, dir).toBe(1);
@@ -261,7 +261,7 @@ describe('kit.csp Content-Security-Policy (svelte.config.js)', () => {
 		expect(
 			uncovered,
 			`These hosts are fetched in src/ but are not in the CSP connect-src ` +
-				`(svelte.config.js). They will be blocked in production:\n  ${uncovered.join('\n  ')}`
+				`(kit.config.js). They will be blocked in production:\n  ${uncovered.join('\n  ')}`
 		).toEqual([]);
 	});
 });

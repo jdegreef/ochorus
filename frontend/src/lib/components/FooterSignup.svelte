@@ -1,24 +1,24 @@
 <script lang="ts">
-	import { page } from '$app/stores';
-	import { auth } from '$lib/auth.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { localizeHref } from '$lib/paraglide/runtime';
-	import { loginHref, withSignup } from '$lib/loginHref';
-	import { noteSignupSource, seenOnView, signupStarted, withSource } from '$lib/signupSource';
-	import { openFrom, signInSheet } from '$lib/signInSheet.svelte';
-	import { allProgress } from '$lib/progress';
-	import { cachedResumeBooks, unfinishedBookSlugs } from '$lib/resumeBooks';
-	import { buildResumeItems, type ResumeBook } from '$lib/resumeItems';
-	import { adventOffer, chooseFooterPitch, footerPage, FOOTER_SOURCE } from '$lib/footerSignup';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import GoogleMark from '$lib/components/GoogleMark.svelte';
-	import Icon, { type IconName } from '$lib/components/Icon.svelte';
+	import { page } from '$app/state';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import { loginHref, withSignup } from '#lib/loginHref.ts';
+	import { noteSignupSource, seenOnView, signupStarted, withSource } from '#lib/signupSource.ts';
+	import { openFrom, signInSheet } from '#lib/signInSheet.svelte.ts';
+	import { allProgress } from '#lib/progress.ts';
+	import { cachedResumeBooks, unfinishedBookSlugs } from '#lib/resumeBooks.ts';
+	import { buildResumeItems, type ResumeBook } from '#lib/resumeItems.ts';
+	import { adventOffer, chooseFooterPitch, footerPage, FOOTER_SOURCE } from '#lib/footerSignup.ts';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import GoogleMark from '#lib/components/GoogleMark.svelte';
+	import Icon, { type IconName } from '#lib/components/Icon.svelte';
 
 	/**
 	 * The footer's sign-up card for a signed-out reader (design: "Ochorus Footer
 	 * Sign-up", 2026-11): one slot that shows the strongest reason for THIS
-	 * reader on THIS page ($lib/footerSignup) — the book they're reading, the
+	 * reader on THIS page (#lib/footerSignup) — the book they're reading, the
 	 * work on the page, Advent, or what an account keeps — with two ways in
 	 * side by side: Google in one tap, and the sign-up sheet (email, or Google
 	 * again) without leaving the page. Each message signs up under its own
@@ -47,12 +47,12 @@
 	}
 	const book = bookInProgress();
 
-	const here = $derived(footerPage($page.route.id, ($page.data ?? {}) as Record<string, unknown>));
+	const here = $derived(footerPage(page.route.id, (page.data ?? {}) as Record<string, unknown>));
 	const advent = adventOffer(today);
 	const pitch = $derived(chooseFooterPitch({ hasProgressBook: !!book, page: here, inSeason: !!advent }));
 	const source = $derived(FOOTER_SOURCE[pitch]);
-	const returnTo = $derived($page.url.pathname + $page.url.search);
-	const signupHref = $derived(withSource(withSignup(loginHref($page.url.pathname, $page.url.search)), source));
+	const returnTo = $derived(page.url.pathname + page.url.search);
+	const signupHref = $derived(withSource(withSignup(loginHref(page.url.pathname, page.url.search)), source));
 
 	const pct = $derived(book ? Math.round(book.pct) : 0);
 	const adventDate = $derived(

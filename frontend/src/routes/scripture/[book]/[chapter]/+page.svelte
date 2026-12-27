@@ -1,15 +1,15 @@
 <script lang="ts">
-	import { scriptureIndexable } from '$lib/thinPages';
-	import { bibleTextPath, bookChapterPath } from '$lib/reading-schema';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { scriptureBookHref, type ScripturePage, SCRIPTURE_OG } from '$lib/library-public';
-	import { SITE_URL } from '$lib/config';
-	import { jsonLd, breadcrumbLd, hreflangFor } from '$lib/seo';
-	import Seo from '$lib/components/Seo.svelte';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
-	import CitingPassages from '$lib/components/CitingPassages.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { citedAuthors, scriptureHead } from '$lib/scriptureIndex';
+	import { scriptureIndexable } from '#lib/thinPages.ts';
+	import { bibleTextPath, bookChapterPath } from '#lib/reading-schema.ts';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { scriptureBookHref, type ScripturePage, SCRIPTURE_OG } from '#lib/library-public.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { jsonLd, breadcrumbLd, hreflangFor } from '#lib/seo.ts';
+	import Seo from '#lib/components/Seo.svelte';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
+	import CitingPassages from '#lib/components/CitingPassages.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { citedAuthors, scriptureHead } from '#lib/scriptureIndex.ts';
 
 	const t = i18n.t;
 
@@ -106,7 +106,7 @@
 			<ul class="verses">
 				{#each page.verses as v (v.number)}
 					<!-- id: the anchor a verse reference in a book, chapter or sermon
-					     lands on (scripture_graph.link_url / $lib/scriptureLink). -->
+					     lands on (scripture_graph.link_url / #lib/scriptureLink). -->
 					<li class="verse" id="v{v.number}">
 						<!-- Linked only when the verse cleared the verse floor and has a
 						     page. Linking every cited verse killed the build on

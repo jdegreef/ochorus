@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { assetUrl } from '$lib/assetUrl';
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import { shareImage } from '$lib/coverArt';
-	import { hydrateSrc } from '$lib/hydrateSrc';
+	import { assetUrl } from '#lib/assetUrl.ts';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import { shareImage } from '#lib/coverArt.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
 	import {
 		FLAG_LABEL,
 		PAINTER_CAP,
@@ -14,8 +14,8 @@
 		painterWorks,
 		type CoverFlag,
 		type WallGroup
-	} from '$lib/coverWall';
-	import { getAdminCovers, type AdminCover } from '$lib/library-admin';
+	} from '#lib/coverWall.ts';
+	import { getAdminCovers, type AdminCover } from '#lib/library-admin.ts';
 
 	const res = adminResource(getAdminCovers, 'Something went wrong loading the covers.');
 

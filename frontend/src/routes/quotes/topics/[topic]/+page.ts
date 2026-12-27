@@ -1,6 +1,6 @@
-import { getQuoteTopicPage, listQuoteTopics, listTopics } from '$lib/library-public';
-import { topicsForTheme } from '$lib/topicQuotes';
-import { orNotFound } from '$lib/loadHelpers';
+import { getQuoteTopicPage, listQuoteTopics, listTopics } from '#lib/library-public.ts';
+import { topicsForTheme } from '#lib/topicQuotes.ts';
+import { orNotFound } from '#lib/loadHelpers.ts';
 import type { EntryGenerator, PageLoad } from './$types';
 
 export const prerender = true;
@@ -18,7 +18,7 @@ export const entries: EntryGenerator = async () => {
 };
 
 export const load: PageLoad = async ({ params, fetch }) => {
-	// The book-and-sermon shelves that read as this theme ($lib/topicQuotes),
+	// The book-and-sermon shelves that read as this theme (#lib/topicQuotes),
 	// for the way back to the works. Global fetch, so the shelf list is not
 	// inlined; a failure just drops the links.
 	const [page, shelves] = await Promise.all([

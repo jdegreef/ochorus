@@ -928,7 +928,7 @@
 }
 
 /* ── The house styles ──────────────────────────────────────────────────────
- * One block per recipe in `$lib/coverStyles.ts`, which decides WHICH of these
+ * One block per recipe in `#lib/coverStyles.ts`, which decides WHICH of these
  * an author wears and nothing about how it looks. The numbers live here, in the
  * only language that renders them, rather than being carried through
  * TypeScript into an inline `style` attribute — six classes against 60-odd

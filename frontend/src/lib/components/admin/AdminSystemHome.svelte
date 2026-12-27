@@ -4,13 +4,13 @@
 	headings as the rail.
 -->
 <script lang="ts">
-	import { auth } from '$lib/auth.svelte';
+	import { auth } from '#lib/auth.svelte.ts';
 	import {
 		ADMIN_SECTIONS,
 		ADMIN_SYSTEMS,
 		opensSection,
 		type AdminSystemKey
-	} from '$lib/adminSections';
+	} from '#lib/adminSections.ts';
 
 	let { system }: { system: AdminSystemKey } = $props();
 

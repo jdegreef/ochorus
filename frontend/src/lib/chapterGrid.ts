@@ -9,7 +9,7 @@
  * ends in no number (the introduction, the conclusion) keeps its title as the
  * chip's label.
  */
-import { isBibleBook } from '$lib/bible';
+import { isBibleBook } from '#lib/bible.ts';
 
 /** The Bible chapter number a chapter title ends in ("Psalm 23" → 23), or null. */
 export function chapterNumber(title: string | null | undefined): number | null {

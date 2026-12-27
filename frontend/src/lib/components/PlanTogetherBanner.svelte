@@ -1,15 +1,15 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { page } from '$app/state';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { auth } from '$lib/auth.svelte';
-	import { localizeHref } from '$lib/href';
-	import { loginHref } from '$lib/loginHref';
-	import { countedDay, featuredGroup, groupDateFormat, groupStatus, togetherFromQuery } from '$lib/planTogether';
-	import { planTogether } from '$lib/planTogether.svelte';
-	import { getGroup, joinGroup, leaveGroup, type GroupTotals } from '$lib/readingGroups';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { loginHref } from '#lib/loginHref.ts';
+	import { countedDay, featuredGroup, groupDateFormat, groupStatus, togetherFromQuery } from '#lib/planTogether.ts';
+	import { planTogether } from '#lib/planTogether.svelte.ts';
+	import { getGroup, joinGroup, leaveGroup, type GroupTotals } from '#lib/readingGroups.ts';
 
 	/**
 	 * Where a "read together" group is today, on the plan page: shown to anyone
@@ -17,7 +17,7 @@
 	 * device. "The group is on Day 4 today", with that day one tap away, and a
 	 * Join that lays the reader's own plan calendar on the group's dates.
 	 * Nothing about the reader is shared: their progress stays their own —
-	 * unless the group's link carries totals ($lib/readingGroups) and they
+	 * unless the group's link carries totals (#lib/readingGroups) and they
 	 * choose to be counted, and then only as one in a number ("7 of 12 have
 	 * read Day 4"), never by name.
 	 *

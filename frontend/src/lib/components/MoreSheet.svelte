@@ -1,20 +1,20 @@
 <script lang="ts">
-	import { page } from '$app/stores';
-	import DrawerShell from '$lib/components/DrawerShell.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { auth } from '$lib/auth.svelte';
-	import { lang, localeName } from '$lib/lang.svelte';
-	import { loginHref, withSignup } from '$lib/loginHref';
-	import { seenOnView, withSource } from '$lib/signupSource';
-	import { openFrom } from '$lib/signInSheet.svelte';
-	import { ORIGINALS_DEST, hubDests, newFaithDests, primaryNav } from '$lib/contentNav';
-	import { AUDIENCE_HUBS } from '$lib/audienceHub';
-	import { ACCOUNT_NAV } from '$lib/accountNav';
-	import { theme, THEME_OPTIONS } from '$lib/theme.svelte';
-	import { FOR_EYEBROW } from '$lib/forLinks';
-	import { promoLocale } from '$lib/forPromos';
+	import { page } from '$app/state';
+	import DrawerShell from '#lib/components/DrawerShell.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { lang, localeName } from '#lib/lang.svelte.ts';
+	import { loginHref, withSignup } from '#lib/loginHref.ts';
+	import { seenOnView, withSource } from '#lib/signupSource.ts';
+	import { openFrom } from '#lib/signInSheet.svelte.ts';
+	import { ORIGINALS_DEST, hubDests, newFaithDests, primaryNav } from '#lib/contentNav.ts';
+	import { AUDIENCE_HUBS } from '#lib/audienceHub.ts';
+	import { ACCOUNT_NAV } from '#lib/accountNav.ts';
+	import { theme, THEME_OPTIONS } from '#lib/theme.svelte.ts';
+	import { FOR_EYEBROW } from '#lib/forLinks.ts';
+	import { promoLocale } from '#lib/forPromos.ts';
 
 	/**
 	 * The phone tab bar's "More": what the top nav's hamburger, gear and sign-in
@@ -29,7 +29,7 @@
 	const forLoc = $derived(promoLocale(lang.current));
 
 	const signIn = $derived(
-		withSource(localizeHref(loginHref($page.url.pathname, $page.url.search)), 'menu')
+		withSource(localizeHref(loginHref(page.url.pathname, page.url.search)), 'menu')
 	);
 
 	// The English-only hubs, in a row of plain tiles under Explore. Two across for

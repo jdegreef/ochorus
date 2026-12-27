@@ -1,12 +1,12 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import type { DailyEntry } from '$lib/library-public';
+import type { DailyEntry } from '#lib/library-public.ts';
 
 const m = vi.hoisted(() => ({ getDailyShelf: vi.fn(), lookupScripture: vi.fn() }));
-vi.mock('$lib/library-public', async (original) => ({
-	...(await original<typeof import('$lib/library-public')>()),
+vi.mock('#lib/library-public.ts', async (original) => ({
+	...(await original<typeof import('#lib/library-public.ts')>()),
 	getDailyShelf: m.getDailyShelf
 }));
-vi.mock('$lib/scripture.svelte', () => ({ lookupScripture: m.lookupScripture }));
+vi.mock('#lib/scripture.svelte.ts', () => ({ lookupScripture: m.lookupScripture }));
 
 import { loadDayVerse } from './todayPicks';
 

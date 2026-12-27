@@ -1,4 +1,4 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 
 /** How often a page left in view looks at the clock again. */
 const EVERY = 5 * 60_000;

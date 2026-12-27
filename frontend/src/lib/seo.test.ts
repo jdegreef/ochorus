@@ -259,7 +259,7 @@ describe('site entity and locale helpers', () => {
 
 	it('has an og:locale for every UI locale', async () => {
 		const { OG_LOCALES } = await import('./seo');
-		const { locales } = await import('$lib/paraglide/runtime');
+		const { locales } = await import('#lib/paraglide/runtime.js');
 		for (const l of locales) expect(OG_LOCALES[l], l).toMatch(/^[a-z]{2}_[A-Z]{2}$/);
 	});
 

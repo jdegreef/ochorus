@@ -7,8 +7,8 @@
  *
  * WHY. After the December 2026 core-update demotion we took ~25,000 pages out
  * of search: every Bible chapter (BIBLE_CHAPTERS_INDEXED), thin author,
- * scripture and glossary pages ($lib/thinPages), and the languages held back in
- * SEARCH_HOLD_LOCALES ($lib/advertised-locales). A noindex only counts once
+ * scripture and glossary pages (#lib/thinPages), and the languages held back in
+ * SEARCH_HOLD_LOCALES (#lib/advertised-locales). A noindex only counts once
  * Googlebot fetches the page again, and for low-priority URLs that can take
  * months. Submitting this list once in Search Console, every URL dated
  * RECRAWL_LASTMOD, asks for that fetch now.

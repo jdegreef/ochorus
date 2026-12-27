@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { scripturePageHref } from '$lib/library-public';
+	import { scripturePageHref } from '#lib/library-public.ts';
 
 	/**
 	 * One Bible book's chapter pages as a wrapping row of numbered chips, each

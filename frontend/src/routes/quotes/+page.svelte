@@ -1,24 +1,24 @@
 <script lang="ts">
-	import { assetUrl } from '$lib/assetUrl';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import type { QuoteAuthorSummary, QuoteTopicSummary, SavedQuote } from '$lib/library-public';
-	import { quoteTopicHref } from '$lib/library-public';
-	import { SITE_URL } from '$lib/config';
-	import { hueForBirthYear } from '$lib/eras';
-	import { initials, portraitPosition } from '$lib/portraits';
-	import { jsonLd, breadcrumbLd, hreflangFor, absUrl } from '$lib/seo';
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import EmptyState from '$lib/components/EmptyState.svelte';
-	import AccountCta from '$lib/components/AccountCta.svelte';
-	import QuoteText from '$lib/components/QuoteText.svelte';
-	import TopicPill from '$lib/components/TopicPill.svelte';
-	import FeaturedQuote from '$lib/components/FeaturedQuote.svelte';
-	import WhoseWords from '$lib/components/WhoseWords.svelte';
-	import { chapterSuffix } from '$lib/quoteSource';
-	import { quoteHref } from '$lib/library-public';
-	import { i18n } from '$lib/i18n.svelte';
+	import { assetUrl } from '#lib/assetUrl.ts';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import type { QuoteAuthorSummary, QuoteTopicSummary, SavedQuote } from '#lib/library-public.ts';
+	import { quoteTopicHref } from '#lib/library-public.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { hueForBirthYear } from '#lib/eras.ts';
+	import { initials, portraitPosition } from '#lib/portraits.ts';
+	import { jsonLd, breadcrumbLd, hreflangFor, absUrl } from '#lib/seo.ts';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import EmptyState from '#lib/components/EmptyState.svelte';
+	import AccountCta from '#lib/components/AccountCta.svelte';
+	import QuoteText from '#lib/components/QuoteText.svelte';
+	import TopicPill from '#lib/components/TopicPill.svelte';
+	import FeaturedQuote from '#lib/components/FeaturedQuote.svelte';
+	import WhoseWords from '#lib/components/WhoseWords.svelte';
+	import { chapterSuffix } from '#lib/quoteSource.ts';
+	import { quoteHref } from '#lib/library-public.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	// English literals, as on the author pages and /scripture: this index is not
 	// localized because what it lists is not.

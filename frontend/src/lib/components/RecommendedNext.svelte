@@ -1,15 +1,15 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import type { BookSummary } from '$lib/library-public';
-	import { libraryBooks } from '$lib/resumeBooks';
-	import { allProgress } from '$lib/progress';
-	import { favorites } from '$lib/favorites.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/paraglide/runtime';
-	import { isImprint } from '$lib/originals';
+	import type { BookSummary } from '#lib/library-public.ts';
+	import { libraryBooks } from '#lib/resumeBooks.ts';
+	import { allProgress } from '#lib/progress.ts';
+	import { favorites } from '#lib/favorites.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import { isImprint } from '#lib/originals.ts';
 	import BookCard from './BookCard.svelte';
-	import SectionHeader from '$lib/components/SectionHeader.svelte';
+	import SectionHeader from '#lib/components/SectionHeader.svelte';
 
 	/**
 	 * "Recommended for you" — unread books matching the topics and authors of
@@ -22,7 +22,7 @@
 
 	const LIMIT = 4;
 
-	// The shared request (`$lib/resumeBooks`): on the dashboard this block and
+	// The shared request (`#lib/resumeBooks`): on the dashboard this block and
 	// Continue reading mount together and want the same list.
 	let catalog = $state<BookSummary[]>([]);
 

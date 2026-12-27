@@ -1,4 +1,4 @@
-import type { QuizQuestion } from '$lib/library-public';
+import type { QuizQuestion } from '#lib/library-public.ts';
 
 /** How many of `picks` (the option chosen per question, by index) are right. */
 export function quizScore(questions: QuizQuestion[], picks: (number | undefined)[]): number {

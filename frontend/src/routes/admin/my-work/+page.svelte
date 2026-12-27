@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import { getMyWork } from '$lib/library-admin';
-	import { relativeTime } from '$lib/relativeTime';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import { getMyWork } from '#lib/library-admin.ts';
+	import { relativeTime } from '#lib/relativeTime.ts';
 
 	const res = adminResource(getMyWork, 'Something went wrong loading your work.');
 	const ago = (iso: string) => relativeTime(Date.parse(iso), 'en', 'just now');

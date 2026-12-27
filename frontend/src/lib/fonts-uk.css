@@ -1,6 +1,6 @@
 /* Cyrillic, for Ukrainian — linked ONLY on Ukrainian documents by the root
    layout (and by the pages that draw every language's content: /for, admin;
-   see $lib/fontSheets.ts). Why not app.css, and why the weight entrypoints: see
+   see #lib/fontSheets.ts). Why not app.css, and why the weight entrypoints: see
    fonts-ar.css. EB Garamond, Playfair and Amatic SC ship Cyrillic in their own
    files and stay in app.css with the other cover faces.
 

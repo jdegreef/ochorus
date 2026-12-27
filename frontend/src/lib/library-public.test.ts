@@ -35,7 +35,7 @@ function mockFetchByLanguage(present: string[], payload: unknown) {
 afterEach(() => vi.restoreAllMocks());
 
 /**
- * Payloads carrying what the guards require (see $lib/payloadGuards).
+ * Payloads carrying what the guards require (see #lib/payloadGuards).
  *
  * These were previously `{ slug, title }` — enough for a fallback assertion, and
  * nothing like what the API sends. The guards rejected them the moment they

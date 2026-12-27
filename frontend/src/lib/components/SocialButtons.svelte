@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { auth } from '$lib/auth.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import AppleButton from '$lib/components/AppleButton.svelte';
-	import GoogleButton from '$lib/components/GoogleButton.svelte';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import AppleButton from '#lib/components/AppleButton.svelte';
+	import GoogleButton from '#lib/components/GoogleButton.svelte';
 
 	/**
 	 * The one-tap sign-in buttons, for /login and the sign-up panel: Sign in

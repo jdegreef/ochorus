@@ -1,26 +1,26 @@
 <script lang="ts">
-	import { filingKey, initialOf, railLetters } from '$lib/authorIndex';
+	import { filingKey, initialOf, railLetters } from '#lib/authorIndex.ts';
 	import { onMount, tick } from 'svelte';
 	import { goto } from '$app/navigation';
-	import { page } from '$app/stores';
-	import { fullLifeDiscriminates, type AuthorBio, type BookSummary, type Hub } from '$lib/library-public';
-	import { hubPath, placeGroups } from '$lib/hubs';
-	import { SITE_URL } from '$lib/config';
-	import { absUrl, jsonLd, breadcrumbLd, hreflangAll } from '$lib/seo';
-	import Seo from '$lib/components/Seo.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { readJSON, writeJSON } from '$lib/persisted';
-	import { getLang } from '$lib/lang.svelte';
-	import { ERAS, ERA_HUE, eraOf, type EraId } from '$lib/eras';
-	import AuthorBioCard from '$lib/components/AuthorBioCard.svelte';
-	import BioTile from '$lib/components/BioTile.svelte';
-	import FacetBand from '$lib/components/FacetBand.svelte';
-	import FacetMenu from '$lib/components/FacetMenu.svelte';
-	import FilterBar from '$lib/components/FilterBar.svelte';
-	import AzRail from '$lib/components/AzRail.svelte';
-	import ViewToggle from '$lib/components/ViewToggle.svelte';
-	import LibraryTabs from '$lib/components/LibraryTabs.svelte';
+	import { page } from '$app/state';
+	import { fullLifeDiscriminates, type AuthorBio, type BookSummary, type Hub } from '#lib/library-public.ts';
+	import { hubPath, placeGroups } from '#lib/hubs.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { absUrl, jsonLd, breadcrumbLd, hreflangAll } from '#lib/seo.ts';
+	import Seo from '#lib/components/Seo.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { readJSON, writeJSON } from '#lib/persisted.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { ERAS, ERA_HUE, eraOf, type EraId } from '#lib/eras.ts';
+	import AuthorBioCard from '#lib/components/AuthorBioCard.svelte';
+	import BioTile from '#lib/components/BioTile.svelte';
+	import FacetBand from '#lib/components/FacetBand.svelte';
+	import FacetMenu from '#lib/components/FacetMenu.svelte';
+	import FilterBar from '#lib/components/FilterBar.svelte';
+	import AzRail from '#lib/components/AzRail.svelte';
+	import ViewToggle from '#lib/components/ViewToggle.svelte';
+	import LibraryTabs from '#lib/components/LibraryTabs.svelte';
 	import {
 		facetCounts,
 		hubMembers,
@@ -32,17 +32,17 @@
 		type BandCard,
 		bestKnown,
 		type FacetKey
-	} from '$lib/bioFacets';
-	import type { FacetOption } from '$lib/components/FacetMenu.svelte';
-	import GroupHeading from '$lib/components/GroupHeading.svelte';
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import { urlFilters } from '$lib/urlFilters.svelte';
-	import EmptyState from '$lib/components/EmptyState.svelte';
-	import FilterSheet from '$lib/components/FilterSheet.svelte';
-	import { pager, pagedSnapshot } from '$lib/paging.svelte';
-	import SheetChoices from '$lib/components/SheetChoices.svelte';
-	import FilterSummary from '$lib/components/FilterSummary.svelte';
-	import { jumpToSection } from '$lib/scrollSpy.svelte';
+	} from '#lib/bioFacets.ts';
+	import type { FacetOption } from '#lib/components/FacetMenu.svelte';
+	import GroupHeading from '#lib/components/GroupHeading.svelte';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import { urlFilters } from '#lib/urlFilters.svelte.ts';
+	import EmptyState from '#lib/components/EmptyState.svelte';
+	import FilterSheet from '#lib/components/FilterSheet.svelte';
+	import { pager, pagedSnapshot } from '#lib/paging.svelte.ts';
+	import SheetChoices from '#lib/components/SheetChoices.svelte';
+	import FilterSummary from '#lib/components/FilterSummary.svelte';
+	import { jumpToSection } from '#lib/scrollSpy.svelte.ts';
 
 	const t = i18n.t;
 
@@ -75,13 +75,13 @@
 	// The controls are URL-addressable (?q=&filter=&sort=&full=1) so a filtered
 	// view is shareable, survives a reload, and comes back with the Back button.
 	// Encoding, loop guard, debounce and prerender safety all live in
-	// $lib/urlFilters — shared with the Books shelf, which had a hand-written
+	// #lib/urlFilters — shared with the Books shelf, which had a hand-written
 	// copy of every one of them.
 	//
 	// `full` is a string because the URL is: '1' or ''. Keeping the flag in that
 	// shape rather than laundering a boolean in and out is one fewer conversion
 	// to get backwards. `trad`, `place` and `era` are comma lists of hub slugs /
-	// era ids ($lib/bioFacets) — free text to urlFilters, validated against the
+	// era ids (#lib/bioFacets) — free text to urlFilters, validated against the
 	// hubs this language has by parseFacets.
 	const filters = urlFilters({
 		defaults: {
@@ -94,7 +94,7 @@
 			era: ''
 		},
 		allowed: { filter: FILTER_VALUES, sort: SORT_VALUES, full: ['1'] },
-		url: () => $page.url
+		url: () => page.url
 	});
 
 	function clearFilters() {
@@ -381,7 +381,7 @@
 	// count against), so this is purely how many are PAINTED. The A–Z stays the
 	// fast path — jumping to a letter reveals whatever page holds it, below.
 	// Keyed to the filters and sort, so narrowing never strands you on page 3
-	// of 1; the snapshot brings Back to where you were ($lib/paging).
+	// of 1; the snapshot brings Back to where you were (#lib/paging).
 	const pages = pager(
 		() => sorted,
 		() => Object.values(filters.values).join('|')
@@ -395,7 +395,7 @@
 	};
 
 	// --- Eras -------------------------------------------------------------------
-	// ERAS / eraOf live in $lib/eras (shared with the per-era landing pages).
+	// ERAS / eraOf live in #lib/eras (shared with the per-era landing pages).
 	// Grouped, era-ordered sections built from `sorted` (already ascending by
 	// birth year in the era sort), keeping only eras that have writers.
 	const eraGroups = $derived.by(() => {
@@ -464,7 +464,7 @@
 	onMount(() => {
 		const slug = location.hash.replace(/^#/, '');
 		if (slug && authors.some((a) => a.slug === slug)) {
-			goto(localizeHref(`/authors/${slug}`), { replaceState: true });
+			goto(localizeHref(`/authors/${slug}`), { replace: true });
 		}
 	});
 

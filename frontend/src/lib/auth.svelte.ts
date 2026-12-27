@@ -1,4 +1,4 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { AUTH_NOT_CONFIGURED } from './authErrors';
 import { apiFetch, setAuthTokenProvider } from './api';
 import { authEnabled, supabase } from './supabase';
@@ -47,7 +47,7 @@ function deviceTimezone(): string {
 	}
 }
 
-// A CODE, not a sentence: the page localizes it (see $lib/authErrors).
+// A CODE, not a sentence: the page localizes it (see #lib/authErrors).
 const NOT_CONFIGURED = AUTH_NOT_CONFIGURED;
 
 /**
@@ -83,7 +83,7 @@ function returnUrl(returnTo?: string): string | undefined {
 
 /**
  * Supabase sign-up options carrying the sign-up attribution (the prompt the
- * reader followed, else the home band they saw — see `$lib/signupSource`), or
+ * reader followed, else the home band they saw — see `#lib/signupSource`), or
  * nothing.
  * `data` lands in the user's ``user_metadata`` (so it survives the email
  * confirmation round-trip) and Django records it create-only against the new
@@ -106,7 +106,7 @@ function signupMetadata(): { data?: { signup_variant: string } } {
  * key is supabase-js's default `sb-<project>-auth-token`, as app.html's boot
  * flag matches it. In the app the session lives in the phone's own store, and
  * localStorage holds a write-through copy for exactly this read and that flag
- * ($lib/platform/authStorage.ts).
+ * (#lib/platform/authStorage.ts).
  */
 export function storedSessionUser(): { email: string } | null {
 	if (!browser) return null;
@@ -176,7 +176,7 @@ class Auth {
 	 */
 	appleEnabled = IS_APP && APP_PLATFORM === 'ios' && authEnabled && APPLE_SIGN_IN;
 	/**
-	 * Google sign-in (the button; One Tap is gated in $lib/oneTap). Google
+	 * Google sign-in (the button; One Tap is gated in #lib/oneTap). Google
 	 * refuses OAuth in an embedded web view, so the app signs in with the
 	 * phone's own Google account instead (`#signInWithAppGoogle`): on Android
 	 * when this build has the Google web client ID; on iOS when it has the iOS
@@ -510,7 +510,7 @@ class Auth {
 	}
 
 	/**
-	 * Google One Tap ($lib/oneTap): trade the ID token Google handed this page
+	 * Google One Tap (#lib/oneTap): trade the ID token Google handed this page
 	 * for a session. No redirect — the auth listener raises SIGNED_IN as for any
 	 * sign-in, merges this device's reading, and credits a brand-new account
 	 * to the prompt it came from. `nonce` is the RAW nonce; Google was given its

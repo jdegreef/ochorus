@@ -1,8 +1,8 @@
-import { emblemForSermon } from '$lib/emblemNames';
-import { EMBLEM_HUES } from '$lib/emblemHues';
-import { inkSafe, tintable } from '$lib/coverArt';
-import type { EmblemName } from '$lib/emblems';
-import type { Author, CoverFace, SermonSummary } from '$lib/library-public';
+import { emblemForSermon } from '#lib/emblemNames.ts';
+import { EMBLEM_HUES } from '#lib/emblemHues.ts';
+import { inkSafe, tintable } from '#lib/coverArt.ts';
+import type { EmblemName } from '#lib/emblems.ts';
+import type { Author, CoverFace, SermonSummary } from '#lib/library-public.ts';
 
 /**
  * A sermon's art, from its slug: which emblem it wears and the hue to tint with.
@@ -23,7 +23,7 @@ export function sermonArt(slug: string): { emblem: EmblemName; hue: string } {
 }
 
 /** What `sermonCoverFace` reads — a shelf card, or the home snapshot's slim
- *  sermon ("Tonight", `$lib/tonightShelf`). */
+ *  sermon ("Tonight", `#lib/tonightShelf`). */
 export type SermonFaceSource = Pick<SermonSummary, 'slug' | 'language' | 'title' | 'scripture_ref'> & {
 	author: Pick<Author, 'slug' | 'name' | 'birth_year'>;
 };

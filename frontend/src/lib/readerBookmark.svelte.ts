@@ -1,5 +1,5 @@
-import { bookmarks } from '$lib/bookmarks.svelte';
-import type { WorkKind } from '$lib/reading-schema';
+import { bookmarks } from '#lib/bookmarks.svelte.ts';
+import type { WorkKind } from '#lib/reading-schema.ts';
 
 /**
  * The Bookmark control of a single-document Reader surface — a sermon, a

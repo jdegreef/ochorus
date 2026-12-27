@@ -14,7 +14,7 @@ export function setPreloadFails(v: boolean): void {
 	fails = v;
 }
 
-export async function preloadCode(pathname: string): Promise<void> {
+export async function preloadCode(routeId: string): Promise<void> {
 	if (fails) throw new Error('module unavailable');
-	preloaded.push(pathname);
+	preloaded.push(routeId);
 }

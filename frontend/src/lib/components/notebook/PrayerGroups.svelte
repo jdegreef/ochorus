@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { i18n } from '$lib/i18n.svelte';
-	import * as m from '$lib/paraglide/messages.js';
-	import type { PersonGroup, PrayerList as List } from '$lib/journal';
-	import { groupReminders } from '$lib/groupReminders.svelte';
-	import { downloadGroupCalendar, remindLabel } from '$lib/prayerRemind';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import * as m from '#lib/paraglide/messages.js';
+	import type { PersonGroup, PrayerList as List } from '#lib/journal.ts';
+	import { groupReminders } from '#lib/groupReminders.svelte.ts';
+	import { downloadGroupCalendar, remindLabel } from '#lib/prayerRemind.ts';
 	import PrayerList from './PrayerList.svelte';
 	import ReminderPicker from './ReminderPicker.svelte';
 

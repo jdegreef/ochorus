@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { Feast } from '$lib/liturgical';
-	import { skyBody } from '$lib/prayerHours';
+	import type { Feast } from '#lib/liturgical.ts';
+	import { skyBody } from '#lib/prayerHours.ts';
 
 	/**
 	 * The home hero's heavens at the reader's hour (HomeHero passes its `now`):

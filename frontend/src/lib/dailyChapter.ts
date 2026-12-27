@@ -4,7 +4,7 @@
 // Deterministic, like the sermon of the day: everyone reads the same chapter on
 // the same local date, and it turns over at local midnight with no manual step
 // — so a reader can talk about "today's chapter" with someone else who reads
-// here. Picked CLIENT-SIDE by the caller ($lib/todayPicks), because the pages
+// here. Picked CLIENT-SIDE by the caller (#lib/todayPicks), because the pages
 // are prerendered.
 //
 // The rotation walks the Bible hub's "Where to start" path chapter by chapter —
@@ -12,10 +12,10 @@
 // chapter a day through the books a first reader is pointed to, in that order,
 // rather than a random draw, so a reader who comes back daily reads them whole.
 
-import { localDayNumber } from '$lib/dailyArticles';
-import { bookChapterPath } from '$lib/reading-schema';
-import { bibleChapterOrder } from '$lib/bible';
-import { chapterLabel } from '$lib/bibleNames';
+import { localDayNumber } from '#lib/dailyArticles.ts';
+import { bookChapterPath } from '#lib/reading-schema.ts';
+import { bibleChapterOrder } from '#lib/bible.ts';
+import { chapterLabel } from '#lib/bibleNames.ts';
 
 /** The path, as (Bible book slug, its place in the canon, chapters). A
  *  book's chapter `n` is reader chapter `n + 1`: `build_owb_book` sets an

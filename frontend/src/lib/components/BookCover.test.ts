@@ -4,7 +4,7 @@ import { flushSync, mount, unmount } from 'svelte';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
 import BookCover from './BookCover.svelte';
-import type { BookSummary } from '$lib/library-public';
+import type { BookSummary } from '#lib/library-public.ts';
 
 /**
  * The cover's type is drawn HERE, over whatever ground the book has, and these

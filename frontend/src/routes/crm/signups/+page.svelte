@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import { getAdminUsers, type AdminPromptFunnel } from '$lib/library-admin';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import { getAdminUsers, type AdminPromptFunnel } from '#lib/library-admin.ts';
 
 	// Where accounts come from: the sign-up prompt each reader followed, and
 	// each prompt's views → starts → accounts. Moved off the Users page (which
@@ -53,7 +53,7 @@
 				</div>
 			{/if}
 			<!-- By where they started: the sign-up prompt each account came
-			     through (the last one followed, within a day — $lib/signupSource),
+			     through (the last one followed, within a day — #lib/signupSource),
 			     including the home band's A/B arms. Bars are the last 30 days, so a
 			     new prompt shows up next to old ones; all-time counts sit beside.
 			     The progress-targeted arm is a different audience, so it's flagged. -->

@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { ApiError, apiFetch, apiFetchRaw } from '$lib/api';
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import { createAuthor, listAuthors, listImportLanguages, type AuthorBio } from '$lib/library-public';
+	import { ApiError, apiFetch, apiFetchRaw } from '#lib/api.ts';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import { createAuthor, listAuthors, listImportLanguages, type AuthorBio } from '#lib/library-public.ts';
 
 	type Chapter = { title: string; html: string; words: number };
 	type Warning = {

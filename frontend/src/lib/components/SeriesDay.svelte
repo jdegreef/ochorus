@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { bookChapterPath } from '$lib/reading-schema';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { numeral, volumeLabel } from '$lib/series';
-	import { readingTime } from '$lib/reading';
-	import type { SampleDay, SeriesBook } from '$lib/library-public';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { numeral, volumeLabel } from '#lib/series.ts';
+	import { readingTime } from '#lib/reading.ts';
+	import type { SampleDay, SeriesBook } from '#lib/library-public.ts';
 
 	/**
 	 * A daily devotional's month (Rooted, Daughters of the King): one real day

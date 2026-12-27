@@ -7,7 +7,7 @@
  * a build-time constant, so the web bundle carries none of the rewriting. In
  * the app, a root-relative path under one of `REMOTE_DIRS` (app-assets.js, the
  * same list scripts/build-app.mjs deletes from the bundle) is prefixed with the
- * site's origin (`APP_ASSET_ORIGIN` from $lib/platform: PUBLIC_SITE_URL, baked
+ * site's origin (`APP_ASSET_ORIGIN` from #lib/platform: PUBLIC_SITE_URL, baked
  * in at build by the same reading the app's CSP img-src admits). Anything
  * else — an icon, a mark, an emblem, an already-absolute URL, `data:`/`blob:` —
  * is left alone.
@@ -18,12 +18,12 @@
  *
  * One exception in the app: an image saved with a downloaded book (its cover,
  * the cover's variants, its illustrations) loads from the phone's copy —
- * `localAsset`, $lib/appOffline — so the book reads with its pictures offline.
+ * `localAsset`, #lib/appOffline — so the book reads with its pictures offline.
  * That map is reactive, so a picture switches over when its book is
  * downloaded or removed.
  */
-import { localAsset } from '$lib/appOffline.svelte';
-import { APP_ASSET_ORIGIN, IS_APP } from '$lib/platform';
+import { localAsset } from '#lib/appOffline.svelte.ts';
+import { APP_ASSET_ORIGIN, IS_APP } from '#lib/platform/index.ts';
 import { KEEP_LOCAL, REMOTE_DIRS } from '../../app-assets.js';
 
 /** `path` against `origin` (an origin: no trailing slash) when the app does

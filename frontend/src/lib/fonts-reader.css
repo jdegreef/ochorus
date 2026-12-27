@@ -1,7 +1,7 @@
 /* The reader's optional faces (FONT_STACK in readerPrefs), upright and italic
    — they set whole books, and prose has emphasis. Linked by the root layout
    once a reader has chosen one of them, and by the reader's typeface panel,
-   which previews every face in itself — see $lib/fontSheets.ts. Not in
+   which previews every face in itself — see #lib/fontSheets.ts. Not in
    app.css: ~20 KB of declarations every page paid for before first paint, for
    a choice most readers never make — and `--reading-font` is set only after
    hydration anyway, so the sheet arrives with the choice.

@@ -1,13 +1,13 @@
-import { building } from '$app/environment';
+import { building } from '$app/env';
 import { error } from '@sveltejs/kit';
-import { forLocale } from '$lib/forLinks';
-import { EMPTY_SHELF_DATA, FOR_PAGES, forPage, isShelfData } from '$lib/forPages';
-import { buildForShelf } from '$lib/forShelves';
-import { getLang } from '$lib/lang.svelte';
-import { IS_APP } from '$lib/platform';
+import { forLocale } from '#lib/forLinks.ts';
+import { EMPTY_SHELF_DATA, FOR_PAGES, forPage, isShelfData } from '#lib/forPages.ts';
+import { buildForShelf } from '#lib/forShelves.ts';
+import { getLang } from '#lib/lang.svelte.ts';
+import { IS_APP } from '#lib/platform/index.ts';
 import type { EntryGenerator, PageLoad } from './$types';
 
-// The "Ochorus for …" pages ($lib/forPages): one per group, in English and
+// The "Ochorus for …" pages (#lib/forPages): one per group, in English and
 // French (a reader in any other locale is shown the English page). Prerenders
 // to [/fr]/for/<group>/index.html, so links carry the slash (isSlashedPath);
 // the French copies are reached by the crawl from the French footer.

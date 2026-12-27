@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { parseRichText, type Line } from '$lib/richText';
+	import { parseRichText, type Line } from '#lib/richText.ts';
 
 	/**
 	 * An entry's words with their formatting — bold, italic, lists, quotations
-	 * (see $lib/richText). Built from text nodes, never {@html}, so what a reader
+	 * (see #lib/richText). Built from text nodes, never {@html}, so what a reader
 	 * typed can only ever be text. Inherits the surrounding type and line height,
 	 * so it sits on the Notebook's ruled lines like plain text did.
 	 */

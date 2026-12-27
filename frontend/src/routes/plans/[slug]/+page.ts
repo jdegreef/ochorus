@@ -1,9 +1,9 @@
 // Rebuild marker 2026-09-30: the first four Key Teachings volumes reshaped (migration 0171)
 // and the Four Teachers plan moved to 86 days; prerendered contents and plan days follow.
-import { getPlan, listPlans } from '$lib/library-public';
-import { orNotFound } from '$lib/loadHelpers';
-import { getLang } from '$lib/lang.svelte';
-import { planRoutes, relatedPlans } from '$lib/relatedPlans';
+import { getPlan, listPlans } from '#lib/library-public.ts';
+import { orNotFound } from '#lib/loadHelpers.ts';
+import { getLang } from '#lib/lang.svelte.ts';
+import { planRoutes, relatedPlans } from '#lib/relatedPlans.ts';
 import type { EntryGenerator, PageLoad } from './$types';
 
 // Trailing-slash canonical -> prerenders to plans/<slug>/index.html, which the

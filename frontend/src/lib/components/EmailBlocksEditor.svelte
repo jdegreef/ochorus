@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { assetUrl } from '$lib/assetUrl';
+	import { assetUrl } from '#lib/assetUrl.ts';
 	/**
 	 * The campaign designer's block list for one language: add, reorder,
 	 * duplicate, edit and remove blocks. Blocks that name something in the
@@ -9,8 +9,8 @@
 	 * block — one with nothing in the email's language is left out of it (there
 	 * is no English fallback).
 	 */
-	import { apiErrorDetail } from '$lib/api';
-	import { hydrateSrc } from '$lib/hydrateSrc';
+	import { apiErrorDetail } from '#lib/api.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
 	import {
 		HERO_COLORS,
 		searchEmailLibrary,
@@ -19,7 +19,7 @@
 		type EmailBlockType,
 		type EmailLibraryItem,
 		type LibraryBlockType
-	} from '$lib/library-admin';
+	} from '#lib/library-admin.ts';
 
 	let {
 		blocks = $bindable(),

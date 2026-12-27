@@ -1,19 +1,19 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { SITE_URL } from '$lib/config';
-	import { isLocale } from '$lib/paraglide/runtime';
-	import { bookChapterPath } from '$lib/reading-schema';
-	import { authorPath } from '$lib/originals';
-	import { favorites } from '$lib/favorites.svelte';
-	import { track } from '$lib/analytics';
-	import { getBook, type BookDetail } from '$lib/library-public';
-	import { GIFT_OPENED_EVENT, giftFromHash, giftIsWrapped, type Gift } from '$lib/gift';
-	import { churchCalendar } from '$lib/churchCalendar.svelte';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import { NEW_FAITH_PATH, newFaithIn } from '$lib/newFaithLocales';
-	import { NEW_FAITH_RETURN, isFirstBook } from '$lib/newFaithReturn';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { isLocale } from '#lib/paraglide/runtime.js';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
+	import { authorPath } from '#lib/originals.ts';
+	import { favorites } from '#lib/favorites.svelte.ts';
+	import { track } from '#lib/analytics.ts';
+	import { getBook, type BookDetail } from '#lib/library-public.ts';
+	import { GIFT_OPENED_EVENT, giftFromHash, giftIsWrapped, type Gift } from '#lib/gift.ts';
+	import { churchCalendar } from '#lib/churchCalendar.svelte.ts';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import { NEW_FAITH_PATH, newFaithIn } from '#lib/newFaithLocales.ts';
+	import { NEW_FAITH_RETURN, isFirstBook } from '#lib/newFaithReturn.ts';
 
 	/**
 	 * A gift link's landing page: "A gift from <name>", the book, the giver's
@@ -21,7 +21,7 @@
 	 * reader's device-local library (favorites: no account needed) and starts
 	 * chapter 1. Modelled on the welcome page's start card.
 	 *
-	 * Everything in the link is untrusted ($lib/gift): the name and note are
+	 * Everything in the link is untrusted (#lib/gift): the name and note are
 	 * re-cleaned on decode and rendered as text only (never as raw HTML), framed as
 	 * the sender's words rather than Ochorus's, and kept out of <title> and
 	 * every meta tag. The book is checked against the API in the link's own
@@ -112,7 +112,7 @@
 	);
 	const noteHeading = $derived(gift?.name ? around('gift.noteHeading') : null);
 
-	// A gift of one of New to the Faith's first books ($lib/newFaithReturn),
+	// A gift of one of New to the Faith's first books (#lib/newFaithReturn),
 	// from /new's sender or a book page, leads back to /new in the gift's
 	// language, where the rest of the first weeks are.
 	const newFaithLine = $derived(
@@ -172,7 +172,7 @@
 								'gift.noteHeadingAnon'
 							)}{/if}
 					</figcaption>
-					<!-- Plain text only: untrusted, from the link ($lib/gift). -->
+					<!-- Plain text only: untrusted, from the link (#lib/gift). -->
 					<blockquote class="note font-display text-body" dir="auto">{gift.note}</blockquote>
 					<p class="text-small text-muted">{t('gift.noteDisclaimer')}</p>
 				</figure>

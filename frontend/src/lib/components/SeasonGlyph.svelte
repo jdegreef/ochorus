@@ -1,11 +1,11 @@
 <svelte:options namespace="svg" />
 
 <script lang="ts">
-	import { FLAME_PATH } from '$lib/flamePath';
-	import type { SeasonDevice } from '$lib/seasonDevice';
+	import { FLAME_PATH } from '#lib/flamePath.ts';
+	import type { SeasonDevice } from '#lib/seasonDevice.ts';
 
 	/**
-	 * One season's device ($lib/seasonDevice), drawn on a 12-unit grid in
+	 * One season's device (#lib/seasonDevice), drawn on a 12-unit grid in
 	 * currentColor, for a caller's <svg> to place: the star of Christmas (a
 	 * fainter one with its light gathering in Advent), the cross of Lent, the
 	 * Easter lily and the Pentecost flame. Every one is symmetric, so none

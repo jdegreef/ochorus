@@ -6,7 +6,7 @@
  *
  * The store is the source of truth; localStorage keeps a write-through copy
  * only so the two synchronous readers of the session key still see it before
- * any async code runs — app.html's boot flag and `$lib/auth`'s
+ * any async code runs — app.html's boot flag and `#lib/auth`'s
  * `storedSessionUser`, which decide what to DRAW at first paint. A purged copy
  * is restored on the first read; a session the store no longer has is dropped
  * from the copy too, so the copy can never claim a reader the store has lost.

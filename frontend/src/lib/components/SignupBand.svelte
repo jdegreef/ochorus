@@ -1,20 +1,20 @@
 <script lang="ts">
-	import { cachedResumeBooks, libraryBooks, unfinishedBookSlugs } from '$lib/resumeBooks';
-	import { getLang } from '$lib/lang.svelte';
-	import type { ResumeItem } from '$lib/resumeItems';
-	import { auth } from '$lib/auth.svelte';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import { allProgress } from '$lib/progress';
-	import { isFinishedNow } from '$lib/reading-schema';
-	import { buildResumeItems } from '$lib/resumeItems';
-	import { chooseVariant, type SignupVariant } from '$lib/signupBand';
-	import { seenOnView, withSource } from '$lib/signupSource';
-	import { withSignup } from '$lib/loginHref';
-	import { openFrom } from '$lib/signInSheet.svelte';
-	import Icon, { type IconName } from '$lib/components/Icon.svelte';
-	import CoverStrip from '$lib/components/CoverStrip.svelte';
-	import { toBookTile, type CoverFace } from '$lib/library-public';
+	import { cachedResumeBooks, libraryBooks, unfinishedBookSlugs } from '#lib/resumeBooks.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import type { ResumeItem } from '#lib/resumeItems.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { allProgress } from '#lib/progress.ts';
+	import { isFinishedNow } from '#lib/reading-schema.ts';
+	import { buildResumeItems } from '#lib/resumeItems.ts';
+	import { chooseVariant, type SignupVariant } from '#lib/signupBand.ts';
+	import { seenOnView, withSource } from '#lib/signupSource.ts';
+	import { withSignup } from '#lib/loginHref.ts';
+	import { openFrom } from '#lib/signInSheet.svelte.ts';
+	import Icon, { type IconName } from '#lib/components/Icon.svelte';
+	import CoverStrip from '#lib/components/CoverStrip.svelte';
+	import { toBookTile, type CoverFace } from '#lib/library-public.ts';
 
 	/** The home page's own books (its discover row), for the `covers` arm's
 	 *  fan — already in the prerendered page data, so it costs no request and
@@ -69,7 +69,7 @@
 		// cached summaries of their in-progress books when those have it, else
 		// after the book list lands — never a generic caption that is then
 		// rewritten in place. Only unfinished BOOK progress needs the list; the
-		// caption never waits on sermons. See `$lib/resumeBooks`.
+		// caption never waits on sermons. See `#lib/resumeBooks`.
 		const pick = (books: Parameters<typeof buildResumeItems>[0]) =>
 			buildResumeItems(books, [], progress).find((i) => !i.finished) ?? null;
 		const lang = getLang();

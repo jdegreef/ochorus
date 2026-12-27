@@ -1,26 +1,26 @@
 <script lang="ts">
-	import { page } from '$app/stores';
-	import { auth } from '$lib/auth.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { ENDS_BEFORE_ASK, noteChapterEnd, shouldAsk, snoozeAsk } from '$lib/chapterAsk';
-	import { localizeHref } from '$lib/href';
-	import { loginHref, withSignup } from '$lib/loginHref';
-	import { seenOnView, withSource } from '$lib/signupSource';
-	import { openFrom, plainClick } from '$lib/signInSheet.svelte';
-	import { planSchedules } from '$lib/planSchedules.svelte';
-	import { askForPlanEmail, declinePlanEmail, planEmailDeclined } from '$lib/planEmail';
-	import { planCalendarHref } from '$lib/planView';
+	import { page } from '$app/state';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { ENDS_BEFORE_ASK, noteChapterEnd, shouldAsk, snoozeAsk } from '#lib/chapterAsk.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { loginHref, withSignup } from '#lib/loginHref.ts';
+	import { seenOnView, withSource } from '#lib/signupSource.ts';
+	import { openFrom, plainClick } from '#lib/signInSheet.svelte.ts';
+	import { planSchedules } from '#lib/planSchedules.svelte.ts';
+	import { askForPlanEmail, declinePlanEmail, planEmailDeclined } from '#lib/planEmail.ts';
+	import { planCalendarHref } from '#lib/planView.ts';
 
 	/**
 	 * Under the Next button at the end of a chapter, for a signed-out reader:
 	 * their progress and streak live only on this device, and an account keeps
 	 * them. Below Next, so going on reading stays the first thing. Timing and
-	 * "Not now" live in $lib/chapterAsk.
+	 * "Not now" live in #lib/chapterAsk.
 	 *
 	 * On a plan day with a tomorrow (`planSlug`), the same card offers the
 	 * plan's daily email instead, which is the account's most concrete use:
 	 * the choice is held and the sign-up panel opens (source `plan_day`); the
-	 * email is turned on once the account exists ($lib/planEmail). Or a
+	 * email is turned on once the account exists (#lib/planEmail). Or a
 	 * calendar reminder, which needs no account. This is where a plan's
 	 * reminder is offered, from the end of day 1, so it keeps its own pacing:
 	 * the account ask's snooze doesn't silence it, and its "Not now" stops this
@@ -72,12 +72,12 @@
 	// Read only inside {#if show}, i.e. in the browser: the chapter page is
 	// prerendered, and SvelteKit forbids reading the query string there.
 	const href = $derived(
-		localizeHref(withSource(withSignup(loginHref($page.url.pathname, $page.url.search)), 'chapter_end'))
+		localizeHref(withSource(withSignup(loginHref(page.url.pathname, page.url.search)), 'chapter_end'))
 	);
 
 	// Read only inside {#if show}, like `href`.
 	const planHref = $derived(
-		localizeHref(withSource(withSignup(loginHref($page.url.pathname, $page.url.search)), 'plan_day'))
+		localizeHref(withSource(withSignup(loginHref(page.url.pathname, page.url.search)), 'plan_day'))
 	);
 
 	/**

@@ -1,16 +1,16 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { allProgress } from '$lib/progress';
-	import { libraryBooks } from '$lib/resumeBooks';
-	import { readingActivity } from '$lib/readingActivity.svelte';
-	import { readingPace } from '$lib/readingPace.svelte';
-	import { lookBackYear, yearStats } from '$lib/yearInBooks';
-	import type { BookSummary } from '$lib/library-public';
-	import { getLang } from '$lib/lang.svelte';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import BookCover from '$lib/components/BookCover.svelte';
+	import { allProgress } from '#lib/progress.ts';
+	import { libraryBooks } from '#lib/resumeBooks.ts';
+	import { readingActivity } from '#lib/readingActivity.svelte.ts';
+	import { readingPace } from '#lib/readingPace.svelte.ts';
+	import { lookBackYear, yearStats } from '#lib/yearInBooks.ts';
+	import type { BookSummary } from '#lib/library-public.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import BookCover from '#lib/components/BookCover.svelte';
 
 	/**
 	 * A home-page glimpse of "Your year in books": how many finished this year,

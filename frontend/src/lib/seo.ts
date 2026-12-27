@@ -1,7 +1,7 @@
 import { SITE_URL } from './config';
-import { localizeHref, withTrailingSlash } from '$lib/href';
-import { ADVERTISED_LOCALES } from '$lib/advertised-locales';
-import { TEAM } from '$lib/team';
+import { localizeHref, withTrailingSlash } from '#lib/href.ts';
+import { ADVERTISED_LOCALES } from '#lib/advertised-locales.ts';
+import { TEAM } from '#lib/team.ts';
 
 /**
  * The publisher's node in every page's structured data. One `@id` for the one

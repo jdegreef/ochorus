@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { sermonMonogram } from '$lib/sermonMonogram';
+	import { sermonMonogram } from '#lib/sermonMonogram.ts';
 	import Monogram from './Monogram.svelte';
 
 	/**

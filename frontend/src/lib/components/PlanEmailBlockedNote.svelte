@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { getPlanRemindersBlocked, saveMyEmailPreferences } from '$lib/library-public';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { getPlanRemindersBlocked, saveMyEmailPreferences } from '#lib/library-public.ts';
 
 	/**
 	 * Says so when a plan's "Email me" switch is on but the reader's email

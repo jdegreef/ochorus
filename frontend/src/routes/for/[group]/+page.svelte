@@ -1,62 +1,62 @@
 <script lang="ts">
-	import { assetUrl } from '$lib/assetUrl';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import BookCard from '$lib/components/BookCard.svelte';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import CoverStrip from '$lib/components/CoverStrip.svelte';
-	import Emblem from '$lib/components/Emblem.svelte';
-	import ForEmbed from '$lib/components/ForEmbed.svelte';
-	import ForInvite from '$lib/components/ForInvite.svelte';
-	import ForSeries from '$lib/components/ForSeries.svelte';
-	import ForTogether from '$lib/components/ForTogether.svelte';
-	import GroupHeading from '$lib/components/GroupHeading.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import PersonCard from '$lib/components/PersonCard.svelte';
-	import PhoneShowMore from '$lib/components/PhoneShowMore.svelte';
-	import { pagedSnapshot, pagerGroup } from '$lib/paging.svelte';
-	import { phonePager } from '$lib/phonePager.svelte';
-	import PlanShelfCard from '$lib/components/PlanShelfCard.svelte';
-	import QandA from '$lib/components/QandA.svelte';
-	import QuoteText from '$lib/components/QuoteText.svelte';
-	import SectionBar from '$lib/components/SectionBar.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import ShelfDownloadControl from '$lib/components/ShelfDownloadControl.svelte';
-	import { scrollEdges } from '$lib/actions/scrollEdges';
-	import { API_BASE_URL, SITE_URL } from '$lib/config';
-	import { FOR_CHROME } from '$lib/forChrome';
-	import { FOR_EYEBROW, FOR_LINKS, FOR_LOCALES, forIndexPath, forLabel, forPath } from '$lib/forLinks';
-	import { FOR_META, forIndexCard, forPhrase } from '$lib/forMeta';
-	import { localizeHref } from '$lib/href';
-	import { linkScriptFonts } from '$lib/fontSheets';
-	import { countsLine, forHref, inviteMessage } from '$lib/forPages';
-	import { FOR_EVENT, FOR_SECTIONS, forSectionOrder, navSections } from '$lib/forSections';
-	import { track } from '$lib/analytics';
-	import { RUNG_LABEL } from '$lib/audienceHub';
-	import { hrefInLocale } from '$lib/editionHref';
-	import { LIVE_LOCALES } from '$lib/live-locales.generated';
-	import { citeLine, guideCardLink, quoteHref, toBookTile } from '$lib/library-public';
-	import { i18n } from '$lib/i18n.svelte';
-	import { breadcrumbLd, hreflangFor, itemList, jsonLd, pickQa } from '$lib/seo';
+	import { assetUrl } from '#lib/assetUrl.ts';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import BookCard from '#lib/components/BookCard.svelte';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import CoverStrip from '#lib/components/CoverStrip.svelte';
+	import Emblem from '#lib/components/Emblem.svelte';
+	import ForEmbed from '#lib/components/ForEmbed.svelte';
+	import ForInvite from '#lib/components/ForInvite.svelte';
+	import ForSeries from '#lib/components/ForSeries.svelte';
+	import ForTogether from '#lib/components/ForTogether.svelte';
+	import GroupHeading from '#lib/components/GroupHeading.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import PersonCard from '#lib/components/PersonCard.svelte';
+	import PhoneShowMore from '#lib/components/PhoneShowMore.svelte';
+	import { pagedSnapshot, pagerGroup } from '#lib/paging.svelte.ts';
+	import { phonePager } from '#lib/phonePager.svelte.ts';
+	import PlanShelfCard from '#lib/components/PlanShelfCard.svelte';
+	import QandA from '#lib/components/QandA.svelte';
+	import QuoteText from '#lib/components/QuoteText.svelte';
+	import SectionBar from '#lib/components/SectionBar.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import ShelfDownloadControl from '#lib/components/ShelfDownloadControl.svelte';
+	import { scrollEdges } from '#lib/actions/scrollEdges.ts';
+	import { API_BASE_URL, SITE_URL } from '#lib/config.ts';
+	import { FOR_CHROME } from '#lib/forChrome.ts';
+	import { FOR_EYEBROW, FOR_LINKS, FOR_LOCALES, forIndexPath, forLabel, forPath } from '#lib/forLinks.ts';
+	import { FOR_META, forIndexCard, forPhrase } from '#lib/forMeta.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { linkScriptFonts } from '#lib/fontSheets.ts';
+	import { countsLine, forHref, inviteMessage } from '#lib/forPages.ts';
+	import { FOR_EVENT, FOR_SECTIONS, forSectionOrder, navSections } from '#lib/forSections.ts';
+	import { track } from '#lib/analytics.ts';
+	import { RUNG_LABEL } from '#lib/audienceHub.ts';
+	import { hrefInLocale } from '#lib/editionHref.ts';
+	import { LIVE_LOCALES } from '#lib/live-locales.generated.ts';
+	import { citeLine, guideCardLink, quoteHref, toBookTile } from '#lib/library-public.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { breadcrumbLd, hreflangFor, itemList, jsonLd, pickQa } from '#lib/seo.ts';
 
 	/**
-	 * An "Ochorus for …" page ($lib/forPages) — a landing page for one group of
+	 * An "Ochorus for …" page (#lib/forPages) — a landing page for one group of
 	 * readers: the library's numbers, why Ochorus is worth their while, a line
 	 * from one of its writers, plans to read together, ways to use it, themed
 	 * shelves, the writers themselves, printable leader's guides and an offline
 	 * pack where the group needs them, a message to pass on, their questions,
-	 * and a way in. Written in English and French ($lib/forLinks), like the
+	 * and a way in. Written in English and French (#lib/forLinks), like the
 	 * footer row that links here, so the copy is content from the data modules
-	 * ($lib/forPages, $lib/forChrome) rather than catalogue keys.
+	 * (#lib/forPages, #lib/forChrome) rather than catalogue keys.
 	 *
 	 * Each group wears its own accent and emblem (FOR_META) — the wash and chip
 	 * the topic header once wore — so nine pages built from one template don't read as copies.
 	 * The bands below borrow About's eyebrow-and-heading rhythm, inside the page
-	 * column, in the order that group needs them ($lib/forSections): a chaplain's
+	 * column, in the order that group needs them (#lib/forSections): a chaplain's
 	 * page opens on the offline pack, a parent's on the reading levels. A
 	 * sticky jump bar lists them, and the tools a leader acts on — start a
 	 * reading group, put a series on the calendar, a QR code, a bulletin insert
 	 * — sit in the sections they belong to. Each tool's use is counted, as
-	 * labels only ($lib/analytics), so we learn which pages and tools help.
+	 * labels only (#lib/analytics), so we learn which pages and tools help.
 	 */
 	let { data } = $props();
 
@@ -90,7 +90,7 @@
 	 *  still lands, at the top of the sections, rather than nowhere. */
 	const absent = $derived(navSections([...FOR_SECTIONS]).filter((s) => !order.includes(s)));
 	// The three lists that can run long, a few at a time on a phone
-	// ($lib/phonePager): the churches' page offers 49 leader's guides, one above
+	// (#lib/phonePager): the churches' page offers 49 leader's guides, one above
 	// another for eleven screens.
 	const guides = phonePager(() => shelf.guides, () => page.slug, { first: 6, page: 12 });
 	const offline = phonePager(() => shelf.offline, () => page.slug, { first: 6, page: 12 });
@@ -99,7 +99,7 @@
 	export const snapshot = pagedSnapshot(() => lists);
 	const report = (action: string) => track(FOR_EVENT, { group: page.slug, action });
 	// The languages band shows each language's covers on one page, and a
-	// script's faces load only on its own locale's documents ($lib/fontSheets):
+	// script's faces load only on its own locale's documents (#lib/fontSheets):
 	// link those this band draws, or an Arabic cover here falls to a device font.
 	$effect(() => {
 		if (!order.includes('languages')) return;

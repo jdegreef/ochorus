@@ -1,5 +1,5 @@
-import type { ScriptureBookPage, ScripturePageEntry } from '$lib/library-public';
-import { ORIGINALS_SLUG } from '$lib/originals';
+import type { ScriptureBookPage, ScripturePageEntry } from '#lib/library-public.ts';
+import { ORIGINALS_SLUG } from '#lib/originals.ts';
 
 /**
  * The /scripture hub's shape, computed from the flat page list the API sends

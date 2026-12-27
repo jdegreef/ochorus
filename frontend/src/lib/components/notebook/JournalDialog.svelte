@@ -5,10 +5,10 @@
 	 * passage quoted at the top. What is saved keeps the passage as its source,
 	 * so the Notebook can quote it and link straight back to the paragraph.
 	 */
-	import { i18n } from '$lib/i18n.svelte';
-	import ModalShell from '$lib/components/ModalShell.svelte';
-	import type { EntrySource, JournalKind } from '$lib/journal';
-	import type { EntryDraft } from '$lib/journal.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import ModalShell from '#lib/components/ModalShell.svelte';
+	import type { EntrySource, JournalKind } from '#lib/journal.ts';
+	import type { EntryDraft } from '#lib/journal.svelte.ts';
 	import EntryComposer from './EntryComposer.svelte';
 
 	let {

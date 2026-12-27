@@ -1,8 +1,8 @@
 <script lang="ts">
-	import type { PlanDetail } from '$lib/library-public';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import PlanDayDone from '$lib/components/PlanDayDone.svelte';
+	import type { PlanDetail } from '#lib/library-public.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import PlanDayDone from '#lib/components/PlanDayDone.svelte';
 
 	/**
 	 * The bar a reading wears when it is a plan's day (?plan=&day=): the plan,

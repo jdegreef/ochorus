@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { bookChapterPath } from '$lib/reading-schema';
-	import { search, searchComplete, scripturePageHref, quoteHitHref, type SearchHit } from '$lib/library-public';
-	import { authorPath } from '$lib/originals';
-	import { answerHref } from '$lib/searchResults';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
+	import { search, searchComplete, scripturePageHref, quoteHitHref, type SearchHit } from '#lib/library-public.ts';
+	import { authorPath } from '#lib/originals.ts';
+	import { answerHref } from '#lib/searchResults.ts';
 	import {
 		primaryNav,
 		SERIES_DEST,
@@ -11,22 +11,22 @@
 		newFaithDests,
 		AZ_INDEX_DEST,
 		hubDests
-	} from '$lib/contentNav';
-	import { getLang, lang } from '$lib/lang.svelte';
-	import { nameOfLanguage } from '$lib/languageNames';
-	import { minQueryLength } from '$lib/searchHits';
-	import { FOR_EYEBROW, FOR_LINKS, forInline } from '$lib/forLinks';
-	import { promoLocale } from '$lib/forPromos';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { focusTrap } from '$lib/actions/focusTrap';
-	import { portal } from '$lib/actions/portal';
+	} from '#lib/contentNav.ts';
+	import { getLang, lang } from '#lib/lang.svelte.ts';
+	import { nameOfLanguage } from '#lib/languageNames.ts';
+	import { minQueryLength } from '#lib/searchHits.ts';
+	import { FOR_EYEBROW, FOR_LINKS, forInline } from '#lib/forLinks.ts';
+	import { promoLocale } from '#lib/forPromos.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { focusTrap } from '#lib/actions/focusTrap.ts';
+	import { portal } from '#lib/actions/portal.ts';
 	import { goto } from '$app/navigation';
-	import { paletteUi } from '$lib/paletteUi.svelte';
-	import { auth } from '$lib/auth.svelte';
-	import { ADMIN_SECTIONS, opensSection } from '$lib/adminSections';
-	import { adminListHref, adminWorkHref } from '$lib/adminLinks';
-	import type { CatalogKind } from '$lib/adminCatalog';
+	import { paletteUi } from '#lib/paletteUi.svelte.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { ADMIN_SECTIONS, opensSection } from '#lib/adminSections.ts';
+	import { adminListHref, adminWorkHref } from '#lib/adminLinks.ts';
+	import type { CatalogKind } from '#lib/adminCatalog.ts';
 
 	const t = i18n.t;
 
@@ -59,7 +59,7 @@
 		...hubDests(getLang()).map((d) => ({ href: d.href, label: t(d.labelKey) })),
 		...(getLang() === 'en'
 			? [
-					// The seasonal hub (English-only, $lib/advent): "advent" typed here
+					// The seasonal hub (English-only, #lib/advent): "advent" typed here
 					// finds it in any month.
 					{ href: '/advent/', label: t('liturgical.advent') }
 				]
@@ -96,7 +96,7 @@
 
 	// ---- admin shortcuts (English-only, like the admin itself) ----
 	// The admin pages a viewer can open — the rail's own list and rule
-	// (`$lib/adminSections`), so the palette can't offer a section the rail
+	// (`#lib/adminSections`), so the palette can't offer a section the rail
 	// hides. UX only: every admin page and API call is gated server-side.
 	const adminCommands = $derived(
 		auth.hasAdminAccess ? ADMIN_SECTIONS.filter((s) => opensSection(s, auth)) : []

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Trend } from '$lib/library-admin';
+	import type { Trend } from '#lib/library-admin.ts';
 
 	// A period-over-period change chip for a dashboard stat tile. Good reads in
 	// the accent, bad in danger, no-change stays muted; the arrow carries the

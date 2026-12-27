@@ -1,7 +1,7 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
 	import { onMount, tick } from 'svelte';
-	import { authorPath } from '$lib/originals';
+	import { authorPath } from '#lib/originals.ts';
 	import {
 		listAuthors,
 		listBooks,
@@ -18,15 +18,15 @@
 		type TopicSummary,
 		type ArticleSummary,
 		type SavedQuote
-	} from '$lib/library-public';
-	import { favorites, type FavoriteEntry } from '$lib/favorites.svelte';
-	import { planProgress } from '$lib/planProgress.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { unslug } from '$lib/strings';
-	import { topicMeta } from '$lib/emblemNames';
-	import { allProgress } from '$lib/progress';
+	} from '#lib/library-public.ts';
+	import { favorites, type FavoriteEntry } from '#lib/favorites.svelte.ts';
+	import { planProgress } from '#lib/planProgress.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { unslug } from '#lib/strings.ts';
+	import { topicMeta } from '#lib/emblemNames.ts';
+	import { allProgress } from '#lib/progress.ts';
 	import {
 		buildShelves,
 		customShelfItems,
@@ -35,31 +35,31 @@
 		PAUSE_AFTER_DAYS,
 		SHELF_SORTS,
 		type ShelfSort
-	} from '$lib/bookshelf';
-	import { customShelves } from '$lib/customShelves.svelte';
-	import { undo } from '$lib/undo.svelte';
-	import { readJSON, writeJSON } from '$lib/persisted';
-	import Icon from '$lib/components/Icon.svelte';
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import SectionHeader from '$lib/components/SectionHeader.svelte';
-	import Bookshelf from '$lib/components/Bookshelf.svelte';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import SealsShelf from '$lib/components/SealsShelf.svelte';
-	import BookplatesShelf from '$lib/components/BookplatesShelf.svelte';
-	import YearInBooks from '$lib/components/YearInBooks.svelte';
-	import AuthorTile from '$lib/components/AuthorTile.svelte';
-	import SermonCard from '$lib/components/SermonCard.svelte';
-	import ShelfCard from '$lib/components/ShelfCard.svelte';
-	import { passageMark } from '$lib/sermonMonogram';
-	import ArticleCard from '$lib/components/ArticleCard.svelte';
-	import QuoteCard from '$lib/components/QuoteCard.svelte';
-	import CoverStrip from '$lib/components/CoverStrip.svelte';
-	import ProgressBar from '$lib/components/ProgressBar.svelte';
-	import AccountGate from '$lib/components/AccountGate.svelte';
+	} from '#lib/bookshelf.ts';
+	import { customShelves } from '#lib/customShelves.svelte.ts';
+	import { undo } from '#lib/undo.svelte.ts';
+	import { readJSON, writeJSON } from '#lib/persisted.ts';
+	import Icon from '#lib/components/Icon.svelte';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import SectionHeader from '#lib/components/SectionHeader.svelte';
+	import Bookshelf from '#lib/components/Bookshelf.svelte';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import SealsShelf from '#lib/components/SealsShelf.svelte';
+	import BookplatesShelf from '#lib/components/BookplatesShelf.svelte';
+	import YearInBooks from '#lib/components/YearInBooks.svelte';
+	import AuthorTile from '#lib/components/AuthorTile.svelte';
+	import SermonCard from '#lib/components/SermonCard.svelte';
+	import ShelfCard from '#lib/components/ShelfCard.svelte';
+	import { passageMark } from '#lib/sermonMonogram.ts';
+	import ArticleCard from '#lib/components/ArticleCard.svelte';
+	import QuoteCard from '#lib/components/QuoteCard.svelte';
+	import CoverStrip from '#lib/components/CoverStrip.svelte';
+	import ProgressBar from '#lib/components/ProgressBar.svelte';
+	import AccountGate from '#lib/components/AccountGate.svelte';
 
 	/**
 	 * "My Bookshelf" — the reader's books first, drawn as a bookcase with three
-	 * shelves (Currently reading, To read, Finished; see $lib/bookshelf for which
+	 * shelves (Currently reading, To read, Finished; see #lib/bookshelf for which
 	 * book goes where), then everything else they've saved. Client-only and
 	 * personal, so it never prerenders.
 	 *

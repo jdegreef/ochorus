@@ -1,23 +1,23 @@
 <script lang="ts">
-	import { browser } from '$app/environment';
+	import { browser } from '$app/env';
 	import { replaceState } from '$app/navigation';
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import { workPath } from '$lib/editionHref';
-	import { relativeTime } from '$lib/relativeTime';
-	import FunnelBars from '$lib/components/FunnelBars.svelte';
-	import TrendChip from '$lib/components/TrendChip.svelte';
-	import ColumnChart from '$lib/components/ColumnChart.svelte';
-	import ReachSpark from '$lib/components/ReachSpark.svelte';
-	import Sparkline from '$lib/components/Sparkline.svelte';
-	import SectionBar from '$lib/components/SectionBar.svelte';
-	import EventMarker from '$lib/components/EventMarker.svelte';
-	import { adminBookHref, adminEditionHref, DEEP_SITTING_SECONDS, DEFAULT_ENGAGEMENT_RANGE, ENGAGEMENT_RANGES, EVENT_KINDS, isEngagementRange, type EngagementRange, formatDuration, getAdminEngagement, periodTrend, sittingBucketLabel, type EngagementEvent, type PeriodFigure, type EngagementKind, type EngagementTopRow, type Trend } from '$lib/library-admin';
-	import { followingWeek, weeklySummary } from '$lib/engagementSummary';
-	import { hubFor } from '$lib/audienceHub';
-	import { audienceName } from '$lib/series';
-	import { columnShares, headline, HEADLINE_WEEK, share } from '$lib/engagementCohorts';
-	import { busiestCell, hourLabel, sendTime, WEEKDAYS } from '$lib/engagementHours';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import { workPath } from '#lib/editionHref.ts';
+	import { relativeTime } from '#lib/relativeTime.ts';
+	import FunnelBars from '#lib/components/FunnelBars.svelte';
+	import TrendChip from '#lib/components/TrendChip.svelte';
+	import ColumnChart from '#lib/components/ColumnChart.svelte';
+	import ReachSpark from '#lib/components/ReachSpark.svelte';
+	import Sparkline from '#lib/components/Sparkline.svelte';
+	import SectionBar from '#lib/components/SectionBar.svelte';
+	import EventMarker from '#lib/components/EventMarker.svelte';
+	import { adminBookHref, adminEditionHref, DEEP_SITTING_SECONDS, DEFAULT_ENGAGEMENT_RANGE, ENGAGEMENT_RANGES, EVENT_KINDS, isEngagementRange, type EngagementRange, formatDuration, getAdminEngagement, periodTrend, sittingBucketLabel, type EngagementEvent, type PeriodFigure, type EngagementKind, type EngagementTopRow, type Trend } from '#lib/library-admin.ts';
+	import { followingWeek, weeklySummary } from '#lib/engagementSummary.ts';
+	import { hubFor } from '#lib/audienceHub.ts';
+	import { audienceName } from '#lib/series.ts';
+	import { columnShares, headline, HEADLINE_WEEK, share } from '#lib/engagementCohorts.ts';
+	import { busiestCell, hourLabel, sendTime, WEEKDAYS } from '#lib/engagementHours.ts';
 
 	// The date range and the compare switch live in the URL (?range=90d,
 	// &compare=0), so a link opens the same view. The default stays out of it.
@@ -31,11 +31,9 @@
 		if (compare) p.delete('compare');
 		else p.set('compare', '0');
 		const qs = p.toString();
-		try {
-			replaceState(`${location.pathname}${qs ? `?${qs}` : ''}${location.hash}`, {});
-		} catch {
+		replaceState(`${location.pathname}${qs ? `?${qs}` : ''}${location.hash}`, {}).catch(() => {
 			// Router not ready yet; the next change writes it.
-		}
+		});
 	}
 
 	// When the numbers were loaded, said as "Updated 2 min ago" and kept current.

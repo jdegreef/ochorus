@@ -212,7 +212,7 @@ class RefindBookmarkTests(SimpleTestCase):
 
 class CurlyQuoteAnchorTests(SimpleTestCase):
     """The reader renders “ ” ‘ ’ where the stored body has straight quotes
-    (frontend $lib/smartQuotes) — an anchor taken either side still holds."""
+    (frontend #lib/smartQuotes) — an anchor taken either side still holds."""
 
     STORED = ["\"But,\" said he, \"the critic's observation.\""]
 

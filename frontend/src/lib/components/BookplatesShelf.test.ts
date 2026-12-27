@@ -1,14 +1,14 @@
 import { flushSync, mount, unmount } from 'svelte';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import type { BookSummary } from '$lib/library-public';
+import type { BookSummary } from '#lib/library-public.ts';
 
 /**
  * The Bookshelf's "Bookplates": one plate per finished book, made out to the
  * account's name — or, with no name yet, a place to write one.
  */
-vi.mock('$lib/lang.svelte', () => ({ getLang: () => 'en' }));
+vi.mock('#lib/lang.svelte.ts', () => ({ getLang: () => 'en' }));
 const auth = vi.hoisted(() => ({ displayName: '', user: { email: 'm@example.com' }, setDisplayName: vi.fn() }));
-vi.mock('$lib/auth.svelte', () => ({ auth }));
+vi.mock('#lib/auth.svelte.ts', () => ({ auth }));
 
 const { default: BookplatesShelf } = await import('./BookplatesShelf.svelte');
 

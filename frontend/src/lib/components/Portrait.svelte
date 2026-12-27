@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { assetSrcset, assetUrl } from '$lib/assetUrl';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import { i18n } from '$lib/i18n.svelte';
-	import { initials, portraitPosition, portraitSrcset } from '$lib/portraits';
+	import { assetSrcset, assetUrl } from '#lib/assetUrl.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { initials, portraitPosition, portraitSrcset } from '#lib/portraits.ts';
 
 	/**
 	 * A writer's round portrait, or their initials in an accent-soft circle when

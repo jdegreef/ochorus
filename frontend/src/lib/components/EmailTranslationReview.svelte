@@ -7,7 +7,7 @@
 	 * and are edited in the designer instead. Edits go up through callbacks; the
 	 * page owns the draft.
 	 */
-	import type { BroadcastBlock, EmailBlock } from '$lib/library-admin';
+	import type { BroadcastBlock, EmailBlock } from '#lib/library-admin.ts';
 
 	let {
 		sourceName,

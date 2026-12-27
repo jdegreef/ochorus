@@ -1,8 +1,8 @@
 <script lang="ts">
-	import DiscardConfirm from '$lib/components/DiscardConfirm.svelte';
+	import DiscardConfirm from '#lib/components/DiscardConfirm.svelte';
 	import { tick } from 'svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { applyFormat } from '$lib/richText';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { applyFormat } from '#lib/richText.ts';
 	import {
 		BODY_MAX,
 		PERSON_MAX,
@@ -14,9 +14,9 @@
 		knownPeople,
 		type JournalKind,
 		type PrayerGroup
-	} from '$lib/journal';
-	import { journal, type EntryDraft } from '$lib/journal.svelte';
-	import { appendPhrase } from '$lib/dictation.svelte';
+	} from '#lib/journal.ts';
+	import { journal, type EntryDraft } from '#lib/journal.svelte.ts';
+	import { appendPhrase } from '#lib/dictation.svelte.ts';
 	import DictateButton from './DictateButton.svelte';
 
 	/**

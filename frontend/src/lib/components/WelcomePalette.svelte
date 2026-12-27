@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { theme } from '$lib/theme.svelte';
-	import { welcome } from '$lib/welcome.svelte';
-	import PalettePicker from '$lib/components/PalettePicker.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { theme } from '#lib/theme.svelte.ts';
+	import { welcome } from '#lib/welcome.svelte.ts';
+	import PalettePicker from '#lib/components/PalettePicker.svelte';
 
 	/**
 	 * A new reader's first choice: the colours of their library. Shown at the

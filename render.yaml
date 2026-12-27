@@ -456,7 +456,7 @@ services:
     # the reader renders server-stored HTML with {@html} in seven places.
     #
     # The Content-Security-Policy is NO LONGER a header here — it lives in
-    # frontend/svelte.config.js (`kit.csp`, hash mode) and ships as a <meta> on
+    # frontend/kit.config.js (`kit.csp`, hash mode) and ships as a <meta> on
     # every prerendered page + the 200.html fallback. That is what lets script-src
     # drop 'unsafe-inline': a static header cannot carry the hash of SvelteKit's
     # per-build inline bootstrap, so a header CSP was stuck with 'unsafe-inline'
@@ -473,7 +473,7 @@ services:
       - path: /*
         name: X-Frame-Options
         value: DENY
-      # ...except the church-website widget ($lib/embed, static/embed.js), which
+      # ...except the church-website widget (#lib/embed, static/embed.js), which
       # exists to sit in other sites' iframes. A <meta> CSP cannot carry
       # frame-ancestors, so this header is what allows it: a browser that
       # honours frame-ancestors ignores X-Frame-Options when it is present (CSP
@@ -703,7 +703,7 @@ services:
       # A book retired as a duplicate of the work it paraphrased
       # (corrections.RETIRED_BOOKS). Only the book page: its chapter URLs and
       # the localized forms are forwarded, lesson for lesson, by the pages'
-      # own loads ($lib/retiredBooks).
+      # own loads (#lib/retiredBooks).
       - type: redirect
         source: /books/lord-teach-us-to-pray-2
         destination: /books/school-of-prayer/
@@ -732,7 +732,7 @@ services:
       # The two author slugs people guess most (the initial left out). Neither
       # source is, or can become, a real page: author slugs keep the initial.
       # Every other near-miss slug is recovered by the not-found page itself
-      # ($lib/slugMatch), so don't grow this list per author.
+      # (#lib/slugMatch), so don't grow this list per author.
       - type: redirect
         source: /authors/charles-spurgeon
         destination: /authors/charles-h-spurgeon/
@@ -748,7 +748,7 @@ services:
       # edge we control (a Cloudflare zone for ochorus.com, which doesn't exist
       # today — docs/seo-edge-rules.md), so for now a no-slash detail URL gets
       # the 404 shell below, whose JavaScript still forwards a reader to the
-      # slash form ($lib/canonicalRedirect). Crawlers see the 404; every link we
+      # slash form (#lib/canonicalRedirect). Crawlers see the 404; every link we
       # emit is slashed, so only old external backlinks lose the redirect.
       #
       # NO catch-all. A path with no prerendered file and no rule above gets
@@ -1040,8 +1040,8 @@ services:
       # Optional: paste a Sentry DSN to turn on browser error monitoring. Reports
       # carry the build's commit, baked in at build time (see vite.config.ts).
       # The build adds the DSN's ingest host to the CSP's connect-src by itself
-      # (svelte.config.js), and the browser scrubs sign-in tokens and search
-      # text from what it sends ($lib/sentryScrub).
+      # (kit.config.js), and the browser scrubs sign-in tokens and search
+      # text from what it sends (#lib/sentryScrub).
       - key: PUBLIC_SENTRY_DSN
         sync: false
       # Optional, for readable browser stack traces: with all three set, the
@@ -1065,7 +1065,7 @@ services:
       # that host swapped into the CSP. Cloud (the default) needs neither.
       - key: PUBLIC_PLAUSIBLE_DOMAIN
         sync: false
-      # Optional: Google One Tap sign-in for signed-out readers ($lib/oneTap).
+      # Optional: Google One Tap sign-in for signed-out readers (#lib/oneTap).
       # The OAuth **Web client ID** (…apps.googleusercontent.com) that Supabase's
       # Google provider already uses. It is public by design. Unset = off: no
       # Google script, no prompt. Also needs https://ochorus.com under that
@@ -1076,7 +1076,7 @@ services:
       # Optional: the Ochorus WhatsApp channel's public link
       # (https://whatsapp.com/channel/...). Unset = no "Follow on WhatsApp" link
       # anywhere; set it once the channel exists and the next build shows one on
-      # /today and in the footer ($lib/config). The day's post to paste into the
+      # /today and in the footer (#lib/config). The day's post to paste into the
       # channel is composed at /crm/whatsapp.
       - key: PUBLIC_WHATSAPP_CHANNEL_URL
         sync: false

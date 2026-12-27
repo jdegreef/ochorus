@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { auth } from '$lib/auth.svelte';
-	import { adminResource } from '$lib/adminResource.svelte';
-	import { ADMIN_SECTIONS, opensSection, sectionRequirement } from '$lib/adminSections';
-	import { ABILITIES, hasAbility, humanize, languageNames } from '$lib/adminHelp';
-	import { getAdminRoles } from '$lib/library-admin';
-	import { scrollSpy } from '$lib/scrollSpy.svelte';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import { ADMIN_SECTIONS, opensSection, sectionRequirement } from '#lib/adminSections.ts';
+	import { ABILITIES, hasAbility, humanize, languageNames } from '#lib/adminHelp.ts';
+	import { getAdminRoles } from '#lib/library-admin.ts';
+	import { scrollSpy } from '#lib/scrollSpy.svelte.ts';
 
 	// The viewer's own access comes from the already-loaded profile; the access
 	// model (capability labels, what each role grants) from /api/admin/roles/,

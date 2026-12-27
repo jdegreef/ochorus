@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
-	import { PORTRAIT_POSITION_DEFAULT } from '$lib/portraits';
-	import Portrait from '$lib/components/Portrait.svelte';
+	import { PORTRAIT_POSITION_DEFAULT } from '#lib/portraits.ts';
+	import Portrait from '#lib/components/Portrait.svelte';
 
 	/**
 	 * The heading over one group of a grouped browse shelf — Books by author,

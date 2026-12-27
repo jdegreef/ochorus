@@ -1,22 +1,22 @@
 <script lang="ts">
-	import type { ScripturePageEntry } from '$lib/library-public';
-	import { scriptureBookHref, scripturePageHref, searchPage, SCRIPTURE_OG } from '$lib/library-public';
+	import type { ScripturePageEntry } from '#lib/library-public.ts';
+	import { scriptureBookHref, scripturePageHref, searchPage, SCRIPTURE_OG } from '#lib/library-public.ts';
 	import { goto } from '$app/navigation';
 	import { SvelteSet } from 'svelte/reactivity';
 	import type { Snapshot } from './$types';
-	import { SITE_URL } from '$lib/config';
-	import { breadcrumbLd, collectionPage, hreflangFor } from '$lib/seo';
-	import { groupScripture, heatScale, HEAT_LEVELS, mayBeReference, mostCited } from '$lib/scriptureIndex';
-	import { searchHref } from '$lib/searchState';
-	import { localizeHref } from '$lib/href';
-	import { scrollSpy, realignHashOnMeasure, subnavOffset } from '$lib/scrollSpy.svelte';
-	import { tabStrip } from '$lib/actions/tabStrip';
-	import { mediaFlag } from '$lib/mediaFlag.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import EmptyState from '$lib/components/EmptyState.svelte';
-	import ScriptureChapterChips from '$lib/components/ScriptureChapterChips.svelte';
-	import { i18n } from '$lib/i18n.svelte';
+	import { SITE_URL } from '#lib/config.ts';
+	import { breadcrumbLd, collectionPage, hreflangFor } from '#lib/seo.ts';
+	import { groupScripture, heatScale, HEAT_LEVELS, mayBeReference, mostCited } from '#lib/scriptureIndex.ts';
+	import { searchHref } from '#lib/searchState.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { scrollSpy, realignHashOnMeasure, subnavOffset } from '#lib/scrollSpy.svelte.ts';
+	import { tabStrip } from '#lib/actions/tabStrip.ts';
+	import { mediaFlag } from '#lib/mediaFlag.svelte.ts';
+	import Seo from '#lib/components/Seo.svelte';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import EmptyState from '#lib/components/EmptyState.svelte';
+	import ScriptureChapterChips from '#lib/components/ScriptureChapterChips.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	// English-only; see the note on the chapter page.
 	let { data } = $props();

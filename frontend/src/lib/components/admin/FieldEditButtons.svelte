@@ -5,8 +5,8 @@
 	`EDITABLE_FIELDS` (the backend's FIELD_EDITS); nothing is edited in place.
 -->
 <script lang="ts">
-	import QueueFixButton from '$lib/components/QueueFixButton.svelte';
-	import { EDITABLE_FIELDS, fileFieldEditJob, type EditableField } from '$lib/library-admin';
+	import QueueFixButton from '#lib/components/QueueFixButton.svelte';
+	import { EDITABLE_FIELDS, fileFieldEditJob, type EditableField } from '#lib/library-admin.ts';
 
 	let {
 		entity,

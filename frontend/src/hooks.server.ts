@@ -1,21 +1,21 @@
-import type { Handle, HandleFetch } from '@sveltejs/kit';
-import { building } from '$app/environment';
-import { env as privateEnv } from '$env/dynamic/private';
-import { localBuildApiOrigin, retarget, serviceKeyHeaders, withServiceKey } from '$lib/buildApi';
-import { createBuildFetch } from '$lib/buildFetch';
-import { markFallbackNoindex } from '$lib/fallbackShell';
-import { markUnadvertisedNoindex } from '$lib/advertised-locales';
-import { API_BASE_URL } from '$lib/config';
-import { paraglideMiddleware } from '$lib/paraglide/server';
-import { getTextDirection } from '$lib/paraglide/runtime';
-import { markTabBar } from '$lib/presenceFlag';
-import { loadUiCatalog } from '$lib/i18n.svelte';
+import type { Handle, HandleFetch } from '@sveltejs/kit/hooks';
+import { building } from '$app/env';
+import * as privateEnv from '$app/env/private';
+import { localBuildApiOrigin, retarget, serviceKeyHeaders, withServiceKey } from '#lib/buildApi.ts';
+import { createBuildFetch } from '#lib/buildFetch.ts';
+import { markFallbackNoindex } from '#lib/fallbackShell.ts';
+import { markUnadvertisedNoindex } from '#lib/advertised-locales.ts';
+import { API_BASE_URL } from '#lib/config.ts';
+import { paraglideMiddleware } from '#lib/paraglide/server.js';
+import { getTextDirection } from '#lib/paraglide/runtime.js';
+import { markTabBar } from '#lib/presenceFlag.ts';
+import { loadUiCatalog } from '#lib/i18n.svelte.ts';
 
 // Runs during prerendering: sets the request-scoped locale (from the URL) and
 // writes the correct <html lang="…" dir="…"> into each localized static page,
 // flags <html data-tabbar> on a page that renders the phone tab bar, marks
-// the 200.html fallback shell noindex ($lib/fallbackShell), and every
-// page of a locale that isn't live yet ($lib/advertised-locales).
+// the 200.html fallback shell noindex (#lib/fallbackShell), and every
+// page of a locale that isn't live yet (#lib/advertised-locales).
 //
 // `dir` has to be baked in here, not only set on hydration. The root layout does
 // keep it in sync on client navigation, but this is a PRERENDERED site: without
@@ -24,16 +24,15 @@ import { loadUiCatalog } from '$lib/i18n.svelte';
 // connection, sees only that. Direction is part of the document, not a
 // client-side enhancement.
 export const handle: Handle = ({ event, resolve }) =>
-	paraglideMiddleware(event.request, async ({ request, locale }) => {
-		event.request = request;
-		// `t()` reads this locale's UI strings while the page renders ($lib/i18n).
+	paraglideMiddleware(event.request, async ({ locale }) => {
+		// `t()` reads this locale's UI strings while the page renders (#lib/i18n).
 		await loadUiCatalog(locale);
 		return resolve(event, {
 			transformPageChunk: ({ html }) =>
 				markUnadvertisedNoindex(
 					markFallbackNoindex(
 						// <html data-tabbar> where the page carries the phone tab bar,
-						// so the first paint already keys on it ($lib/presenceFlag).
+						// so the first paint already keys on it (#lib/presenceFlag).
 						markTabBar(
 							html
 								.replace('%paraglide.lang%', locale)
@@ -50,7 +49,7 @@ export const handle: Handle = ({ event, resolve }) =>
 
 // Build-side CORS for the API calls load() makes with its own `fetch` (which is
 // what inlines each response into the prerendered page — see `Fetch` in
-// $lib/api.ts). SvelteKit replays browser CORS rules on those server-side
+// #lib/api.ts). SvelteKit replays browser CORS rules on those server-side
 // fetches and throws unless the response carries an Access-Control-Allow-Origin
 // matching the page's origin. The build's request carries no `Origin` header, so
 // django-cors-headers (rightly) sends none back, and the prerender origin is not
@@ -61,7 +60,7 @@ export const handle: Handle = ({ event, resolve }) =>
 const apiOrigin = API_BASE_URL ? new URL(API_BASE_URL).origin : null;
 
 // At build time, API requests go through the build's fetch chain: chapters from
-// batched runs, repeated lists from the first identical request ($lib/buildFetch).
+// batched runs, repeated lists from the first identical request (#lib/buildFetch).
 const buildFetch = building && apiOrigin ? createBuildFetch(apiOrigin) : null;
 
 // OCHORUS_BUILD_API=local (docs/build-without-prod-api.md): the build reads a

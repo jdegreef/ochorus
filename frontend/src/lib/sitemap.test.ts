@@ -8,7 +8,7 @@
  * be weeks reporting the damage.
  */
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { BIBLE_CHAPTERS_INDEXED } from '$lib/seo';
+import { BIBLE_CHAPTERS_INDEXED } from '#lib/seo.ts';
 import {
 	loc,
 	resetSitemapData,
@@ -36,12 +36,12 @@ const swahili = vi.hoisted(() => ({ original: false, bible: [] as unknown[] }));
 // English sermons, empty unless a test fills it; reset by each such test.
 const englishSermons = vi.hoisted(() => ({ rows: [] as unknown[] }));
 
-vi.mock('$lib/advertised-locales', () => ({
+vi.mock('#lib/advertised-locales.ts', () => ({
 	ADVERTISED_LOCALES: ['en', 'es', 'sw'],
 	UNADVERTISED_LOCALES: []
 }));
 
-vi.mock('$lib/library-public', () => {
+vi.mock('#lib/library-public.ts', () => {
 	const empty = async () => [];
 	const author = (slug: string) => ({ slug, name: slug, photo_url: '', birth_year: null });
 	return {
@@ -65,7 +65,7 @@ vi.mock('$lib/library-public', () => {
 					? [{ slug: 'how-to-pray', updated_at: '2026-09-15T00:00:00Z', topics: [] }]
 					: [],
 		// Two writers with an English bio; Murray's Swahili presence is two
-		// books (no bio there), enough to index his page there ($lib/thinPages).
+		// books (no bio there), enough to index his page there (#lib/thinPages).
 		listAuthors: async (l = 'en') =>
 			l === 'en' ? [{ ...author('andrew-murray'), bio: 'A life.' }, { ...author('e-m-bounds'), bio: 'A life.' }] : [],
 		// Two Modern English editions — never listed while MODERN_EDITIONS_INDEXED is off.

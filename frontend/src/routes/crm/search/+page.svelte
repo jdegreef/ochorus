@@ -1,14 +1,14 @@
 <script lang="ts">
-	import { adminResource } from '$lib/adminResource.svelte';
-	import { auth } from '$lib/auth.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import TrendChip from '$lib/components/TrendChip.svelte';
-	import ColumnChart from '$lib/components/ColumnChart.svelte';
-	import EventMarker from '$lib/components/EventMarker.svelte';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import TrendChip from '#lib/components/TrendChip.svelte';
+	import ColumnChart from '#lib/components/ColumnChart.svelte';
+	import EventMarker from '#lib/components/EventMarker.svelte';
 	import {
 		type SearchHit,
 		type SearchType
-	} from '$lib/library-public';
+	} from '#lib/library-public.ts';
 	import {
 		getAdminSearchGap,
 		type AdminSearchGap,
@@ -28,9 +28,9 @@
 		type SearchStatsWindow,
 		type SearchTopQuery,
 		type Trend
-	} from '$lib/library-admin';
-	import { ApiError } from '$lib/api';
-	import { searchTriageText } from '$lib/searchTriageText';
+	} from '#lib/library-admin.ts';
+	import { ApiError } from '#lib/api.ts';
+	import { searchTriageText } from '#lib/searchTriageText.ts';
 
 	const stats = adminResource(
 		getAdminSearchStats,

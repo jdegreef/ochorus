@@ -1,6 +1,6 @@
 <script lang="ts">
 	/**
-	 * The Today card's mark of the season ($lib/seasonMarks): in Advent the
+	 * The Today card's mark of the season (#lib/seasonMarks): in Advent the
 	 * wreath, three violet candles and the rose one in a ring of green with the
 	 * white Christ candle in the middle, `lit` of them burning; in Lent a thin
 	 * ring filling through the forty days. Decorative: the line beside it says

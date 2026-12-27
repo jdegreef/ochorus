@@ -7,8 +7,8 @@ import {
 	type BookSummary,
 	type Hub,
 	type HubChip
-} from '$lib/library-public';
-import { loadShelf } from '$lib/loadShelf';
+} from '#lib/library-public.ts';
+import { loadShelf } from '#lib/loadShelf.ts';
 
 /**
  * Biography hubs — writers grouped by tradition or by place (`Hub`). Pure

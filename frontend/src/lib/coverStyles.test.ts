@@ -28,7 +28,7 @@ const pkgSlug = (family: string) =>
 		.replace(/ /g, '-');
 const APP_CSS = readFileSync(join(process.cwd(), 'src/app.css'), 'utf-8');
 /** Each non-Latin script's faces: linked only on that locale's pages, not
- *  @imported by app.css ($lib/fontSheets), but an import there is an import for
+ *  @imported by app.css (#lib/fontSheets), but an import there is an import for
  *  the gates below. */
 const SCRIPT_CSS = readdirSync(join(process.cwd(), 'src/lib'))
 	.filter((f) => /^fonts-[a-z-]+\.css$/.test(f) && f !== 'fonts-reader.css')

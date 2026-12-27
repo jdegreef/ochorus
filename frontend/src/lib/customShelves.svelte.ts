@@ -1,4 +1,4 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { readJSON, writeJSON } from './persisted';
 import { SHELVES_KEY } from './reading-schema';
 import { readingSync } from './readingSync';

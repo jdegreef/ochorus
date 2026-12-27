@@ -77,7 +77,7 @@ How the reader surfaces it (PR, 2026-07-17):
   (route `books/[slug]/modern/[order]`, the same reader component), NOT the UI
   locale. It prerenders for every published `en-modern` row, canonicalizes to
   itself and carries no hreflang. It is `noindex` and out of the `modern`
-  sitemap child while `MODERN_EDITIONS_INDEXED` (`$lib/seo`) is off — one switch
+  sitemap child while `MODERN_EDITIONS_INDEXED` (`#lib/seo`) is off — one switch
   lists every edition whole and drops the `noindex`, an SEO decision for the
   founder (kept off on 2026-12-07 when the review state went).
 - **Ship the CAREFUL pass, not the light one.** Measured 2026-10-03: the light
@@ -92,7 +92,7 @@ How the reader surfaces it (PR, 2026-07-17):
   (`books/<slug>.en-modern.json`, `render_rows`). The first one shipped this
   way: `humility-2` (~32% long-run overlap, almost all of it Scripture). Every in-reader chapter link
   (prev/next, TOC drawer, bookmarks, notes) stays on that address
-  (`modernChapterPath` in `$lib/editionHref`). The old `?edition=modern` URL
+  (`modernChapterPath` in `#lib/editionHref`). The old `?edition=modern` URL
   still works: the chapter page forwards it to the new address.
 - **It only goes live with a web rebuild**: the pages are baked at build time,
   so shipping the `en-modern` rows must be followed by the static redeploy.

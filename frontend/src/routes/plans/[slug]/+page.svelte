@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { scrollEdges } from '$lib/actions/scrollEdges';
+	import { scrollEdges } from '#lib/actions/scrollEdges.ts';
 	import { onMount, untrack } from 'svelte';
 	import { page } from '$app/state';
-	import { chapterPath, planDayPath } from '$lib/editionHref';
-	import type { PlanDay, PlanDetail, PlanSummary } from '$lib/library-public';
-	import { planProgress } from '$lib/planProgress.svelte';
+	import { chapterPath, planDayPath } from '#lib/editionHref.ts';
+	import type { PlanDay, PlanDetail, PlanSummary } from '#lib/library-public.ts';
+	import { planProgress } from '#lib/planProgress.svelte.ts';
 	import {
 		READING_DAYS,
 		READING_DAY_LABELS,
@@ -13,53 +13,53 @@
 		planDates,
 		planEndDate,
 		planRule
-	} from '$lib/planSchedule';
-	import { planSchedules } from '$lib/planSchedules.svelte';
-	import { localToday } from '$lib/streak';
-	import { groupStatus, togetherFromQuery } from '$lib/planTogether';
-	import { planTogether } from '$lib/planTogether.svelte';
-	import { contentLang, planMinutesPerDay, planTimeLeft, readingMinutes, readingTime } from '$lib/reading';
-	import { i18n } from '$lib/i18n.svelte';
-	import { ORIGINALS_SLUG, authorPath } from '$lib/originals';
-	import { SITE_URL } from '$lib/config';
-	import { absUrl, jsonLd, breadcrumbLd, faqPage, hreflangTag } from '$lib/seo';
-	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH } from '$lib/coverArt';
-	import { planCardUrl } from '$lib/planCard';
-	import { localizeHref } from '$lib/href';
-	import { bookletHref, leaderHref } from '$lib/planBooklet';
-	import { getLang, localeName } from '$lib/lang.svelte';
-	import ForPromo from '$lib/components/ForPromo.svelte';
-	import LanguageFallbackNotice from '$lib/components/LanguageFallbackNotice.svelte';
-	import { editionSeo, languageFallback } from '$lib/languageFallback';
-	import CoverStrip from '$lib/components/CoverStrip.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { IS_APP } from '$lib/platform';
-	import FavoriteButton from '$lib/components/FavoriteButton.svelte';
-	import ShareButton from '$lib/components/ShareButton.svelte';
-	import PlanTogetherBanner from '$lib/components/PlanTogetherBanner.svelte';
-	import PlanTogetherShare from '$lib/components/PlanTogetherShare.svelte';
-	import PlanStartRemind from '$lib/components/PlanStartRemind.svelte';
-	import { auth } from '$lib/auth.svelte';
-	import Portrait from '$lib/components/Portrait.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
-	import PlanGarden from '$lib/components/PlanGarden.svelte';
-	import { planMeta } from '$lib/emblemNames';
-	import PlanShelfCard from '$lib/components/PlanShelfCard.svelte';
-	import { groupPlanDays, weeksOf, type PlanGroup } from '$lib/planGroups';
-	import { elementVisible, jumpToSection } from '$lib/scrollSpy.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import PlanCalendar from '$lib/components/PlanCalendar.svelte';
-	import PlanRibbon from '$lib/components/PlanRibbon.svelte';
-	import Emblem from '$lib/components/Emblem.svelte';
-	import { leadKeys, planMovements } from '$lib/planMovements';
-	import { OWB_SLUG } from '$lib/openWordBible';
-	import QandA from '$lib/components/QandA.svelte';
-	import { planNote } from '$lib/planNotes';
-	import { PLAN_QUESTIONS, QUESTION_PLANS } from '$lib/journal';
-	import ReadBar from '$lib/components/ReadBar.svelte';
-	import { readJSON, writeJSON } from '$lib/persisted';
-	import { longestWordEm } from '$lib/titleFit';
+	} from '#lib/planSchedule.ts';
+	import { planSchedules } from '#lib/planSchedules.svelte.ts';
+	import { localToday } from '#lib/streak.ts';
+	import { groupStatus, togetherFromQuery } from '#lib/planTogether.ts';
+	import { planTogether } from '#lib/planTogether.svelte.ts';
+	import { contentLang, planMinutesPerDay, planTimeLeft, readingMinutes, readingTime } from '#lib/reading.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { ORIGINALS_SLUG, authorPath } from '#lib/originals.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { absUrl, jsonLd, breadcrumbLd, faqPage, hreflangTag } from '#lib/seo.ts';
+	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH } from '#lib/coverArt.ts';
+	import { planCardUrl } from '#lib/planCard.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { bookletHref, leaderHref } from '#lib/planBooklet.ts';
+	import { getLang, localeName } from '#lib/lang.svelte.ts';
+	import ForPromo from '#lib/components/ForPromo.svelte';
+	import LanguageFallbackNotice from '#lib/components/LanguageFallbackNotice.svelte';
+	import { editionSeo, languageFallback } from '#lib/languageFallback.ts';
+	import CoverStrip from '#lib/components/CoverStrip.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { IS_APP } from '#lib/platform/index.ts';
+	import FavoriteButton from '#lib/components/FavoriteButton.svelte';
+	import ShareButton from '#lib/components/ShareButton.svelte';
+	import PlanTogetherBanner from '#lib/components/PlanTogetherBanner.svelte';
+	import PlanTogetherShare from '#lib/components/PlanTogetherShare.svelte';
+	import PlanStartRemind from '#lib/components/PlanStartRemind.svelte';
+	import { auth } from '#lib/auth.svelte.ts';
+	import Portrait from '#lib/components/Portrait.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
+	import PlanGarden from '#lib/components/PlanGarden.svelte';
+	import { planMeta } from '#lib/emblemNames.ts';
+	import PlanShelfCard from '#lib/components/PlanShelfCard.svelte';
+	import { groupPlanDays, weeksOf, type PlanGroup } from '#lib/planGroups.ts';
+	import { elementVisible, jumpToSection } from '#lib/scrollSpy.svelte.ts';
+	import Icon from '#lib/components/Icon.svelte';
+	import PlanCalendar from '#lib/components/PlanCalendar.svelte';
+	import PlanRibbon from '#lib/components/PlanRibbon.svelte';
+	import Emblem from '#lib/components/Emblem.svelte';
+	import { leadKeys, planMovements } from '#lib/planMovements.ts';
+	import { OWB_SLUG } from '#lib/openWordBible.ts';
+	import QandA from '#lib/components/QandA.svelte';
+	import { planNote } from '#lib/planNotes.ts';
+	import { PLAN_QUESTIONS, QUESTION_PLANS } from '#lib/journal.ts';
+	import ReadBar from '#lib/components/ReadBar.svelte';
+	import { readJSON, writeJSON } from '#lib/persisted.ts';
+	import { longestWordEm } from '#lib/titleFit.ts';
 
 	let { data } = $props();
 	const plan = $derived<PlanDetail>(data.plan);
@@ -373,11 +373,11 @@
 	 *  the books just read and that stretch's last verse of the week. */
 	let sharing = $state(false);
 	/** One card at a time, drawn by the keepsakes module (loaded when asked for). */
-	async function share(draw: (k: typeof import('$lib/newFaithKeepsakes')) => Promise<unknown>) {
+	async function share(draw: (k: typeof import('#lib/newFaithKeepsakes.ts')) => Promise<unknown>) {
 		if (sharing) return;
 		sharing = true;
 		try {
-			await draw(await import('$lib/newFaithKeepsakes'));
+			await draw(await import('#lib/newFaithKeepsakes.ts'));
 		} catch {
 			// Nothing drawn or shared: the page is as it was.
 		} finally {

@@ -1,27 +1,27 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import PrintFlyer from '$lib/components/PrintFlyer.svelte';
-	import QrPanel from '$lib/components/QrPanel.svelte';
-	import ShareButton from '$lib/components/ShareButton.svelte';
+	import PrintFlyer from '#lib/components/PrintFlyer.svelte';
+	import QrPanel from '#lib/components/QrPanel.svelte';
+	import ShareButton from '#lib/components/ShareButton.svelte';
 	import { page } from '$app/state';
-	import { auth } from '$lib/auth.svelte';
-	import { hrefInLocale } from '$lib/editionHref';
-	import type { ForChrome } from '$lib/forChrome';
-	import type { ForLocale } from '$lib/forLinks';
-	import { localizeHref } from '$lib/href';
-	import type { PlanSummary } from '$lib/library-public';
-	import { loginHref } from '$lib/loginHref';
-	import { READING_DAYS, parseIsoDay, type ReadingDays } from '$lib/planSchedule';
-	import { groupDateFormat, nextMonday, togetherQuery } from '$lib/planTogether';
-	import { MIN_COUNTED, createGroup } from '$lib/readingGroups';
-	import { absUrl } from '$lib/seo';
-	import { localToday } from '$lib/streak';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { hrefInLocale } from '#lib/editionHref.ts';
+	import type { ForChrome } from '#lib/forChrome.ts';
+	import type { ForLocale } from '#lib/forLinks.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import type { PlanSummary } from '#lib/library-public.ts';
+	import { loginHref } from '#lib/loginHref.ts';
+	import { READING_DAYS, parseIsoDay, type ReadingDays } from '#lib/planSchedule.ts';
+	import { groupDateFormat, nextMonday, togetherQuery } from '#lib/planTogether.ts';
+	import { MIN_COUNTED, createGroup } from '#lib/readingGroups.ts';
+	import { absUrl } from '#lib/seo.ts';
+	import { localToday } from '#lib/streak.ts';
 
 	/**
 	 * "Start a reading group" on an "Ochorus for …" page: the leader picks one
 	 * of the page's plans, the day the group begins and the days it reads, and
 	 * leaves with everything a group needs to start — the link
-	 * ($lib/planTogether: the schedule rides its query, nothing is stored), the
+	 * (#lib/planTogether: the schedule rides its query, nothing is stored), the
 	 * share sheet, a QR code for the slide or the poster, and a bulletin insert
 	 * to print. The plan page's own "Read together" does the same for one plan;
 	 * this is the same link, made where a leader is deciding which plan.

@@ -9,7 +9,7 @@ import type { Component } from 'svelte';
  * is main-thread time an early tap waits behind (INP). Instead the layout keeps
  * the cheap TRIGGER (a flag, a shortcut) and calls `load()` when it fires:
  *
- *     const sheet = lazyComponent(() => import('$lib/components/Sheet.svelte'));
+ *     const sheet = lazyComponent(() => import('#lib/components/Sheet.svelte'));
  *     $effect(() => { if (sheetUi.open) sheet.load(); });
  *     {#if sheet.component}<sheet.component />{/if}
  *

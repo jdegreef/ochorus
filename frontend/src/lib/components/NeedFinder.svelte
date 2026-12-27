@@ -1,21 +1,21 @@
 <script lang="ts">
-	import { getLang } from '$lib/lang.svelte';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import { contentLang, readingTime } from '$lib/reading';
-	import { NEEDS, shownNeeds, needLabelKey, loadNeedPicks, type NeedPick, type NeedPicks } from '$lib/needFinder';
-	import SectionHeader from '$lib/components/SectionHeader.svelte';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import Portrait from '$lib/components/Portrait.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { TOPIC_META } from '$lib/emblemNames';
-	import { hydrateSrc } from '$lib/hydrateSrc';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { contentLang, readingTime } from '#lib/reading.ts';
+	import { NEEDS, shownNeeds, needLabelKey, loadNeedPicks, type NeedPick, type NeedPicks } from '#lib/needFinder.ts';
+	import SectionHeader from '#lib/components/SectionHeader.svelte';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import Portrait from '#lib/components/Portrait.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { TOPIC_META } from '#lib/emblemNames.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
 
 	/**
 	 * "What do you need today?" — a row of situations ("I'm anxious", "Prayer
 	 * feels dry"), each one press away from three picks out of its topic shelf:
 	 * a short read, a book, and a plan, article or life — then "More on <topic>".
-	 * The curation is `$lib/needFinder`; this only draws it.
+	 * The curation is `#lib/needFinder`; this only draws it.
 	 *
 	 * `needs` is the ids this language can answer (`availableNeeds`); fewer than
 	 * three and it renders nothing. No chip is chosen in the baked HTML, so the

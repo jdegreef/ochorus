@@ -1,38 +1,37 @@
-import type { ClientInit, HandleClientError } from '@sveltejs/kit';
-import { dev, version } from '$app/environment';
-import { assets } from '$app/paths';
-import { env } from '$env/dynamic/public';
-import { canonicalRedirect } from '$lib/canonicalRedirect';
-import { armCspReports } from '$lib/cspReport';
-import { SITE_URL } from '$lib/config';
-import { loadUiCatalog } from '$lib/i18n.svelte';
-import { armSentryOnError } from '$lib/sentryOnError';
+import type { ClientInit, HandleClientError } from '@sveltejs/kit/hooks';
+import { dev, version } from '$app/env';
+import * as env from '$app/env/public';
+import { canonicalRedirect } from '#lib/canonicalRedirect.ts';
+import { armCspReports } from '#lib/cspReport.ts';
+import { SITE_URL } from '#lib/config.ts';
+import { loadUiCatalog } from '#lib/i18n.svelte.ts';
+import { armSentryOnError } from '#lib/sentryOnError.ts';
 import {
 	armStaleBuildCheck,
 	failedFile,
 	isHeldForStaleCheck,
 	probeBuild,
 	probeFile
-} from '$lib/staleBuild';
+} from '#lib/staleBuild.ts';
 import { updated } from '$app/state';
 // Static, tiny (a regex list): lets the first-error listener ignore extension
 // errors without loading the SDK. The rest of sentryScrub stays lazy.
-import { ALLOW_URLS as ALLOW_URLS_FOR_ARM } from '$lib/sentryScrub';
-import { getLocale } from '$lib/paraglide/runtime';
+import { ALLOW_URLS as ALLOW_URLS_FOR_ARM } from '#lib/sentryScrub.ts';
+import { getLocale } from '#lib/paraglide/runtime.js';
 
 // A duplicate URL (no trailing slash, or the Render host) moves to the real one
-// before anything renders — see $lib/canonicalRedirect. The pending promise
+// before anything renders — see #lib/canonicalRedirect. The pending promise
 // holds hydration so the wrong page never flashes while the browser leaves.
 // Otherwise this document's UI strings load first: `t()` reads them while the
-// first page renders ($lib/i18n).
+// first page renders (#lib/i18n).
 //
 // Old phones (Safari / iOS before 15.4, Chrome before 93-97) lack a few
-// built-ins the reader calls; $lib/polyfills adds them. It loads only on those
+// built-ins the reader calls; #lib/polyfills adds them. It loads only on those
 // browsers, so every other reader's first page carries none of it. Nothing
 // calls these while modules load, only once the page runs, which waits on this.
 // findLast is the newest of them in every engine, so its absence is the test.
 export const init: ClientInit = async () => {
-	if (![].findLast) await import('$lib/polyfills');
+	if (![].findLast) await import('#lib/polyfills.ts');
 	const to = canonicalRedirect(location, SITE_URL);
 	if (!to) return loadUiCatalog(getLocale());
 	location.replace(to);
@@ -56,7 +55,7 @@ let sentry: Promise<SentryModule> | null = null;
 
 function loadSentry(): Promise<SentryModule> {
 	if (!sentry) {
-		sentry = Promise.all([import('@sentry/sveltekit'), import('$lib/sentryScrub')]).then(
+		sentry = Promise.all([import('@sentry/sveltekit'), import('#lib/sentryScrub.ts')]).then(
 			([module, { ALLOW_URLS, IGNORE_ERRORS, isOffline, scrubBreadcrumb, scrubEvent }]) => {
 				module.init({
 					dsn: env.PUBLIC_SENTRY_DSN,
@@ -75,11 +74,11 @@ function loadSentry(): Promise<SentryModule> {
 					// of sign-in tokens and search text below.
 					dataCollection: { userInfo: false, cookies: false, httpHeaders: false, httpBodies: [] },
 					// No extension noise, and nothing from a reader who is simply
-					// offline (see $lib/sentryScrub).
+					// offline (see #lib/sentryScrub).
 					ignoreErrors: IGNORE_ERRORS,
 					// Dev serves modules from /src/, which this would drop wholesale.
 					allowUrls: dev ? undefined : ALLOW_URLS,
-					// A failed lazy import is $lib/staleBuild's to report: it releases
+					// A failed lazy import is #lib/staleBuild's to report: it releases
 					// it once the build is known to be current.
 					beforeSend: (event, hint) =>
 						isOffline() || isHeldForStaleCheck(hint.originalException) ? null : scrubEvent(event),
@@ -94,7 +93,7 @@ function loadSentry(): Promise<SentryModule> {
 
 // A tab opened before a deploy asks for files the deploy removed. Notice it,
 // so the next navigation loads the new build, and keep the old tab's errors
-// out of Sentry ($lib/staleBuild). Armed whether or not monitoring is on: the
+// out of Sentry (#lib/staleBuild). Armed whether or not monitoring is on: the
 // fresh load is for the reader.
 if (!dev) {
 	armStaleBuildCheck({
@@ -102,7 +101,7 @@ if (!dev) {
 		// build is then confirmed through SvelteKit, which sets updated.current
 		// for the root layout's next-navigation reload.
 		check: async () => {
-			const found = await probeBuild(`${assets}/_app/version.json`, version);
+			const found = await probeBuild('/_app/version.json', version);
 			if (found) await updated.check(); // stale either way: the probe saw it
 			return found;
 		},
@@ -125,7 +124,7 @@ if (!dev) {
 }
 
 // When monitoring is on, load the SDK on the first error, not on every visit
-// ($lib/sentryOnError). It is ~430 KB of JavaScript (~145 KB gzipped), the
+// (#lib/sentryOnError). It is ~430 KB of JavaScript (~145 KB gzipped), the
 // largest file in the build; loading it on idle kept it off the first tap but
 // still had every new visitor download and parse it for code that runs on
 // almost no visits. An error in a load or render still reaches Sentry the same
@@ -137,14 +136,17 @@ if (env.PUBLIC_SENTRY_DSN) {
 		ignore: isHeldForStaleCheck
 	});
 	// The <meta> CSP cannot name a report endpoint, so refusals were silent.
-	// This sends the ones that look like ours ($lib/cspReport).
+	// This sends the ones that look like ours (#lib/cspReport).
 	armCspReports({ load: loadSentry, origin: location.origin });
 }
 
 // Report any uncaught load/render error (to Sentry when configured) and always
 // leave a console trace for local debugging. The returned shape is what the
 // root +error.svelte renders.
-const report: HandleClientError = ({ error, event }) => {
+// The hook hears every error now, our own `error(404, …)` and SvelteKit's 404s
+// included; those are answers, not faults, and keep their status and message.
+const report: HandleClientError = ({ error, event, kind }) => {
+	if (kind !== 'unknown') return;
 	console.error('[ochorus] client error at', event.url.pathname, error);
 	return { message: 'Something went wrong loading this page.' };
 };
@@ -152,7 +154,7 @@ const report: HandleClientError = ({ error, event }) => {
 export const handleError: HandleClientError = async (input) => {
 	// Without a DSN there is nothing to send and nothing to load: report and
 	// return, exactly as before, without ever touching the SDK.
-	if (!env.PUBLIC_SENTRY_DSN) return report(input);
+	if (!env.PUBLIC_SENTRY_DSN || input.kind !== 'unknown') return report(input);
 	try {
 		const { handleErrorWithSentry } = await loadSentry();
 		return handleErrorWithSentry(report)(input);

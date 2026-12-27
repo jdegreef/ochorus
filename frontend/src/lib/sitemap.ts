@@ -27,7 +27,7 @@
  * times. Prerendering runs in a single process, so module state is a safe
  * place to hold it.
  */
-import { SITE_URL } from '$lib/config';
+import { SITE_URL } from '#lib/config.ts';
 import {
 	getAudienceShelf,
 	listArticles,
@@ -45,8 +45,8 @@ import {
 	listTopics,
 	MODERN_EDITION,
 	type Hub
-} from '$lib/library-public';
-import { hubPath } from '$lib/hubs';
+} from '#lib/library-public.ts';
+import { hubPath } from '#lib/hubs.ts';
 import {
 	bookEraPath,
 	bookTraditionPath,
@@ -55,28 +55,28 @@ import {
 	eraTwin,
 	traditionBooks,
 	traditionsWithBooks
-} from '$lib/bookHubs';
-import { locales } from '$lib/paraglide/runtime';
-import { ADVERTISED_LOCALES, UNADVERTISED_LOCALES } from '$lib/advertised-locales';
-import { ERAS, eraOf } from '$lib/eras';
-import { shareImage } from '$lib/coverArt';
-import { absUrl, BIBLE_CHAPTERS_INDEXED, hreflangTag, MODERN_EDITIONS_INDEXED } from '$lib/seo';
-import { authorIndexable, GLOSSARY_TERMS_INDEXED, scriptureIndexable } from '$lib/thinPages';
-import { xmlEscape } from '$lib/xml';
-import { ORIGINALS_PATH, ORIGINALS_SLUG, hasBylinePage } from '$lib/originals';
-import { BIBLE_PATH, BIBLE_SERIES, BIBLE_STORY_PATH, bibleIn, isBibleBook } from '$lib/bible';
-import { BIBLE_PATHS, bibleStartPath } from '$lib/bibleHub';
-import { OWB_PATH } from '$lib/openWordBible';
-import { ADVENT_PLAN } from '$lib/advent';
-import { FOR_INDEX, FOR_LINKS, FOR_LOCALES, forPath } from '$lib/forLinks';
-import { NEW_FAITH_PATH, newFaithIn } from '$lib/newFaithLocales';
-import { AUDIENCE_HUBS } from '$lib/audienceHub';
-import { hubLanguages } from '$lib/audienceHubData';
-import { APP_ONLY } from '$lib/robots';
-import { withTrailingSlash } from '$lib/href';
-import { chapterSegment, modernChapterPath } from '$lib/reading-schema';
-import { GLOSSARY_TERMS, glossaryHref } from '$lib/glossary';
-import { sermonsOnBooks, sermonsOnPath } from '$lib/sermonsOn';
+} from '#lib/bookHubs.ts';
+import { locales } from '#lib/paraglide/runtime.js';
+import { ADVERTISED_LOCALES, UNADVERTISED_LOCALES } from '#lib/advertised-locales.ts';
+import { ERAS, eraOf } from '#lib/eras.ts';
+import { shareImage } from '#lib/coverArt.ts';
+import { absUrl, BIBLE_CHAPTERS_INDEXED, hreflangTag, MODERN_EDITIONS_INDEXED } from '#lib/seo.ts';
+import { authorIndexable, GLOSSARY_TERMS_INDEXED, scriptureIndexable } from '#lib/thinPages.ts';
+import { xmlEscape } from '#lib/xml.ts';
+import { ORIGINALS_PATH, ORIGINALS_SLUG, hasBylinePage } from '#lib/originals.ts';
+import { BIBLE_PATH, BIBLE_SERIES, BIBLE_STORY_PATH, bibleIn, isBibleBook } from '#lib/bible.ts';
+import { BIBLE_PATHS, bibleStartPath } from '#lib/bibleHub.ts';
+import { OWB_PATH } from '#lib/openWordBible.ts';
+import { ADVENT_PLAN } from '#lib/advent.ts';
+import { FOR_INDEX, FOR_LINKS, FOR_LOCALES, forPath } from '#lib/forLinks.ts';
+import { NEW_FAITH_PATH, newFaithIn } from '#lib/newFaithLocales.ts';
+import { AUDIENCE_HUBS } from '#lib/audienceHub.ts';
+import { hubLanguages } from '#lib/audienceHubData.ts';
+import { APP_ONLY } from '#lib/robots.ts';
+import { withTrailingSlash } from '#lib/href.ts';
+import { chapterSegment, modernChapterPath } from '#lib/reading-schema.ts';
+import { GLOSSARY_TERMS, glossaryHref } from '#lib/glossary.ts';
+import { sermonsOnBooks, sermonsOnPath } from '#lib/sermonsOn.ts';
 
 /** Locale-prefixed absolute URL ('' prefix for the default locale, en). */
 export const loc = (locale: string, path: string) =>
@@ -197,7 +197,7 @@ export interface SitemapData {
 	scripture: Entry[];
 	/** Quote pages. English only, and only where a person approved them. */
 	quotes: Entry[];
-	/** The glossary index and one page per term ($lib/glossary). English only,
+	/** The glossary index and one page per term (#lib/glossary). English only,
 	 *  like the words; undated, since the definitions live in the frontend. */
 	glossary: Entry[];
 	/** The Articles hub, each article (in every advertised locale that has it),
@@ -273,17 +273,17 @@ export interface SitemapData {
  * twice. Every advertised language whose Bible has shipped, reviewed or not:
  * past the introduction the text is the Open Word Bible's own translation, not
  * an AI rendering of ours (see the `byBibleChapter` loop in build()).
- * PAUSED since 2026-12-17 behind `BIBLE_CHAPTERS_INDEXED` ($lib/seo): ~20k
+ * PAUSED since 2026-12-17 behind `BIBLE_CHAPTERS_INDEXED` (#lib/seo): ~20k
  * chapters were most of the sitemap when Google demoted the whole site.
  *
  * The remaining order is DELIBERATELY not the reader-facing nav order
- * (`$lib/contentNav`). It answers a crawl/coverage question, not "what order
+ * (`#lib/contentNav`). It answers a crawl/coverage question, not "what order
  * does a reader meet these in", so it does not track nav/footer/palette (F2).
  */
 export const sections = (): string[] => [
 	...localeChildren('books'),
 	'chapters',
-	// Off while `BIBLE_CHAPTERS_INDEXED` is (see $lib/seo): the chapters also say noindex.
+	// Off while `BIBLE_CHAPTERS_INDEXED` is (see #lib/seo): the chapters also say noindex.
 	...(BIBLE_CHAPTERS_INDEXED ? localeChildren('bible') : []),
 	'modern',
 	'guides',
@@ -315,7 +315,7 @@ const localeChildren = (type: PerLocaleSection): string[] => ADVERTISED_LOCALES.
 const PER_LOCALE_RE = new RegExp(`^(${PER_LOCALE_SECTIONS.join('|')})-(.+)$`);
 
 /** Re-exported: the floor lives with the other thin-page rules. */
-export { SCRIPTURE_SITEMAP_FLOOR } from '$lib/thinPages';
+export { SCRIPTURE_SITEMAP_FLOOR } from '#lib/thinPages.ts';
 
 /** The `<loc>` of a child sitemap. Root-level, deliberately — see sitemap.xml. */
 export const sectionUrl = (section: string) => `${SITE_URL}/sitemap-${section}.xml`;
@@ -537,7 +537,7 @@ async function build(): Promise<SitemapData> {
 		'/legal',
 		'/editorial'
 		// Never an app-only path (search, account, admin): those are noindexed or
-		// disallowed ($lib/robots), and advertising one is a Search Console error.
+		// disallowed (#lib/robots), and advertising one is a Search Console error.
 	].filter((p) => !(APP_ONLY as readonly string[]).includes(p))) {
 		pages.push({
 			byLocale: new Map(ADVERTISED_LOCALES.map((l) => [l, path])),
@@ -545,7 +545,7 @@ async function build(): Promise<SitemapData> {
 		});
 	}
 
-	// The library A–Z ($lib/authorIndex): every writer and their books in each
+	// The library A–Z (#lib/authorIndex): every writer and their books in each
 	// locale. Slashed — it prerenders to authors/index.html. Dated by the books
 	// and the writers it lists.
 	pages.push({
@@ -575,7 +575,7 @@ async function build(): Promise<SitemapData> {
 			lastmod: newest(quoteTopics.map((tp) => tp.updated_at))
 		});
 
-	// The Advent hub ($lib/advent), English-only like the quotes index: its plan
+	// The Advent hub (#lib/advent), English-only like the quotes index: its plan
 	// reads books that exist only in English. Every year's Advent is one URL,
 	// so it is always advertised; dated by its plan's books.
 	pages.push({
@@ -583,13 +583,13 @@ async function build(): Promise<SitemapData> {
 		lastmod: dates.get('en')?.plan.get(ADVENT_PLAN)
 	});
 
-	// The "Ochorus for …" pages ($lib/forLinks): written in English and French
+	// The "Ochorus for …" pages (#lib/forLinks): written in English and French
 	// only, so each has those two URLs. Undated: the copy lives in the
 	// frontend, and no API row says when it last changed.
 	pages.push({ byLocale: new Map(FOR_LOCALES.map((l) => [l, FOR_INDEX])) });
 	for (const link of FOR_LINKS) pages.push({ byLocale: new Map(FOR_LOCALES.map((l) => [l, forPath(link.slug)])) });
 
-	// New to the Faith ($lib/newFaith), in each advertised language it is
+	// New to the Faith (#lib/newFaith), in each advertised language it is
 	// written in. Undated, like the "Ochorus for …" pages: its words live in the
 	// frontend, and the works it links to are dated on their own pages.
 	const newFaithLocales = ADVERTISED_LOCALES.filter(newFaithIn);
@@ -622,7 +622,7 @@ async function build(): Promise<SitemapData> {
 		});
 	}
 
-	// The Bible hub ($lib/bible), in each advertised locale that has the Bible
+	// The Bible hub (#lib/bible), in each advertised locale that has the Bible
 	// series — the locales where the page has books of its own; everywhere else
 	// it 404s (no English fallback) — AND whose chrome links it (`bibleIn`): a
 	// URL nothing links is never crawled, so never prerendered. The same set its
@@ -636,14 +636,14 @@ async function build(): Promise<SitemapData> {
 			byLocale,
 			lastmods: dated([...byLocale.keys()], (l) => dates.get(l)?.series.get(BIBLE_SERIES))
 		});
-		// The page about its translation ($lib/openWordBible), wherever the hub
+		// The page about its translation (#lib/openWordBible), wherever the hub
 		// is: the hub links it, and so does every Bible book's byline. Undated:
 		// its prose is its own, not the books'.
 		pages.push({ byLocale: new Map(bibleLocales.map(([l]) => [l, `${OWB_PATH}/`])) });
-		// The Bible in story order ($lib/bibleStory), wherever the hub is: the
+		// The Bible in story order (#lib/bibleStory), wherever the hub is: the
 		// hub links it. Undated, for the same reason: its prose is its own.
 		pages.push({ byLocale: new Map(bibleLocales.map(([l]) => [l, `${BIBLE_STORY_PATH}/`])) });
-		// Each "Where to start" path's own page ($lib/bibleHub), wherever the hub
+		// Each "Where to start" path's own page (#lib/bibleHub), wherever the hub
 		// is: the hub's path chips link them. Undated, like the story.
 		for (const p of BIBLE_PATHS) {
 			pages.push({ byLocale: new Map(bibleLocales.map(([l]) => [l, bibleStartPath(p.slug)])) });
@@ -717,7 +717,7 @@ async function build(): Promise<SitemapData> {
 
 	// Author pages prerender for every locale but are advertised only where the
 	// writer has a bio, or `AUTHOR_MIN_WORKS` works, in that language —
-	// `authorIndexable` ($lib/thinPages), which the page uses (via
+	// `authorIndexable` (#lib/thinPages), which the page uses (via
 	// `hasOwnContent`) to noindex the rest. The alternates are then only the
 	// real ones, as for books.
 	const authorsIn = new Map(
@@ -789,7 +789,7 @@ async function build(): Promise<SitemapData> {
 	}
 
 	// Book hubs (/books/tradition/<slug>/, /books/era/<era>/): in each locale
-	// where the hub clears $lib/bookHubs' floor on that locale's own books — the
+	// where the hub clears #lib/bookHubs' floor on that locale's own books — the
 	// rule the routes and every link to them apply. Dated by the newest book.
 	const bookHubs = new Map<string, Entry>();
 	const addBookHub = (path: string, locale: string, listed: { updated_at?: string }[]) => {
@@ -933,7 +933,7 @@ async function build(): Promise<SitemapData> {
 	//
 	// Each is dated by the newest edit among the books it quotes (the API's
 	// `updated_at`), and the hub by the newest of those.
-	// Since 2026-12-18 the pages left out here also say noindex (`$lib/thinPages`).
+	// Since 2026-12-18 the pages left out here also say noindex (`#lib/thinPages`).
 	const advertisedScripture = scripturePages.filter(scriptureIndexable);
 	// Book → newest edit among its advertised chapters (`bump` keeps the max).
 	const scriptureByBook = new Map<string, string>();
@@ -1005,7 +1005,7 @@ async function build(): Promise<SitemapData> {
 	// The opening chapters — the one chapter per edition the sitemap advertises
 	// (see sections()). Like a book entry: only the locales whose edition has a
 	// chapter, each dated by its own edition. "Opening" means where the work
-	// itself starts, the chapter "Begin reading" opens (`$lib/frontMatter`):
+	// itself starts, the chapter "Begin reading" opens (`#lib/frontMatter`):
 	// for ~70 English classics chapter 1 is a preface or a dedication, which is
 	// not the page a search for the work wants. Its alternates are paired on
 	// the slug, so a locale keeps its own chapter 1.
@@ -1066,7 +1066,7 @@ async function build(): Promise<SitemapData> {
 		scripture,
 		quotes,
 		// The same list the /glossary/[term] route's entries() builds from; the
-		// one-word pages only while `GLOSSARY_TERMS_INDEXED` ($lib/thinPages).
+		// one-word pages only while `GLOSSARY_TERMS_INDEXED` (#lib/thinPages).
 		glossary: ['/glossary/', ...(GLOSSARY_TERMS_INDEXED ? GLOSSARY_TERMS.map(glossaryHref) : [])].map((path) => ({
 			byLocale: new Map([['en', path]] as [string, string][])
 		})),

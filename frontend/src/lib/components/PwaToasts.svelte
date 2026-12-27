@@ -1,27 +1,27 @@
 <script lang="ts">
-	import { pwa } from '$lib/pwa.svelte';
-	import { storageHealth } from '$lib/storageHealth.svelte';
-	import { undo } from '$lib/undo.svelte';
-	import { midBook } from '$lib/midBook.svelte';
-	import FavoriteButton from '$lib/components/FavoriteButton.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import { page } from '$app/stores';
-	import { install } from '$lib/install.svelte';
-	import { chromeIntentUrl } from '$lib/installPrompt';
-	import { isReaderRoute } from '$lib/readerRoutes';
-	import { readerUi } from '$lib/readerUi.svelte';
-	import { signupNudge } from '$lib/signupNudge.svelte';
-	import { seenOnView } from '$lib/signupSource';
-	import { openFrom } from '$lib/signInSheet.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { getLang } from '$lib/lang.svelte';
+	import { pwa } from '#lib/pwa.svelte.ts';
+	import { storageHealth } from '#lib/storageHealth.svelte.ts';
+	import { undo } from '#lib/undo.svelte.ts';
+	import { midBook } from '#lib/midBook.svelte.ts';
+	import FavoriteButton from '#lib/components/FavoriteButton.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import { page } from '$app/state';
+	import { install } from '#lib/install.svelte.ts';
+	import { chromeIntentUrl } from '#lib/installPrompt.ts';
+	import { isReaderRoute } from '#lib/readerRoutes.ts';
+	import { readerUi } from '#lib/readerUi.svelte.ts';
+	import { signupNudge } from '#lib/signupNudge.svelte.ts';
+	import { seenOnView } from '#lib/signupSource.ts';
+	import { openFrom } from '#lib/signInSheet.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
 
 	const t = i18n.t;
 	// Never over the text being read: the install offer waits for a page that
-	// isn't the reader (see $lib/installPrompt for when it's offered at all).
-	const showInstall = $derived(install.offer && !readerUi.focus && !isReaderRoute($page.route.id));
+	// isn't the reader (see #lib/installPrompt for when it's offered at all).
+	const showInstall = $derived(install.offer && !readerUi.focus && !isReaderRoute(page.route.id));
 	const chromeHref = $derived(
-		showInstall && install.platform === 'inapp-android' ? chromeIntentUrl($page.url.href) : null
+		showInstall && install.platform === 'inapp-android' ? chromeIntentUrl(page.url.href) : null
 	);
 	$effect(() => {
 		if (showInstall) install.shown();
@@ -54,7 +54,7 @@
 	{/if}
 
 	<!-- "Removed · Undo" — a removed highlight, note or bookmark, for a few
-	     seconds (see $lib/undo). Same stack, same styles: it is one more short
+	     seconds (see #lib/undo). Same stack, same styles: it is one more short
 	     message that asks for one tap. An `inline` offer is drawn by the modal
 	     that made it instead (the stack's aria-live already announces the rest). -->
 	{#if undo.current && !undo.current.inline}
@@ -76,7 +76,7 @@
 	{/if}
 
 	<!-- A one-line sign-up suggestion after the reader saved something an
-	     account would keep (see $lib/signupNudge). Signed-out readers only. -->
+	     account would keep (see #lib/signupNudge). Signed-out readers only. -->
 	{#if signupNudge.current}
 		{@const n = signupNudge.current}
 		<div class="pwa-toast nudge">
@@ -94,7 +94,7 @@
 		</div>
 	{/if}
 
-	<!-- Landed mid-book (see $lib/midBook): where you are, the way to the
+	<!-- Landed mid-book (see #lib/midBook): where you are, the way to the
 	     beginning, and a Save. -->
 	{#if midBook.current}
 		{@const w = midBook.current}
@@ -126,7 +126,7 @@
 		</div>
 	{/if}
 
-	<!-- Add to home screen (see $lib/install). Native: the browser's own
+	<!-- Add to home screen (see #lib/install). Native: the browser's own
 	     dialog. iPhone Safari: the two taps. In another app's browser: open
 	     the page in the real browser first. -->
 	{#if showInstall}

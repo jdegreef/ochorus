@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import * as m from '$lib/paraglide/messages.js';
-	import { toBookTile, type SeriesDetail } from '$lib/library-public';
-	import { bookProgressReader, getProgressRecord } from '$lib/progress';
-	import { furthestOf, bookChapterPath } from '$lib/reading-schema';
-	import { chapterCount, contentLang, readingTime } from '$lib/reading';
+	import * as m from '#lib/paraglide/messages.js';
+	import { toBookTile, type SeriesDetail } from '#lib/library-public.ts';
+	import { bookProgressReader, getProgressRecord } from '#lib/progress.ts';
+	import { furthestOf, bookChapterPath } from '#lib/reading-schema.ts';
+	import { chapterCount, contentLang, readingTime } from '#lib/reading.ts';
 	import {
 		nextInSeries,
 		seriesAges,
@@ -17,34 +17,34 @@
 		volumeLabel,
 		resumePoint,
 		dailyProgress
-	} from '$lib/series';
-	import { assetUrl } from '$lib/assetUrl';
-	import { localeName } from '$lib/lang.svelte';
-	import { seriesMeta } from '$lib/emblemNames';
-	import { i18n } from '$lib/i18n.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { SITE_URL } from '$lib/config';
-	import { absUrl, jsonLd, breadcrumbLd, hreflangFor, pickQa, toQa } from '$lib/seo';
-	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH } from '$lib/coverArt';
-	import { seriesCardUrl } from '$lib/seriesCard';
-	import { localizeHref } from '$lib/href';
-	import BookCard from '$lib/components/BookCard.svelte';
-	import SubjectFaces from '$lib/components/SubjectFaces.svelte';
-	import { subjectSlug } from '$lib/keyTeachings';
-	import TeacherByNeed from '$lib/components/TeacherByNeed.svelte';
-	import TonightStory from '$lib/components/TonightStory.svelte';
-	import CoverStrip from '$lib/components/CoverStrip.svelte';
-	import SeriesCard from '$lib/components/SeriesCard.svelte';
-	import SeriesVolumes from '$lib/components/SeriesVolumes.svelte';
-	import SeriesPeople from '$lib/components/SeriesPeople.svelte';
-	import SeriesMap from '$lib/components/SeriesMap.svelte';
-	import SeriesPlates from '$lib/components/SeriesPlates.svelte';
-	import SeriesDay from '$lib/components/SeriesDay.svelte';
-	import SeriesSegments from '$lib/components/SeriesSegments.svelte';
-	import QandA from '$lib/components/QandA.svelte';
-	import ShareButton from '$lib/components/ShareButton.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
+	} from '#lib/series.ts';
+	import { assetUrl } from '#lib/assetUrl.ts';
+	import { localeName } from '#lib/lang.svelte.ts';
+	import { seriesMeta } from '#lib/emblemNames.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { absUrl, jsonLd, breadcrumbLd, hreflangFor, pickQa, toQa } from '#lib/seo.ts';
+	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH } from '#lib/coverArt.ts';
+	import { seriesCardUrl } from '#lib/seriesCard.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import BookCard from '#lib/components/BookCard.svelte';
+	import SubjectFaces from '#lib/components/SubjectFaces.svelte';
+	import { subjectSlug } from '#lib/keyTeachings.ts';
+	import TeacherByNeed from '#lib/components/TeacherByNeed.svelte';
+	import TonightStory from '#lib/components/TonightStory.svelte';
+	import CoverStrip from '#lib/components/CoverStrip.svelte';
+	import SeriesCard from '#lib/components/SeriesCard.svelte';
+	import SeriesVolumes from '#lib/components/SeriesVolumes.svelte';
+	import SeriesPeople from '#lib/components/SeriesPeople.svelte';
+	import SeriesMap from '#lib/components/SeriesMap.svelte';
+	import SeriesPlates from '#lib/components/SeriesPlates.svelte';
+	import SeriesDay from '#lib/components/SeriesDay.svelte';
+	import SeriesSegments from '#lib/components/SeriesSegments.svelte';
+	import QandA from '#lib/components/QandA.svelte';
+	import ShareButton from '#lib/components/ShareButton.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
 
 	/**
 	 * A series page: the volumes of one series in reading order (Brave for God,

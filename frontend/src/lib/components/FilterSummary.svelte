@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { i18n } from '$lib/i18n.svelte';
-	import type { FilterChip } from '$lib/filterChips';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import type { FilterChip } from '#lib/filterChips.ts';
 
 	/**
 	 * "You are looking at 12 of 30 — clear the filters."

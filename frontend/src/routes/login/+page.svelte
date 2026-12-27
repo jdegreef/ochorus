@@ -1,20 +1,20 @@
 <script lang="ts">
-	import QuillLoader from '$lib/components/QuillLoader.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { page } from '$app/stores';
+	import QuillLoader from '#lib/components/QuillLoader.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
-	import { auth } from '$lib/auth.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref, deLocalizeHref } from '$lib/paraglide/runtime';
-	import { authErrorKey } from '$lib/authErrors';
-	import { safeRedirect } from '$lib/safeRedirect';
-	import BrandMark from '$lib/components/BrandMark.svelte';
-	import SocialButtons from '$lib/components/SocialButtons.svelte';
-	import EmailCodeForm from '$lib/components/EmailCodeForm.svelte';
-	import LoginPitch, { type PitchKind } from '$lib/components/LoginPitch.svelte';
-	import { isSignupSource, noteSignupSource, promptSeen, signupStarted } from '$lib/signupSource';
-	import { readSavedSummary, type SavedSummary } from '$lib/savedSummary';
-	import { getLang } from '$lib/lang.svelte';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref, deLocalizeHref } from '#lib/paraglide/runtime.js';
+	import { authErrorKey } from '#lib/authErrors.ts';
+	import { safeRedirect } from '#lib/safeRedirect.ts';
+	import BrandMark from '#lib/components/BrandMark.svelte';
+	import SocialButtons from '#lib/components/SocialButtons.svelte';
+	import EmailCodeForm from '#lib/components/EmailCodeForm.svelte';
+	import LoginPitch, { type PitchKind } from '#lib/components/LoginPitch.svelte';
+	import { isSignupSource, noteSignupSource, promptSeen, signupStarted } from '#lib/signupSource.ts';
+	import { readSavedSummary, type SavedSummary } from '#lib/savedSummary.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
 
 	const t = i18n.t;
 
@@ -59,7 +59,7 @@
 	// protocol-relative `//evil.test` and a backslash `/\evil.test` both parse as
 	// off-site in some URL implementations, so both are excluded explicitly.
 	const redirectTarget = $derived(
-		safeRedirect($page.url.searchParams.get('redirect')) ?? localizeHref('/')
+		safeRedirect(page.url.searchParams.get('redirect')) ?? localizeHref('/')
 	);
 
 	// Once a session exists (password sign-in, or returning from a magic/OAuth
@@ -67,7 +67,9 @@
 	$effect(() => {
 		if (auth.user && !routed) {
 			routed = true;
-			goto(redirectTarget);
+			// goto refuses a path that is no page of ours (a feed, a typo): load it plainly.
+			const target = redirectTarget;
+			goto(target).catch(() => location.assign(target));
 		}
 	});
 
@@ -84,7 +86,7 @@
 	let lastMode: Mode | null = null;
 	let pitch = $state<PitchKind | null>(null);
 	$effect(() => {
-		const raw = $page.url.searchParams.get('mode') ?? '';
+		const raw = page.url.searchParams.get('mode') ?? '';
 		const next = (MODES as string[]).includes(raw) ? (raw as Mode) : 'signin';
 		if (lastMode !== null && next !== lastMode) error = null;
 		lastMode = next;
@@ -95,7 +97,7 @@
 		// back". Read here for the same prerender reason as `mode`, so the baked
 		// HTML is the plain form. The redirect carries its locale prefix, hence
 		// the de-localize before matching.
-		const dest = safeRedirect($page.url.searchParams.get('redirect'));
+		const dest = safeRedirect(page.url.searchParams.get('redirect'));
 		const path = dest ? deLocalizeHref(dest).split(/[?#]/)[0] : '';
 		// Any notebook page (Today, print) pitches the notebook.
 		const notebook = path === '/notebook' || path.startsWith('/notebook/');
@@ -115,7 +117,7 @@
 	// create-account form counts as seeing it (not the sign-in form a returning
 	// reader switches to).
 	$effect(() => {
-		const src = $page.url.searchParams.get('src');
+		const src = page.url.searchParams.get('src');
 		if (isSignupSource(src)) {
 			noteSignupSource(src);
 		} else if (pitch) {
@@ -137,11 +139,11 @@
 	);
 
 	function switchMode(m: Mode) {
-		const url = new URL($page.url);
+		const url = new URL(page.url.href);
 		if (m === 'signin') url.searchParams.delete('mode');
 		else url.searchParams.set('mode', m);
-		// pushState, not replace: switching form IS a navigation the reader can undo.
-		goto(url, { keepFocus: true, noScroll: true });
+		// A new entry, not replace: switching form IS a navigation the reader can undo.
+		goto(url, { reset: false });
 	}
 
 	async function submit(e: SubmitEvent) {

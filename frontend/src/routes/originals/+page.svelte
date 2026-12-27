@@ -1,12 +1,12 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { toBookTile, type BookSummary } from '$lib/library-public';
-	import { SITE_URL } from '$lib/config';
-	import { jsonLd, breadcrumbLd, hreflangFor, hreflangTag, absUrl, publisherLd } from '$lib/seo';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import { lang, localeName } from '$lib/lang.svelte';
-	import { readingTime } from '$lib/reading';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { toBookTile, type BookSummary } from '#lib/library-public.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { jsonLd, breadcrumbLd, hreflangFor, hreflangTag, absUrl, publisherLd } from '#lib/seo.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { lang, localeName } from '#lib/lang.svelte.ts';
+	import { readingTime } from '#lib/reading.ts';
 	import {
 		ORIGINALS_PATH,
 		SERIES_ROW_COVERS,
@@ -15,19 +15,19 @@
 		COMING_NEXT,
 		newestOriginals,
 		shelveOriginals
-	} from '$lib/originals';
-	import { audienceName, groupByAudience } from '$lib/series';
-	import { scrollEdges } from '$lib/actions/scrollEdges';
-	import { volumeNumeral } from '$lib/coverStyles';
-	import Seo from '$lib/components/Seo.svelte';
-	import BookCard from '$lib/components/BookCard.svelte';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import CoverStrip from '$lib/components/CoverStrip.svelte';
-	import EmptyState from '$lib/components/EmptyState.svelte';
-	import GroupHeading from '$lib/components/GroupHeading.svelte';
+	} from '#lib/originals.ts';
+	import { audienceName, groupByAudience } from '#lib/series.ts';
+	import { scrollEdges } from '#lib/actions/scrollEdges.ts';
+	import { volumeNumeral } from '#lib/coverStyles.ts';
+	import Seo from '#lib/components/Seo.svelte';
+	import BookCard from '#lib/components/BookCard.svelte';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import CoverStrip from '#lib/components/CoverStrip.svelte';
+	import EmptyState from '#lib/components/EmptyState.svelte';
+	import GroupHeading from '#lib/components/GroupHeading.svelte';
 
 	// Ochorus Originals is the house imprint — a publisher's shelf, not a person,
-	// so it gets this page instead of an author page (see $lib/originals).
+	// so it gets this page instead of an author page (see #lib/originals).
 	let { data } = $props();
 	const shelf = $derived(data.shelf);
 	const loadError = $derived(data.loadError);

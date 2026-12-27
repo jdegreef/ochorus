@@ -1,17 +1,17 @@
-import type { IconName } from '$lib/components/Icon.svelte';
+import type { IconName } from '#lib/components/Icon.svelte';
 import type { HubAudience } from './library-public';
 
 // The hub CONFIG alone: pure data with no runtime imports, split out of
-// $lib/audienceHub so the nav and footer lists (contentNav, on every page)
+// #lib/audienceHub so the nav and footer lists (contentNav, on every page)
 // can name the hubs without pulling that module's helpers, and through them
 // library-public and seo, into the JavaScript every page loads first.
-// $lib/audienceHub re-exports all of it, so its importers are unchanged.
+// #lib/audienceHub re-exports all of it, so its importers are unchanged.
 
 /**
  * The young-reader hubs — /young-readers/ and /teens/ — one front door each to
  * what /series, /originals, /topics and /plans each hold a part of. The page is
  * one component (`AudienceHub.svelte`) driven by this table; the data is one
- * call (`$lib/audienceHubData`), so a new retelling, series or plan for either
+ * call (`#lib/audienceHubData`), so a new retelling, series or plan for either
  * audience lands on its hub with no edit here. Pure data and helpers — the nav
  * lists import it — so the loaders live in that module, not this one.
  *

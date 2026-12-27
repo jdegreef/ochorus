@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { SITE_URL } from '$lib/config';
-	import { breadcrumbLd, hreflangExact, jsonLd, publisherLd } from '$lib/seo';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import { BIBLE_PATH, bibleText, testamentKey } from '$lib/bible';
-	import { getLang } from '$lib/lang.svelte';
+	import { SITE_URL } from '#lib/config.ts';
+	import { breadcrumbLd, hreflangExact, jsonLd, publisherLd } from '#lib/seo.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { BIBLE_PATH, bibleText, testamentKey } from '#lib/bible.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
 	import {
 		BIBLE_STORY,
 		BIBLE_STORY_PATH,
@@ -16,16 +16,16 @@
 		storyKeys,
 		storyText,
 		type StorySection
-	} from '$lib/bibleStory';
-	import Seo from '$lib/components/Seo.svelte';
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
+	} from '#lib/bibleStory.ts';
+	import Seo from '#lib/components/Seo.svelte';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
 
 	/**
 	 * The Story of the Bible: the whole Bible in story order, one short section
 	 * per era, each with the books that tell it and a key chapter or two
-	 * ($lib/bibleStory). A timeline from the tablet up — a rule down the start
+	 * (#lib/bibleStory). A timeline from the tablet up — a rule down the start
 	 * margin with each era's number on it — and a plain stack on a phone. CSS
 	 * only, so the prerendered HTML is one layout at every width.
 	 *

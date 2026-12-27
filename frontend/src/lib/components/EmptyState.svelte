@@ -1,9 +1,9 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
-	import { invalidateAll } from '$app/navigation';
-	import { i18n } from '$lib/i18n.svelte';
-	import EmptyArt, { type EmptyArtName } from '$lib/components/EmptyArt.svelte';
-	import BrandGlyph from '$lib/components/BrandGlyph.svelte';
+	import { refreshAll } from '$app/navigation';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import EmptyArt, { type EmptyArtName } from '#lib/components/EmptyArt.svelte';
+	import BrandGlyph from '#lib/components/BrandGlyph.svelte';
 
 	/**
 	 * The one "nothing here" panel for a browse surface.
@@ -15,8 +15,8 @@
 	 * rendering failure on another.
 	 *
 	 * `onRetry` rather than a snippet for the commonest case: four callers were
-	 * about to write out the same three lines of `invalidateAll()` button, and
-	 * import `invalidateAll` to do it.
+	 * about to write out the same three lines of `refreshAll()` button, and
+	 * import `refreshAll` to do it.
 	 */
 	let {
 		message,
@@ -53,7 +53,7 @@
 	<EmptyArt name={onRetry ? 'failed' : (art ?? 'book')} class="mb-4" />
 	<p class="text-body text-text">{message}</p>
 	{#if onRetry}
-		<button class="btn btn-primary mt-4" onclick={() => invalidateAll()}>{t('error.tryAgain')}</button>
+		<button class="btn btn-primary mt-4" onclick={() => refreshAll()}>{t('error.tryAgain')}</button>
 	{:else if action}
 		<div class="mt-4">{@render action()}</div>
 	{/if}

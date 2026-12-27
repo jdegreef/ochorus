@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { SHELL_ROUTES, isShellPath } from './shellRoutes';
 
 /**
- * The 200-shell rewrites in render.yaml, $lib/shellRoutes and the route tree
+ * The 200-shell rewrites in render.yaml, #lib/shellRoutes and the route tree
  * must agree. There is no catch-all any more: a client-only route missing from
  * render.yaml still renders for a reader (Render's 404.html is the same shell),
  * but answers 404 — invisible until a monitor, the PWA or a support report

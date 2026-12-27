@@ -1,16 +1,16 @@
 <script lang="ts">
-	import Icon from '$lib/components/Icon.svelte';
-	import PrintSheet from '$lib/components/PrintSheet.svelte';
-	import { passageHref } from '$lib/bible';
-	import { localizeHref } from '$lib/href';
-	import { GROUNDS, GROUND_NAMES, type Ground } from '$lib/newFaithKeepsakes';
-	import { HOLD_VERSES } from '$lib/newFaithVerses';
-	import type { NewFaithCopy } from '$lib/newFaithCopy/types';
+	import Icon from '#lib/components/Icon.svelte';
+	import PrintSheet from '#lib/components/PrintSheet.svelte';
+	import { passageHref } from '#lib/bible.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { GROUNDS, GROUND_NAMES, type Ground } from '#lib/newFaithKeepsakes.ts';
+	import { HOLD_VERSES } from '#lib/newFaithVerses.ts';
+	import type { NewFaithCopy } from '#lib/newFaithCopy/types.ts';
 
 	/**
-	 * New to the Faith's "Ten verses to hold on to" ($lib/newFaithVerses),
+	 * New to the Faith's "Ten verses to hold on to" (#lib/newFaithVerses),
 	 * and the ways to keep them: each as a phone lock screen, drawn on the
-	 * reader's device on one of four calm grounds ($lib/newFaithKeepsakes),
+	 * reader's device on one of four calm grounds (#lib/newFaithKeepsakes),
 	 * and all ten as wallet cards printed on one sheet, to cut out and carry.
 	 * Only where the page has the ten, which is English (their text is the
 	 * OWB's).
@@ -35,7 +35,7 @@
 		saved = null;
 		onaction?.(`wallpaper-${ground}`);
 		try {
-			const { shareWallpaper } = await import('$lib/newFaithKeepsakes');
+			const { shareWallpaper } = await import('#lib/newFaithKeepsakes.ts');
 			const result = await shareWallpaper({
 				text,
 				reference,

@@ -5,7 +5,7 @@
 	(the legend, the summary, the phone list).
 -->
 <script lang="ts">
-	import { EVENT_KINDS, type EngagementEventKind } from '$lib/library-admin';
+	import { EVENT_KINDS, type EngagementEventKind } from '#lib/library-admin.ts';
 
 	let {
 		kind,

@@ -5,7 +5,7 @@
 	 * Rendered once, when it first scrolls into view, in a fully sandboxed
 	 * iframe that can't be clicked into.
 	 */
-	import { previewEmail, type BroadcastBlock } from '$lib/library-admin';
+	import { previewEmail, type BroadcastBlock } from '#lib/library-admin.ts';
 	import { thumbnailCache } from './emailThumbnailCache';
 
 	let {

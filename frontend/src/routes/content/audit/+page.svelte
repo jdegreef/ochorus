@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { bookChapterPath } from '$lib/reading-schema';
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import ChapterLengthChart from '$lib/components/ChapterLengthChart.svelte';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import ChapterLengthChart from '#lib/components/ChapterLengthChart.svelte';
 	import {
 		getAdminAudit,
 		adminChapterHref,
@@ -19,10 +19,10 @@
 		type AuditChapterFinding,
 		type AuditDismissTarget,
 		type Capped
-	} from '$lib/library-admin';
-	import { localizeHref } from '$lib/href';
-	import { relativeTime } from '$lib/relativeTime';
-	import { locales } from '$lib/paraglide/runtime';
+	} from '#lib/library-admin.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { relativeTime } from '#lib/relativeTime.ts';
+	import { locales } from '#lib/paraglide/runtime.js';
 	import { tick } from 'svelte';
 	import { SvelteSet } from 'svelte/reactivity';
 	import { TRIAGE_KEYS, stepIndex, triageAction } from './triageKeys';

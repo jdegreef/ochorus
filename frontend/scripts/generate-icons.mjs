@@ -31,7 +31,7 @@
 /*
  * THE BOLD CUT (2026-12-07). Every icon here is SMALL on screen even when the
  * file is big — a 1024px app icon is shown ~60pt wide — so the mark is drawn
- * with the bold cut ($lib/brand/boldCut.js): the same traced drawing with an
+ * with the bold cut (#lib/brand/boldCut.js): the same traced drawing with an
  * outline in its own colour, weighted for the size it is SEEN at (`seenAt`),
  * not the file's pixel size. The tab icon is the bold mark too now; the old
  * capital O (ochorus-o.svg) smudged less than the hairline mark, but the bold

@@ -1,3 +1,4 @@
+import type { ReadonlyURL } from '$app/state';
 import { goto } from '$app/navigation';
 import { filterKey, readFilters, writeFilters, type Filters } from './urlFilters';
 
@@ -31,7 +32,7 @@ export function urlFilters<T extends Filters>(config: {
 	 */
 	allowed?: Partial<Record<keyof T, readonly string[]>>;
 	/**
-	 * The current URL, read reactively — `() => $page.url`.
+	 * The current URL, read reactively — `() => page.url`.
 	 *
 	 * A callback rather than the URL itself because this has to re-read it when
 	 * the reader navigates (a shared link, Back, Forward). It must NOT be read
@@ -39,7 +40,7 @@ export function urlFilters<T extends Filters>(config: {
 	 * a prerendered page's HTML must not depend on a query string anyway, since
 	 * it is what gets served for the bare `/books`.
 	 */
-	url: () => URL;
+	url: () => ReadonlyURL;
 	/**
 	 * How long to wait before writing. A filter you type wants a pause (search
 	 * debounces by 250ms for the same reason); a filter you click wants none,
@@ -78,9 +79,8 @@ export function urlFilters<T extends Filters>(config: {
 		timer = setTimeout(() => {
 			urlState = key;
 			goto(writeFilters(url(), next, defaults), {
-				replaceState: true,
-				keepFocus: true,
-				noScroll: true
+				replace: true,
+				reset: false
 			});
 		}, debounceMs);
 		return () => clearTimeout(timer);

@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { splitEdition } from '$lib/edition';
-	import { i18n } from '$lib/i18n.svelte';
-	import type { ShelfBook } from '$lib/bookshelf';
+	import { splitEdition } from '#lib/edition.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import type { ShelfBook } from '#lib/bookshelf.ts';
 
 	/**
 	 * One book standing spine-out, for the Bookshelf's spines view: the book's

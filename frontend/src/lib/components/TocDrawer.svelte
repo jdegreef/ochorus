@@ -4,20 +4,20 @@
 </script>
 
 <script lang="ts">
-	import Icon from '$lib/components/Icon.svelte';
-	import DrawerShell from '$lib/components/DrawerShell.svelte';
-	import { getBook, type BookDetail } from '$lib/library-public';
-	import { getScrollAnchor } from '$lib/progress';
-	import { marks } from '$lib/marks.svelte';
-	import { bookmarks } from '$lib/bookmarks.svelte';
-	import { removeBookmarkUndoable } from '$lib/undoable';
-	import { undo } from '$lib/undo.svelte';
-	import type { Bookmark } from '$lib/reading-schema';
-	import { chapterLabel, editionLang, readingTime } from '$lib/reading';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { bookChapterPath } from '$lib/reading-schema';
-	import { partGroups, partLine } from '$lib/bookParts';
+	import Icon from '#lib/components/Icon.svelte';
+	import DrawerShell from '#lib/components/DrawerShell.svelte';
+	import { getBook, type BookDetail } from '#lib/library-public.ts';
+	import { getScrollAnchor } from '#lib/progress.ts';
+	import { marks } from '#lib/marks.svelte.ts';
+	import { bookmarks } from '#lib/bookmarks.svelte.ts';
+	import { removeBookmarkUndoable } from '#lib/undoable.ts';
+	import { undo } from '#lib/undo.svelte.ts';
+	import type { Bookmark } from '#lib/reading-schema.ts';
+	import { chapterLabel, editionLang, readingTime } from '#lib/reading.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
+	import { partGroups, partLine } from '#lib/bookParts.ts';
 
 	/**
 	 * Slide-over table of contents for the reader. The book's chapter list is

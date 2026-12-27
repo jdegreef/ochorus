@@ -1,10 +1,10 @@
-import { listAuthors, listEraPresence, type BookSummary } from '$lib/library-public';
-import { loadShelf } from '$lib/loadShelf';
-import { listShelfBooks } from '$lib/shelfPack';
-import { getLang } from '$lib/lang.svelte';
+import { listAuthors, listEraPresence, type BookSummary } from '#lib/library-public.ts';
+import { loadShelf } from '#lib/loadShelf.ts';
+import { listShelfBooks } from '#lib/shelfPack.ts';
+import { getLang } from '#lib/lang.svelte.ts';
 import { error, redirect } from '@sveltejs/kit';
-import { localizeHref } from '$lib/href';
-import { ERAS, RETIRED_ERAS, eraById, eraOf } from '$lib/eras';
+import { localizeHref } from '#lib/href.ts';
+import { ERAS, RETIRED_ERAS, eraById, eraOf } from '#lib/eras.ts';
 import type { EntryGenerator, PageLoad } from './$types';
 
 // Trailing-slash canonical -> prerenders to era/<id>/index.html, served as a

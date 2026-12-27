@@ -11,9 +11,9 @@
 </script>
 
 <script lang="ts">
-	import { dismissable } from '$lib/actions/dismissable';
-	import Icon from '$lib/components/Icon.svelte';
-	import { i18n } from '$lib/i18n.svelte';
+	import { dismissable } from '#lib/actions/dismissable.ts';
+	import Icon from '#lib/components/Icon.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	/**
 	 * A multi-select filter as one button and a menu of ticks (first used for

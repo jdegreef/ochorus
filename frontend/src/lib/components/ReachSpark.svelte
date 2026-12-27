@@ -1,6 +1,6 @@
 <script lang="ts">
-	import Sparkline from '$lib/components/Sparkline.svelte';
-	import { formatRate, type EngagementReach } from '$lib/library-admin';
+	import Sparkline from '#lib/components/Sparkline.svelte';
+	import { formatRate, type EngagementReach } from '#lib/library-admin.ts';
 
 	// A book's "where readers stop" curve at a glance, for a leaderboard row:
 	// the readers reaching each chapter, with the steepest drop dotted red.

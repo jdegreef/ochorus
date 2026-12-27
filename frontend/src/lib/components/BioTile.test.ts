@@ -2,7 +2,7 @@ import { mount, unmount } from "svelte";
 import { afterEach, describe, expect, it } from "vitest";
 
 import BioTile from "./BioTile.svelte";
-import type { AuthorBio } from "$lib/library-public";
+import type { AuthorBio } from "#lib/library-public.ts";
 
 /**
  * The grid tile counts everything a writer has here. It used to print books

@@ -6,7 +6,7 @@
  * Pure helpers, shared by the book page's contents, the reader's contents
  * drawer and the chapter page's <title>.
  */
-import type { BookPart, ChapterPart } from '$lib/library-public';
+import type { BookPart, ChapterPart } from '#lib/library-public.ts';
 
 /** The part chapter `order` is in, or null (no parts, or before the first). */
 export function partOf<P extends BookPart>(parts: P[] | undefined, order: number): P | null {

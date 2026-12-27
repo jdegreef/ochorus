@@ -444,7 +444,7 @@ export type DailyStep = (typeof DAILY_STEPS)[number];
 /**
  * A Scripture to open each movement with — seven apiece, so a week of days
  * never repeats one. References only: the words come from the Scripture API
- * (see `$lib/scripture.svelte`), and a reference is language-neutral data.
+ * (see `#lib/scripture.svelte`), and a reference is language-neutral data.
  */
 const DAILY_VERSES: Record<DailyStep, readonly string[]> = {
 	adore: ['Psalm 103:1', 'Psalm 145:3', 'Isaiah 6:3', 'Psalm 95:6', 'Revelation 4:11', 'Psalm 34:8', 'Psalm 96:9'],

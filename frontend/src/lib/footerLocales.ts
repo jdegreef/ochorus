@@ -1,4 +1,4 @@
-// Straight from the generated list, not $lib/advertised-locales: the footer is
+// Straight from the generated list, not #lib/advertised-locales: the footer is
 // on every page, and that module is not needed in the root bundle.
 import { LIVE_LOCALES } from './live-locales.generated';
 

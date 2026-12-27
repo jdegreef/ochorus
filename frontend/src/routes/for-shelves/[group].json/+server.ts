@@ -1,5 +1,5 @@
 /**
- * An "Ochorus for …" page's live sections ($lib/forShelves) as one static JSON
+ * An "Ochorus for …" page's live sections (#lib/forShelves) as one static JSON
  * file written at build time — the English page's; each other language the
  * pages are written in has its own beside it ([locale]/[group].json). The page
  * reads this rather than the live lists: the book list is ~220 books, and
@@ -8,8 +8,8 @@
  * client-side visit would download the list again.
  */
 import { error, json } from '@sveltejs/kit';
-import { FOR_PAGES, forPage } from '$lib/forPages';
-import { buildForShelf } from '$lib/forShelves';
+import { FOR_PAGES, forPage } from '#lib/forPages.ts';
+import { buildForShelf } from '#lib/forShelves.ts';
 import type { EntryGenerator } from './$types';
 
 export const prerender = true;

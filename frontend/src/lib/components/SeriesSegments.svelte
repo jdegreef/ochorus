@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { BookStage } from '$lib/series';
+	import type { BookStage } from '#lib/series.ts';
 
 	/**
 	 * A reader's place in a series as one segment per book — finished, being

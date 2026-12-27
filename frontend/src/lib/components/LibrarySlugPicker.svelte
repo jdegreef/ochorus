@@ -3,7 +3,7 @@
 	 * Pick one book, plan or author by searching the library; the value is its
 	 * slug. Shows the chosen item's title, and a Clear button when optional.
 	 */
-	import { searchEmailLibrary, type EmailLibraryItem, type LibraryBlockType } from '$lib/library-admin';
+	import { searchEmailLibrary, type EmailLibraryItem, type LibraryBlockType } from '#lib/library-admin.ts';
 
 	let {
 		type,

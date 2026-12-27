@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { watchToday } from '$lib/today';
-	import { logoDevice } from '$lib/seasonDevice';
-	import { churchCalendar } from '$lib/churchCalendar.svelte';
+	import { watchToday } from '#lib/today.ts';
+	import { logoDevice } from '#lib/seasonDevice.ts';
+	import { churchCalendar } from '#lib/churchCalendar.svelte.ts';
 	import SeasonGlyph from './SeasonGlyph.svelte';
 
 	/**
 	 * A small gold star over the header's logo through Christmastide, and a
-	 * lily in Easter week ($lib/seasonDevice) — Pentecost's flames' quieter
+	 * lily in Easter week (#lib/seasonDevice) — Pentecost's flames' quieter
 	 * siblings, in the same spot. Decided on mount and re-checked as the day
 	 * turns, like PentecostFlames, so a prerendered page never carries its
 	 * build day's mark. Decorative (aria-hidden).

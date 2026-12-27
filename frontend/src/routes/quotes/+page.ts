@@ -1,7 +1,7 @@
-import { getQuoteTopicPage, listFeaturedQuotes, listQuoteAuthors, listQuoteTopics } from '$lib/library-public';
-import { wallTopic } from '$lib/quoteWall';
-import { loadShelf } from '$lib/loadShelf';
-import { dayIndex } from '$lib/quoteText';
+import { getQuoteTopicPage, listFeaturedQuotes, listQuoteAuthors, listQuoteTopics } from '#lib/library-public.ts';
+import { wallTopic } from '#lib/quoteWall.ts';
+import { loadShelf } from '#lib/loadShelf.ts';
+import { dayIndex } from '#lib/quoteText.ts';
 import type { PageLoad } from './$types';
 
 export const prerender = true;

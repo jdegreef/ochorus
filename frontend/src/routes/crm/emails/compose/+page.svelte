@@ -1,18 +1,18 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
 	import { page } from '$app/state';
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import EmailBlocksEditor from '$lib/components/EmailBlocksEditor.svelte';
-	import EmailPreview from '$lib/components/EmailPreview.svelte';
-	import EmailTemplateGallery from '$lib/components/EmailTemplateGallery.svelte';
-	import EmailLibraryPanel from '$lib/components/EmailLibraryPanel.svelte';
-	import MergeTagMenu from '$lib/components/MergeTagMenu.svelte';
-	import EmailLanguagesPanel from '$lib/components/EmailLanguagesPanel.svelte';
-	import EmailTranslationReview from '$lib/components/EmailTranslationReview.svelte';
-	import { ApiError, apiErrorDetail } from '$lib/api';
-	import { localeName } from '$lib/lang.svelte';
-	import { locales } from '$lib/paraglide/runtime';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import EmailBlocksEditor from '#lib/components/EmailBlocksEditor.svelte';
+	import EmailPreview from '#lib/components/EmailPreview.svelte';
+	import EmailTemplateGallery from '#lib/components/EmailTemplateGallery.svelte';
+	import EmailLibraryPanel from '#lib/components/EmailLibraryPanel.svelte';
+	import MergeTagMenu from '#lib/components/MergeTagMenu.svelte';
+	import EmailLanguagesPanel from '#lib/components/EmailLanguagesPanel.svelte';
+	import EmailTranslationReview from '#lib/components/EmailTranslationReview.svelte';
+	import { ApiError, apiErrorDetail } from '#lib/api.ts';
+	import { localeName } from '#lib/lang.svelte.ts';
+	import { locales } from '#lib/paraglide/runtime.js';
 	import {
 		listBroadcasts,
 		getBroadcast,
@@ -37,7 +37,7 @@
 		type EmailBlock,
 		MAX_EMAIL_BLOCKS,
 		type BroadcastStatus
-	} from '$lib/library-admin';
+	} from '#lib/library-admin.ts';
 
 	// The languages a broadcast can be composed in: every UI locale, named as the
 	// language picker names it. Derived, so a new locale reaches the composer

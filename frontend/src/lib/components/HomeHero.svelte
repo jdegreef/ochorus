@@ -1,17 +1,17 @@
 <script lang="ts">
-	import { assetUrl } from '$lib/assetUrl';
+	import { assetUrl } from '#lib/assetUrl.ts';
 	import { onMount } from 'svelte';
-	import { isArtCover } from '$lib/coverArt';
-	import { isPaleGround } from '$lib/groundBars';
-	import type { ResumeBook } from '$lib/resumeItems';
-	import { offerFinish } from '$lib/progress';
-	import { localizeHref } from '$lib/href';
-	import { getLang } from '$lib/lang.svelte';
-	import { longDate } from '$lib/longDate';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import { i18n } from '$lib/i18n.svelte';
-	import { feastDay, liturgicalSeason, SEASON_COLOUR, seasonLabelKey } from '$lib/liturgical';
-	import { churchCalendar } from '$lib/churchCalendar.svelte';
+	import { isArtCover } from '#lib/coverArt.ts';
+	import { isPaleGround } from '#lib/groundBars.ts';
+	import type { ResumeBook } from '#lib/resumeItems.ts';
+	import { offerFinish } from '#lib/progress.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { longDate } from '#lib/longDate.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { feastDay, liturgicalSeason, SEASON_COLOUR, seasonLabelKey } from '#lib/liturgical.ts';
+	import { churchCalendar } from '#lib/churchCalendar.svelte.ts';
 	import {
 		feastVerse,
 		holyDayVerse,
@@ -19,19 +19,19 @@
 		holyDayTitleKey,
 		isQuietDay,
 		type FeastVerseText
-	} from '$lib/holyDays';
-	import PentecostTongues from '$lib/components/PentecostTongues.svelte';
-	import { artCredit, SEASON_ART, type ArtCredit } from '$lib/heroArt';
-	import { dayPart } from '$lib/greeting';
-	import { prayerHour } from '$lib/prayerHours';
-	import * as m from '$lib/paraglide/messages.js';
-	import Fleuron from '$lib/components/Fleuron.svelte';
-	import HeroFeast from '$lib/components/HeroFeast.svelte';
-	import HeroSky from '$lib/components/HeroSky.svelte';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import ProgressBar from '$lib/components/ProgressBar.svelte';
-	import { chapterMeter } from '$lib/components/WorkCard.svelte';
-	import { readingMinutes } from '$lib/reading';
+	} from '#lib/holyDays.ts';
+	import PentecostTongues from '#lib/components/PentecostTongues.svelte';
+	import { artCredit, SEASON_ART, type ArtCredit } from '#lib/heroArt.ts';
+	import { dayPart } from '#lib/greeting.ts';
+	import { prayerHour } from '#lib/prayerHours.ts';
+	import * as m from '#lib/paraglide/messages.js';
+	import Fleuron from '#lib/components/Fleuron.svelte';
+	import HeroFeast from '#lib/components/HeroFeast.svelte';
+	import HeroSky from '#lib/components/HeroSky.svelte';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import ProgressBar from '#lib/components/ProgressBar.svelte';
+	import { chapterMeter } from '#lib/components/WorkCard.svelte';
+	import { readingMinutes } from '#lib/reading.ts';
 
 	/**
 	 * The signed-in home's painted hero: the greeting set over a painting —
@@ -39,7 +39,7 @@
 	 * season's (SEASON_ART) — blurred across the band as its colour.
 	 *
 	 * With a book in progress (`current`, decided once by HomeDashboard through
-	 * `$lib/currentBook.svelte`, which also has "Continue reading" below leave
+	 * `#lib/currentBook.svelte`, which also has "Continue reading" below leave
 	 * it out) the hero is its resume point: the book's own cover, TITLED (a
 	 * bare `/covers/art/` ground is wordless on purpose and, hung alone, read
 	 * as a blank page), linked back to the chapter, beside a resume block under
@@ -70,7 +70,7 @@
 	 * already names the day.
 	 *
 	 * The sky follows the reader's clock, by the hours of prayer
-	 * ($lib/prayerHours): a wash of the hour's colour along the band's top
+	 * (#lib/prayerHours): a wash of the hour's colour along the band's top
 	 * (dawn's peach at Lauds, a midday blue at Sext, sunset rose at Vespers,
 	 * indigo at Compline), the sun — or by night the moon, among stars — on
 	 * its arc across it (HeroSky), and the hour's name after the season on a
@@ -83,7 +83,7 @@
 	// left open overnight is right when the reader comes back to it (as
 	// HomeArticles below re-picks its shelf).
 	let now = $state(new Date());
-	// The reader's church calendar ($lib/churchCalendar): the season, its
+	// The reader's church calendar (#lib/churchCalendar): the season, its
 	// name and the feast days all follow it, so a Russian reader is in the
 	// Nativity Fast, not Advent, and has Easter on the Orthodox day.
 	const tradition = $derived(churchCalendar.tradition);
@@ -101,7 +101,7 @@
 	const feast = $derived(feastDay(now, tradition));
 	const hour = $derived(prayerHour(now.getHours()));
 
-	// A holy day ($lib/holyDays) puts its own words where the greeting was,
+	// A holy day (#lib/holyDays) puts its own words where the greeting was,
 	// with the day's verse from the reader's Bible, loaded on the day only.
 	// Good Friday and Holy Saturday are quiet: the band loses its colour.
 	// Christmas Eve and New Year's Eve, from the late afternoon, are lit by
@@ -376,7 +376,7 @@
 		position: absolute;
 		inset: 0;
 	}
-	/* The scrim over the hour's sky (--sky, $lib/prayerHours), which washes
+	/* The scrim over the hour's sky (--sky, #lib/prayerHours), which washes
 	   in along the band's top: one layer, so the sky costs no extra one over
 	   the drifting wash, and the scrim keeps the text's contrast above it. */
 	.home-hero-scrim {

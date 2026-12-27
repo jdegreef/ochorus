@@ -1,15 +1,15 @@
 <script lang="ts">
-	import { i18n } from '$lib/i18n.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { absUrl } from '$lib/seo';
-	import { downloadFile } from '$lib/dataExport';
-	import { planSchedules } from '$lib/planSchedules.svelte';
-	import { auth } from '$lib/auth.svelte';
-	import { askForPlanEmail, turnOffPlanEmail, turnOnPlanEmail } from '$lib/planEmail';
-	import { buildScheduleICS, googleCalendarUrl, readReminderTime } from '$lib/reminder';
-	import { localizeHref } from '$lib/href';
-	import { seenOnView } from '$lib/signupSource';
-	import { localToday } from '$lib/streak';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { absUrl } from '#lib/seo.ts';
+	import { downloadFile } from '#lib/dataExport.ts';
+	import { planSchedules } from '#lib/planSchedules.svelte.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { askForPlanEmail, turnOffPlanEmail, turnOnPlanEmail } from '#lib/planEmail.ts';
+	import { buildScheduleICS, googleCalendarUrl, readReminderTime } from '#lib/reminder.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { seenOnView } from '#lib/signupSource.ts';
+	import { localToday } from '#lib/streak.ts';
 	import {
 		READING_DAYS,
 		READING_DAY_LABELS,
@@ -20,9 +20,9 @@
 		readsOn,
 		weekStart,
 		type ReadingDays
-	} from '$lib/planSchedule';
-	import type { Together } from '$lib/planTogether';
-	import type { PlanDay, PlanDetail } from '$lib/library-public';
+	} from '#lib/planSchedule.ts';
+	import type { Together } from '#lib/planTogether.ts';
+	import type { PlanDay, PlanDetail } from '#lib/library-public.ts';
 	import Icon from './Icon.svelte';
 
 	/**

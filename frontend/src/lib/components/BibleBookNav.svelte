@@ -9,10 +9,10 @@
 	 * line and the reader's "Next in the series" already read. A leaf page's
 	 * prev/next pair (page-design): ghost previous, soft-primary next.
 	 */
-	import type { BookSeries } from '$lib/library-public';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
+	import type { BookSeries } from '#lib/library-public.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import Arrow from '#lib/components/Arrow.svelte';
 
 	let { series, lang }: { series: BookSeries; lang: string } = $props();
 	const t = i18n.t;

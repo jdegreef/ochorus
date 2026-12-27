@@ -1,12 +1,12 @@
 <script lang="ts">
-	import EmbedToday from '$lib/components/EmbedToday.svelte';
-	import { track } from '$lib/analytics';
-	import { EMBED_EVENT } from '$lib/embed';
-	import { i18n } from '$lib/i18n.svelte';
+	import EmbedToday from '#lib/components/EmbedToday.svelte';
+	import { track } from '#lib/analytics.ts';
+	import { EMBED_EVENT } from '#lib/embed.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	const t = i18n.t;
 
-	// The church widget's page ($lib/embed): the card alone, inside embed.js's
+	// The church widget's page (#lib/embed): the card alone, inside embed.js's
 	// iframe (or a pasted one) on a church's site. A click is counted by the
 	// part followed, a label only, never a URL.
 </script>

@@ -1,4 +1,4 @@
-import { locales } from '$lib/paraglide/runtime';
+import { locales } from '#lib/paraglide/runtime.js';
 
 /**
  * Near-miss slug recovery for the not-found page.

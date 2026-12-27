@@ -1,6 +1,5 @@
-import { browser, dev } from '$app/environment';
-import { page } from '$app/stores';
-import { get } from 'svelte/store';
+import { browser, dev } from '$app/env';
+import { page } from '$app/state';
 import { IS_APP } from './platform';
 import { isReaderRoute } from './readerRoutes';
 
@@ -133,7 +132,7 @@ class Pwa {
 	 *  and cut off text-to-speech mid-sentence. Route ids are de-localized by
 	 *  the reroute hook, so this matches in every language. */
 	#inReader(): boolean {
-		return isReaderRoute(get(page).route.id);
+		return isReaderRoute(page.route.id);
 	}
 
 	/** Called after each client-side navigation: a page change is the natural

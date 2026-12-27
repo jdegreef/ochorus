@@ -1,17 +1,17 @@
 <script lang="ts">
-	import { VERSE_NUMBER } from '$lib/verse';
-	import { bookChapterPath } from '$lib/reading-schema';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import DrawerShell from '$lib/components/DrawerShell.svelte';
-	import { getBook, getChapter, SEARCH_MAX_CHARS } from '$lib/library-public';
-	import { getLang } from '$lib/lang.svelte';
-	import { createLimiter } from '$lib/limiter';
-	import { i18n } from '$lib/i18n.svelte';
-	import { escapeHtml, windowAt } from '$lib/highlight';
-	import { normalizeForSearch, firstMatchSpan } from '$lib/searchNormalize';
-	import { chapterLabel } from '$lib/reading';
-	import { localizeHref } from '$lib/href';
-	import { scopedSearchHref } from '$lib/searchState';
+	import { VERSE_NUMBER } from '#lib/verse.ts';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import DrawerShell from '#lib/components/DrawerShell.svelte';
+	import { getBook, getChapter, SEARCH_MAX_CHARS } from '#lib/library-public.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { createLimiter } from '#lib/limiter.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { escapeHtml, windowAt } from '#lib/highlight.ts';
+	import { normalizeForSearch, firstMatchSpan } from '#lib/searchNormalize.ts';
+	import { chapterLabel } from '#lib/reading.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { scopedSearchHref } from '#lib/searchState.ts';
 
 	/**
 	 * In-book search: a slide-over that indexes every chapter of the current book
@@ -183,7 +183,7 @@
 							<span class="eyebrow block text-muted">
 								{chapterLabel(hit.order, hit.title)}
 							</span>
-							<!-- snippet is HTML-escaped by highlightAround ($lib/highlight); only <mark> is added -->
+							<!-- snippet is HTML-escaped by highlightAround (#lib/highlight); only <mark> is added -->
 							<!-- eslint-disable-next-line svelte/no-at-html-tags -->
 							<span class="mt-0.5 block text-small text-text">{@html hit.snippet}</span>
 						</a>

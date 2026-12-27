@@ -1,26 +1,26 @@
 <script lang="ts">
-	import { chapterPath } from '$lib/editionHref';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { favorites } from '$lib/favorites.svelte';
-	import { offlineBooks } from '$lib/offlineBooks.svelte';
-	import { partialLabel } from '$lib/offlinePartial';
-	import { pwa } from '$lib/pwa.svelte';
-	import { getBook } from '$lib/library-public';
+	import { chapterPath } from '#lib/editionHref.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { favorites } from '#lib/favorites.svelte.ts';
+	import { offlineBooks } from '#lib/offlineBooks.svelte.ts';
+	import { partialLabel } from '#lib/offlinePartial.ts';
+	import { pwa } from '#lib/pwa.svelte.ts';
+	import { getBook } from '#lib/library-public.ts';
 	import {
 		offerFinish,
 		offerFinishUnopened,
 		removeWork,
 		restoreWork,
 		unmarkFinished
-	} from '$lib/progress';
-	import { undo } from '$lib/undo.svelte';
-	import { shelfHref, type ShelfBook } from '$lib/bookshelf';
-	import { customShelves } from '$lib/customShelves.svelte';
+	} from '#lib/progress.ts';
+	import { undo } from '#lib/undo.svelte.ts';
+	import { shelfHref, type ShelfBook } from '#lib/bookshelf.ts';
+	import { customShelves } from '#lib/customShelves.svelte.ts';
 	import Icon, { type IconName } from './Icon.svelte';
 	import ShelfPicker from './ShelfPicker.svelte';
-	import { moveBetweenShelves, moveToToRead } from '$lib/shelfMoves';
-	import { afterPaint } from '$lib/yieldToMain';
+	import { moveBetweenShelves, moveToToRead } from '#lib/shelfMoves.ts';
+	import { afterPaint } from '#lib/yieldToMain.ts';
 
 	/**
 	 * What you can do with a book on the Bookshelf, as a list of `.account-item`

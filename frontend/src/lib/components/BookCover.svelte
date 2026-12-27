@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { PlatePortrait } from '$lib/portraits';
-	import { assetSrcset, assetUrl } from '$lib/assetUrl';
+	import type { PlatePortrait } from '#lib/portraits.ts';
+	import { assetSrcset, assetUrl } from '#lib/assetUrl.ts';
 	import {
 		channels,
 		coverGradient,
@@ -9,16 +9,16 @@
 		isArtCover,
 		isPlateCover,
 		relativeLuminance
-	} from '$lib/coverArt';
-	import { bylineEchoesTitle, isLongTitle, titleFit } from '$lib/coverCardMarkup';
-	import { coverSubtitle, coverTitle, editionOf, phrases } from '$lib/coverTitle';
-	import { longestWordEm } from '$lib/titleFit';
-	import { editionKind } from '$lib/edition';
-	import { coverLayoutFor, groundQuery, inkDarkFor, typeTopFor } from '$lib/coverLayouts';
-	import { framedBar, groundBar } from '$lib/groundBars';
-	import { scrimStrength } from '$lib/coverScrim';
-	import { groundLift } from '$lib/coverLift';
-	import { medallionFor } from '$lib/coverMedallions';
+	} from '#lib/coverArt.ts';
+	import { bylineEchoesTitle, isLongTitle, titleFit } from '#lib/coverCardMarkup.ts';
+	import { coverSubtitle, coverTitle, editionOf, phrases } from '#lib/coverTitle.ts';
+	import { longestWordEm } from '#lib/titleFit.ts';
+	import { editionKind } from '#lib/edition.ts';
+	import { coverLayoutFor, groundQuery, inkDarkFor, typeTopFor } from '#lib/coverLayouts.ts';
+	import { framedBar, groundBar } from '#lib/groundBars.ts';
+	import { scrimStrength } from '#lib/coverScrim.ts';
+	import { groundLift } from '#lib/coverLift.ts';
+	import { medallionFor } from '#lib/coverMedallions.ts';
 	import {
 		coverStyleFor,
 		coverVolume,
@@ -29,16 +29,16 @@
 		siteMarkFor,
 		smallCapsFor,
 		verticalTitleFor
-	} from '$lib/coverStyles';
-	import { contentLang } from '$lib/reading';
-	import { eraOf } from '$lib/eras';
+	} from '#lib/coverStyles.ts';
+	import { contentLang } from '#lib/reading.ts';
+	import { eraOf } from '#lib/eras.ts';
 	// The cover's whole drawing, in the one file that also feeds the share-card
 	// script (see its header). Global rather than scoped, like app.css's other
 	// component classes, and namespaced under `.cover-*` so it cannot collide.
 	import './cover-type.css';
-	import type { CoverFace } from '$lib/library-public';
-	import { i18n } from '$lib/i18n.svelte';
-	import { hydrateSrc, type ImgSource } from '$lib/hydrateSrc';
+	import type { CoverFace } from '#lib/library-public.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { hydrateSrc, type ImgSource } from '#lib/hydrateSrc.ts';
 	import BrandMark from './BrandMark.svelte';
 
 	const t = i18n.t;
@@ -70,7 +70,7 @@
 	 * into the point. An SVG served through `<img>` renders in an isolated
 	 * document that cannot reach the page's fonts, so `covers.py` could only name
 	 * faces a device already has — Georgia, on every book in the library. The
-	 * type here is styled per author by `$lib/coverStyles`: Bunyan in the Fell
+	 * type here is styled per author by `#lib/coverStyles`: Bunyan in the Fell
 	 * types his century printed, Spurgeon in a Victorian display face, Augustine
 	 * in Roman capitals. That is not expressible in a file the generator writes.
 	 *
@@ -306,7 +306,7 @@
 	const keyedSrcset = (srcset: string) =>
 		groundKey ? srcset.replace(/ (\d+x)/g, `${groundKey} $1`) : srcset;
 	/** The cover's `src`/`srcset`, stated once for the markup and the action
-	 *  that keeps them on this book (see `$lib/hydrateSrc`). */
+	 *  that keeps them on this book (see `#lib/hydrateSrc`). */
 	const source = $derived({
 		src: assetUrl(book.cover_url && book.cover_url + groundKey),
 		srcset:

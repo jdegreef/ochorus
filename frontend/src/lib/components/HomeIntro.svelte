@@ -1,23 +1,23 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import { searchHref } from '$lib/searchState';
-	import { toBookTile, type CoverFace, SEARCH_MAX_CHARS } from '$lib/library-public';
-	import { coverVariants, isArtCover } from '$lib/coverArt';
-	import { isPaleGround } from '$lib/groundBars';
-	import { assetUrl } from '$lib/assetUrl';
-	import { heroTitleLines, countsLedger } from '$lib/homeHero';
-	import CoverStrip from '$lib/components/CoverStrip.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { lang } from '$lib/lang.svelte';
-	import { footerLocales } from '$lib/footerLocales';
-	import { isUnmodifiedPrimaryClick } from '$lib/plainClick';
-	import { heroSearch } from '$lib/heroSearch.svelte';
-	import { localizeHref as localeHome, getTextDirection, type locales } from '$lib/paraglide/runtime';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { searchHref } from '#lib/searchState.ts';
+	import { toBookTile, type CoverFace, SEARCH_MAX_CHARS } from '#lib/library-public.ts';
+	import { coverVariants, isArtCover } from '#lib/coverArt.ts';
+	import { isPaleGround } from '#lib/groundBars.ts';
+	import { assetUrl } from '#lib/assetUrl.ts';
+	import { heroTitleLines, countsLedger } from '#lib/homeHero.ts';
+	import CoverStrip from '#lib/components/CoverStrip.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { lang } from '#lib/lang.svelte.ts';
+	import { footerLocales } from '#lib/footerLocales.ts';
+	import { isUnmodifiedPrimaryClick } from '#lib/plainClick.ts';
+	import { heroSearch } from '#lib/heroSearch.svelte.ts';
+	import { localizeHref as localeHome, getTextDirection, type locales } from '#lib/paraglide/runtime.js';
 	import { onMount } from 'svelte';
-	import { LISTEN_ENABLED } from '$lib/listenFlag';
+	import { LISTEN_ENABLED } from '#lib/listenFlag.ts';
 
 	/**
 	 * The logged-out home's hero (HomeMarketing): what the reader gets, said
@@ -32,7 +32,7 @@
 	 * between the headline and the search below that — small on a phone, where
 	 * the tagline steps aside to pay for them so the Today card still starts in
 	 * the first screen (#3; design review 2026-11, #30 had left them out). They come from the build's home snapshot (`hero`,
-	 * `$lib/homeShelves`), so the prerendered HTML and its hydration draw the
+	 * `#lib/homeShelves`), so the prerendered HTML and its hydration draw the
 	 * same three and no extra request is made for them.
 	 */
 	let {

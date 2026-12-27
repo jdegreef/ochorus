@@ -1,6 +1,6 @@
-import { apiFetch } from '$lib/api';
-import { getQuotePage, quoteHref, type Article, type Quote } from '$lib/library-public';
-import type { ScriptureResult } from '$lib/scripture.svelte';
+import { apiFetch } from '#lib/api.ts';
+import { getQuotePage, quoteHref, type Article, type Quote } from '#lib/library-public.ts';
+import type { ScriptureResult } from '#lib/scripture.svelte.ts';
 
 /**
  * Two things an article page sets beside its prose, fetched with the article

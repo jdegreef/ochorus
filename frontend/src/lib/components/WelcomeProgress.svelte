@@ -1,20 +1,20 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { localizeHref } from '$lib/href';
-	import { auth } from '$lib/auth.svelte';
-	import { track } from '$lib/analytics';
-	import { welcome } from '$lib/welcome.svelte';
-	import { hasStarted, readerActivity } from '$lib/readerActivity';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { track } from '#lib/analytics.ts';
+	import { welcome } from '#lib/welcome.svelte.ts';
+	import { hasStarted, readerActivity } from '#lib/readerActivity.ts';
 	import {
 		STEP_COPY,
 		WELCOME_EVENT,
 		welcomeEventProps,
 		welcomeSteps,
 		type WelcomeAction
-	} from '$lib/welcomeSteps';
-	import Icon from '$lib/components/Icon.svelte';
+	} from '#lib/welcomeSteps.ts';
+	import Icon from '#lib/components/Icon.svelte';
 
 	/**
 	 * "Finish getting started": the /welcome checklist carried onto the home

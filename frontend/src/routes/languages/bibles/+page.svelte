@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import { adminEditionHref, getBibles, queueRequote, type RequoteItem } from '$lib/library-admin';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import { adminEditionHref, getBibles, queueRequote, type RequoteItem } from '#lib/library-admin.ts';
 
 	// The language whose backlog is open; its rows come back in full.
 	let open = $state('');

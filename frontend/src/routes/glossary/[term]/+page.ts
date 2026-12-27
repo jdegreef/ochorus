@@ -1,13 +1,13 @@
 import { error } from '@sveltejs/kit';
-import { GLOSSARY_TERMS, isGlossaryTerm } from '$lib/glossary';
-import { getWordPassages, type WordPassage, type WordVerse } from '$lib/library-public';
+import { GLOSSARY_TERMS, isGlossaryTerm } from '#lib/glossary.ts';
+import { getWordPassages, type WordPassage, type WordVerse } from '#lib/library-public.ts';
 import type { EntryGenerator, PageLoad } from './$types';
 
 export const prerender = true;
 export const trailingSlash = 'always';
 
 // One page per glossary term — the same list the index links and the sitemap
-// advertises ($lib/glossary), so the three can't disagree.
+// advertises (#lib/glossary), so the three can't disagree.
 export const entries: EntryGenerator = () => GLOSSARY_TERMS.map((term) => ({ term }));
 
 export const load: PageLoad = async ({ params, fetch }) => {

@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
-	import { apiFetchRaw } from '$lib/api';
-	import { auth } from '$lib/auth.svelte';
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import { type SourceType } from '$lib/library-public';
-	import { SOURCE_LABELS } from '$lib/adminCatalog';
+	import { apiFetchRaw } from '#lib/api.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import { type SourceType } from '#lib/library-public.ts';
+	import { SOURCE_LABELS } from '#lib/adminCatalog.ts';
 	import {
 		adminBookHref,
 		getAdminStats,
@@ -15,11 +15,11 @@
 		countJobsByLanguageType,
 		type AttentionQueue,
 		type TranslationJobType
-	} from '$lib/library-admin';
-	import { localeName } from '$lib/lang.svelte';
-	import AddLanguageForm from '$lib/components/AddLanguageForm.svelte';
-	import DashboardTrends from '$lib/components/admin/DashboardTrends.svelte';
-	import StartHere from '$lib/components/admin/StartHere.svelte';
+	} from '#lib/library-admin.ts';
+	import { localeName } from '#lib/lang.svelte.ts';
+	import AddLanguageForm from '#lib/components/AddLanguageForm.svelte';
+	import DashboardTrends from '#lib/components/admin/DashboardTrends.svelte';
+	import StartHere from '#lib/components/admin/StartHere.svelte';
 
 	let exporting = $state<'csv' | 'json' | null>(null);
 

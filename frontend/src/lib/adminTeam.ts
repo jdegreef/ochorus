@@ -2,8 +2,8 @@
  * Pure helpers behind the /admin/team console — kept out of the page so the
  * parts that decide what a grant or an undo does are unit-tested.
  */
-import type { TeamMember } from '$lib/library-admin';
-import { relativeTime } from '$lib/relativeTime';
+import type { TeamMember } from '#lib/library-admin.ts';
+import { relativeTime } from '#lib/relativeTime.ts';
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 

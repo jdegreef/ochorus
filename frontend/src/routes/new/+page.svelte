@@ -1,36 +1,36 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
-	import BookCard from '$lib/components/BookCard.svelte';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import ForInvite from '$lib/components/ForInvite.svelte';
-	import GiftSheet from '$lib/components/GiftSheet.svelte';
-	import HardDay from '$lib/components/HardDay.svelte';
-	import HoldVerses from '$lib/components/HoldVerses.svelte';
-	import NewLifeCounter from '$lib/components/NewLifeCounter.svelte';
-	import SenderLink from '$lib/components/SenderLink.svelte';
-	import { newLife, senderFrom } from '$lib/newFaithLife.svelte';
-	import Icon, { type IconName } from '$lib/components/Icon.svelte';
-	import PersonCard from '$lib/components/PersonCard.svelte';
-	import PlanShelfCard from '$lib/components/PlanShelfCard.svelte';
-	import QandA from '$lib/components/QandA.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import SermonCard from '$lib/components/SermonCard.svelte';
-	import WordCards from '$lib/components/WordCards.svelte';
-	import SectionBar from '$lib/components/SectionBar.svelte';
-	import { scrollEdges } from '$lib/actions/scrollEdges';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import BookCard from '#lib/components/BookCard.svelte';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import ForInvite from '#lib/components/ForInvite.svelte';
+	import GiftSheet from '#lib/components/GiftSheet.svelte';
+	import HardDay from '#lib/components/HardDay.svelte';
+	import HoldVerses from '#lib/components/HoldVerses.svelte';
+	import NewLifeCounter from '#lib/components/NewLifeCounter.svelte';
+	import SenderLink from '#lib/components/SenderLink.svelte';
+	import { newLife, senderFrom } from '#lib/newFaithLife.svelte.ts';
+	import Icon, { type IconName } from '#lib/components/Icon.svelte';
+	import PersonCard from '#lib/components/PersonCard.svelte';
+	import PlanShelfCard from '#lib/components/PlanShelfCard.svelte';
+	import QandA from '#lib/components/QandA.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import SermonCard from '#lib/components/SermonCard.svelte';
+	import WordCards from '#lib/components/WordCards.svelte';
+	import SectionBar from '#lib/components/SectionBar.svelte';
+	import { scrollEdges } from '#lib/actions/scrollEdges.ts';
 	import { onMount } from 'svelte';
-	import { track } from '$lib/analytics';
-	import { planProgress } from '$lib/planProgress.svelte';
-	import NewFaithSteps from '$lib/components/NewFaithSteps.svelte';
-	import { BIBLE_STORY_PATH, bibleChapterOrder, bibleIn, passageHref } from '$lib/bible';
-	import { bibleStartPath } from '$lib/bibleStart';
-	import { BIBLE_STEP } from '$lib/newFaithSteps';
-	import { HOLD_VERSES, truthVerses } from '$lib/newFaithVerses';
-	import { SITE_URL } from '$lib/config';
-	import { FOR_LOCALES, forPath } from '$lib/forLinks';
-	import { localizeHref } from '$lib/href';
-	import { planMinutesPerDay, readingTime } from '$lib/reading';
-	import { bookChapterPath } from '$lib/reading-schema';
+	import { track } from '#lib/analytics.ts';
+	import { planProgress } from '#lib/planProgress.svelte.ts';
+	import NewFaithSteps from '#lib/components/NewFaithSteps.svelte';
+	import { BIBLE_STORY_PATH, bibleChapterOrder, bibleIn, passageHref } from '#lib/bible.ts';
+	import { bibleStartPath } from '#lib/bibleStart.ts';
+	import { BIBLE_STEP } from '#lib/newFaithSteps.ts';
+	import { HOLD_VERSES, truthVerses } from '#lib/newFaithVerses.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { FOR_LOCALES, forPath } from '#lib/forLinks.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { planMinutesPerDay, readingTime } from '#lib/reading.ts';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
 	import {
 		BIBLE_START,
 		NEW_FAITH_EVENT,
@@ -41,11 +41,11 @@
 		shareMessage,
 		tonightState,
 		verseForDay
-	} from '$lib/newFaith';
-	import { hreflangExact, jsonLd, pickQa } from '$lib/seo';
+	} from '#lib/newFaith.ts';
+	import { hreflangExact, jsonLd, pickQa } from '#lib/seo.ts';
 
 	/**
-	 * New to the Faith ($lib/newFaith): the page a pastor or friend sends to
+	 * New to the Faith (#lib/newFaith): the page a pastor or friend sends to
 	 * someone who has just come to Christ. A Utility/prose page by its anatomy
 	 * (the welcome page is its model: a letter, one book to start, a first
 	 * step), then the library's new-believer material in the order a beginner
@@ -55,7 +55,7 @@
 	 * (the Bible, the words, the verses, three books) and For life (sermons,
 	 * lives, friends, more plans, and passing the page on).
 	 *
-	 * Its words are the page's own ($lib/newFaithCopy, one file per language);
+	 * Its words are the page's own (#lib/newFaithCopy, one file per language);
 	 * every section shows what this language has and is left out when it has
 	 * nothing (no English fallback).
 	 */

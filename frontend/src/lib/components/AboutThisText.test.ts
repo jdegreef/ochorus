@@ -2,7 +2,7 @@ import { mount, unmount } from 'svelte';
 import { afterEach, describe, expect, it } from 'vitest';
 
 import AboutThisText from './AboutThisText.svelte';
-import type { BookDetail } from '$lib/library-public';
+import type { BookDetail } from '#lib/library-public.ts';
 
 /**
  * "About this text" shows only what the API records, a row per value — and a

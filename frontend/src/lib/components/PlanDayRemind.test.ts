@@ -9,7 +9,7 @@ const auth = vi.hoisted(() => ({
 	initialized: true,
 	user: { email: 'grace@example.org' } as { email: string } | null
 }));
-vi.mock('$lib/auth.svelte', () => ({ auth }));
+vi.mock('#lib/auth.svelte.ts', () => ({ auth }));
 const schedules = vi.hoisted(() => {
 	const store: Record<string, Record<string, unknown>> = {};
 	return {
@@ -20,8 +20,8 @@ const schedules = vi.hoisted(() => {
 		})
 	};
 });
-vi.mock('$lib/planSchedules.svelte', () => ({ planSchedules: schedules }));
-vi.mock('$lib/signInSheet.svelte', () => ({ signInSheet: { show: vi.fn() } }));
+vi.mock('#lib/planSchedules.svelte.ts', () => ({ planSchedules: schedules }));
+vi.mock('#lib/signInSheet.svelte.ts', () => ({ signInSheet: { show: vi.fn() } }));
 
 const { default: PlanDayRemind } = await import('./PlanDayRemind.svelte');
 

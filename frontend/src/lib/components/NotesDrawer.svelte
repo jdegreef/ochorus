@@ -1,20 +1,20 @@
 <script lang="ts">
-	import DrawerShell from '$lib/components/DrawerShell.svelte';
-	import { getBook, getChapter } from '$lib/library-public';
-	import { marks } from '$lib/marks.svelte';
-	import { createLimiter, NOTEBOOK_CONCURRENCY } from '$lib/limiter';
-	import { paragraphs, groupMarks, type Highlight } from '$lib/markText';
-	import { editionLang, chapterLabel } from '$lib/reading';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { bookChapterPath } from '$lib/reading-schema';
+	import DrawerShell from '#lib/components/DrawerShell.svelte';
+	import { getBook, getChapter } from '#lib/library-public.ts';
+	import { marks } from '#lib/marks.svelte.ts';
+	import { createLimiter, NOTEBOOK_CONCURRENCY } from '#lib/limiter.ts';
+	import { paragraphs, groupMarks, type Highlight } from '#lib/markText.ts';
+	import { editionLang, chapterLabel } from '#lib/reading.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
 
 	/**
 	 * In-reader notes & highlights for the CURRENT book — a study surface without
 	 * leaving the page. It re-fetches each chapter that carries a mark (gated,
 	 * served from the service-worker cache after first read) to quote the
 	 * highlighted text, then groups them by chapter with a jump to `?p=`. The
-	 * whole-library equivalent is `/notebook`; both share `$lib/markText`.
+	 * whole-library equivalent is `/notebook`; both share `#lib/markText`.
 	 */
 	let {
 		slug,

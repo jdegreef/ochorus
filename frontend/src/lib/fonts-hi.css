@@ -1,6 +1,6 @@
 /* Devanagari, for Hindi — linked ONLY on Hindi documents by the root layout
    (and by the pages that draw every language's content: /for, admin; see
-   $lib/fontSheets.ts). Why not app.css, and why the weight entrypoints: see
+   #lib/fontSheets.ts). Why not app.css, and why the weight entrypoints: see
    fonts-ar.css.
 
    * Tiro Devanagari Hindi was drawn to set Devanagari beside classical Latin

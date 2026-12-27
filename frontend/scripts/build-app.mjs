@@ -7,8 +7,8 @@
  *
  * What differs from the website's `npm run build` (see frontend/MOBILE.md):
  *
- *   * OCHORUS_TARGET=app — svelte.config.js prerenders nothing and emits one
- *     index.html shell; `IS_APP` ($lib/platform) turns off what an app can't
+ *   * OCHORUS_TARGET=app — kit.config.js prerenders nothing and emits one
+ *     index.html shell; `IS_APP` (#lib/platform) turns off what an app can't
  *     use yet (the service worker, cache-based offline downloads, sign-in).
  *   * Settings come from app-env/ only (see app-env/.env), never from the
  *     website's frontend/.env. Real environment variables still win.
@@ -17,7 +17,7 @@
  *     so it needs no network at all.
  *   * A lighter bundle (scripts/app-bundle.mjs): the static folders listed in
  *     app-assets.js — covers, portraits, illustrations, share cards, PDFs,
- *     ~250 MB — are left out, and `$lib/assetUrl` loads them from the website
+ *     ~250 MB — are left out, and `#lib/assetUrl` loads them from the website
  *     (PUBLIC_SITE_URL) instead. So are the website's service worker and the
  *     legacy .woff twin of every font that also ships a .woff2.
  *   * Size gate: the finished build-app/ must fit `appBundle.raw` in

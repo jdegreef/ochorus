@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Ornament } from '$lib/contentNav';
+	import type { Ornament } from '#lib/contentNav.ts';
 
 	/**
 	 * A printer's ornament: a small device between two hairlines, in the ornament

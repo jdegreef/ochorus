@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { i18n } from '$lib/i18n.svelte';
-	import { offlineBooks } from '$lib/offlineBooks.svelte';
-	import { pwa } from '$lib/pwa.svelte';
-	import { shelfDownload, type ShelfBookRef } from '$lib/shelfDownload.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { offlineBooks } from '#lib/offlineBooks.svelte.ts';
+	import { pwa } from '#lib/pwa.svelte.ts';
+	import { shelfDownload, type ShelfBookRef } from '#lib/shelfDownload.svelte.ts';
 	import Icon from './Icon.svelte';
 
 	/**

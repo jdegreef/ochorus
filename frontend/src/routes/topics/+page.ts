@@ -1,6 +1,6 @@
-import { listTopics } from '$lib/library-public';
-import { loadShelf } from '$lib/loadShelf';
-import { getLang } from '$lib/lang.svelte';
+import { listTopics } from '#lib/library-public.ts';
+import { loadShelf } from '#lib/loadShelf.ts';
+import { getLang } from '#lib/lang.svelte.ts';
 import type { PageLoad } from './$types';
 
 // Prerender refresh 2026-09-24 (queue jobs #2601-#2622): the remaining 22 Swahili topic-shelf

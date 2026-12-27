@@ -1,5 +1,5 @@
 /**
- * How many pages the web build prerenders at once (svelte.config.js).
+ * How many pages the web build prerenders at once (kit.config.js).
  *
  * The production build crawls the LIVE API, one page after another by default.
  * Each page's render takes a few milliseconds; the rest is the round trip to

@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
-// The native app's view of $lib/cjkFonts: the platform's offline files stood
+// The native app's view of #lib/cjkFonts: the platform's offline files stood
 // in for, `FontFace` / `document.fonts` (not in jsdom) recorded. The packs
 // are the real ones (vitest.config.ts runs cjkFontsPlugin).
 const p = vi.hoisted(() => ({
@@ -17,7 +17,7 @@ vi.mock('./platform', () => ({
 	offlineDelete: p.del,
 	offlineFileBase: p.base
 }));
-vi.mock('$lib/paraglide/runtime', () => ({ getLocale: () => p.locale }));
+vi.mock('#lib/paraglide/runtime.js', () => ({ getLocale: () => p.locale }));
 
 class FakeFace {
 	constructor(

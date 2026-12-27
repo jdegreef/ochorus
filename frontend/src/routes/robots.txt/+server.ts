@@ -1,14 +1,14 @@
-import { SITE_URL } from '$lib/config';
-import { appOnlyDisallows, blockedGroupLines, userAgentLines } from '$lib/robots';
+import { SITE_URL } from '#lib/config.ts';
+import { appOnlyDisallows, blockedGroupLines, userAgentLines } from '#lib/robots.ts';
 
 export const prerender = true;
 
 export function GET() {
 	const body = [
-		// One group for every crawler, AI agents named — see $lib/robots.
+		// One group for every crawler, AI agents named — see #lib/robots.
 		...userAgentLines(),
 		'Allow: /',
-		// Account/admin shells and search results, in every locale — see $lib/robots.
+		// Account/admin shells and search results, in every locale — see #lib/robots.
 		...appOnlyDisallows(),
 		// NO blank line before the next block: a blank line TERMINATES a record
 		// in robots.txt, so anything after one belongs to no user-agent. The
@@ -28,7 +28,7 @@ export function GET() {
 		'Disallow: /*?p=',
 		'Disallow: /*/feed/',
 		'',
-		// Crawlers that send no reader back, shut out of everything — see $lib/robots.
+		// Crawlers that send no reader back, shut out of everything — see #lib/robots.
 		...blockedGroupLines(),
 		'',
 		`Sitemap: ${SITE_URL}/sitemap.xml`,

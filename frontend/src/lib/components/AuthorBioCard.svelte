@@ -1,11 +1,11 @@
 <script lang="ts">
-	import { authorPath } from '$lib/originals';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { type AuthorBio, type BookSummary, formatLifespan } from '$lib/library-public';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import Portrait from '$lib/components/Portrait.svelte';
-	import BookCover from '$lib/components/BookCover.svelte';
+	import { authorPath } from '#lib/originals.ts';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { type AuthorBio, type BookSummary, formatLifespan } from '#lib/library-public.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import Portrait from '#lib/components/Portrait.svelte';
+	import BookCover from '#lib/components/BookCover.svelte';
 
 	// One writer's card: portrait, name + lifespan, the "Full life" badge, a
 	// works/CTA line, the mini-bio, and a scrollable strip of their books.

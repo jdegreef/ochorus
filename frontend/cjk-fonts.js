@@ -7,7 +7,7 @@
  *   * scripts/build-cjk-fonts.mjs, which copies every slice into the website's
  *     build at `/fonts/cjk/<file>`, where the app fetches them;
  *   * `cjkFontsPlugin` (vite.config.ts), which serves each language's slice
- *     list to the app as `virtual:cjk-fonts/<lang>` ($lib/cjkFonts) and keeps
+ *     list to the app as `virtual:cjk-fonts/<lang>` (#lib/cjkFonts) and keeps
  *     the CJK stylesheets (~37 MB of woff2) out of the app build.
  *
  * The website is unchanged: it still links `fonts-<lang>.css` on that
@@ -109,9 +109,9 @@ const SHEETS_MODULE = /[\\/]src[\\/]lib[\\/]cjkFontSheets\.ts$/;
  *
  * - `virtual:cjk-fonts/<lang>`: that language's pack (`cjkPack`) — its own
  *   chunk, imported by the app only, only for a language it downloads.
- * - `app` builds only: `$lib/cjkFontSheets` — the one module that imports
+ * - `app` builds only: `#lib/cjkFontSheets` — the one module that imports
  *   `fonts-ja.css`, `fonts-ko.css` and `fonts-zh.css` — loads as an empty map,
- *   so their woff2 never enter build-app/ and `SCRIPT_FONTS` ($lib/fontSheets)
+ *   so their woff2 never enter build-app/ and `SCRIPT_FONTS` (#lib/fontSheets)
  *   has no sheet for those locales. The website build is untouched.
  * @param {{ app: boolean }} opts
  * @returns {import('vite').Plugin}

@@ -1,9 +1,9 @@
 <script lang="ts">
-	import Icon from '$lib/components/Icon.svelte';
-	import QrCode from '$lib/components/QrCode.svelte';
-	import { downloadFile } from '$lib/dataExport';
-	import type { ForChrome } from '$lib/forChrome';
-	import { IS_APP } from '$lib/platform';
+	import Icon from '#lib/components/Icon.svelte';
+	import QrCode from '#lib/components/QrCode.svelte';
+	import { downloadFile } from '#lib/dataExport.ts';
+	import type { ForChrome } from '#lib/forChrome.ts';
+	import { IS_APP } from '#lib/platform/index.ts';
 
 	/**
 	 * A link's QR code on request — the toggle, the code, and a download of it
@@ -29,7 +29,7 @@
 	let open = $state(false);
 
 	async function download() {
-		const { qrSvg } = await import('$lib/qr');
+		const { qrSvg } = await import('#lib/qr.ts');
 		downloadFile(filename, 'image/svg+xml', qrSvg(value, label));
 		ondownload?.();
 	}

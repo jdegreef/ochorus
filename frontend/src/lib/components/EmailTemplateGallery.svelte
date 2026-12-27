@@ -5,14 +5,14 @@
 	 * searched by name. "Use" copies the design into a new draft; editing a
 	 * template never changes broadcasts already made from it.
 	 */
-	import EmailPreview from '$lib/components/EmailPreview.svelte';
-	import EmailThumbnail from '$lib/components/EmailThumbnail.svelte';
+	import EmailPreview from '#lib/components/EmailPreview.svelte';
+	import EmailThumbnail from '#lib/components/EmailThumbnail.svelte';
 	import type {
 		EmailTemplate,
 		EmailTemplateBase,
 		EmailTemplates,
 		TemplateCategory
-	} from '$lib/library-admin';
+	} from '#lib/library-admin.ts';
 
 	let {
 		data,

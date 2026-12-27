@@ -1,3 +1,4 @@
+import type { ReadonlyURL, ReadonlyURLSearchParams } from '$app/state';
 import type { SearchSort } from './library-public';
 import { readFilters, writeFilters } from './urlFilters';
 
@@ -98,7 +99,7 @@ const WIRE_DEFAULTS = { q: '', type: 'all', sort: 'relevance', in: '' };
 const WIRE_ALLOWED = { sort: SEARCH_SORTS } as const;
 
 /** Read a view out of a query string, degrading anything unrecognised. */
-export function readSearchState(params: URLSearchParams): SearchState {
+export function readSearchState(params: ReadonlyURLSearchParams): SearchState {
 	const wire = readFilters(params, WIRE_DEFAULTS, WIRE_ALLOWED);
 	const q = wire.q.trim();
 	// A facet without a query describes nothing, so it is dropped rather than
@@ -114,7 +115,7 @@ export function readSearchState(params: URLSearchParams): SearchState {
 }
 
 /** Write a view into a copy of `url`'s query string and return it. */
-export function writeSearchState(url: URL, state: SearchState): URL {
+export function writeSearchState(url: ReadonlyURL, state: SearchState): URL {
 	const { q, type, sort, scope } = state;
 	// The coupling, applied before the generic write: with no query there is no
 	// facet and no sort to speak of, so they go back to their defaults and are

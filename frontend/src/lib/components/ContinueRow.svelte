@@ -1,6 +1,6 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
-	import type { EmblemName } from '$lib/emblems';
+	import type { EmblemName } from '#lib/emblems.ts';
 	import Emblem from './Emblem.svelte';
 
 	/**

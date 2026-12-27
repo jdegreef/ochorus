@@ -2,7 +2,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 // Runtime, not prerender: the dedupe and the timeout are browser-side
 // behaviour, and api.ts's retry ladder only applies while `building`.
-vi.mock('$app/environment', () => ({
+vi.mock('$app/env', () => ({
 	browser: true,
 	dev: false,
 	building: false,

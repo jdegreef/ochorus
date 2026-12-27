@@ -534,7 +534,7 @@ export const markChore = (id: string, done: boolean) =>
 
 // --- Inventory lists (/content/books, /content/authors, …) ------------------------
 // One page of one kind, filtered and sorted server-side; the per-kind columns
-// and links live in `$lib/adminCatalog`.
+// and links live in `#lib/adminCatalog`.
 export const getAdminCatalog = (kind: CatalogKind, query: CatalogQuery = {}) =>
 	apiFetch<CatalogPage>(catalogPath(kind, query));
 

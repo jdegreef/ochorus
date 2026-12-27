@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { revealInStrip, scrollEdges } from '$lib/actions/scrollEdges';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import { i18n } from '$lib/i18n.svelte';
-	import { TOPIC_META } from '$lib/emblemNames';
+	import { revealInStrip, scrollEdges } from '#lib/actions/scrollEdges.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { TOPIC_META } from '#lib/emblemNames.ts';
 
 	/**
 	 * The in-place topic filter for a shelf: an "All topics" chip plus one toggle

@@ -1,7 +1,7 @@
 """What a cover DRAWS, for any payload that shows one small.
 
 Every cover file is now a ground — a painting or a plate — and the title is set
-over it by the frontend's ``BookCover`` (see ``$lib/coverArt.isPlateCover``).
+over it by the frontend's ``BookCover`` (see ``#lib/coverArt.isPlateCover``).
 A payload that sent only ``cover_url`` left its thumbnail a bare ground: the
 plan and topic fans and the search rows drew flat colour blocks for every
 plate-covered book. These are the fields ``BookCover`` reads (its

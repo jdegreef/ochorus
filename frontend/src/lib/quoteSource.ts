@@ -1,4 +1,4 @@
-import { i18n } from '$lib/i18n.svelte';
+import { i18n } from '#lib/i18n.svelte.ts';
 
 /**
  * A quote's source in prose — "Work, chapter N", or a sermon's title alone —

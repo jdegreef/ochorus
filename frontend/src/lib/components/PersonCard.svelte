@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { formatLifespan } from '$lib/library-public';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { authorPath } from '$lib/originals';
-	import Portrait from '$lib/components/Portrait.svelte';
+	import { formatLifespan } from '#lib/library-public.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { authorPath } from '#lib/originals.ts';
+	import Portrait from '#lib/components/Portrait.svelte';
 
 	// A compact person card: portrait (or initials), name and lifespan, linking
 	// to the author page. Shared by the book page's "People in this book" strip

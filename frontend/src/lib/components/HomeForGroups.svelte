@@ -1,12 +1,12 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { track } from '$lib/analytics';
-	import { FOR_LINKS, forIndexPath, forLabel, forPath } from '$lib/forLinks';
-	import { HOME_FOR_LINE, PROMO_WORDS, promoLocale } from '$lib/forPromos';
-	import { FOR_EVENT } from '$lib/forSections';
-	import { lang } from '$lib/lang.svelte';
-	import { assetUrl } from '$lib/assetUrl';
-	import { hydrateSrc } from '$lib/hydrateSrc';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { track } from '#lib/analytics.ts';
+	import { FOR_LINKS, forIndexPath, forLabel, forPath } from '#lib/forLinks.ts';
+	import { HOME_FOR_LINE, PROMO_WORDS, promoLocale } from '#lib/forPromos.ts';
+	import { FOR_EVENT } from '#lib/forSections.ts';
+	import { lang } from '#lib/lang.svelte.ts';
+	import { assetUrl } from '#lib/assetUrl.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
 
 	/**
 	 * The home page's closing band for churches and ministries (design #27,

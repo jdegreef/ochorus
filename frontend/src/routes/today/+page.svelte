@@ -1,17 +1,17 @@
 <script lang="ts">
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { getLang } from '$lib/lang.svelte';
-	import { dayAndMonth } from '$lib/longDate';
-	import { SITE_URL, WHATSAPP_CHANNEL_URL } from '$lib/config';
-	import { collectionPage, fitList } from '$lib/seo';
-	import type { DailyEntry } from '$lib/library-public';
-	import Seo from '$lib/components/Seo.svelte';
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import DailyShelf from '$lib/components/DailyShelf.svelte';
-	import SeasonCalendar from '$lib/components/SeasonCalendar.svelte';
-	import TimePicker from '$lib/components/TimePicker.svelte';
-	import Icon from '$lib/components/Icon.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { dayAndMonth } from '#lib/longDate.ts';
+	import { SITE_URL, WHATSAPP_CHANNEL_URL } from '#lib/config.ts';
+	import { collectionPage, fitList } from '#lib/seo.ts';
+	import type { DailyEntry } from '#lib/library-public.ts';
+	import Seo from '#lib/components/Seo.svelte';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import DailyShelf from '#lib/components/DailyShelf.svelte';
+	import SeasonCalendar from '#lib/components/SeasonCalendar.svelte';
+	import TimePicker from '#lib/components/TimePicker.svelte';
+	import Icon from '#lib/components/Icon.svelte';
 
 	/** Every devotional's reading for today — where the home page's Today shelf
 	 *  leads. The cards themselves are DailyShelf's; this names them in the
@@ -20,7 +20,7 @@
 	 *  the cards, "How long do you have?" (TimePicker): a chapter and a sermon
 	 *  that fit the time. The
 	 *  WhatsApp channel posts the day's reading each morning; its link shows
-	 *  only once one exists ($lib/config). */
+	 *  only once one exists (#lib/config). */
 	const t = i18n.t;
 
 	let readings = $state<DailyEntry[]>([]);

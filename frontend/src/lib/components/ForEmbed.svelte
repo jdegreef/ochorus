@@ -1,20 +1,20 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
-	import EmbedToday from '$lib/components/EmbedToday.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import { SITE_URL } from '$lib/config';
-	import { embedFrameSnippet, embedSnippet, embedUrl } from '$lib/embed';
-	import type { ForChrome } from '$lib/forChrome';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import EmbedToday from '#lib/components/EmbedToday.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import { SITE_URL } from '#lib/config.ts';
+	import { embedFrameSnippet, embedSnippet, embedUrl } from '#lib/embed.ts';
+	import type { ForChrome } from '#lib/forChrome.ts';
 
 	/**
 	 * An "Ochorus for …" page's website kit: the one-line tag that puts the
-	 * "Today from Ochorus" widget ($lib/embed) on a church's own site, shown in
+	 * "Today from Ochorus" widget (#lib/embed) on a church's own site, shown in
 	 * full so a web volunteer can see exactly what they paste, with one tap to
 	 * copy it and a link to the widget itself; the plain-iframe version for a
 	 * builder that strips scripts, folded away; and the card as their visitors
 	 * will see it (EmbedToday, inline — this page's own look, not a frame).
 	 * ForInvite's shape and copy behaviour; its words come with the page's copy
-	 * ($lib/forChrome).
+	 * (#lib/forChrome).
 	 */
 	let {
 		locale,

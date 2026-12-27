@@ -1,29 +1,29 @@
 <script lang="ts">
-	import { scrollEdges } from '$lib/actions/scrollEdges';
-	import { pagedSnapshot } from '$lib/paging.svelte';
-	import type { ArticleSummary } from '$lib/library-public';
-	import { SITE_URL } from '$lib/config';
-	import { breadcrumbLd, hreflangExact } from '$lib/seo';
-	import { ARTICLE_LOCALES } from '$lib/live-locales.generated';
-	import { localizeHref } from '$lib/href';
-	import { lang } from '$lib/lang.svelte';
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import EmptyState from '$lib/components/EmptyState.svelte';
-	import ArticleShelf, { articleFilters } from '$lib/components/ArticleShelf.svelte';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import AccountCta from '$lib/components/AccountCta.svelte';
-	import { articleHasTopic, articleCollectionLd } from '$lib/articleTopics';
+	import { scrollEdges } from '#lib/actions/scrollEdges.ts';
+	import { pagedSnapshot } from '#lib/paging.svelte.ts';
+	import type { ArticleSummary } from '#lib/library-public.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { breadcrumbLd, hreflangExact } from '#lib/seo.ts';
+	import { ARTICLE_LOCALES } from '#lib/live-locales.generated.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { lang } from '#lib/lang.svelte.ts';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import EmptyState from '#lib/components/EmptyState.svelte';
+	import ArticleShelf, { articleFilters } from '#lib/components/ArticleShelf.svelte';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import AccountCta from '#lib/components/AccountCta.svelte';
+	import { articleHasTopic, articleCollectionLd } from '#lib/articleTopics.ts';
 	import {
 		featuredArticles,
 		isGuide,
 		newBelieverPath,
 		situationGroups,
 		topicGroups
-	} from '$lib/articleIndex';
-	import { readingTime } from '$lib/reading';
-	import { i18n } from '$lib/i18n.svelte';
-	import { page } from '$app/stores';
+	} from '#lib/articleIndex.ts';
+	import { readingTime } from '#lib/reading.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
 	import { tick } from 'svelte';
 
@@ -45,22 +45,22 @@
 	// during prerender (which SvelteKit forbids, and which the bare /articles must
 	// not depend on anyway).
 	$effect(() => {
-		const wanted = $page.url.searchParams.get('topic');
+		const wanted = page.url.searchParams.get('topic');
 		if (!wanted) return;
 		// Topic shelves are English-only: a translated hub just drops the query.
 		if (!isEn) {
-			goto(localizeHref(path), { replaceState: true });
+			goto(localizeHref(path), { replace: true });
 			return;
 		}
 		const known = articles.some((a) => articleHasTopic(a, wanted));
-		goto(known ? `/articles/${wanted}/` : '/articles/', { replaceState: true });
+		goto(known ? `/articles/${wanted}/` : '/articles/', { replace: true });
 	});
 
 	// What narrows the shelf — shareable, reloadable, Back-able — lives in the
 	// URL (the same helper Books, Sermons and Biographies use). Owned here rather
 	// than in <ArticleShelf> so the page can step its secondary sections aside
 	// while the reader is filtering (page-design, browse-shelf step 4).
-	const filters = articleFilters(() => $page.url);
+	const filters = articleFilters(() => page.url);
 
 	const guides = $derived(articles.filter(isGuide));
 	const featured = $derived(featuredArticles(articles));

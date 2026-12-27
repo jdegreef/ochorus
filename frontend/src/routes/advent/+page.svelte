@@ -1,20 +1,20 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { SITE_URL } from '$lib/config';
-	import { absUrl, breadcrumbLd, collectionPage, hreflangFor } from '$lib/seo';
-	import { i18n } from '$lib/i18n.svelte';
-	import { planDayPath } from '$lib/editionHref';
-	import { planMinutesPerDay } from '$lib/reading';
-	import type { BookSummary, PlanDetail, PlanSummary, SermonSummary } from '$lib/library-public';
-	import { adventFor, dayMonth, longDate, planWeeks, shortDate, statusLine } from '$lib/advent';
-	import BookCard from '$lib/components/BookCard.svelte';
-	import CoverStrip from '$lib/components/CoverStrip.svelte';
-	import EmptyState from '$lib/components/EmptyState.svelte';
-	import FavoriteButton from '$lib/components/FavoriteButton.svelte';
-	import PlanShelfCard from '$lib/components/PlanShelfCard.svelte';
-	import SermonCard from '$lib/components/SermonCard.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import ShareButton from '$lib/components/ShareButton.svelte';
+	import { SITE_URL } from '#lib/config.ts';
+	import { absUrl, breadcrumbLd, collectionPage, hreflangFor } from '#lib/seo.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { planDayPath } from '#lib/editionHref.ts';
+	import { planMinutesPerDay } from '#lib/reading.ts';
+	import type { BookSummary, PlanDetail, PlanSummary, SermonSummary } from '#lib/library-public.ts';
+	import { adventFor, dayMonth, longDate, planWeeks, shortDate, statusLine } from '#lib/advent.ts';
+	import BookCard from '#lib/components/BookCard.svelte';
+	import CoverStrip from '#lib/components/CoverStrip.svelte';
+	import EmptyState from '#lib/components/EmptyState.svelte';
+	import FavoriteButton from '#lib/components/FavoriteButton.svelte';
+	import PlanShelfCard from '#lib/components/PlanShelfCard.svelte';
+	import SermonCard from '#lib/components/SermonCard.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import ShareButton from '#lib/components/ShareButton.svelte';
 
 	// English literals, as on /quotes and /scripture: this hub is not localized
 	// because what it lists is not (the plan reads English-only books). Chrome

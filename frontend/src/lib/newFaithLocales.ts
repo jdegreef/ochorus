@@ -1,7 +1,7 @@
 /**
  * The languages the New to the Faith page (/new/) is written in: one file each
- * in $lib/newFaithCopy (newFaith.test.ts checks the two lists agree). Kept in a
- * module with no imports so the menus ($lib/contentNav) can ask it without
+ * in #lib/newFaithCopy (newFaith.test.ts checks the two lists agree). Kept in a
+ * module with no imports so the menus (#lib/contentNav) can ask it without
  * pulling the page's copy or its helpers into every page.
  */
 export const NEW_FAITH_LOCALES = [

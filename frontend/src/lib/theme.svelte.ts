@@ -1,4 +1,4 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { normalizeApplied, PALETTE_COLORS } from './palettes';
 import type { IconName } from './components/Icon.svelte';
 import { crossfade } from './crossfade';
@@ -75,7 +75,7 @@ class Theme {
 
 	/** `pinned` applies a look for this document only, never read from or
 	 *  written to storage — the church widget (/embed/), whose host page
-	 *  chooses it in the iframe's URL ($lib/embed). */
+	 *  chooses it in the iframe's URL (#lib/embed). */
 	init(pinned?: ThemePref) {
 		if (!browser) return;
 		this.preference = pinned ?? normalizePref(storedTheme());

@@ -73,7 +73,7 @@ export default ts.config(
 		}
 	},
 	{
-		// The native app's plugins are reached only through $lib/platform (see
+		// The native app's plugins are reached only through #lib/platform (see
 		// its index.ts), so the website never depends on Capacitor by accident.
 		files: ['src/**/*.{ts,js,svelte}'],
 		ignores: ['src/lib/platform/**'],
@@ -84,7 +84,7 @@ export default ts.config(
 					patterns: [
 						{
 							group: ['@capacitor/*', '@capacitor-*/*', '@capgo/*', '@capawesome/*'],
-							message: 'Native-app APIs go through $lib/platform.'
+							message: 'Native-app APIs go through #lib/platform.'
 						}
 					]
 				}

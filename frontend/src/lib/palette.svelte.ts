@@ -1,4 +1,4 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { churchCalendar } from './churchCalendar.svelte';
 import { storageHealth } from './storageHealth.svelte';
 import { canViewTransition, crossfade } from './crossfade';
@@ -42,7 +42,7 @@ export function loadPaletteSheet(): Promise<void> {
 }
 
 /**
- * The reader's library palette (see $lib/palettes). Sets `data-palette` on
+ * The reader's library palette (see #lib/palettes). Sets `data-palette` on
  * <html> to the palette the choice APPLIES — none for the house palette, and
  * for the Church year the season's — and re-colours the browser chrome to
  * match. Same shape as siteFont.svelte.ts; app.html's boot script applies the

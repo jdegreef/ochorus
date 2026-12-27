@@ -1,61 +1,61 @@
 <script lang="ts">
-	import { authorPath } from '$lib/originals';
+	import { authorPath } from '#lib/originals.ts';
 	import {
 		formatLifespan,
 		quoteHref,
 		type SavedQuote,
 		type SermonSummary
-	} from '$lib/library-public';
-	import { assetSrcset, assetUrl } from '$lib/assetUrl';
-	import Fleuron from '$lib/components/Fleuron.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import QuoteText from '$lib/components/QuoteText.svelte';
+	} from '#lib/library-public.ts';
+	import { assetSrcset, assetUrl } from '#lib/assetUrl.ts';
+	import Fleuron from '#lib/components/Fleuron.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import QuoteText from '#lib/components/QuoteText.svelte';
 	import {
 		centuriesSpanned,
 		clockWedge,
 		headFaces,
 		mostPreachedBooks,
 		QUOTE_AFTER_ROW
-	} from '$lib/sermonShelf';
-	import type { ShelfVerseText } from '$lib/shelfVerse';
+	} from '#lib/sermonShelf.ts';
+	import type { ShelfVerseText } from '#lib/shelfVerse.ts';
 	import { SvelteSet } from 'svelte/reactivity';
-	import { SITE_URL } from '$lib/config';
-	import { collectionPage, breadcrumbLd, hreflangAll } from '$lib/seo';
-	import ForPromo from '$lib/components/ForPromo.svelte';
-	import AzIndex from '$lib/components/AzIndex.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import { pager, pagedSnapshot } from '$lib/paging.svelte';
-	import { featuredOrder, startWith } from '$lib/sermonPicks';
-	import { canonGrid } from '$lib/sermonCanon';
-	import { sermonsOnBooks, sermonsOnHref, sermonsOnPath } from '$lib/sermonsOn';
-	import { isPlainPrimaryClick } from '$lib/plainClick';
+	import { SITE_URL } from '#lib/config.ts';
+	import { collectionPage, breadcrumbLd, hreflangAll } from '#lib/seo.ts';
+	import ForPromo from '#lib/components/ForPromo.svelte';
+	import AzIndex from '#lib/components/AzIndex.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { pager, pagedSnapshot } from '#lib/paging.svelte.ts';
+	import { featuredOrder, startWith } from '#lib/sermonPicks.ts';
+	import { canonGrid } from '#lib/sermonCanon.ts';
+	import { sermonsOnBooks, sermonsOnHref, sermonsOnPath } from '#lib/sermonsOn.ts';
+	import { isPlainPrimaryClick } from '#lib/plainClick.ts';
 	import { tick } from 'svelte';
-	import { scrollEdges } from '$lib/actions/scrollEdges';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import Portrait from '$lib/components/Portrait.svelte';
-	import ShowMore from '$lib/components/ShowMore.svelte';
-	import SermonCard from '$lib/components/SermonCard.svelte';
-	import SermonOfTheDay from '$lib/components/SermonOfTheDay.svelte';
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import EmptyState from '$lib/components/EmptyState.svelte';
-	import FilterSummary from '$lib/components/FilterSummary.svelte';
-	import TopicFilterRow from '$lib/components/TopicFilterRow.svelte';
-	import GroupHeading from '$lib/components/GroupHeading.svelte';
-	import FilterSheet from '$lib/components/FilterSheet.svelte';
-	import SheetChoices from '$lib/components/SheetChoices.svelte';
-	import FilterBar from '$lib/components/FilterBar.svelte';
-	import AuthorJumpStrip from '$lib/components/AuthorJumpStrip.svelte';
-	import { queryChip, topicChip, type FilterChip } from '$lib/filterChips';
-	import { urlFilters } from '$lib/urlFilters.svelte';
-	import { writeFilters } from '$lib/urlFilters';
-	import { getLang } from '$lib/lang.svelte';
-	import { page } from '$app/stores';
-	import { portraitPosition } from '$lib/portraits';
-	import { readingMinutes, readingTime } from '$lib/reading';
-	import { lengthBucket, LENGTH_BUCKETS } from '$lib/sermonLength';
-	import type { LengthBucket } from '$lib/sermonLength';
+	import { scrollEdges } from '#lib/actions/scrollEdges.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import Portrait from '#lib/components/Portrait.svelte';
+	import ShowMore from '#lib/components/ShowMore.svelte';
+	import SermonCard from '#lib/components/SermonCard.svelte';
+	import SermonOfTheDay from '#lib/components/SermonOfTheDay.svelte';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import EmptyState from '#lib/components/EmptyState.svelte';
+	import FilterSummary from '#lib/components/FilterSummary.svelte';
+	import TopicFilterRow from '#lib/components/TopicFilterRow.svelte';
+	import GroupHeading from '#lib/components/GroupHeading.svelte';
+	import FilterSheet from '#lib/components/FilterSheet.svelte';
+	import SheetChoices from '#lib/components/SheetChoices.svelte';
+	import FilterBar from '#lib/components/FilterBar.svelte';
+	import AuthorJumpStrip from '#lib/components/AuthorJumpStrip.svelte';
+	import { queryChip, topicChip, type FilterChip } from '#lib/filterChips.ts';
+	import { urlFilters } from '#lib/urlFilters.svelte.ts';
+	import { writeFilters } from '#lib/urlFilters.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { page } from '$app/state';
+	import { portraitPosition } from '#lib/portraits.ts';
+	import { readingMinutes, readingTime } from '#lib/reading.ts';
+	import { lengthBucket, LENGTH_BUCKETS } from '#lib/sermonLength.ts';
+	import type { LengthBucket } from '#lib/sermonLength.ts';
 
 	const t = i18n.t;
 
@@ -103,7 +103,7 @@
 
 	// --- Filters ----------------------------------------------------------------
 	// The shelf's filters live in the URL (shareable, reloadable, Back-able) via
-	// $lib/urlFilters — the same helper Books and Biographies use. The
+	// #lib/urlFilters — the same helper Books and Biographies use. The
 	// arrangement (`group`, `sort`) rides along, as Biographies' sort does, so
 	// Back and a reload keep it (see Arrangement below).
 	const FILTER_DEFAULTS = { q: '', book: '', len: '', topic: '', group: 'all', sort: 'shelf' };
@@ -116,7 +116,7 @@
 			group: ['all', 'preacher'],
 			sort: ['shelf', 'scripture', 'title', 'shortest']
 		},
-		url: () => $page.url
+		url: () => page.url
 	});
 
 	/** The reading-time bucket a sermon falls in — at THIS reader's pace, so it
@@ -262,7 +262,7 @@
 	const startSlugs = $derived(new Set(starters.map((s) => s.slug)));
 
 	const sorted = $derived.by(() => {
-		// "Featured": the flat list lets the preachers take turns ($lib/sermonPicks);
+		// "Featured": the flat list lets the preachers take turns (#lib/sermonPicks);
 		// grouped, it is the API's own order (preacher A–Z, then their sequence),
 		// returned as-is rather than copied only to not sort it. While the row
 		// shows them, its three wait for their preacher's last turn.
@@ -333,11 +333,11 @@
 
 	// --- Browse by Scripture (design review #21) ----------------------------------
 	// The 66 books, each shaded by how many sermons on this shelf preach from
-	// it; a cell opens the book's own page (/sermons/on/<book>/, $lib/sermonsOn)
+	// it; a cell opens the book's own page (/sermons/on/<book>/, #lib/sermonsOn)
 	// when it has one, else sets the book filter. Built from `bookFacets`, so a cell's
 	// count is the select's count. Null (no grid) where the shelf's references
 	// don't resolve to enough books, and off the English shelf: the cells'
-	// abbreviations and names are English ($lib/sermonCanon).
+	// abbreviations and names are English (#lib/sermonCanon).
 	const canon = $derived(getLang() === 'en' ? canonGrid(bookFacets) : null);
 	/** The books with a /sermons/on/ page on this shelf, named as the facet
 	 *  names them — the same floor the page and the sitemap apply. */

@@ -1,4 +1,4 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { onPageHidden } from './pageHidden';
 import { undo } from './undo.svelte';
 import { apiFetch } from './api';

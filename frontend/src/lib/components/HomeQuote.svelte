@@ -1,14 +1,14 @@
 <script lang="ts">
-	import { assetUrl } from '$lib/assetUrl';
+	import { assetUrl } from '#lib/assetUrl.ts';
 	import { onMount } from 'svelte';
-	import { featuredPool } from '$lib/quotePool';
-	import { citeLine, quoteHref, type SavedQuote } from '$lib/library-public';
-	import { dayIndex } from '$lib/quoteText';
-	import { getLang } from '$lib/lang.svelte';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import QuoteText from '$lib/components/QuoteText.svelte';
+	import { featuredPool } from '#lib/quotePool.ts';
+	import { citeLine, quoteHref, type SavedQuote } from '#lib/library-public.ts';
+	import { dayIndex } from '#lib/quoteText.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import QuoteText from '#lib/components/QuoteText.svelte';
 
 	/**
 	 * The signed-in home's quotation of the day, set over a painting: the same

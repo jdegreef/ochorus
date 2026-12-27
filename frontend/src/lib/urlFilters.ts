@@ -22,6 +22,8 @@
  * at it.
  */
 
+import type { ReadonlyURL, ReadonlyURLSearchParams } from '$app/state';
+
 export type Filters = Record<string, string>;
 
 /**
@@ -40,8 +42,8 @@ export function filterKey(values: Filters): string {
  * Write `values` onto a copy of `url`, dropping any that equal their default so
  * a pristine view stays a clean `/books` rather than `/books?q=&source=all`.
  */
-export function writeFilters(url: URL, values: Filters, defaults: Filters): URL {
-	const next = new URL(url);
+export function writeFilters(url: ReadonlyURL, values: Filters, defaults: Filters): URL {
+	const next = new URL(url.href);
 	for (const [k, v] of Object.entries(values)) {
 		const trimmed = v.trim();
 		if (!trimmed || trimmed === defaults[k]) next.searchParams.delete(k);
@@ -59,7 +61,7 @@ export function writeFilters(url: URL, values: Filters, defaults: Filters): URL 
  * is free text — a search term, a topic slug — and is taken as given.
  */
 export function readFilters<T extends Filters>(
-	params: URLSearchParams,
+	params: ReadonlyURLSearchParams,
 	defaults: T,
 	allowed: Partial<Record<keyof T, readonly string[]>> = {}
 ): T {

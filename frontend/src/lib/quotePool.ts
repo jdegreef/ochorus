@@ -1,4 +1,4 @@
-import { listFeaturedQuotes, type SavedQuote } from '$lib/library-public';
+import { listFeaturedQuotes, type SavedQuote } from '#lib/library-public.ts';
 
 /**
  * The featured quotations — short, reviewed, writers interleaved — fetched

@@ -1,39 +1,39 @@
 <script lang="ts">
-	import { bookChapterPath } from '$lib/reading-schema';
-	import { assetSrcset, assetUrl } from '$lib/assetUrl';
-	import { page } from '$app/stores';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
+	import { assetSrcset, assetUrl } from '#lib/assetUrl.ts';
+	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import { getPlan, type Article, type ArticleRelated, type PlanDetail } from '$lib/library-public';
-	import { completePlanDay } from '$lib/planProgress.svelte';
-	import PlanDayStrip from '$lib/components/PlanDayStrip.svelte';
-	import { readerPrefs } from '$lib/readerPrefs.svelte';
-	import { localizeHref } from '$lib/href';
-	import { portraitSrcset } from '$lib/portraits';
-	import { absUrl, jsonLd, breadcrumbLd, publisherLd, pickQa, toQa, hreflangTag } from '$lib/seo';
-	import QandA from '$lib/components/QandA.svelte';
-	import { getLang, localeName } from '$lib/lang.svelte';
-	import { editionSeo, languageFallback } from '$lib/languageFallback';
-	import { shareCard, shareImage } from '$lib/coverArt';
-	import { editionHref } from '$lib/editionHref';
-	import { scrollSpy } from '$lib/scrollSpy.svelte';
-	import { listen } from '$lib/listen.svelte';
-	import LanguageFallbackNotice from '$lib/components/LanguageFallbackNotice.svelte';
-	import { contentLang, readingTime } from '$lib/reading';
-	import Reader from '$lib/components/Reader.svelte';
-	import FloatingBookmark from '$lib/components/FloatingBookmark.svelte';
-	import { readerBookmark } from '$lib/readerBookmark.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
-	import ReaderControls from '$lib/components/ReaderControls.svelte';
-	import FavoriteButton from '$lib/components/FavoriteButton.svelte';
-	import ShareButton from '$lib/components/ShareButton.svelte';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import ArticleCard from '$lib/components/ArticleCard.svelte';
-	import AccountCta from '$lib/components/AccountCta.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import type { BookQuote, KeyVerse } from '$lib/articleExtras';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import { getPlan, type Article, type ArticleRelated, type PlanDetail } from '#lib/library-public.ts';
+	import { completePlanDay } from '#lib/planProgress.svelte.ts';
+	import PlanDayStrip from '#lib/components/PlanDayStrip.svelte';
+	import { readerPrefs } from '#lib/readerPrefs.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { portraitSrcset } from '#lib/portraits.ts';
+	import { absUrl, jsonLd, breadcrumbLd, publisherLd, pickQa, toQa, hreflangTag } from '#lib/seo.ts';
+	import QandA from '#lib/components/QandA.svelte';
+	import { getLang, localeName } from '#lib/lang.svelte.ts';
+	import { editionSeo, languageFallback } from '#lib/languageFallback.ts';
+	import { shareCard, shareImage } from '#lib/coverArt.ts';
+	import { editionHref } from '#lib/editionHref.ts';
+	import { scrollSpy } from '#lib/scrollSpy.svelte.ts';
+	import { listen } from '#lib/listen.svelte.ts';
+	import LanguageFallbackNotice from '#lib/components/LanguageFallbackNotice.svelte';
+	import { contentLang, readingTime } from '#lib/reading.ts';
+	import Reader from '#lib/components/Reader.svelte';
+	import FloatingBookmark from '#lib/components/FloatingBookmark.svelte';
+	import { readerBookmark } from '#lib/readerBookmark.svelte.ts';
+	import Seo from '#lib/components/Seo.svelte';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
+	import ReaderControls from '#lib/components/ReaderControls.svelte';
+	import FavoriteButton from '#lib/components/FavoriteButton.svelte';
+	import ShareButton from '#lib/components/ShareButton.svelte';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import ArticleCard from '#lib/components/ArticleCard.svelte';
+	import AccountCta from '#lib/components/AccountCta.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import type { BookQuote, KeyVerse } from '#lib/articleExtras.ts';
 
 	const t = i18n.t;
 
@@ -91,8 +91,8 @@
 	// does a chapter: the Day N of M strip, and "Mark day done" carrying on to
 	// the next day. Fetched only when the params are present (plan progress is
 	// client-only, so the prerendered page never carries it).
-	const planSlug = $derived($page.url.searchParams.get('plan'));
-	const dayParam = $derived(Number($page.url.searchParams.get('day')) || 0);
+	const planSlug = $derived(page.url.searchParams.get('plan'));
+	const dayParam = $derived(Number(page.url.searchParams.get('day')) || 0);
 	let plan = $state<PlanDetail | null>(null);
 	$effect(() => {
 		const s = planSlug;

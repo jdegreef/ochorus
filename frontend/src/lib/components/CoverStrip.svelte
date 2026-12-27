@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { assetSrcset, assetUrl } from '$lib/assetUrl';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import { coverGradient, coverSrcset, coverThumbSrcset } from '$lib/coverArt';
-	import { tileFace, type BookTile } from '$lib/library-public';
-	import { localizeHref } from '$lib/href';
+	import { assetSrcset, assetUrl } from '#lib/assetUrl.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import { coverGradient, coverSrcset, coverThumbSrcset } from '#lib/coverArt.ts';
+	import { tileFace, type BookTile } from '#lib/library-public.ts';
+	import { localizeHref } from '#lib/href.ts';
 	import BookCover from './BookCover.svelte';
 
 	/**

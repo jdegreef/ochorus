@@ -6,7 +6,7 @@ type NewFaithLocale = (typeof NEW_FAITH_LOCALES)[number];
 /**
  * What /gift needs to know about New to the Faith (/new/): which books are the
  * page's first books, and the line that leads a gift of one back to the page.
- * Its own module so neither the menus ($lib/newFaithLocales, on every page) nor
+ * Its own module so neither the menus (#lib/newFaithLocales, on every page) nor
  * /gift carry more of the page than that.
  */
 /** "Three books to start with", in reading order; the first one the language
@@ -18,7 +18,7 @@ export const LADDER = [
 ] as const;
 
 /** Whether `book` is one of the page's first books (a ladder book or a
- *  young-reader edition of one, $lib/edition), so a gift of it can lead back
+ *  young-reader edition of one, #lib/edition), so a gift of it can lead back
  *  to /new. */
 export const isFirstBook = (book: { slug: string; title: string }): boolean =>
 	(LADDER as readonly string[]).includes(editionBase(book) ?? book.slug);

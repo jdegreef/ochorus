@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { tick, type Snippet } from 'svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import { portal } from '$lib/actions/portal';
-	import { IS_APP } from '$lib/platform';
+	import Icon from '#lib/components/Icon.svelte';
+	import { portal } from '#lib/actions/portal.ts';
+	import { IS_APP } from '#lib/platform/index.ts';
 
 	/**
 	 * A button that prints one sheet of the caller's own making: New to the

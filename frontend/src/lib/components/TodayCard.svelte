@@ -1,24 +1,24 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { onIdle } from '$lib/lazyComponent.svelte';
-	import { watchToday } from '$lib/today';
-	import { dateKey } from '$lib/dailyDate';
-	import { loadTodayPicks, type TodayPicks } from '$lib/todayPicks';
-	import { getLang } from '$lib/lang.svelte';
-	import { longDate } from '$lib/longDate';
-	import { contentLang, readingTime } from '$lib/reading';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { churchCalendar } from '$lib/churchCalendar.svelte';
-	import { calendarKeys, loadCalendar, type Calendar } from '$lib/seasonCalendar';
-	import { candleOf, lentDay as lentDayOf, wreathCandles } from '$lib/seasonMarks';
-	import { liturgicalSeason, SEASON_COLOUR } from '$lib/liturgical';
-	import SectionHeader from '$lib/components/SectionHeader.svelte';
-	import SeasonMark from '$lib/components/SeasonMark.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import Portrait from '$lib/components/Portrait.svelte';
-	import Icon from '$lib/components/Icon.svelte';
+	import { onIdle } from '#lib/lazyComponent.svelte.ts';
+	import { watchToday } from '#lib/today.ts';
+	import { dateKey } from '#lib/dailyDate.ts';
+	import { loadTodayPicks, type TodayPicks } from '#lib/todayPicks.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { longDate } from '#lib/longDate.ts';
+	import { contentLang, readingTime } from '#lib/reading.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { churchCalendar } from '#lib/churchCalendar.svelte.ts';
+	import { calendarKeys, loadCalendar, type Calendar } from '#lib/seasonCalendar.ts';
+	import { candleOf, lentDay as lentDayOf, wreathCandles } from '#lib/seasonMarks.ts';
+	import { liturgicalSeason, SEASON_COLOUR } from '#lib/liturgical.ts';
+	import SectionHeader from '#lib/components/SectionHeader.svelte';
+	import SeasonMark from '#lib/components/SeasonMark.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import Portrait from '#lib/components/Portrait.svelte';
+	import Icon from '#lib/components/Icon.svelte';
 
 	const t = i18n.t;
 
@@ -34,7 +34,7 @@
 	 * (CLAUDE.md), so in English the shelf only supplies the day's references:
 	 * the first one the Scripture API knows is shown in the OWB's words, tagged
 	 * OWB. The sermon is SermonOfTheDay's pick (`pickDailySermon`). The three
-	 * are fetched and chosen by $lib/todayPicks, shared with every other place
+	 * are fetched and chosen by #lib/todayPicks, shared with every other place
 	 * that shows the day in one piece, so they agree. All of it
 	 * is chosen CLIENT-SIDE with the reader's local date: home is prerendered,
 	 * and a build-time pick would freeze on the day of the last deploy. So the
@@ -63,7 +63,7 @@
 				? 'color-mix(in srgb, var(--season-white) var(--season-white-tint), var(--color-surface))'
 				: 'color-mix(in srgb, var(--season-violet) 9%, var(--color-surface))'
 	);
-	/** In Advent or Lent: the season's calendar ($lib/seasonCalendar), for the
+	/** In Advent or Lent: the season's calendar (#lib/seasonCalendar), for the
 	 *  row under the columns that leads to it on /today. Loaded beside the
 	 *  picks, not with them: its book fetches must not hold the card back. */
 	let calendar = $state<Calendar | null>(null);
@@ -155,7 +155,7 @@
 					<ul role="list" class="tiles m-0 grid list-none p-0 {GRID[columns]}">
 						{#if picks.chapter}
 							{@const c = picks.chapter}
-							<!-- The chapter of the day ($lib/dailyChapter): one Bible
+							<!-- The chapter of the day (#lib/dailyChapter): one Bible
 							     chapter everyone reads today, titled in the page's
 							     language: only where the Bible is (`bibleIn`). -->
 							<li class="col">

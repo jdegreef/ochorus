@@ -1,21 +1,21 @@
-import { building } from "$app/environment";
+import { building } from "$app/env";
 import {
   listAuthors,
   listBookIndex,
   listHubs,
   type Hub,
-} from "$lib/library-public";
-import { getLang } from "$lib/lang.svelte";
-import { ERAS, eraOf } from "$lib/eras";
-import { countWriters } from "$lib/authorIndex";
+} from "#lib/library-public.ts";
+import { getLang } from "#lib/lang.svelte.ts";
+import { ERAS, eraOf } from "#lib/eras.ts";
+import { countWriters } from "#lib/authorIndex.ts";
 import type { PageLoad } from "./$types";
 
 // Prerenders to authors/index.html, which the static host serves natively for
-// /authors/ — no Render rewrite needed ($lib/canonicalRedirect isSlashedPath).
+// /authors/ — no Render rewrite needed (#lib/canonicalRedirect isSlashedPath).
 export const trailingSlash = "always";
 
 /**
- * The library A–Z ($lib/authorIndex). Three lists, fetched together:
+ * The library A–Z (#lib/authorIndex). Three lists, fetched together:
  *
  *   * the WRITERS in English — every listed writer, whatever this locale has
  *     translated. Names and dates are language-independent, and a per-locale
@@ -34,7 +34,7 @@ export const trailingSlash = "always";
  * A failure THROWS during the build, deliberately — the home page's `shelf()`
  * stance, not `loadShelf`'s. This page is the prerender's only seed for every
  * localized `/authors/<slug>/` and `/biographies/era/<id>/` page
- * (svelte.config.js); baked empty, all of those would ship as the noindex
+ * (kit.config.js); baked empty, all of those would ship as the noindex
  * shell while the sitemap still lists them. A loud build beats that. In the
  * browser a failure is reported (`loadError`), and Try again re-runs this.
  */

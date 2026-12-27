@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { i18n } from '$lib/i18n.svelte';
-	import * as m from '$lib/paraglide/messages.js';
-	import { daysWaited, type TimelineMonth } from '$lib/journal';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import * as m from '#lib/paraglide/messages.js';
+	import { daysWaited, type TimelineMonth } from '#lib/journal.ts';
 
 	/**
 	 * The faithfulness timeline — every answered prayer on one line, month by

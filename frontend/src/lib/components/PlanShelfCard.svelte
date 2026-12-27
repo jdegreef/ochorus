@@ -1,18 +1,18 @@
 <script lang="ts">
-	import { firstSentence } from '$lib/firstSentence';
-	import type { PlanSummary } from '$lib/library-public';
-	import { assetSrcset, assetUrl } from '$lib/assetUrl';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import { coverGradient, coverSrcset } from '$lib/coverArt';
-	import { tileFace } from '$lib/library-public';
-	import { planProgress } from '$lib/planProgress.svelte';
-	import { planMinutesPerDay } from '$lib/reading';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { planMeta } from '$lib/emblemNames';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import Emblem from '$lib/components/Emblem.svelte';
-	import ProgressBar from '$lib/components/ProgressBar.svelte';
+	import { firstSentence } from '#lib/firstSentence.ts';
+	import type { PlanSummary } from '#lib/library-public.ts';
+	import { assetSrcset, assetUrl } from '#lib/assetUrl.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import { coverGradient, coverSrcset } from '#lib/coverArt.ts';
+	import { tileFace } from '#lib/library-public.ts';
+	import { planProgress } from '#lib/planProgress.svelte.ts';
+	import { planMinutesPerDay } from '#lib/reading.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { planMeta } from '#lib/emblemNames.ts';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import Emblem from '#lib/components/Emblem.svelte';
+	import ProgressBar from '#lib/components/ProgressBar.svelte';
 
 	/**
 	 * One plan on a shelf — /plans, the plan page's "More like this", and the

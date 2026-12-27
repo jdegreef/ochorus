@@ -1,37 +1,37 @@
 <script lang="ts">
-	import type { CoverBook, TopicCount } from '$lib/library-public';
+	import type { CoverBook, TopicCount } from '#lib/library-public.ts';
 	import { onMount } from 'svelte';
 	import { goto } from '$app/navigation';
-	import { auth } from '$lib/auth.svelte';
-	import { localizeHref } from '$lib/href';
-	import { getLang } from '$lib/lang.svelte';
-	import { hasStarted, readerActivity } from '$lib/readerActivity';
-	import { welcome } from '$lib/welcome.svelte';
-	import { currentBook } from '$lib/currentBook.svelte';
-	import { greetingName } from '$lib/greeting';
-	import ContinueReading from '$lib/components/ContinueReading.svelte';
-	import OnboardingCard from '$lib/components/OnboardingCard.svelte';
-	import WelcomeProgress from '$lib/components/WelcomeProgress.svelte';
-	import WelcomePalette from '$lib/components/WelcomePalette.svelte';
-	import DashboardStats from '$lib/components/DashboardStats.svelte';
-	import TodaysReading from '$lib/components/TodaysReading.svelte';
-	import PlansProgress from '$lib/components/PlansProgress.svelte';
-	import RecommendedNext from '$lib/components/RecommendedNext.svelte';
-	import FavoritesShelf from '$lib/components/FavoritesShelf.svelte';
-	import DailyShelf from '$lib/components/DailyShelf.svelte';
-	import TonightShelf from '$lib/components/TonightShelf.svelte';
-	import type { TonightItem } from '$lib/tonightShelf';
-	import SermonOfTheDay from '$lib/components/SermonOfTheDay.svelte';
-	import HomeHighlight from '$lib/components/HomeHighlight.svelte';
-	import HomeArticles from '$lib/components/HomeArticles.svelte';
-	import DiscoverStrip from '$lib/components/DiscoverStrip.svelte';
-	import SeasonShelf from '$lib/components/SeasonShelf.svelte';
-	import type { ShelfSeason } from '$lib/seasonShelf';
-	import TopicChips from '$lib/components/TopicChips.svelte';
-	import HomeHero from '$lib/components/HomeHero.svelte';
-	import OnThisDay from '$lib/components/OnThisDay.svelte';
-	import HomeQuote from '$lib/components/HomeQuote.svelte';
-	import HomeYear from '$lib/components/HomeYear.svelte';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { hasStarted, readerActivity } from '#lib/readerActivity.ts';
+	import { welcome } from '#lib/welcome.svelte.ts';
+	import { currentBook } from '#lib/currentBook.svelte.ts';
+	import { greetingName } from '#lib/greeting.ts';
+	import ContinueReading from '#lib/components/ContinueReading.svelte';
+	import OnboardingCard from '#lib/components/OnboardingCard.svelte';
+	import WelcomeProgress from '#lib/components/WelcomeProgress.svelte';
+	import WelcomePalette from '#lib/components/WelcomePalette.svelte';
+	import DashboardStats from '#lib/components/DashboardStats.svelte';
+	import TodaysReading from '#lib/components/TodaysReading.svelte';
+	import PlansProgress from '#lib/components/PlansProgress.svelte';
+	import RecommendedNext from '#lib/components/RecommendedNext.svelte';
+	import FavoritesShelf from '#lib/components/FavoritesShelf.svelte';
+	import DailyShelf from '#lib/components/DailyShelf.svelte';
+	import TonightShelf from '#lib/components/TonightShelf.svelte';
+	import type { TonightItem } from '#lib/tonightShelf.ts';
+	import SermonOfTheDay from '#lib/components/SermonOfTheDay.svelte';
+	import HomeHighlight from '#lib/components/HomeHighlight.svelte';
+	import HomeArticles from '#lib/components/HomeArticles.svelte';
+	import DiscoverStrip from '#lib/components/DiscoverStrip.svelte';
+	import SeasonShelf from '#lib/components/SeasonShelf.svelte';
+	import type { ShelfSeason } from '#lib/seasonShelf.ts';
+	import TopicChips from '#lib/components/TopicChips.svelte';
+	import HomeHero from '#lib/components/HomeHero.svelte';
+	import OnThisDay from '#lib/components/OnThisDay.svelte';
+	import HomeQuote from '#lib/components/HomeQuote.svelte';
+	import HomeYear from '#lib/components/HomeYear.svelte';
 
 	/**
 	 * The signed-in home: a reading dashboard, not an acquisition page. Rendered
@@ -79,7 +79,7 @@
 	$effect(() => {
 		if (!welcome.pagePending) return;
 		if (hasStarted(readerActivity(getLang()))) welcome.pageSeen();
-		else goto(localizeHref('/welcome'), { replaceState: true });
+		else goto(localizeHref('/welcome'), { replace: true });
 	});
 </script>
 

@@ -1,10 +1,10 @@
-import { getOriginals } from '$lib/library-public';
-import { getLang } from '$lib/lang.svelte';
+import { getOriginals } from '#lib/library-public.ts';
+import { getLang } from '#lib/lang.svelte.ts';
 import type { PageLoad } from './$types';
 
 export const prerender = true;
 // Prerenders to originals/index.html; `localizeHref` emits the slash form
-// (isSlashedPath in $lib/canonicalRedirect), so every locale's copy is served without a
+// (isSlashedPath in #lib/canonicalRedirect), so every locale's copy is served without a
 // Render rewrite. The crawler reaches /<locale>/originals/ from the footer.
 export const trailingSlash = 'always';
 

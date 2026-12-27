@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { i18n } from '$lib/i18n.svelte';
-	import { languageNameIn, localeName } from '$lib/lang.svelte';
-	import { localizeHref } from '$lib/href';
-	import type { LanguageFallback } from '$lib/languageFallback';
-	import { hreflangTag, type Hreflang } from '$lib/seo';
-	import Icon from '$lib/components/Icon.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { languageNameIn, localeName } from '#lib/lang.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import type { LanguageFallback } from '#lib/languageFallback.ts';
+	import { hreflangTag, type Hreflang } from '#lib/seo.ts';
+	import Icon from '#lib/components/Icon.svelte';
 
 	/**
 	 * "Not yet available in हिन्दी — you're reading the English edition", with

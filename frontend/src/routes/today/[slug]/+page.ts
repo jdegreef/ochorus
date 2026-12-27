@@ -1,7 +1,7 @@
-import { getDailyReading, getPlan, type PlanDetail } from '$lib/library-public';
-import { dateKey, isDateKey } from '$lib/dailyDate';
-import { getLang } from '$lib/lang.svelte';
-import { orNotFound } from '$lib/loadHelpers';
+import { getDailyReading, getPlan, type PlanDetail } from '#lib/library-public.ts';
+import { dateKey, isDateKey } from '#lib/dailyDate.ts';
+import { getLang } from '#lib/lang.svelte.ts';
+import { orNotFound } from '#lib/loadHelpers.ts';
 import type { PageLoad } from './$types';
 
 // Client-only, like /today: the day shown is the reader's LOCAL date, or the

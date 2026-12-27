@@ -86,7 +86,7 @@ describe('bookLength', () => {
 		for (const f of readdirSync(dir).filter((n) => n.endsWith('.json'))) {
 			const cat = JSON.parse(readFileSync(`${dir}/${f}`, 'utf8')) as Record<string, string>;
 			for (const b of BOOK_LENGTHS) {
-				// t('books.lengthShort') resolves books_length_short ($lib/i18n).
+				// t('books.lengthShort') resolves books_length_short (#lib/i18n).
 				const key = BOOK_LENGTH_LABEL[b]
 					.replace(/([a-z0-9])([A-Z])/g, '$1_$2')
 					.replace('.', '_')

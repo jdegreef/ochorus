@@ -1,28 +1,28 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { IS_APP } from '$lib/platform';
-	import Icon from '$lib/components/Icon.svelte';
-	import ShareButton from '$lib/components/ShareButton.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { READING_DAYS, READING_DAY_LABELS, parseIsoDay, type ReadingDays } from '$lib/planSchedule';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { IS_APP } from '#lib/platform/index.ts';
+	import Icon from '#lib/components/Icon.svelte';
+	import ShareButton from '#lib/components/ShareButton.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { READING_DAYS, READING_DAY_LABELS, parseIsoDay, type ReadingDays } from '#lib/planSchedule.ts';
 	import { page } from '$app/state';
-	import { auth } from '$lib/auth.svelte';
-	import { localizeHref } from '$lib/href';
-	import { loginHref } from '$lib/loginHref';
-	import { groupDateFormat, nextMonday, togetherQuery } from '$lib/planTogether';
-	import { bookletHref } from '$lib/planBooklet';
-	import { MIN_COUNTED, createGroup } from '$lib/readingGroups';
-	import { localToday } from '$lib/streak';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { loginHref } from '#lib/loginHref.ts';
+	import { groupDateFormat, nextMonday, togetherQuery } from '#lib/planTogether.ts';
+	import { bookletHref } from '#lib/planBooklet.ts';
+	import { MIN_COUNTED, createGroup } from '#lib/readingGroups.ts';
+	import { localToday } from '#lib/streak.ts';
 
 	/**
 	 * "Read together", for whoever leads a group: pick the day the group starts
 	 * and the days it reads, and pass on the link that carries both — through
 	 * the page's own share control (the phone's share sheet, or copy / WhatsApp
 	 * / email). Everyone who opens it sees the same day of the plan
-	 * (PlanTogetherBanner); nothing about anyone is collected ($lib/planTogether).
+	 * (PlanTogetherBanner); nothing about anyone is collected (#lib/planTogether).
 	 *
-	 * A signed-in leader may also turn on the group's totals ($lib/readingGroups):
+	 * A signed-in leader may also turn on the group's totals (#lib/readingGroups):
 	 * the link then carries the group's code, and the banner shows how many have
 	 * read — numbers only, for readers who choose to be counted.
 	 */

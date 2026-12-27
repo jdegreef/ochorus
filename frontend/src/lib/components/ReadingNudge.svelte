@@ -10,18 +10,18 @@
 </script>
 
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
 	import { onMount } from 'svelte';
-	import GoalPips from '$lib/components/GoalPips.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/paraglide/runtime';
-	import Icon from '$lib/components/Icon.svelte';
-	import { readingActivity } from '$lib/readingActivity.svelte';
-	import { readingGoal } from '$lib/readingGoal.svelte';
-	import { currentStreak, localToday } from '$lib/streak';
-	import { weekReadCount } from '$lib/heatmap';
-	import { weekStart } from '$lib/planSchedule';
-	import { lang } from '$lib/lang.svelte';
+	import GoalPips from '#lib/components/GoalPips.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import Icon from '#lib/components/Icon.svelte';
+	import { readingActivity } from '#lib/readingActivity.svelte.ts';
+	import { readingGoal } from '#lib/readingGoal.svelte.ts';
+	import { currentStreak, localToday } from '#lib/streak.ts';
+	import { weekReadCount } from '#lib/heatmap.ts';
+	import { weekStart } from '#lib/planSchedule.ts';
+	import { lang } from '#lib/lang.svelte.ts';
 
 	/**
 	 * A compact streak + weekly-goal nudge for the home dashboard. Reads the same

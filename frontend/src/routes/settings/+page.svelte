@@ -1,50 +1,50 @@
 <script lang="ts">
-	import { sealsPref } from '$lib/sealsPref.svelte';
-	import { continueCount, MAX_CONTINUE_COUNT, MIN_CONTINUE_COUNT } from '$lib/continueCount.svelte';
+	import { sealsPref } from '#lib/sealsPref.svelte.ts';
+	import { continueCount, MAX_CONTINUE_COUNT, MIN_CONTINUE_COUNT } from '#lib/continueCount.svelte.ts';
 	import { onMount } from 'svelte';
-	import GoalPips from '$lib/components/GoalPips.svelte';
-	import { editionHref, workPath } from '$lib/editionHref';
-	import { page } from '$app/stores';
+	import GoalPips from '#lib/components/GoalPips.svelte';
+	import { editionHref, workPath } from '#lib/editionHref.ts';
+	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
-	import { localizeHref } from '$lib/href';
-	import { loginHref } from '$lib/loginHref';
-	import { auth } from '$lib/auth.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { theme, DEFAULT_PREF } from '$lib/theme.svelte';
-	import { lang, localeName } from '$lib/lang.svelte';
+	import { localizeHref } from '#lib/href.ts';
+	import { loginHref } from '#lib/loginHref.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { theme, DEFAULT_PREF } from '#lib/theme.svelte.ts';
+	import { lang, localeName } from '#lib/lang.svelte.ts';
 	import {
 		readerPrefs,
 		MEASURE,
 		type Measure
-	} from '$lib/readerPrefs.svelte';
-	import { siteFont, SITE_FONTS, SITE_FONT_LABEL_KEY } from '$lib/siteFont.svelte';
-	import { palette } from '$lib/palette.svelte';
-	import { CALENDAR_CHOICES, CALENDAR_LABEL_KEY, churchCalendar, normalizeCalendar } from '$lib/churchCalendar.svelte';
-	import { defaultTradition } from '$lib/liturgical';
-	import PalettePicker from '$lib/components/PalettePicker.svelte';
-	import ThemePicker from '$lib/components/ThemePicker.svelte';
-	import FontPicker from '$lib/components/FontPicker.svelte';
-	import ReadingPreview from '$lib/components/ReadingPreview.svelte';
-	import { listen, RATE_MIN, RATE_MAX } from '$lib/listen.svelte';
-	import { readingSync } from '$lib/readingSync';
-	import { SITE_URL } from '$lib/config';
-	import { collectExport, toMarkdown, downloadFile } from '$lib/dataExport';
-	import { collectReadingActivity, type ReadingStats, type HistoryItem } from '$lib/readingStats';
-	import { readingActivity } from '$lib/readingActivity.svelte';
-	import { readingGoal } from '$lib/readingGoal.svelte';
-	import { offlineBooks } from '$lib/offlineBooks.svelte';
-	import { partialLabel } from '$lib/offlinePartial';
-	import { currentStreak, longestStreak, localToday } from '$lib/streak';
-	import { weekReadCount } from '$lib/heatmap';
-	import { weekStart } from '$lib/planSchedule';
-	import ReadingHeatmap from '$lib/components/ReadingHeatmap.svelte';
-	import StatTiles from '$lib/components/StatTiles.svelte';
-	import { buildReminderICS, DEFAULT_REMINDER_TIME, readReminderTime, REMINDER_TIME_KEY } from '$lib/reminder';
-	import { relativeTime } from '$lib/relativeTime';
-	import Icon, { type IconName } from '$lib/components/Icon.svelte';
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import EmailPreferencesPanel from '$lib/components/EmailPreferencesPanel.svelte';
-	import { getMyEmailPreferences, saveMyEmailPreferences } from '$lib/library-public';
+	} from '#lib/readerPrefs.svelte.ts';
+	import { siteFont, SITE_FONTS, SITE_FONT_LABEL_KEY } from '#lib/siteFont.svelte.ts';
+	import { palette } from '#lib/palette.svelte.ts';
+	import { CALENDAR_CHOICES, CALENDAR_LABEL_KEY, churchCalendar, normalizeCalendar } from '#lib/churchCalendar.svelte.ts';
+	import { defaultTradition } from '#lib/liturgical.ts';
+	import PalettePicker from '#lib/components/PalettePicker.svelte';
+	import ThemePicker from '#lib/components/ThemePicker.svelte';
+	import FontPicker from '#lib/components/FontPicker.svelte';
+	import ReadingPreview from '#lib/components/ReadingPreview.svelte';
+	import { listen, RATE_MIN, RATE_MAX } from '#lib/listen.svelte.ts';
+	import { readingSync } from '#lib/readingSync.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { collectExport, toMarkdown, downloadFile } from '#lib/dataExport.ts';
+	import { collectReadingActivity, type ReadingStats, type HistoryItem } from '#lib/readingStats.ts';
+	import { readingActivity } from '#lib/readingActivity.svelte.ts';
+	import { readingGoal } from '#lib/readingGoal.svelte.ts';
+	import { offlineBooks } from '#lib/offlineBooks.svelte.ts';
+	import { partialLabel } from '#lib/offlinePartial.ts';
+	import { currentStreak, longestStreak, localToday } from '#lib/streak.ts';
+	import { weekReadCount } from '#lib/heatmap.ts';
+	import { weekStart } from '#lib/planSchedule.ts';
+	import ReadingHeatmap from '#lib/components/ReadingHeatmap.svelte';
+	import StatTiles from '#lib/components/StatTiles.svelte';
+	import { buildReminderICS, DEFAULT_REMINDER_TIME, readReminderTime, REMINDER_TIME_KEY } from '#lib/reminder.ts';
+	import { relativeTime } from '#lib/relativeTime.ts';
+	import Icon, { type IconName } from '#lib/components/Icon.svelte';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import EmailPreferencesPanel from '#lib/components/EmailPreferencesPanel.svelte';
+	import { getMyEmailPreferences, saveMyEmailPreferences } from '#lib/library-public.ts';
 
 	const t = i18n.t;
 
@@ -59,14 +59,14 @@
 	// The active section lives in the URL (?section=…) so it survives the full
 	// reload a language change triggers, and so it's shareable/back-navigable.
 	const isSection = (s: string | null): s is Section => SECTIONS.some((x) => x.id === s);
-	const initial = $page.url.searchParams.get('section');
+	const initial = page.url.searchParams.get('section');
 	let section = $state<Section>(isSection(initial) ? initial : 'profile');
 
 	function selectSection(id: Section) {
 		section = id;
-		const url = new URL($page.url);
+		const url = new URL(page.url.href);
 		url.searchParams.set('section', id);
-		goto(url, { replaceState: true, keepFocus: true, noScroll: true });
+		goto(url, { replace: true, reset: false });
 	}
 
 	const WIDTHS = Object.keys(MEASURE) as Measure[];
@@ -353,7 +353,7 @@
 					<p class="text-body text-muted">{t('login.syncNote')}</p>
 					<a
 						class="btn btn-primary mt-4"
-						href={localizeHref(loginHref($page.url.pathname, $page.url.search))}
+						href={localizeHref(loginHref(page.url.pathname, page.url.search))}
 						>{t('account.signIn')}</a
 					>
 				{:else}
@@ -660,7 +660,7 @@
 				</div>
 
 				<!-- Church calendar — which dates the seasons and feasts keep
-				     ($lib/churchCalendar): the language's usual one, or the reader's. -->
+				     (#lib/churchCalendar): the language's usual one, or the reader's. -->
 				<div class="setting-row">
 					<div>
 						<div class="setting-label">{t('settings.calendar')}</div>
@@ -848,7 +848,7 @@
 					<p class="text-body text-muted">{t('settings.emailSignin')}</p>
 					<a
 						class="btn btn-primary mt-4"
-						href={localizeHref(loginHref($page.url.pathname, $page.url.search))}
+						href={localizeHref(loginHref(page.url.pathname, page.url.search))}
 						>{t('account.signIn')}</a
 					>
 				{/if}

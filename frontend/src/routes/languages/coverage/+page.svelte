@@ -1,13 +1,13 @@
 <script lang="ts">
-	import { browser } from '$app/environment';
+	import { browser } from '$app/env';
 	import { replaceState } from '$app/navigation';
-	import { dismissable } from '$lib/actions/dismissable';
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import ProgressBar from '$lib/components/ProgressBar.svelte';
-	import { plural } from '$lib/languageHealth';
-	import { ApiError } from '$lib/api';
-	import { auth } from '$lib/auth.svelte';
+	import { dismissable } from '#lib/actions/dismissable.ts';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import ProgressBar from '#lib/components/ProgressBar.svelte';
+	import { plural } from '#lib/languageHealth.ts';
+	import { ApiError } from '#lib/api.ts';
+	import { auth } from '#lib/auth.svelte.ts';
 	import {
 		getAdminCoverage,
 		getAdminTranslationJobs,
@@ -17,7 +17,7 @@
 		type AdminCoverageLanguage,
 		type AdminTranslationJob,
 		type TranslationJobType
-	} from '$lib/library-admin';
+	} from '#lib/library-admin.ts';
 
 	// Load the open translation queue right after coverage — via onLoad, so it
 	// waits for auth to settle and re-runs on every (authenticated) refresh, the
@@ -294,12 +294,10 @@
 		const qs = p.toString();
 		const next = `${location.pathname}${qs ? `?${qs}` : ''}`;
 		if (next === `${location.pathname}${location.search}`) return;
-		try {
-			replaceState(next, {});
-		} catch {
+		replaceState(next, {}).catch(() => {
 			// Router not ready yet (a link carrying an invalid value, rewritten on
 			// mount) — the next change writes it.
-		}
+		});
 	});
 
 	let copied = $state(false);

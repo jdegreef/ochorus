@@ -1,4 +1,4 @@
-/* The site styles — the interface's typeface choice (see $lib/siteFont.svelte).
+/* The site styles — the interface's typeface choice (see #lib/siteFont.svelte).
 
    A style re-points --font-display and --font-sans, and everything that names
    them follows: headings, the chrome, and the `font-display` / `font-sans`

@@ -7,9 +7,10 @@ import { describe, expect, it, vi } from 'vitest';
  */
 const storage = vi.hoisted(() => ({ getItem: vi.fn(), setItem: vi.fn(), removeItem: vi.fn() }));
 vi.mock('./platform', () => ({ IS_APP: true, authStorage: storage }));
-vi.mock('$env/dynamic/public', () => ({
-	PUBLIC_API_BASE_URL: '',
-	env: { PUBLIC_SUPABASE_URL: 'https://ref.supabase.co', PUBLIC_SUPABASE_ANON_KEY: 'anon' }
+vi.mock('$app/env/public', async (original) => ({
+	...(await original<object>()),
+	PUBLIC_SUPABASE_URL: 'https://ref.supabase.co',
+	PUBLIC_SUPABASE_ANON_KEY: 'anon'
 }));
 const createClient = vi.hoisted(() => vi.fn(() => ({ auth: {} })));
 vi.mock('@supabase/supabase-js', () => ({ createClient }));

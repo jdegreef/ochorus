@@ -1,4 +1,4 @@
-import { extractLocaleFromUrl } from '$lib/paraglide/runtime';
+import { extractLocaleFromUrl } from '#lib/paraglide/runtime.js';
 
 /**
  * Does a navigation from `from` to `to` change the UI locale? The locale (the

@@ -9,7 +9,7 @@ import { dayNumber, paschaDay, type Tradition } from './liturgical';
  * feasts for readers on the Ethiopian calendar, and the smaller feasts of
  * the year (Ascension, Trinity Sunday, the Transfiguration).
  *
- * Only well-attested days, as with the birthdays ($lib/authorDays). Each is a
+ * Only well-attested days, as with the birthdays (#lib/authorDays). Each is a
  * message key (`churchDay.<key>`) and, where it has one, a page to go to.
  */
 export type ChurchDayKey =

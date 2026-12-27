@@ -9,14 +9,14 @@
 		type Leading,
 		type Margin,
 		type Measure
-	} from '$lib/readerPrefs.svelte';
+	} from '#lib/readerPrefs.svelte.ts';
 	import { onDestroy } from 'svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { readerUi } from '$lib/readerUi.svelte';
-	import { theme, THEME_OPTIONS } from '$lib/theme.svelte';
-	import { dismissable } from '$lib/actions/dismissable';
-	import { READER_FONTS_SHEET, linkSheet } from '$lib/fontSheets';
-	import DrawerShell from '$lib/components/DrawerShell.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { readerUi } from '#lib/readerUi.svelte.ts';
+	import { theme, THEME_OPTIONS } from '#lib/theme.svelte.ts';
+	import { dismissable } from '#lib/actions/dismissable.ts';
+	import { READER_FONTS_SHEET, linkSheet } from '#lib/fontSheets.ts';
+	import DrawerShell from '#lib/components/DrawerShell.svelte';
 
 	let {
 		/**
@@ -94,7 +94,7 @@
 	onDestroy(() => (readerUi.panelOpen = false));
 
 	// The typeface buttons are each set in their own face, and most of those
-	// faces load as their own sheet ($lib/fontSheets): link it as the panel opens.
+	// faces load as their own sheet (#lib/fontSheets): link it as the panel opens.
 	$effect(() => {
 		if (readerUi.panelOpen) linkSheet(READER_FONTS_SHEET);
 	});

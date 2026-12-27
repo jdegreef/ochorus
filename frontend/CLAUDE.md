@@ -8,18 +8,18 @@ API. Public content routes are prerendered for SEO (`prerender = true` + an
 ## The phone apps
 
 - The iOS + Android apps are a second build of this reader (`npm run
-  app:build` → `build-app/`, Capacitor). `IS_APP` (`$lib/platform`) is the only
+  app:build` → `build-app/`, Capacitor). `IS_APP` (`#lib/platform`) is the only
   switch; `@capacitor/*` is imported only under `src/lib/platform/` (ESLint
   enforces it). Anything that assumes a web origin — `window.location.origin`,
   a service worker, a prerendered page — needs an app path too.
   See `MOBILE.md`.
 - The app does not bundle `static/covers`, `portraits`, `illustrations`, …
   (`app-assets.js`): an `<img>` `src`/`srcset` built from one of those paths
-  goes through `$lib/assetUrl`, which loads it from the website in the app.
+  goes through `#lib/assetUrl`, which loads it from the website in the app.
 
 ## Data & API
 
-- Every call to the Django API goes through `$lib/api.ts`: `apiFetch` (attaches
+- Every call to the Django API goes through `#lib/api.ts`: `apiFetch` (attaches
   the Supabase Bearer token, forces a JSON content-type) and `apiFetchRaw`
   (multipart / blob — e.g. uploads, CSV). Don't hand-roll `fetch` to the
   backend; auth and error normalisation live in one place.
@@ -36,7 +36,7 @@ API. Public content routes are prerendered for SEO (`prerender = true` + an
 
 ## i18n
 
-- Paraglide, URL-prefixed locales (`/es /sw /lg`). The generated `$lib/paraglide`
+- Paraglide, URL-prefixed locales (`/es /sw /lg`). The generated `#lib/paraglide`
   is gitignored and produced by Vite — **compile it before `svelte-check`**
   (`npm run check` does this). Chrome i18n (message catalogs) is separate from
   *content* localization (per-language DB rows / translation side-tables).
@@ -61,7 +61,7 @@ API. Public content routes are prerendered for SEO (`prerender = true` + an
   tokens (`app.css` / STYLE_GUIDE.md) — so a rebrand or a legibility fix is one
   edit, not a hunt.
 
-- **Listen (read-aloud) is switched off** (`$lib/listenFlag`, founder
+- **Listen (read-aloud) is switched off** (`#lib/listenFlag`, founder
   2026-11-29) until there's a great long-term solution. The engine, bar and
   buttons stay in the tree and every surface keys on `listen.offered` (or the
   flag itself, for copy); a new Listen entry point must too. Don't advertise
@@ -94,7 +94,7 @@ API. Public content routes are prerendered for SEO (`prerender = true` + an
   root-layout static-import closure, biggest chunk, biggest locale catalogue
   and global CSS vs `bundle-budget.json` — a 1.4 MB i18n chunk on every page
   once made all 578 URLs "poor" mobile INP. Raising a budget needs a reason in
-  the PR. Field INP lands in Plausible as `Slow tap` (`$lib/webVitals`).
+  the PR. Field INP lands in Plausible as `Slow tap` (`#lib/webVitals`).
 - Verify user-visible changes in the browser (`verify-local` skill). Beware the
   localized-page trap: a persistent session's stored `en` preference
   de-localizes `/lg` URLs — wipe storage or use `curl` for ground truth.

@@ -1,21 +1,21 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { page } from '$app/state';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { localizeHref } from '$lib/href';
-	import { SITE_URL } from '$lib/config';
-	import { getPlan, type PlanDetail } from '$lib/library-public';
-	import { groupPlanDays } from '$lib/planGroups';
-	import { planMovements } from '$lib/planMovements';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { getPlan, type PlanDetail } from '#lib/library-public.ts';
+	import { groupPlanDays } from '#lib/planGroups.ts';
+	import { planMovements } from '#lib/planMovements.ts';
 	import {
 		READING_DAYS,
 		READING_DAY_LABELS,
 		parseIsoDay,
 		type ReadingDays
-	} from '$lib/planSchedule';
-	import { nextMonday, togetherFromQuery, togetherQuery } from '$lib/planTogether';
+	} from '#lib/planSchedule.ts';
+	import { nextMonday, togetherFromQuery, togetherQuery } from '#lib/planTogether.ts';
 	import {
 		bookletCss,
 		bookletPages,
@@ -29,15 +29,15 @@
 		type BookletPage,
 		type BookletWeek,
 		type WeekGrid
-	} from '$lib/planBooklet';
-	import QrCode from '$lib/components/QrCode.svelte';
-	import { assetUrl } from '$lib/assetUrl';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import { readJSON, writeJSON } from '$lib/persisted';
-	import { IS_APP } from '$lib/platform';
+	} from '#lib/planBooklet.ts';
+	import QrCode from '#lib/components/QrCode.svelte';
+	import { assetUrl } from '#lib/assetUrl.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import { readJSON, writeJSON } from '#lib/persisted.ts';
+	import { IS_APP } from '#lib/platform/index.ts';
 
 	/**
-	 * A plan as a folded paper booklet for a church or group ($lib/planBooklet):
+	 * A plan as a folded paper booklet for a church or group (#lib/planBooklet):
 	 * the cover with their logo, title and words, the weeks on their dates with
 	 * a box to tick for each reading, and a back page with where they meet and
 	 * a QR code that opens the plan on Ochorus on the group's dates. Printed as
@@ -124,7 +124,7 @@
 	 *  group link without its query, which only the scan needs. */
 	const shownLink = $derived((own || planUrl).replace(/^https?:\/\//, '').replace(/\/$/, ''));
 
-	/** Each day's name on paper ($lib/planBooklet.dayLabeller). */
+	/** Each day's name on paper (#lib/planBooklet.dayLabeller). */
 	const label = $derived(dayLabeller(plan?.days ?? []));
 	/** "The Gospel of Matthew" reads as Matthew on a narrow line: the book's
 	 *  chapters' own stem, when that names this book alone. */
@@ -779,7 +779,7 @@
 		bottom: 0;
 	}
 
-	/* One half-letter page, in points so the figures in $lib/planBooklet hold. */
+	/* One half-letter page, in points so the figures in #lib/planBooklet hold. */
 	.bk-page,
 	.bk-ink {
 		/* hex-ok: printed paper, the same in a dark theme: one ink and its greys */

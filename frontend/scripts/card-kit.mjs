@@ -188,7 +188,7 @@ const SHELF = { max: 6, tall: 250, short: 234, gap: 26 };
 
 /** The gold badge: a number, its label in spaced capitals, and an optional
  *  line under them (a plan's "~9 min/day"). */
-/** A count in the locale's order — $lib/i18n's placeCount: a noun holding %n%
+/** A count in the locale's order — #lib/i18n's placeCount: a noun holding %n%
  *  ("vitabu %n%", Swahili and Luganda count noun-first) places its own number. */
 export const placeCount = (noun, shown) =>
 	noun.includes('%n%') ? noun.replace('%n%', String(shown)) : `${shown} ${noun}`;

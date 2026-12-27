@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { appNav } from '$lib/appNav.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import Icon from '$lib/components/Icon.svelte';
+	import { appNav } from '#lib/appNav.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import Icon from '#lib/components/Icon.svelte';
 
 	/**
 	 * "Back to reading · After His Heart" (app-navigation idea #4): offered on

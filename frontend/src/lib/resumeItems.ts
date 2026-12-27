@@ -61,8 +61,8 @@ export type ResumeSermon = ResumeBase & {
 
 /**
  * The one book `slug` from `books` as its resume card; null when they lack it.
- * The book the home hero resumes ($lib/currentBook) and the Continue widget
- * ($lib/widgetSync) both resolve it this way.
+ * The book the home hero resumes (#lib/currentBook) and the Continue widget
+ * (#lib/widgetSync) both resolve it this way.
  */
 export function resumeBookOf(
 	books: CoverBook[],

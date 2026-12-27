@@ -5,7 +5,7 @@ import { describe, expect, it } from 'vitest';
 /**
  * Some `src/lib` modules are loaded straight from Node by the build scripts in
  * `scripts/`, under its TypeScript type stripping. Node does no extension resolution and knows
- * nothing of the `$lib` alias, so a runtime import of `'./x'` or `'$lib/x'`
+ * nothing of the `$lib` alias, so a runtime import of `'./x'` or `'#lib/x'`
  * anywhere in them stops both generators dead — while `svelte-check`, vitest
  * and `vite build` all keep passing, because every one of them resolves those
  * specifiers happily.
@@ -57,7 +57,7 @@ describe('modules the build scripts load under bare Node', () => {
 			expect(
 				offenders,
 				`add the .ts extension, or drop the import — Node resolves neither ` +
-					`'$lib' nor an extensionless path, and these files are loaded by ` +
+					`'#lib' nor an extensionless path, and these files are loaded by ` +
 					`scripts/generate-*.mjs`
 			).toEqual([]);
 		});

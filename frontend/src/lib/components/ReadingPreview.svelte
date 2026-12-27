@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { readerPrefs } from '$lib/readerPrefs.svelte';
-	import { i18n } from '$lib/i18n.svelte';
+	import { readerPrefs } from '#lib/readerPrefs.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	/**
 	 * A small page of reading, set by the REAL reading styles: the `.reading`

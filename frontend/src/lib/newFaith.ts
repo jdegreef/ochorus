@@ -26,7 +26,7 @@ export type { NewFaithCopy } from './newFaithCopy/types';
  * mostly an arrangement of what the library already holds — the New to the
  * Faith plan, Moody's and Spurgeon's first books, the articles' new-believer
  * path — in the order a beginner needs them. The page for the people who
- * disciple them is /for/new-believers ($lib/forPages), which links here.
+ * disciple them is /for/new-believers (#lib/forPages), which links here.
  *
  * Everything below is a list of slugs. Each section shows what the page's
  * language has of its list and nothing else (no English fallback), and a
@@ -193,7 +193,7 @@ export function askingGroups(articles: readonly ArticleSummary[]): AskingGroup[]
 export interface NewFaithData {
 	plan: PlanSummary | null;
 	ladder: LadderRung[];
-	/** The numbered path ($lib/articleIndex NEW_BELIEVER_PATH). */
+	/** The numbered path (#lib/articleIndex NEW_BELIEVER_PATH). */
 	path: ArticleSummary[];
 	asking: AskingGroup[];
 	pray: ArticleSummary | null;
@@ -268,7 +268,7 @@ export async function loadNewFaithData(lang: string): Promise<NewFaithData> {
 		listAuthors(lang),
 		listSermons(lang)
 	]);
-	// The glossary is English only ($lib/glossary), like its pages; resolved
+	// The glossary is English only (#lib/glossary), like its pages; resolved
 	// here so no other language's page loads it.
 	const words =
 		lang === 'en'
@@ -288,7 +288,7 @@ export async function loadNewFaithData(lang: string): Promise<NewFaithData> {
 export const shareMessage = (copy: Pick<NewFaithCopy, 'shareMessage'>, url: string): string =>
 	`${copy.shareMessage}\n${url}`;
 
-/** Each language's words, loaded on this page only (`$lib/newFaithCopy`). */
+/** Each language's words, loaded on this page only (`#lib/newFaithCopy`). */
 const COPIES = import.meta.glob<NewFaithCopy>(['./newFaithCopy/*.ts', '!./newFaithCopy/types.ts'], {
 	import: 'default'
 });

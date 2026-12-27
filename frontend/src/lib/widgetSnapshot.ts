@@ -1,8 +1,8 @@
 // The home-screen widgets' data (design #46): what the app hands the phone so
 // its two native widgets — Today (the day's verse) and Continue (the book the
 // reader is in) — can draw without the app running. Pure, so the contract the
-// Android and iOS widgets read is pinned by tests here; $lib/widgetSync gathers
-// the inputs and sends the JSON through $lib/platform.
+// Android and iOS widgets read is pinned by tests here; #lib/widgetSync gathers
+// the inputs and sends the JSON through #lib/platform.
 //
 // The snapshot carries words already in the reader's language (the widgets
 // translate nothing) and nothing private beyond what the widget shows: no
@@ -130,7 +130,7 @@ export type SnapshotInput = {
 	locale: string;
 	rtl: boolean;
 	siteUrl: string;
-	/** Locale-prefix a site path (`$lib/href`'s localizeHref). */
+	/** Locale-prefix a site path (`#lib/href`'s localizeHref). */
 	localize: (path: string) => string;
 	/** UI strings, already in `locale`. `chapterOf` keeps `{order}` / `{total}`. */
 	strings: { today: string; continue: string; start: string; chapterOf: string };

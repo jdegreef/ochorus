@@ -1,13 +1,13 @@
 <script lang="ts">
-	import type { BibleBookLinks, BookSummary } from '$lib/library-public';
-	import { bibleChapterCount, type BiblePlace } from '$lib/bible';
-	import { chapterCount } from '$lib/reading';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import Icon from '$lib/components/Icon.svelte';
-	import BibleChapterPanel from '$lib/components/BibleChapterPanel.svelte';
-	import BibleListenLink from '$lib/components/BibleListenLink.svelte';
-	import BibleMoreLinks from '$lib/components/BibleMoreLinks.svelte';
+	import type { BibleBookLinks, BookSummary } from '#lib/library-public.ts';
+	import { bibleChapterCount, type BiblePlace } from '#lib/bible.ts';
+	import { chapterCount } from '#lib/reading.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import Icon from '#lib/components/Icon.svelte';
+	import BibleChapterPanel from '#lib/components/BibleChapterPanel.svelte';
+	import BibleListenLink from '#lib/components/BibleListenLink.svelte';
+	import BibleMoreLinks from '#lib/components/BibleMoreLinks.svelte';
 
 	/**
 	 * One division of the /bible hub as a compact index: a row per book (its

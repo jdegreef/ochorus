@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { scrollEdges } from '$lib/actions/scrollEdges';
-	import { i18n } from '$lib/i18n.svelte';
-	import type { BandCard } from '$lib/bioFacets';
-	import Portrait from '$lib/components/Portrait.svelte';
+	import { scrollEdges } from '#lib/actions/scrollEdges.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import type { BandCard } from '#lib/bioFacets.ts';
+	import Portrait from '#lib/components/Portrait.svelte';
 
 	/**
 	 * A browse lens on the biographies index: one card per era, tradition or

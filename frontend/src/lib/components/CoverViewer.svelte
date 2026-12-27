@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { focusTrap } from '$lib/actions/focusTrap';
-	import { portal } from '$lib/actions/portal';
-	import type { CoverFace } from '$lib/library-public';
-	import { i18n } from '$lib/i18n.svelte';
+	import { focusTrap } from '#lib/actions/focusTrap.ts';
+	import { portal } from '#lib/actions/portal.ts';
+	import type { CoverFace } from '#lib/library-public.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 	import BookCover from './BookCover.svelte';
 
 	/**

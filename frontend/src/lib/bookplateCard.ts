@@ -5,7 +5,7 @@
 // hex-ok-file: the card's fixed palette (see quoteCard.ts) — it renders a PNG
 // that leaves the site and has no theme to follow.
 
-import type { CoverStyleId } from '$lib/coverStyles';
+import type { CoverStyleId } from '#lib/coverStyles.ts';
 import {
 	EX_LIBRIS,
 	PLATE_FACES,
@@ -14,7 +14,7 @@ import {
 	plateFilename,
 	plateFontStack,
 	textScripts
-} from '$lib/bookplate';
+} from '#lib/bookplate.ts';
 import {
 	CARD_SERIF,
 	GOLD,
@@ -28,7 +28,7 @@ import {
 	shareCardImage,
 	wrapLines,
 	type CardShareResult
-} from '$lib/quoteCard';
+} from '#lib/quoteCard.ts';
 
 /** What the plate says, already translated and formatted by the caller. */
 export interface PlateText {

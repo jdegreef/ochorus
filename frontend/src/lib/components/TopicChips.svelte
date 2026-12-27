@@ -1,10 +1,10 @@
 <script lang="ts">
-	import type { TopicCount } from '$lib/library-public';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import SectionHeader from '$lib/components/SectionHeader.svelte';
-	import TopicPill from '$lib/components/TopicPill.svelte';
-	import { TOPIC_META } from '$lib/emblemNames';
+	import type { TopicCount } from '#lib/library-public.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import SectionHeader from '#lib/components/SectionHeader.svelte';
+	import TopicPill from '#lib/components/TopicPill.svelte';
+	import { TOPIC_META } from '#lib/emblemNames.ts';
 
 	/**
 	 * The "Browse by topic" pill row, shared by the logged-out home and the

@@ -11,7 +11,7 @@
  * reader opens consumes it, matching or not, so a link opened in a new tab
  * (whose click never navigated this one) can't make a later visit surprise-play.
  */
-import { isBibleBook } from '$lib/bible';
+import { isBibleBook } from '#lib/bible.ts';
 
 /** Whether the book page offers "Listen to the whole book": a book of the Bible. */
 export const listenBookFor = (book: { series?: { slug: string } | null }) => isBibleBook(book);

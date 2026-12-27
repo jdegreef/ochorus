@@ -14,7 +14,7 @@
  *   reader asked the phone to save data), and every downloaded book's — and
  *   again on a switch of language and when the connection comes back
  *   (`startCjkFonts`, the root layout);
- * - **with a download** of a book in one ($lib/offlineBooks).
+ * - **with a download** of a book in one (#lib/offlineBooks).
  *
  * Removing a downloaded book drops a pack nothing needs any more
  * (`pruneCjkFonts`). Until a pack has arrived, text in that script draws in
@@ -29,7 +29,7 @@
  * CSS, so `style-src` is untouched. The browser still loads only the slices a
  * page draws. The website never runs this: every entry checks `IS_APP`.
  */
-import { getLocale } from '$lib/paraglide/runtime';
+import { getLocale } from '#lib/paraglide/runtime.js';
 import {
 	CJK_FONT_DIR,
 	CJK_LANGS,

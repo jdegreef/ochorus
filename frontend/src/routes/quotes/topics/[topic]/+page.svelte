@@ -1,20 +1,20 @@
 <script lang="ts">
-	import type { QuoteTopicPage } from '$lib/library-public';
-	import { onPhrase, citeLine, authorTopicHref } from '$lib/library-public';
-	import { SITE_URL } from '$lib/config';
-	import { hueForBirthYear } from '$lib/eras';
-	import { jsonLd, breadcrumbLd, hreflangFor, absUrl } from '$lib/seo';
-	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH } from '$lib/coverArt';
-	import { quoteCardUrl } from '$lib/quoteShareCard';
-	import Seo from '$lib/components/Seo.svelte';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
-	import QuoteCard from '$lib/components/QuoteCard.svelte';
-	import ScriptureEpigraph from '$lib/components/ScriptureEpigraph.svelte';
-	import PhoneShowMore from '$lib/components/PhoneShowMore.svelte';
-	import { phonePager } from '$lib/phonePager.svelte';
-	import { pagedSnapshot } from '$lib/paging.svelte';
-	import AccountCta from '$lib/components/AccountCta.svelte';
-	import { i18n } from '$lib/i18n.svelte';
+	import type { QuoteTopicPage } from '#lib/library-public.ts';
+	import { onPhrase, citeLine, authorTopicHref } from '#lib/library-public.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { hueForBirthYear } from '#lib/eras.ts';
+	import { jsonLd, breadcrumbLd, hreflangFor, absUrl } from '#lib/seo.ts';
+	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH } from '#lib/coverArt.ts';
+	import { quoteCardUrl } from '#lib/quoteShareCard.ts';
+	import Seo from '#lib/components/Seo.svelte';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
+	import QuoteCard from '#lib/components/QuoteCard.svelte';
+	import ScriptureEpigraph from '#lib/components/ScriptureEpigraph.svelte';
+	import PhoneShowMore from '#lib/components/PhoneShowMore.svelte';
+	import { phonePager } from '#lib/phonePager.svelte.ts';
+	import { pagedSnapshot } from '#lib/paging.svelte.ts';
+	import AccountCta from '#lib/components/AccountCta.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	const t = i18n.t;
 
@@ -160,7 +160,7 @@
 
 	<PhoneShowMore pager={phone.pages} />
 
-	<!-- The book-and-sermon shelves on the same theme ($lib/topicQuotes): from
+	<!-- The book-and-sermon shelves on the same theme (#lib/topicQuotes): from
 	     the lines back to the works they come from. -->
 	{#if data.shelves?.length}
 		<section class="mb-10" aria-labelledby="quote-shelves">
