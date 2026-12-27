@@ -185,6 +185,9 @@ def _serialize_broadcast(b: Broadcast, *, detail: bool = False, checks=None) -> 
         data["translations"] = translation_jobs.states(b)
         data["languages"] = languages_mod.overview(b)
         data["content"] = blocks_mod.as_blocks(b.content)
+        data["retryable"] = (
+            broadcasts_mod.failed_messages(b).count() if b.status == BroadcastStatus.SENT else 0
+        )
         data["stats"] = health.metrics(EmailMessage.objects.filter(broadcast=b))
         if b.can_send:
             data["checks"] = preflight.run(b) if checks is None else checks
@@ -302,7 +305,7 @@ class AdminBroadcastDetailView(AdminAudited, APIView):
 @requires(AdminCapability.EMAIL, verbs={"POST": AdminVerb.APPROVE})
 class AdminBroadcastActionView(AdminAudited, APIView):
     """Act on a broadcast: ``send`` now, ``schedule``, ``cancel``, ``test``,
-    ``pause`` or ``resume``.
+    ``pause``, ``resume`` or ``retry_failed`` (a finished send's failures).
 
     ``send`` queues the broadcast; the email cron sends it in batches
     (emails/broadcasts.py), so the request returns at once however large the
@@ -318,6 +321,8 @@ class AdminBroadcastActionView(AdminAudited, APIView):
         "test": AdminAction.Action.BROADCAST_TEST,
         "pause": AdminAction.Action.BROADCAST_PAUSE,
         "resume": AdminAction.Action.BROADCAST_RESUME,
+        # Sending starts again, so the same entry; the log's detail names which.
+        "retry_failed": AdminAction.Action.BROADCAST_RESUME,
     }
 
     def audit_action_for(self, request):
@@ -348,6 +353,8 @@ class AdminBroadcastActionView(AdminAudited, APIView):
             return self._pause(request, broadcast)
         if action == "resume":
             return self._resume(request, broadcast)
+        if action == "retry_failed":
+            return self._retry_failed(broadcast)
         return Response(
             {"detail": f"unknown action {action!r}"},
             status=http_status.HTTP_400_BAD_REQUEST,
@@ -403,10 +410,28 @@ class AdminBroadcastActionView(AdminAudited, APIView):
     @staticmethod
     def _cancel(broadcast):
         """Cancel before or during a send. Mid-send, the worker stops at its next
-        batch; whoever was already mailed stays mailed."""
+        batch; whoever was already mailed stays mailed. Canceling a retry leaves
+        the broadcast as it was before it: sent."""
+        if broadcast.retrying_failed and broadcasts_mod.transition(
+            broadcast,
+            [BroadcastStatus.SENDING, BroadcastStatus.PAUSED],
+            BroadcastStatus.SENT,
+            retrying_failed=False,
+            status_reason="",
+        ):
+            return Response(_serialize_broadcast(broadcast, detail=True))
         if not broadcasts_mod.transition(broadcast, Broadcast.CANCELABLE, BroadcastStatus.CANCELED):
             return Response(
                 {"detail": f"a {broadcast.status} broadcast can't be canceled"},
+                status=http_status.HTTP_409_CONFLICT,
+            )
+        return Response(_serialize_broadcast(broadcast, detail=True))
+
+    @staticmethod
+    def _retry_failed(broadcast):
+        if not broadcasts_mod.retry_failed(broadcast):
+            return Response(
+                {"detail": "only a sent broadcast with failed emails can be retried"},
                 status=http_status.HTTP_409_CONFLICT,
             )
         return Response(_serialize_broadcast(broadcast, detail=True))

@@ -27,6 +27,8 @@ from django.db.models import F, Q, Value
 from django.db.models.functions import Coalesce
 from django.utils import timezone
 
+from accounts.models import UserProfile
+
 from . import blocks as blocks_mod
 from . import health, merge_tags, preflight
 from .audience import resolve
@@ -34,6 +36,7 @@ from .models import (
     Broadcast,
     BroadcastStatus,
     EmailKind,
+    EmailMessage,
     EmailSubscription,
     SendStatus,
     idempotency_key,
@@ -153,6 +156,44 @@ def start_send(broadcast, from_statuses=STARTABLE, *, override_guardrail: bool =
     if override_guardrail:
         fields["guardrail_override"] = True
     return transition(broadcast, from_statuses, BroadcastStatus.SENDING, **fields)
+
+
+def failed_messages(broadcast):
+    """Attempts the provider refused, which "Retry failed" can send again. (A
+    reader whose email couldn't be built at all counts as failed but has no row
+    here: that needs a fix, not another try.)"""
+    return EmailMessage.objects.filter(
+        broadcast=broadcast, status=SendStatus.FAILED, is_test=False
+    )
+
+
+def retry_failed(broadcast) -> bool:
+    """Queue a finished broadcast again for only the readers it failed to reach.
+
+    Whoever got it can't get it twice: they aren't walked, and the idempotency
+    key would stop it. Consent is checked again, as on any send. Returns whether
+    it was queued."""
+    if not failed_messages(broadcast).exists():
+        return False
+    return transition(
+        broadcast,
+        [BroadcastStatus.SENT],
+        BroadcastStatus.SENDING,
+        retrying_failed=True,
+        send_cursor=0,
+        status_reason="",
+    )
+
+
+def _recipients(broadcast):
+    """The readers this run still has to walk, from the cursor on."""
+    if broadcast.retrying_failed:
+        readers = UserProfile.objects.filter(
+            pk__in=failed_messages(broadcast).values("recipient_id")
+        )
+    else:
+        readers = resolve(broadcast.audience)
+    return readers.filter(pk__gt=broadcast.send_cursor).order_by("pk")
 
 
 def pause(broadcast, reason: str) -> bool:
@@ -287,17 +328,14 @@ def run_send(broadcast, *, deadline: float | None = None, rate: float | None = N
             if deadline is not None and time.monotonic() >= deadline:
                 break
 
-            batch = list(
-                resolve(broadcast.audience)
-                .filter(pk__gt=broadcast.send_cursor)
-                .order_by("pk")[:BATCH_SIZE]
-            )
+            batch = list(_recipients(broadcast)[:BATCH_SIZE])
             if not batch:
                 transition(
                     broadcast,
                     [BroadcastStatus.SENDING],
                     BroadcastStatus.SENT,
                     send_finished_at=timezone.now(),
+                    retrying_failed=False,
                 )
                 break
 
@@ -321,6 +359,12 @@ def run_send(broadcast, *, deadline: float | None = None, rate: float | None = N
                     )
                     bucket = "failed"
                 run[bucket] += 1
+                if broadcast.retrying_failed:  # already counted, as failed
+                    tally["failed"] = max(0, tally["failed"] - 1)
+                    if bucket == "skipped":  # opted out since: not a failure to retry
+                        failed_messages(broadcast).filter(recipient=profile).update(
+                            status=SendStatus.SKIPPED, error="skipped on retry"
+                        )
                 tally[bucket] += 1
                 broadcast.send_cursor = profile.pk
             broadcast.send_tally = tally

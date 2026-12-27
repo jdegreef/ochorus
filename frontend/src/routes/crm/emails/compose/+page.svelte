@@ -63,6 +63,7 @@
 		checks: BroadcastCheck[];
 		progress: AdminBroadcast['progress'];
 		status_reason: string;
+		retryable: number;
 		audience_count: number;
 		locked: boolean;
 		translations: NonNullable<AdminBroadcast['translations']>;
@@ -107,6 +108,7 @@
 			checks: b.checks ?? [],
 			progress: b.progress,
 			status_reason: b.status_reason,
+			retryable: b.retryable ?? 0,
 			audience_count: b.audience_count,
 			locked: b.locked,
 			translations: b.translations ?? {},
@@ -300,7 +302,8 @@
 					schedule: 'Scheduled.',
 					cancel: 'Canceled.',
 					pause: 'Paused. Nobody else is emailed until you resume.',
-							resume: 'Resumed. Sending continues on the next email run.'
+							resume: 'Resumed. Sending continues on the next email run.',
+							retry_failed: 'Queued. The failed emails are sent again on the next email run.'
 						}[action];
 			await list.load();
 		} catch (e) {
@@ -810,6 +813,11 @@
 						{/if}
 						<button class="btn btn-ghost btn-sm text-danger" onclick={() => act('cancel')} disabled={busy}>Cancel sending</button>
 					</div>
+				{:else if draft.retryable > 0}
+					<!-- Only the readers it failed to reach; nobody gets it twice. -->
+					<button class="btn btn-ghost btn-sm mt-3" onclick={() => act('retry_failed')} disabled={busy}>
+						Retry {draft.retryable} failed
+					</button>
 				{/if}
 			</section>
 		{/if}
