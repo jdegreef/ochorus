@@ -2304,173 +2304,181 @@ TOPIC_SEO = {
     ),
 }
 
-# A themed Scripture epigraph per topic (KJV — public domain), shown on the
-# topic page. {slug: (reference, verse text)}
+# A themed Scripture epigraph per topic, shown on the topic page: an excerpt of
+# the verse in the Open Word Bible (CC0), like the rest of the site's English
+# Scripture. {slug: (reference, verse text)}
 TOPIC_SCRIPTURE = {
     "prayer": (
         "Jeremiah 33:3",
-        "Call unto me, and I will answer thee, and shew thee great and mighty "
-        "things, which thou knowest not.",
+        "Call out to me, and I will answer you. I will make known to you "
+        "great things, things beyond your reach, which you have not known.",
     ),
     "holy-spirit": (
         "Zechariah 4:6",
-        "Not by might, nor by power, but by my spirit, saith the Lord of hosts.",
+        "Not by might, nor by power, but by my Spirit, says the LORD of "
+        "Armies.",
     ),
     "deeper-life": (
         "Colossians 3:3",
-        "For ye are dead, and your life is hid with Christ in God.",
+        "For you died, and the life you now have lies hidden with Christ in "
+        "God.",
     ),
     "grace-and-comfort": (
         "2 Corinthians 12:9",
-        "My grace is sufficient for thee: for my strength is made perfect in "
+        "My grace is enough for you, for power comes to its fullness in "
         "weakness.",
     ),
     "revival-and-missions": (
         "Habakkuk 3:2",
-        "O Lord, revive thy work in the midst of the years, in the midst of the "
-        "years make known.",
+        "LORD, renew your work in our own time; in our own time make it "
+        "known.",
     ),
     "faith-and-guidance": (
         "Proverbs 3:6",
-        "In all thy ways acknowledge him, and he shall direct thy paths.",
+        "Keep him in mind in everything you do, and he will clear a straight "
+        "road ahead of you.",
     ),
     "the-gospel-call": (
         "2 Corinthians 5:20",
-        "We pray you in Christ\u2019s stead, be ye reconciled to God.",
+        "Speaking for Christ, we plead with you: be reconciled to God.",
     ),
     "enduring-classics": (
         "Jeremiah 6:16",
-        "Stand ye in the ways, and see, and ask for the old paths, where is "
-        "the good way, and walk therein, and ye shall find rest for your "
-        "souls.",
+        "Stand where the roads meet and look around; ask about the age-old "
+        "paths, which one is the good way, and walk in it; then you will find "
+        "rest for your souls.",
     ),
     "the-way-of-holiness": (
         "Hebrews 12:14",
-        "Follow peace with all men, and holiness, without which no man shall "
-        "see the Lord.",
+        "Seek peace with everyone, and go after holiness, since apart from it "
+        "no one will see the Lord.",
     ),
     "the-preached-word": (
         "Romans 10:14",
-        "How shall they hear without a preacher?",
+        "How are they to hear without someone proclaiming?",
     ),
     "the-puritans": (
         "Hebrews 4:12",
-        "For the word of God is quick, and powerful, and sharper than any "
-        "twoedged sword, piercing even to the dividing asunder of soul and spirit.",
+        "For the word of God is alive and at work, and it has a keener edge "
+        "than any two-edged sword. It reaches right in, cutting through soul "
+        "and spirit.",
     ),
     "abiding-in-christ": (
         "John 15:4",
-        "Abide in me, and I in you. As the branch cannot bear fruit of itself, "
-        "except it abide in the vine; no more can ye, except ye abide in me.",
+        "Remain in me, and I will remain in you. A branch cannot bear fruit "
+        "by itself; it must remain in the vine. In the same way, you cannot "
+        "bear fruit unless you remain in me.",
     ),
     "women-of-faith": (
         "Proverbs 31:30",
-        "Favour is deceitful, and beauty is vain: but a woman that feareth the "
-        "Lord, she shall be praised.",
+        "Charm can deceive and beauty fades like a breath, but a woman who "
+        "fears the LORD is the one to be praised.",
     ),
     "voices-of-the-early-church": (
         "Hebrews 12:1",
-        "We also are compassed about with so great a cloud of witnesses.",
+        "We too have so vast a cloud of witnesses all around us.",
     ),
     "day-by-day": (
         "Lamentations 3:22–23",
-        "It is of the Lord's mercies that we are not consumed, because his "
-        "compassions fail not. They are new every morning: great is thy "
-        "faithfulness.",
+        "It is by the LORD's loyal love that we have not been wiped out, for "
+        "his mercies have not failed. They are new each morning; how great is "
+        "your faithfulness!",
     ),
     "the-east-african-revival": (
         "1 John 1:7",
-        "But if we walk in the light, as he is in the light, we have fellowship "
-        "one with another, and the blood of Jesus Christ his Son cleanseth us "
-        "from all sin.",
+        "But if we walk in the light, just as he is in the light, we share "
+        "fellowship with one another, and the blood of Jesus, his Son, goes "
+        "on cleansing us from every sin.",
     ),
     "contemporary-voices": (
         "Psalm 145:4",
-        "One generation shall praise thy works to another, and shall declare "
-        "thy mighty acts.",
+        "Each generation will praise your works to the one after it and "
+        "announce your mighty acts.",
     ),
     "the-inner-life": (
         "Matthew 6:6",
-        "But thou, when thou prayest, enter into thy closet, and when thou hast "
-        "shut thy door, pray to thy Father which is in secret.",
+        "But when you pray, go into an inner room, shut the door, and pray to "
+        "your Father who is there in secret.",
     ),
     "the-great-awakening": (
         "Psalm 85:6",
-        "Wilt thou not revive us again: that thy people may rejoice in thee?",
+        "Will you not bring us back to life once more, and let your people be "
+        "glad in you?",
     ),
     "the-body-of-christ": (
         "1 Corinthians 12:27",
-        "Now ye are the body of Christ, and members in particular.",
+        "You are Christ's body, and each of you individually is one of its "
+        "parts.",
     ),
     "for-those-who-lead": (
         "1 Peter 5:2",
-        "Feed the flock of God which is among you, taking the oversight thereof, "
-        "not by constraint, but willingly.",
+        "Tend God's flock among you as shepherds do. Take care of it freely, "
+        "the way God would have it, not because you are forced to.",
     ),
     "the-wesleys-and-early-methodism": (
         "Luke 24:32",
-        "Did not our heart burn within us, while he talked with us by the way, "
-        "and while he opened to us the scriptures?",
+        "Did we not feel our hearts on fire inside us while he talked with us "
+        "on the road and laid the Scriptures open to us?",
     ),
     "foundations-of-the-faith": (
         "Jude 3",
-        "Ye should earnestly contend for the faith which was once delivered "
-        "unto the saints.",
+        "Fight hard for the faith that was handed over to God's holy people "
+        "once for all.",
     ),
     "saints-of-the-african-diaspora": (
         "Psalm 68:31",
-        "Princes shall come out of Egypt; Ethiopia shall soon stretch out her "
-        "hands unto God.",
+        "High officials will come out of Egypt; Cush will quickly lift its "
+        "hands in prayer to God.",
     ),
     "the-grace-of-god": (
         "Ephesians 2:8",
-        "For by grace are ye saved through faith; and that not of yourselves: "
-        "it is the gift of God.",
+        "For it is by this grace that you have been saved, through faith. "
+        "None of this comes from you; it is God's gift.",
     ),
     "victory-over-sin": (
         "Romans 6:14",
-        "For sin shall not have dominion over you: for ye are not under the "
-        "law, but under grace.",
+        "Sin will not be lord over you, for you do not live under the law but "
+        "under grace.",
     ),
     "to-the-ends-of-the-earth": (
         "Acts 1:8",
-        "And ye shall be witnesses unto me both in Jerusalem, and in all "
-        "Judaea, and in Samaria, and unto the uttermost part of the earth.",
+        "You will bear witness to me in Jerusalem, through all Judea and "
+        "Samaria, and out to the farthest end of the earth.",
     ),
     "faith-for-the-impossible": (
         "Mark 9:23",
-        "If thou canst believe, all things are possible to him that believeth.",
+        "All things are possible for the one who believes.",
     ),
     "men-of-valour": (
         "1 Corinthians 16:13",
-        "Watch ye, stand fast in the faith, quit you like men, be strong.",
+        "Stay alert. Hold your ground in the faith. Be brave and be strong.",
     ),
     "for-teens": (
         "1 Timothy 4:12",
-        "Let no man despise thy youth; but be thou an example of the "
-        "believers, in word, in conversation, in charity, in spirit, in "
-        "faith, in purity.",
+        "Do not let anyone look down on you because you are young, but set "
+        "the believers an example in how you speak and live, in love, in "
+        "faith and in purity.",
     ),
     "soar-like-the-eagle": (
         "Isaiah 40:31",
-        "But they that wait upon the Lord shall renew their strength; they "
-        "shall mount up with wings as eagles; they shall run, and not be "
-        "weary; and they shall walk, and not faint.",
+        "But those who wait for the LORD will take on fresh strength. They "
+        "will climb high on outspread wings like eagles. They will run and "
+        "not wear out; they will walk and not tire.",
     ),
     "for-young-readers": (
         "Matthew 19:14",
-        "Suffer little children, and forbid them not, to come unto me: for of "
-        "such is the kingdom of heaven.",
+        "Let the children be. Do not prevent them from coming to me, because "
+        "the kingdom of heaven is for those who are like them.",
     ),
     "humility": (
         "1 Peter 5:6",
-        "Humble yourselves therefore under the mighty hand of God, that he may "
-        "exalt you in due time.",
+        "Humble yourselves, then, under God's powerful hand, so that he may "
+        "raise you up when the time is right.",
     ),
     "suffering-and-hard-times": (
         "Psalm 34:18",
-        "The Lord is nigh unto them that are of a broken heart; and saveth such "
-        "as be of a contrite spirit.",
+        "The LORD stays close to those whose hearts are broken, and rescues "
+        "those whose spirits are crushed.",
     ),
 }
 
