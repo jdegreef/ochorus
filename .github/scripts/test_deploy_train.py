@@ -14,6 +14,7 @@ import unittest
 from unittest import mock
 
 import deploy_train as dt
+import rebuild_reader as rr
 
 IDS = {"ochorus-api": "srv-api", "ochorus-web": "srv-web"}
 ENV = {
@@ -111,7 +112,7 @@ class BusyDeployTest(unittest.TestCase):
         ):
             dt.busy_deploy(IDS, "k")
         self.assertIn("down", str(cm.exception))
-        self.assertEqual(self.sleep.call_count, dt.BUSY_CHECK_ATTEMPTS - 1)
+        self.assertEqual(self.sleep.call_count, dt.ASK_ATTEMPTS - 1)
 
 
 class MainTest(unittest.TestCase):
@@ -312,6 +313,56 @@ class SpendCapHintTest(unittest.TestCase):
         with mock.patch.object(dt, "render_get", return_value=[{"deploy": d}]):
             note = dt.failed_web_deploy("srv-web", "k")
         self.assertIn("spend limit", note)
+
+
+class LastDeployedTest(unittest.TestCase):
+    """LAST is the commit Render built, not the one GitHub recorded."""
+
+    def last(self, *answers):
+        with (
+            mock.patch.object(dt, "render_get", side_effect=answers),
+            mock.patch.object(dt.time, "sleep"),
+            mock.patch("builtins.print"),
+        ):
+            return dt.last_deployed("srv-web", "k")
+
+    def test_the_live_deploys_commit(self):
+        # Not the newest deploy: that one may be building, or have failed.
+        items = [
+            full("dep-run", "build_in_progress", sha="1" * 40),
+            full("dep-bad", "build_failed", sha="2" * 40),
+            full("dep-live", "live", sha="3" * 40),
+            full("dep-old", "deactivated", sha="4" * 40),
+        ]
+        self.assertEqual(self.last(items), "3" * 40)
+
+    def test_a_blip_is_retried(self):
+        live = [full("dep-live", "live", sha="3" * 40)]
+        self.assertEqual(self.last(OSError("reset"), live), "3" * 40)
+
+    def test_no_answer_raises_rather_than_guessing(self):
+        for bad in (OSError("down"), {"message": "unauthorized"}):
+            with self.subTest(bad=bad), self.assertRaises(RuntimeError):
+                self.last(*[bad] * dt.ASK_ATTEMPTS)
+
+    def test_nothing_live_is_none(self):
+        self.assertIsNone(self.last([full("dep-bad", "build_failed")]))
+
+    def test_the_train_goes_red_and_deploys_nothing_without_an_answer(self):
+        with (
+            mock.patch.dict(os.environ, ENV, clear=True),
+            mock.patch.object(dt, "green_target", return_value="a" * 40),
+            mock.patch.object(dt, "last_deployed", side_effect=RuntimeError("down")),
+            mock.patch.object(dt, "deploy") as deploy,
+            mock.patch("builtins.print") as printed,
+        ):
+            self.assertEqual(dt.main(), 1)
+        deploy.assert_not_called()
+        self.assertIn("could not ask Render", printed.call_args.args[0])
+
+    def test_rebuild_reader_refuses_without_an_answer(self):
+        with mock.patch.object(rr, "last_deployed", side_effect=RuntimeError("down")):
+            self.assertIn("could not ask", rr.refusal("a" * 40, "srv-web", "k"))
 
 
 HOUR = 3600

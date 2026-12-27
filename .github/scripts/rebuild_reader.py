@@ -48,6 +48,14 @@ def check(commit: str, last: str | None) -> str | None:
     return None
 
 
+def refusal(commit: str, service_id: str, api_key: str) -> str | None:
+    """check() against what the reader is serving, as Render tells it."""
+    try:
+        return check(commit, last_deployed(service_id, api_key))
+    except RuntimeError as e:
+        return f"could not ask Render which commit it is serving ({e})"
+
+
 def main() -> int:
     commit = os.environ.get("COMMIT", "").strip().lower()
     api_key = os.environ.get("RENDER_API_KEY", "").strip()
@@ -55,7 +63,7 @@ def main() -> int:
     failed = True
     if not (api_key and service_id):
         text = "Not configured: RENDER_API_KEY and RENDER_SERVICE_ID_WEB are both needed."
-    elif why := check(commit, last_deployed(SERVICE)):
+    elif why := refusal(commit, service_id, api_key):
         text = f"Not rebuilding {SERVICE}: {why}."
     elif os.environ.get("DRY_RUN"):
         failed = False
