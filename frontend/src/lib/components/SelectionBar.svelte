@@ -233,7 +233,11 @@
 		const data = { title: cite.book, text: `“${selectedText}” — ${cite.author}`, url: quoteUrl() };
 		// The OS sheet (the app's native one, or the browser's); a dismissed
 		// sheet does nothing, no sheet at all copies instead.
-		if ((await shareSheet(data)) === 'unavailable') await copy();
+		if ((await shareSheet(data)) === 'unavailable') {
+			await copy();
+			// The ✓ is on Copy, which a docked bar keeps behind ⋯: show it.
+			if (touch) moreOpen = true;
+		}
 	}
 
 	/** `postcard` picks the card's second style (`$lib/postcardCard`); the

@@ -675,7 +675,10 @@
 		// type: the tap opened the keyboard ($lib/searchKeyboard), and the box
 		// takes it over, with anything typed on the way.
 		const typed = input && takeSearchFocus(input);
-		if (typed && !q.trim()) q = typed;
+		if (typed && !q.trim()) {
+			q = typed;
+			onInput();
+		}
 		if (typed === null && window.matchMedia?.('(pointer: fine)').matches) {
 			requestAnimationFrame(() => {
 				if (!q.trim() && input && document.activeElement !== input) input.focus();

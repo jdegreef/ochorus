@@ -13,6 +13,7 @@
 	import Icon from '$lib/components/Icon.svelte';
 	import PersonCard from '$lib/components/PersonCard.svelte';
 	import PhoneShowMore from '$lib/components/PhoneShowMore.svelte';
+	import { pagedSnapshot, pagerGroup } from '$lib/paging.svelte';
 	import { phonePager } from '$lib/phonePager.svelte';
 	import PlanShelfCard from '$lib/components/PlanShelfCard.svelte';
 	import QandA from '$lib/components/QandA.svelte';
@@ -94,6 +95,8 @@
 	const guides = phonePager(() => shelf.guides, () => page.slug, { first: 6, page: 12 });
 	const offline = phonePager(() => shelf.offline, () => page.slug, { first: 6, page: 12 });
 	const languages = phonePager(() => shelf.languages, () => page.slug, { first: 4, page: 20 });
+	const lists = pagerGroup([guides.pages, offline.pages, languages.pages]);
+	export const snapshot = pagedSnapshot(() => lists);
 	const report = (action: string) => track(FOR_EVENT, { group: page.slug, action });
 	// The languages band shows each language's covers on one page, and a
 	// script's faces load only on its own locale's documents ($lib/fontSheets):

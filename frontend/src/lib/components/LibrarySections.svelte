@@ -45,6 +45,10 @@
 			/* The page column opens with 2.5rem of air for a page with nothing
 			   above it; under this row that much reads as a gap. */
 			margin-block-end: -1rem;
+			/* Above <main>, which the margin pulls over the chips' lower edge and
+			   would take their taps. */
+			position: relative;
+			z-index: 1;
 		}
 	}
 	.section-chip {

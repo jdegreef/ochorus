@@ -60,7 +60,10 @@ export function seriesPosition(series: BookSeriesLine, language: string): string
  *  with God for Youth – Book 2" in that series is "Book 2". */
 export function volumeTitle(title: string, series: string): string {
 	if (!title.startsWith(series)) return title;
-	return title.slice(series.length).replace(/^[\s\p{P}]+/u, '') || title;
+	// Only at a real separator (a dash, colon, comma or stop): "John Ploughman’s
+	// Pictures" opens with "John Ploughman" and must stay whole.
+	const rest = /^\s*[\p{Pd}:：,،.。·]\s*(.+)$/u.exec(title.slice(series.length));
+	return rest ? rest[1] : title;
 }
 
 /** "2 of 6 read", its numbers in the page language's digits (as `seriesLabel`). */

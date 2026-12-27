@@ -11,11 +11,20 @@
 	let { pager }: { pager: Pager } = $props();
 </script>
 
-<svelte:head>
-	{#if pager.remaining > 0}
-		<!-- eslint-disable-next-line svelte/no-at-html-tags -- a constant -->
-		{@html '<noscript><style>.phone-later{display:revert!important}</style></noscript>'}
-	{/if}
-</svelte:head>
+{#if pager.remaining > 0}<div class="mb-10 phone-show-more">
+		<ShowMore {pager} />
+	</div>{/if}
 
-{#if pager.remaining > 0}<div class="mb-10 sm:hidden"><ShowMore {pager} /></div>{/if}
+<style>
+	/* Shown exactly where app.css hides `.phone-later`: elsewhere (a wide
+	   screen, no JavaScript, a browser too old for `scripting`) the list is
+	   already whole. */
+	.phone-show-more {
+		display: none;
+	}
+	@media (max-width: 639.98px) and (scripting: enabled) {
+		.phone-show-more {
+			display: block;
+		}
+	}
+</style>

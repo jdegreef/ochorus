@@ -46,6 +46,10 @@ describe('phonePager', () => {
 		expect(p.pages.remaining).toBe(0);
 	});
 
+	it('takes a malformed fragment as no target', () => {
+		expect(setup('50%').later(20)).toBe(true);
+	});
+
 	it('shows the list as far as the fragment in the address', () => {
 		expect(setup('far').later(41)).toBe(false);
 	});
