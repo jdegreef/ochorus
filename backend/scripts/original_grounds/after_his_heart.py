@@ -2,6 +2,10 @@
 over a ridge at dusk, the last light low behind the far hills (Jeremiah 3:15,
 "shepherds who are after my own heart"; John 10:3-4, "he goes ahead of them").
 
+RETIRED 2026-12-28: Coram Deo and After His Heart now wear the worded "title in
+a circle" covers of the Meat for the Believer series, drawn per edition by
+`frontend/scripts/meat-for-the-believer-covers.mjs`. Kept as the receipt for the scene.
+
     python3 backend/scripts/original_grounds/after_his_heart.py OUTDIR
 
 `BookCover` sets the type over this ground, so the scene keeps clear of where
