@@ -1,5 +1,6 @@
 import type { ForLocale } from './forLinks';
 import { nameOfLanguage } from './languageNames';
+import type { ForBand } from './forIndex';
 import type { ForGoal } from './forPicker';
 import type { ForSection } from './forSections';
 import type { ReadingDays } from './planSchedule';
@@ -113,6 +114,21 @@ export interface ForChrome {
 		roles: Record<string, string>;
 		goals: Record<ForGoal, string>;
 		go: (phrase: string) => string;
+		/** The first option of each list, before a choice. */
+		choose: string;
+		/** The second list's first option: the group's page, from the top. */
+		anyGoal: string;
+	};
+	/** The /for/ index's own words: the hero's third figure, each band's
+	 *  heading and line, and the closing band on the printed books. */
+	index: {
+		free: string;
+		freeNote: string;
+		bands: Record<ForBand, { heading: string; line: string }>;
+		closeEyebrow: string;
+		closeHeading: string;
+		closeBody: string;
+		about: string;
 	};
 }
 
@@ -183,8 +199,7 @@ export const FOR_CHROME: Record<ForLocale, ForChrome> = {
 		},
 		questions: 'Questions',
 		contact: 'Contact us',
-		indexLead:
-			'A free library of the great Christian classics, with no ads, no paywall and no account needed. Here is what it offers each of the people who use it: plans to read together, books to start with, printable guides and books to take offline.',
+		indexLead: 'Free classic Christian books for everyone you serve, on any phone. Find your group below.',
 		indexDescription: (phrases) => `Free Christian classics for ${listOf(phrases, 'and')}.`,
 		countWords: { book: ['book', 'books'], sermon: ['sermon', 'sermons'], plan: ['reading plan', 'reading plans'] },
 		jumpLabel: 'On this page',
@@ -275,7 +290,23 @@ export const FOR_CHROME: Record<ForLocale, ForChrome> = {
 				languages: 'Read in other languages',
 				books: 'Find books to start with'
 			},
-			go: (phrase) => `Go to Ochorus for ${phrase}`
+			go: (phrase) => `Go to Ochorus for ${phrase}`,
+			choose: 'Choose…',
+			anyGoal: 'Show me the page'
+		},
+		index: {
+			free: 'Free',
+			freeNote: 'no ads, no account',
+			bands: {
+				church: { heading: 'In your church', line: 'Sunday, midweek and the groups in between' },
+				reach: { heading: 'Reaching others', line: 'New believers, the mission field and hard places' },
+				learn: { heading: 'Teaching and learning', line: 'Classrooms, campuses and the kitchen table' }
+			},
+			closeEyebrow: 'Beyond the website',
+			closeHeading: 'We also put printed books in people’s hands',
+			closeBody:
+				'Besides the free library, Ochorus prints books and gives them away at pastors’ conferences and in churches, schools and prisons across East Africa. If your church or ministry would like to take part, contact us.',
+			about: 'About Ochorus'
 		}
 	},
 	fr: {
@@ -337,8 +368,7 @@ export const FOR_CHROME: Record<ForLocale, ForChrome> = {
 		},
 		questions: 'Questions',
 		contact: 'Nous contacter',
-		indexLead:
-			'Une bibliothèque gratuite des grands classiques chrétiens, sans publicité, sans abonnement et sans compte à créer. Voici ce qu’elle offre à chacun de ceux qui l’utilisent : des plans pour lire ensemble et des livres par où commencer.',
+		indexLead: 'Des classiques chrétiens gratuits pour tous ceux que vous servez, sur n’importe quel téléphone. Trouvez votre groupe ci-dessous.',
 		indexDescription: (phrases) => `Des classiques chrétiens gratuits pour ${listOf(phrases, 'et')}.`,
 		countWords: { book: ['livre', 'livres'], sermon: ['sermon', 'sermons'], plan: ['plan de lecture', 'plans de lecture'] },
 		jumpLabel: 'Sur cette page',
@@ -430,7 +460,23 @@ export const FOR_CHROME: Record<ForLocale, ForChrome> = {
 				languages: 'Lire dans d’autres langues',
 				books: 'Trouver par où commencer'
 			},
-			go: (phrase) => `Aller à Ochorus pour ${phrase}`
+			go: (phrase) => `Aller à Ochorus pour ${phrase}`,
+			choose: 'Choisir…',
+			anyGoal: 'Voir la page'
+		},
+		index: {
+			free: 'Gratuit',
+			freeNote: 'sans publicité ni compte',
+			bands: {
+				church: { heading: 'Dans votre Église', line: 'Le dimanche, en semaine et dans les groupes' },
+				reach: { heading: 'Vers les autres', line: 'Nouveaux croyants, champ de mission et lieux difficiles' },
+				learn: { heading: 'Enseigner et apprendre', line: 'Écoles, campus et table familiale' }
+			},
+			closeEyebrow: 'Au-delà du site',
+			closeHeading: 'Nous mettons aussi des livres imprimés entre les mains',
+			closeBody:
+				'En plus de la bibliothèque gratuite, Ochorus imprime des livres et les offre lors de conférences pastorales, dans des Églises, des écoles et des prisons d’Afrique de l’Est. Si votre Église ou votre ministère souhaite y prendre part, écrivez-nous.',
+			about: 'À propos d’Ochorus'
 		}
 	}
 };
