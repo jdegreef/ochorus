@@ -2240,3 +2240,23 @@ class UnansweredSearchTests(TestCase):
         invalidate()
         self.assertNotIn("language_hint", self.get("kitabu", "en"))
         self.assertNotIn("language_hint", self.get("baptism", "en"))
+
+
+class MergedListCapTests(SimpleTestCase):
+    """``_cap``: passages can't push a named kind's few matches off the list."""
+
+    def test_a_low_ranked_topic_keeps_its_place_and_the_order_holds(self):
+        from library.search import MAX_RESULTS, _cap
+
+        hits = [{"type": "chapter", "n": n} for n in range(MAX_RESULTS)]
+        hits += [{"type": "topic", "n": n} for n in range(5)]
+        capped = _cap(hits)
+        self.assertEqual(len(capped), MAX_RESULTS)
+        self.assertEqual([h["n"] for h in capped if h["type"] == "topic"], [0, 1, 2])
+        self.assertEqual([h["n"] for h in capped[:27]], list(range(27)))
+
+    def test_a_short_list_is_left_alone(self):
+        from library.search import _cap
+
+        hits = [{"type": "topic"}, {"type": "chapter"}]
+        self.assertEqual(_cap(hits), hits)

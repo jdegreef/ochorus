@@ -612,8 +612,9 @@
 			aria-label={t('bios.filterPlaceholder')}
 		/>
 
-		<!-- Phone only: the same controls, as one-tap choices in a sheet. -->
+		<!-- Below lg: the same controls, as one-tap choices in a sheet. -->
 		<FilterSheet
+			until="lg"
 			count={sheetCount}
 			shown={sorted.length}
 			showLabel={t('bios.showResults')}
@@ -632,16 +633,19 @@
 					onselect={(v) => toggleFacet(g.k, v)}
 				/>
 			{/each}
-			<SheetChoices
-				label={t('bios.sort')}
-				options={SORT_VALUES.map((v) => ({ v, label: t(SORT_LABEL[v]) }))}
-				value={filters.values.sort}
-				onselect={(v) => (filters.values.sort = v)}
-			/>
-			<ViewToggle {view} onchange={setView} cls="w-full" btnCls="flex-1" />
+			<!-- Phone only: from sm the bar has room for these two. -->
+			<div class="contents sm:hidden">
+				<SheetChoices
+					label={t('bios.sort')}
+					options={SORT_VALUES.map((v) => ({ v, label: t(SORT_LABEL[v]) }))}
+					value={filters.values.sort}
+					onselect={(v) => (filters.values.sort = v)}
+				/>
+				<ViewToggle {view} onchange={setView} cls="w-full" btnCls="flex-1" />
+			</div>
 		</FilterSheet>
 
-		<div class="hidden sm:contents">
+		<div class="hidden lg:contents">
 			{#each facetGroups as g (g.k)}
 				<FacetMenu
 					label={g.label}
@@ -655,6 +659,8 @@
 			{#if showFullLife}
 				{@render fullLifeChip()}
 			{/if}
+		</div>
+		<div class="hidden sm:contents">
 			<!-- Sort is a <select>, as on every shelf (page-design: no visible
 			     "Sort:" label, it rides in aria-label), straight after the filters:
 			     search · filters · sort · view. -->

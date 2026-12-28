@@ -605,7 +605,7 @@
 			{#if data.baptism}
 				<p class="mt-3 max-w-prose text-body">
 					{c.baptism}
-					<a href={articleHref(data.baptism)} onclick={() => report('baptism')}>
+					<a class="underline" href={articleHref(data.baptism)} onclick={() => report('baptism')}>
 						{data.baptism.h1}
 						<Arrow />
 					</a>

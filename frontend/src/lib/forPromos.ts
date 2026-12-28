@@ -185,7 +185,23 @@ export const PROMO_WORDS: Record<ForLocale, { see: string; or: string; all: stri
 	}
 };
 
-/** The home page's closing line under `allLead`: what the pages offer, and
+/** The home hero's way in to the group pages: a question, a line, the groups
+ *  in HOME_HERO_GROUPS as pills and a link to all of them (`n` is
+ *  FOR_LINKS.length). */
+export const HOME_HERO_FOR: Record<ForLocale, { lead: string; line: string; all: (n: number) => string }> = {
+	en: { lead: 'Reading with others?', line: 'There’s a page for your church, group or class.', all: (n) => `All ${n}` },
+	fr: {
+		lead: 'Vous lisez avec d’autres ?',
+		line: 'Une page pour votre Église, votre groupe ou votre classe.',
+		all: (n) => `Les ${n}`
+	}
+};
+
+/** The four groups the hero names: one each for the church, the group, the
+ *  classroom and the home. */
+export const HOME_HERO_GROUPS = ['churches', 'small-groups', 'schools', 'parents'];
+
+/** The home page's "Who Ochorus is for" line under its heading: what the pages offer, and
  *  how many kinds of ministry they cover — `n` is FOR_LINKS.length, so a new
  *  group page moves the figure without an edit here. */
 export const HOME_FOR_LINE: Record<ForLocale, (n: number) => string> = {

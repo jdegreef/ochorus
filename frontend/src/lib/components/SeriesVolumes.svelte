@@ -110,7 +110,8 @@
 		width: 6.5rem;
 	}
 	.vol-num {
-		color: var(--series-accent, var(--accent));
+		/* Mixed toward the ink: a light hue (Rooted's green) was 3.3:1 as text. */
+		color: color-mix(in srgb, var(--series-accent, var(--accent)) 60%, var(--text));
 		margin-bottom: 0.125rem;
 	}
 	.vol-title {

@@ -5,14 +5,14 @@ import { readJSON, writeJSON } from './persisted';
  * How many works the home page's "Continue reading" strip shows — a device
  * preference, chosen in Settings → Reading. app.html's boot script reads the
  * same key before first paint, so the strip's held space matches what it will
- * draw; keep the key, the range (4 to 10) and the default in step with it
+ * draw; keep the key, the range (4 to 12) and the default in step with it
  * (homeBootFlag.test.ts checks).
  */
 export const CONTINUE_COUNT_KEY = 'ochorus:continue-count';
 export const MIN_CONTINUE_COUNT = 4;
 /** The most cards the strip (and its hold) can ever draw. */
-export const MAX_CONTINUE_COUNT = 10;
-export const DEFAULT_CONTINUE_COUNT = 10;
+export const MAX_CONTINUE_COUNT = 12;
+export const DEFAULT_CONTINUE_COUNT = 12;
 
 export function normalizeContinueCount(v: unknown): number {
 	return Number.isInteger(v) &&

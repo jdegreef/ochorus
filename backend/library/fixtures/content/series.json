@@ -312,6 +312,23 @@
 {
  "model": "library.series",
  "fields": {
+  "slug": "catena-commentaries",
+  "title": "The Catena Commentaries",
+  "description": "One book of the Bible at a time, read the way the Church has read it for sixteen centuries: under each verse, the great commentators speak one after another, oldest first, from Augustine and Chrysostom to Calvin, Matthew Henry, Spurgeon and Westcott. Each voice is quoted word for word from a public-domain edition, and the Scripture is the Open Word Bible. Volumes on the Psalms, Matthew, John and Romans.",
+  "sort_order": 155,
+  "audience": "adults",
+  "min_age": null,
+  "max_age": null,
+  "tagline": "Every verse, with the Church’s great commentators.",
+  "verse_text": "Since we too have so vast a cloud of witnesses all around us",
+  "verse_ref": "Hebrews 12:1",
+  "created_at": "2026-12-28T00:00:00Z",
+  "updated_at": "2026-12-28T00:00:00Z"
+ }
+},
+{
+ "model": "library.series",
+ "fields": {
   "slug": "learning-to-pray-with",
   "title": "Learning to Pray With",
   "description": "Learn to pray by walking with one great man or woman of prayer at a time. Each book follows one life from beginning to end and lets them speak in their own words, and every chapter ends with a practice for the week, a written prayer and questions for reflection or discussion.",
@@ -356,6 +373,23 @@
   "verse_ref": "Psalm 99:6",
   "created_at": "2026-12-25T00:00:00Z",
   "updated_at": "2026-12-25T00:00:00Z"
+ }
+},
+{
+ "model": "library.series",
+ "fields": {
+  "slug": "meat-for-the-believer",
+  "title": "Meat for the Believer",
+  "description": "Books for Christians who are ready for solid food. Coram Deo is about living every day before the face of God: knowing Him, meeting Him in His Word and in prayer, becoming like Christ and living for His purposes. After His Heart is about spiritual leadership in the way of Jesus, for anyone who leads God’s people, from a congregation to a family. Each chapter is full of Scripture, tells the stories of men and women of God from every century and continent, and ends with questions for reflection and one step for the week ahead.",
+  "sort_order": 190,
+  "audience": "adults",
+  "min_age": null,
+  "max_age": null,
+  "tagline": "Solid food for Christians who want to grow up in Christ.",
+  "verse_text": "Solid food, on the other hand, belongs to the mature, whose faculties have been trained by practice to tell good from evil",
+  "verse_ref": "Hebrews 5:14",
+  "created_at": "2026-12-28T00:00:00Z",
+  "updated_at": "2026-12-28T00:00:00Z"
  }
 },
 {
@@ -1143,6 +1177,212 @@
   "description": "Ochorus 编写的简短而忠实的导读，带领读者进入一位经典作者教导的核心——每章以问题和祷告结束，并引导读者去读作者本人的著作。",
   "created_at": "2026-12-05T00:00:00Z",
   "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "meat-for-the-believer"
+  ],
+  "language": "am",
+  "title": "ለአማኝ ጠንካራ ምግብ",
+  "description": "ጠንካራ ምግብ ለመመገብ ለተዘጋጁ ክርስቲያኖች የተጻፉ መጻሕፍት። «እንደ ልቡ» በኢየሱስ መንገድ ስለሚደረግ መንፈሳዊ አመራር ይናገራል፤ የእግዚአብሔርን ሕዝብ ለሚመራ ሁሉ ነው። እያንዳንዱ ምዕራፍ በቅዱሳት መጻሕፍት የተሞላ ነው፤ ከየዘመኑና ከየአህጉሩ የእግዚአብሔርን ሰዎች ታሪክ ይነግራል፤ በማሰላሰያ ጥያቄዎችና ለሳምንቱ በአንድ ተግባራዊ እርምጃ ይደመደማል።",
+  "tagline": "በክርስቶስ ማደግ ለሚፈልጉ ክርስቲያኖች ጠንካራ ምግብ።",
+  "verse_text": "ጠንካራ ምግብ ግን ለበሰሉት ነው፤ እነርሱም መልካሙን ከክፉው ለመለየት የማስተዋል ችሎታቸው በልምምድ የሰለጠነ ነው",
+  "verse_ref": "ዕብራውያን 5:14",
+  "created_at": "2026-12-28T00:00:00Z",
+  "updated_at": "2026-12-28T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "meat-for-the-believer"
+  ],
+  "language": "ar",
+  "title": "طعام صلب للمؤمن",
+  "description": "كتب للمسيحيين المستعدّين للطعام الصلب. «حسب قلبه» عن القيادة الروحية على طريق يسوع، لكلّ من يقود شعب الله. كلّ فصل مملوء بالكتاب المقدّس، ويروي قصص رجال ونساء لله من كلّ عصر وقارّة، ويختم بأسئلة للتأمّل وخطوة عملية للأسبوع.",
+  "tagline": "طعام صلب للمسيحيين الذين يريدون أن ينضجوا في المسيح.",
+  "verse_text": "أمّا الطعام الصلب فللناضجين، الذين تدرّبت حواسّهم بالممارسة على تمييز الخير من الشرّ",
+  "verse_ref": "العبرانيين 5:14",
+  "created_at": "2026-12-28T00:00:00Z",
+  "updated_at": "2026-12-28T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "meat-for-the-believer"
+  ],
+  "language": "es",
+  "title": "Alimento sólido para el creyente",
+  "description": "Libros para cristianos preparados para el alimento sólido. Conforme a Su corazón trata del liderazgo espiritual al estilo de Jesús, para todo el que guía al pueblo de Dios. Cada capítulo está lleno de Escritura, cuenta la historia de hombres y mujeres de Dios de todos los siglos y continentes, y termina con preguntas para la reflexión y un paso para la semana.",
+  "tagline": "Alimento sólido para cristianos que quieren crecer en Cristo.",
+  "verse_text": "El alimento sólido, en cambio, es para los maduros, que por la práctica tienen sus facultades entrenadas para distinguir el bien del mal",
+  "verse_ref": "Hebreos 5:14",
+  "created_at": "2026-12-28T00:00:00Z",
+  "updated_at": "2026-12-28T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "meat-for-the-believer"
+  ],
+  "language": "fr",
+  "title": "Nourriture solide pour le croyant",
+  "description": "Des livres pour les chrétiens prêts pour la nourriture solide. Coram Deo parle de vivre chaque jour devant la face de Dieu : le connaître, le rencontrer dans sa Parole et dans la prière, devenir semblable à Christ et vivre pour ses desseins. Selon Son cœur parle du leadership spirituel à la manière de Jésus, pour quiconque conduit le peuple de Dieu. Chaque chapitre est rempli d’Écriture, raconte l’histoire d’hommes et de femmes de Dieu de tous les siècles et de tous les continents, et se termine par des questions de réflexion et un pas à faire dans la semaine.",
+  "tagline": "Une nourriture solide pour les chrétiens qui veulent grandir en Christ.",
+  "verse_text": "La nourriture solide, elle, est pour les adultes, dont les facultés ont été exercées par la pratique à distinguer le bien du mal",
+  "verse_ref": "Hébreux 5:14",
+  "created_at": "2026-12-28T00:00:00Z",
+  "updated_at": "2026-12-28T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "meat-for-the-believer"
+  ],
+  "language": "hi",
+  "title": "विश्वासी के लिए ठोस भोजन",
+  "description": "उन मसीहियों के लिए पुस्तकें जो ठोस भोजन के लिए तैयार हैं। “उसके मन के अनुकूल” यीशु के मार्ग में आत्मिक अगुवाई के बारे में है, हर उस व्यक्ति के लिए जो परमेश्वर के लोगों की अगुवाई करता है। हर अध्याय पवित्रशास्त्र से भरा है, हर युग और महाद्वीप के परमेश्वर के स्त्री-पुरुषों की कहानियाँ सुनाता है, और मनन के प्रश्नों तथा सप्ताह के लिए एक कदम के साथ समाप्त होता है।",
+  "tagline": "उन मसीहियों के लिए ठोस भोजन जो मसीह में बढ़ना चाहते हैं।",
+  "verse_text": "पर ठोस भोजन परिपक्व लोगों के लिए है, जिनकी समझ अभ्यास से इतनी प्रशिक्षित हो गई है कि वे भले और बुरे में भेद कर सकें।",
+  "verse_ref": "इब्रानियों 5:14",
+  "created_at": "2026-12-28T00:00:00Z",
+  "updated_at": "2026-12-28T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "meat-for-the-believer"
+  ],
+  "language": "ja",
+  "title": "信仰者のための固い食物",
+  "description": "固い食物を受ける備えのできたクリスチャンのための本。『御心にかなう牧者』は、イエスの道に従う霊的リーダーシップについての本で、神の民を導くすべての人のためのものです。各章は聖書に満ち、あらゆる時代と大陸の神の人々の物語を語り、黙想のための問いとその週の一歩で結ばれます。",
+  "tagline": "キリストにあって成長したいクリスチャンのための固い食物。",
+  "verse_text": "これに対して、固い食べ物は、成熟した大人のものです。彼らは、使い慣れることによって感覚が訓練され、善と悪を見分けることができます",
+  "verse_ref": "ヘブル5:14",
+  "created_at": "2026-12-28T00:00:00Z",
+  "updated_at": "2026-12-28T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "meat-for-the-believer"
+  ],
+  "language": "ko",
+  "title": "믿는 이를 위한 단단한 음식",
+  "description": "단단한 음식을 먹을 준비가 된 그리스도인을 위한 책들. 『그분의 마음에 맞는 목자』는 예수님의 길을 따르는 영적 리더십에 관한 책으로, 하나님의 백성을 이끄는 모든 이를 위한 것입니다. 각 장은 성경으로 가득하고, 모든 시대와 대륙의 하나님의 사람들의 이야기를 들려주며, 묵상 질문과 한 주를 위한 한 걸음으로 끝납니다.",
+  "tagline": "그리스도 안에서 자라기를 원하는 그리스도인을 위한 단단한 음식.",
+  "verse_text": "그러나 단단한 음식은 장성한 사람들의 것입니다. 그들은 꾸준히 연습하여 선과 악을 분별하도록 감각을 훈련한 사람들입니다",
+  "verse_ref": "히브리서 5:14",
+  "created_at": "2026-12-28T00:00:00Z",
+  "updated_at": "2026-12-28T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "meat-for-the-believer"
+  ],
+  "language": "lg",
+  "title": "Emmere Enkalubo ey’Omukkiriza",
+  "description": "Ebitabo eri Abakristaayo abeetegese okulya emmere enkalubo. Ng’Omutima Gwe Bwe Gwagala kyogera ku bukulembeze obw’omwoyo mu kkubo lya Yesu, eri buli akulembera abantu ba Katonda. Buli ssuula ejjudde Ebyawandiikibwa, egera emboozi z’abasajja n’abakazi ba Katonda okuva mu buli mulembe ne buli ssemazinga, era ekomekkereza n’ebibuuzo eby’okufumiitiriza n’omutendera gumu ogw’okukola mu wiiki.",
+  "tagline": "Emmere enkalubo eri Abakristaayo abaagala okukula mu Kristo.",
+  "created_at": "2026-12-28T00:00:00Z",
+  "updated_at": "2026-12-28T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "meat-for-the-believer"
+  ],
+  "language": "pt",
+  "title": "Alimento sólido para o crente",
+  "description": "Livros para cristãos prontos para o alimento sólido. Coram Deo fala de viver cada dia diante da face de Deus: conhecê-lo, encontrá-lo em sua Palavra e na oração, tornar-se semelhante a Cristo e viver para os seus propósitos. Conforme o Seu coração fala da liderança espiritual no caminho de Jesus, para todo aquele que conduz o povo de Deus. Cada capítulo é cheio da Escritura, conta a história de homens e mulheres de Deus de todos os séculos e continentes, e termina com perguntas para reflexão e um passo para a semana.",
+  "tagline": "Alimento sólido para cristãos que querem crescer em Cristo.",
+  "verse_text": "O alimento sólido, por outro lado, é para os maduros, que pela prática têm as faculdades treinadas para distinguir o bem do mal",
+  "verse_ref": "Hebreus 5:14",
+  "created_at": "2026-12-28T00:00:00Z",
+  "updated_at": "2026-12-28T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "meat-for-the-believer"
+  ],
+  "language": "ru",
+  "title": "Твёрдая пища для верующего",
+  "description": "Книги для христиан, готовых к твёрдой пище. «По Его сердцу» — о духовном руководстве на пути Иисуса, для всех, кто ведёт Божий народ. Каждая глава полна Писания, рассказывает о мужчинах и женщинах Божьих всех веков и континентов и заканчивается вопросами для размышления и одним шагом на неделю.",
+  "tagline": "Твёрдая пища для христиан, которые хотят возрастать во Христе.",
+  "verse_text": "А твёрдая пища — для зрелых, у которых способность суждения навыком приучена отличать добро от зла",
+  "verse_ref": "Евреям 5:14",
+  "created_at": "2026-12-28T00:00:00Z",
+  "updated_at": "2026-12-28T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "meat-for-the-believer"
+  ],
+  "language": "sw",
+  "title": "Chakula Kigumu kwa Mwamini",
+  "description": "Vitabu kwa Wakristo walio tayari kwa chakula kigumu. Coram Deo kinahusu kuishi kila siku mbele za uso wa Mungu: kumjua, kukutana naye katika Neno lake na katika maombi, kufanana na Kristo na kuishi kwa ajili ya makusudi yake. Wanaoupendeza Moyo Wake kinahusu uongozi wa kiroho katika njia ya Yesu, kwa kila anayeongoza watu wa Mungu. Kila sura imejaa Maandiko, inasimulia habari za wanaume na wanawake wa Mungu wa kila karne na bara, na inamalizia kwa maswali ya kutafakari na hatua moja ya juma.",
+  "tagline": "Chakula kigumu kwa Wakristo wanaotaka kukua katika Kristo.",
+  "verse_text": "Chakula kigumu, kwa upande mwingine, ni cha watu wakomavu, ambao uwezo wao wa kutambua umefunzwa kwa mazoezi ili kutofautisha jema na baya",
+  "verse_ref": "Waebrania 5:14",
+  "created_at": "2026-12-28T00:00:00Z",
+  "updated_at": "2026-12-28T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "meat-for-the-believer"
+  ],
+  "language": "uk",
+  "title": "Тверда їжа для віруючого",
+  "description": "Книги для християн, готових до твердої їжі. «До вподоби Його серцю» — про духовне лідерство на шляху Ісуса, для кожного, хто веде Божий народ. Кожен розділ сповнений Писання, розповідає про чоловіків і жінок Божих усіх століть і континентів і завершується питаннями для роздумів і одним кроком на тиждень.",
+  "tagline": "Тверда їжа для християн, які хочуть зростати в Христі.",
+  "verse_text": "А тверда їжа — для зрілих, чиї чуття вправою натреновані відрізняти добро від зла",
+  "verse_ref": "Євреям 5:14",
+  "created_at": "2026-12-28T00:00:00Z",
+  "updated_at": "2026-12-28T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "meat-for-the-believer"
+  ],
+  "language": "vi",
+  "title": "Thức ăn đặc cho người tin",
+  "description": "Những cuốn sách cho Cơ Đốc nhân đã sẵn sàng cho thức ăn đặc. Theo Lòng Ngài nói về sự lãnh đạo thuộc linh theo đường lối của Chúa Giê-xu, cho bất cứ ai dẫn dắt dân sự Đức Chúa Trời. Mỗi chương đầy dẫy Kinh Thánh, kể câu chuyện về những người nam và người nữ của Đức Chúa Trời ở mọi thời đại và mọi châu lục, và kết thúc bằng các câu hỏi suy ngẫm cùng một bước cho tuần lễ.",
+  "tagline": "Thức ăn đặc cho Cơ Đốc nhân muốn lớn lên trong Đấng Christ.",
+  "verse_text": "Còn thức ăn đặc là dành cho người trưởng thành, là những người nhờ thực hành mà khả năng nhận biết đã được rèn luyện để phân biệt điều thiện với điều ác",
+  "verse_ref": "Hê-bơ-rơ 5:14",
+  "created_at": "2026-12-28T00:00:00Z",
+  "updated_at": "2026-12-28T00:00:00Z"
  }
 },
 {

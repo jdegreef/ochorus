@@ -103,10 +103,12 @@
   "source_type": "ai_translation",
   "source_url": "",
   "attribution": "© James DeGreef and Ochorus። የOchorus ኦሪጅናል መጽሐፍ፤ በነጻ ለማንበብና ለማጋራት የቀረበ። የመጽሐፍ ቅዱስ ጥቅሶች የተወሰዱት ለሕዝብ ይዞታ (CC0) ከተሰጠው ከክፍት ቃል መጽሐፍ ቅዱስ (OWB)፣ ሚዛናዊ እትም፣ የአማርኛ ትርጉም ነው።",
-  "cover_url": "/covers/art/after-his-heart.jpg",
+  "cover_url": "/covers/am/after-his-heart.jpg",
   "pdf_url": "",
   "cover_color": "",
-  "series": null,
+  "series": [
+   "meat-for-the-believer"
+  ],
   "series_position": null,
   "sort_order": 355,
   "is_published": true,

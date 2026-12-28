@@ -75,6 +75,7 @@
 	}
 	.excerpt {
 		margin: 0;
+		max-width: 75ch;
 		font-size: var(--fs-small);
 		line-height: 1.6;
 		color: var(--color-text);

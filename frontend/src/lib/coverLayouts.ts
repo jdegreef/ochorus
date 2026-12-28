@@ -53,7 +53,8 @@ export const COVER_LAYOUT_IDS = [
 	'notebook', // Real Questions: a ruled notebook page with tape
 	'chain', // The Golden Chain: a gold chain down a leather-dark ground
 	'spine', // A Cloud of Praying Witnesses: a coloured spine and ribbon (2026-12-07)
-	'papercut' // Learning to Pray With: a two-tone paper cut (2026-12-06)
+	'papercut', // Learning to Pray With: a two-tone paper cut (2026-12-06)
+	'interlace' // The Catena Commentaries: a woven border and an emblem (2026-12-28)
 ] as const;
 
 export type CoverLayoutId = (typeof COVER_LAYOUT_IDS)[number];
@@ -327,6 +328,9 @@ export const BOOK_LAYOUT: Record<string, CoverLayout | null> = {
 	'brave-for-god-2': { layout: 'poster', hue: 'sage' },
 	'brave-for-god-3': { layout: 'poster', hue: 'indigo' },
 	'brave-for-god-4': { layout: 'poster', hue: 'slate' },
+	// A Lamp For The Road (2026-12-28): a standalone Original drawn as a travel
+	// poster in the Brave for God manner, the founder's pick of thirty mockups.
+	'a-lamp-for-the-road': { layout: 'poster', hue: 'teal' },
 	// The second set (2026-12). Each series' colour is in its ground and its
 	// inks are fixed in cover-type.css, so the hue slot only keeps neighbours
 	// apart for the fallback plate.
@@ -390,7 +394,13 @@ export const BOOK_LAYOUT: Record<string, CoverLayout | null> = {
 	'learning-to-pray-with-susanna-wesley': { layout: 'papercut', hue: 'mauve' },
 	'learning-to-pray-with-e-m-bounds': { layout: 'papercut', hue: 'teal' },
 	'learning-to-pray-with-praying-hyde': { layout: 'papercut', hue: 'ochre' },
-	'learning-to-pray-with-mary-slessor': { layout: 'papercut', hue: 'slate' }
+	'learning-to-pray-with-mary-slessor': { layout: 'papercut', hue: 'slate' },
+	// The Catena Commentaries (2026-12-28): each volume's colour is in its
+	// ground; its slot picks the matching ink in cover-type.css.
+	'catena-on-the-psalms': { layout: 'interlace', hue: 'mauve' },
+	'catena-on-matthew': { layout: 'interlace', hue: 'sage' },
+	'catena-on-john': { layout: 'interlace', hue: 'navy' },
+	'catena-on-romans': { layout: 'interlace', hue: 'oxblood' }
 };
 
 /**
@@ -493,6 +503,9 @@ export const INK_DARK: ReadonlySet<string> = new Set([
 	// Picked by the founder from ten warm proofs (2026-11-01): Van Gogh, a wheat field
 	// lit behind the title (`curated_art.Artwork.glow`) so the type reads dark.
 	'faithful-with-little',
+	// Gareth Evans: the photograph bright under a cream mist at the top, like
+	// the Amazon edition (founder, 2026-12-28; `designed_covers.Ground.mist`).
+	'the-key-in-my-hand',
 	// The Open Word Bible books: a pale leaf with each book named low on it in
 	// Hebrew or Greek (scripts/original_grounds/scripture.py).
 	...OPEN_WORD_BIBLE
@@ -574,7 +587,8 @@ export const DRAWN_GROUND_LAYOUTS: ReadonlySet<CoverLayoutId> = new Set<CoverLay
 	'notebook',
 	'chain',
 	'spine',
-	'papercut'
+	'papercut',
+	'interlace'
 ]);
 
 /**

@@ -1,0 +1,13 @@
+{
+ "why": "Italics set tight against the next word, or starting a letter late: the space or letter restored (screen-size review, December 2026). Each pair occurs once.",
+ "replacements": [
+  [
+   "<i>anima</i>may",
+   "<i>anima</i> may"
+  ],
+  [
+   "<i>hear</i>the law",
+   "<i>hear</i> the law"
+  ]
+ ]
+}

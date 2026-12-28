@@ -103,10 +103,12 @@
   "source_type": "ai_translation",
   "source_url": "",
   "attribution": "© James DeGreef and Ochorus. Ochorus 오리지널로, 누구나 무료로 읽고 나눌 수 있습니다. 이 책의 성경 인용은 퍼블릭 도메인(CC0)으로 공개된 Open Word Bible (OWB)(열린말씀성경) 균형판에서 가져왔습니다.",
-  "cover_url": "/covers/art/after-his-heart.jpg",
+  "cover_url": "/covers/ko/after-his-heart.jpg",
   "pdf_url": "",
   "cover_color": "",
-  "series": null,
+  "series": [
+   "meat-for-the-believer"
+  ],
   "series_position": null,
   "sort_order": 355,
   "is_published": true,

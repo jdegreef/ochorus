@@ -44,7 +44,7 @@
 	import { readingMinutes } from '#lib/reading.ts';
 	import { pager } from '#lib/paging.svelte.ts';
 	import ShowMore from '#lib/components/ShowMore.svelte';
-	import { groupBySeries, seriesAmong } from '#lib/series.ts';
+	import { groupBySeries } from '#lib/series.ts';
 	import { browseRows } from '#lib/browseRows.ts';
 	import { collapseEditions, editionFamilies } from '#lib/edition.ts';
 	import { BIBLE_PATH, bibleBrowseRow, shelfSplit } from '#lib/bible.ts';
@@ -158,12 +158,6 @@
 		);
 		return { ...first, title: t('nav.bible'), subtitle: '', series: null, series_position: null };
 	});
-	/** The unfiltered shelf, one slot per card — what "N books", the "All N
-	 *  books" tab and "of y" count; the Bible's pinned row is one more. */
-	const slots = $derived(fold(classics));
-	const slotCount = $derived(slots.length + (biblePin ? 1 : 0));
-	/** Every edition on the unfiltered shelf, the Bible again as one. */
-	const editionCount = $derived(classics.length + (biblePin ? 1 : 0));
 	// The query, the topic and the length narrow the shelf; `shelf` picks the view.
 	const searching = $derived(
 		!!(filters.values.q.trim() || filters.values.topic || filters.values.len)
@@ -297,10 +291,6 @@
 	// By series: a section per series (see groupBySeries). Unlike authors, a
 	// series is several books by definition, so a section each never leaves a
 	// heading over a lone card.
-	// The Book Series rail: every series on the open shelf; under any filter,
-	// the series among the books it leaves — so For Young Readers leads with its
-	// four series, and a search for "rooted" with Rooted.
-	const railSeries = $derived(searching ? seriesAmong(series, filtered) : series);
 
 	const seriesGroups = $derived(
 		activeGroup === 'series' ? groupBySeries(sorted, series.map((s) => s.slug)) : null
@@ -373,9 +363,9 @@
 
 <!-- Book Series — books written to be read together. A rail of the index's
      own cards (without their descriptions), so the reader meets on /series
-     the card they tapped here. Under the Browse rows, and above the grid. -->
+     the card they tapped here. Under the Browse rows. -->
 {#snippet seriesRail()}
-	{#if railSeries.length}
+	{#if series.length}
 		<section class="mb-8">
 			<div class="flex items-baseline justify-between gap-3">
 				<h2 class="section-label">{t('nav.series')}</h2>
@@ -385,8 +375,8 @@
 			</div>
 			<!-- pt/pb leave room for the cards' hover lift and shadow, which the
 			     rail's overflow would otherwise clip. -->
-			<div class="cover-rail flex gap-4 pt-1 pb-2" use:scrollEdges>
-				{#each railSeries as s (s.slug)}
+			<div class="cover-rail flex items-start gap-4 pt-1 pb-2" use:scrollEdges>
+				{#each series as s (s.slug)}
 					<div class="grid w-64 shrink-0">
 						<SeriesCard series={s} compact />
 					</div>
@@ -404,13 +394,11 @@
 <div class="page-col px-5 py-10" style="--pinned-offset: calc(var(--appnav-h, 0px) + {pinnedH}px)">
 	<PageHeader title={t('nav.books')} tagline={t('books.tagline')} meta={books.length ? bookCounts : undefined} />
 	{#snippet bookCounts()}
-		<!-- Works, as the grid shows them; and, where young-reader editions fold
-		     into their full texts, every edition too, so neither number hides. -->
-		{i18n.count(slotCount, 'common.bookOne', 'common.bookMany')}
-		{#if slotCount < editionCount}
-			<span class="sep" aria-hidden="true">·</span>
-			{t('books.editionsCount').replace('%n%', String(editionCount))}
-		{/if}
+		<!-- The library's one book count, the home page's and the footer's:
+		     every book here, the Bible's 66 and each young-reader edition too.
+		     The grid's folded cards were a second and third number (384, 435)
+		     beside it, and a reader had no way to square them. -->
+		{i18n.count(books.length, 'common.bookOne', 'common.bookMany')}
 		<!-- No author count: its own (book writers, the imprint among them) ran
 		     beside the library's on the home page and the A–Z as a second,
 		     smaller number. The library has one, `countWriters`. No series link
@@ -421,7 +409,7 @@
 	<LibraryTabs
 		current="books"
 		series={series.length > 0}
-		browse={hasBrowse ? { count: slotCount, all: showAll } : undefined}
+		browse={hasBrowse ? { all: showAll } : undefined}
 	/>
 
 	{#if loadError}
@@ -504,8 +492,8 @@
 			</div>
 			{@render seriesRail()}
 		{:else}
-			{@render seriesRail()}
-
+			<!-- No Book Series rail here: it has its own tab above, and on a phone
+			     it held the filter and the first book off the first screen. -->
 			<!-- Controls: search · sort · ONE Filters button · view (design
 			     review #15), pinned under the app nav (FilterBar) so a reader deep
 			     in the shelf can refine without scrolling back up. One line at

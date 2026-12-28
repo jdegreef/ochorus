@@ -51,12 +51,13 @@ describe('the layout publishes the nav height as a fact', () => {
 	it('reports 0 only when the nav is genuinely not rendered', () => {
 		// The reading surfaces and focus mode draw no nav (design #7: one slim
 		// reader bar, no site chrome), so 0 — or, in the phone app, the status
-		// strip's --safe-top — is the truth there. Before the nav is measured (a
+		// strip's --safe-top — is the truth there, as it is on a phone held
+		// sideways, where the bar scrolls away with the page. Before the nav is measured (a
 		// prerendered browse page) it is left unset, so app.css's per-breakpoint
 		// estimate on .app-root holds — never a stand-in 0.
 		const src = read(LAYOUT);
 		expect(src).toMatch(
-			/!siteChrome \? '--appnav-h: var\(--safe-top, 0px\); ' : navH \? `--appnav-h: \$\{navH\}px; ` : ''/
+			/!siteChrome \|\| shortTouch\.matches \? '--appnav-h: var\(--safe-top, 0px\); ' : navH \? `--appnav-h: \$\{navH\}px; ` : ''/
 		);
 		expect(src).toMatch(/style="[^"]*\{appnavH\}/);
 	});
@@ -157,7 +158,7 @@ describe('a Reader under the sticky app nav clears it', () => {
 		const src = read('routes/authors/[slug]/+page.svelte');
 		expect(src).not.toMatch(/headerOffset=\{0\}/);
 		expect(src).toMatch(/readerUi\.navHeight/);
-		expect(read(LAYOUT)).toMatch(/readerUi\.navHeight = navH/);
+		expect(read(LAYOUT)).toMatch(/readerUi\.navHeight = shortTouch\.matches \? 0 : navH/);
 	});
 });
 

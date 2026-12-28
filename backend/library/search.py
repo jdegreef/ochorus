@@ -137,6 +137,32 @@ CAPS = {
     "sermon": 6,
 }
 
+# The kinds that name a place rather than quote a passage, and how many of each
+# the merged list always keeps. The passages (up to 26) could otherwise push out
+# all but one of three matching topics.
+KEEP_KINDS = ("author", "book", "topic", "plan", "article")
+KEEP_EACH = 3
+
+
+def _cap(hits: list[dict]) -> list[dict]:
+    """The first ``MAX_RESULTS`` of a ranked list, order kept, never dropping one
+    of a named kind's first ``KEEP_EACH``."""
+    if len(hits) <= MAX_RESULTS:
+        return hits
+    seen: dict[str, int] = {}
+    keep = set()
+    for i, hit in enumerate(hits):
+        kind = hit["type"]
+        seen[kind] = seen.get(kind, 0) + 1
+        if kind in KEEP_KINDS and seen[kind] <= KEEP_EACH:
+            keep.add(i)
+    for i in range(len(hits)):
+        if len(keep) >= MAX_RESULTS:
+            break
+        keep.add(i)
+    return [hits[i] for i in sorted(keep)]
+
+
 # How many matches of one type a "show more" page returns.
 PAGE_SIZE = 20
 
@@ -962,7 +988,7 @@ def _search_postgres(ctx, qs):
         pairs += passages("sermon", _sermon_hit, "sort_order")
 
     pairs.sort(key=lambda pair: pair[0], reverse=True)
-    return [hit for _, hit in pairs[:MAX_RESULTS]]
+    return _cap([hit for _, hit in pairs])
 
 
 # --- Substring search (SQLite dev, and SUBSTRING_LANGUAGES) ---------------------

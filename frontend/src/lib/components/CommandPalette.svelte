@@ -386,7 +386,7 @@
 										{it.label}
 									</span>
 									<span class="min-w-0 flex-1">
-										<span class="block truncate text-body text-text">{it.title}</span>
+										<span class="line-clamp-2 text-body text-text">{it.title}</span>
 										{#if it.meta}<span class="block truncate text-small text-muted">{it.meta}</span>{/if}
 									</span>
 								</a>

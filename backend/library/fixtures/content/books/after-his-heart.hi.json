@@ -103,10 +103,12 @@
   "source_type": "ai_translation",
   "source_url": "",
   "attribution": "© James DeGreef और Ochorus। एक Ochorus Original, पढ़ने और बाँटने के लिए निःशुल्क। पवित्रशास्त्र के उद्धरण Open Word Bible (OWB) (ओपन वर्ड बाइबल), Balanced संस्करण से लिए गए हैं, जो सार्वजनिक क्षेत्र को समर्पित है (CC0)।",
-  "cover_url": "/covers/art/after-his-heart.jpg",
+  "cover_url": "/covers/hi/after-his-heart.jpg",
   "pdf_url": "",
   "cover_color": "",
-  "series": null,
+  "series": [
+   "meat-for-the-believer"
+  ],
   "series_position": null,
   "sort_order": 355,
   "is_published": true,

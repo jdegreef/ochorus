@@ -1,4 +1,4 @@
-import { allProgress } from './progress';
+import { resumableProgress } from './progress';
 import { resumeBookOf, type ResumeBook } from './resumeItems';
 import { cachedResumeBooks, currentBookSlug, knownAbsent, libraryBooks } from './resumeBooks';
 import { workSlugKey } from './reading-schema';
@@ -33,7 +33,7 @@ class CurrentBook {
 	refresh() {
 		const lang = getLang();
 		const generation = ++this.#generation;
-		const progress = allProgress();
+		const progress = resumableProgress();
 		const slug = currentBookSlug(knownAbsent(lang), progress);
 		this.key = slug ? workSlugKey('book', slug) : undefined;
 		// What is shown stays only while it is still the current book, in this

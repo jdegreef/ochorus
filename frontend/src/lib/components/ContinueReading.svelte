@@ -28,7 +28,7 @@
 		unfinishedBookSlugs
 	} from '#lib/resumeBooks.ts';
 	import { isFinishedNow, workSlugKey } from '#lib/reading-schema.ts';
-	import { allProgress } from '#lib/progress.ts';
+	import { resumableProgress } from '#lib/progress.ts';
 	import { buildResumeItems, type ResumeItem } from '#lib/resumeItems.ts';
 	import { getLang } from '#lib/lang.svelte.ts';
 	import { i18n } from '#lib/i18n.svelte.ts';
@@ -83,7 +83,7 @@
 	let absent = $state<Set<string>>(new Set());
 
 	function fetchListsIfNeeded() {
-		const progress = allProgress();
+		const progress = resumableProgress();
 		const lang = getLang();
 		absent = knownAbsent(lang);
 		if (unfinishedBookSlugs(progress).length) {
@@ -143,7 +143,7 @@
 			return drawable.slice(0, limit).map((item) => ({ key: item.key, item }));
 		}
 		const byKey = new Map(drawable.map((i) => [i.key, i]));
-		return allProgress()
+		return resumableProgress()
 			.filter((p) => !isFinishedNow(p) && (p.kind === 'book' || p.kind === 'sermon'))
 			.map((p) => ({ kind: p.kind as 'book' | 'sermon', key: workSlugKey(p.kind, p.slug) }))
 			.filter(({ key }) => !absent.has(key) && key !== exclude)
@@ -190,7 +190,7 @@
 
 <style>
 	/* The hold shows the boot flag's count of cards (see `hold` above); the
-	   flag is at most MAX_CONTINUE_COUNT, so ten placeholders cover it. */
+	   flag is at most MAX_CONTINUE_COUNT, so twelve placeholders cover it. */
 	:global(html[data-home-cards='0']) .cr-hold,
 	:global(html[data-home-cards='1']) .cr-hold-cards > :global(:nth-child(n + 2)),
 	:global(html[data-home-cards='2']) .cr-hold-cards > :global(:nth-child(n + 3)),
@@ -200,7 +200,9 @@
 	:global(html[data-home-cards='6']) .cr-hold-cards > :global(:nth-child(n + 7)),
 	:global(html[data-home-cards='7']) .cr-hold-cards > :global(:nth-child(n + 8)),
 	:global(html[data-home-cards='8']) .cr-hold-cards > :global(:nth-child(n + 9)),
-	:global(html[data-home-cards='9']) .cr-hold-cards > :global(:nth-child(n + 10)) {
+	:global(html[data-home-cards='9']) .cr-hold-cards > :global(:nth-child(n + 10)),
+	:global(html[data-home-cards='10']) .cr-hold-cards > :global(:nth-child(n + 11)),
+	:global(html[data-home-cards='11']) .cr-hold-cards > :global(:nth-child(n + 12)) {
 		display: none;
 	}
 </style>

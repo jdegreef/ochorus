@@ -40,10 +40,11 @@
 	// the site's most-crawled pages.
 	const hreflang = hreflangAll('/books');
 
-	// Every listed book as a plain link, so the hub reaches the whole library
-	// and not only the shelf's first page (AzIndex).
+	// Every book as a plain link, the Bible's too, so the hub reaches the whole
+	// library and not only the shelf's first page (AzIndex), and its count is
+	// the page's own.
 	const azItems = $derived(
-		listed.map((b) => ({
+		books.map((b) => ({
 			href: localizeHref(`/books/${b.slug}`),
 			title: b.title,
 			byline: b.author.name

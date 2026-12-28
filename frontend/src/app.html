@@ -133,7 +133,7 @@
 					// ContinueReading's slots (unfinished books and sermons, less
 					// those this language's last lists lacked — $lib/resumeBooks, at
 					// its SCHEMA — at most the reader's Settings count, $lib/continueCount
-					// at its key: 4 to 10, default 10), and
+					// at its key: 4 to 12, default 12), and
 					// whether ReadingNudge shows (any reading day), with a streak
 					// (read today or yesterday) and read today. The language is the
 					// URL's: Paraglide routes by prefix.
@@ -141,13 +141,16 @@
 					var lm = /^\/([a-z]{2,3})(\/|$)/.exec(location.pathname);
 					var rb = JSON.parse(localStorage.getItem('ochorus:resume-books') || '{}') || {};
 					var ab = ((rb.schema === 3 && rb.absent) || {})[lm ? lm[1] : 'en'] || [];
+					// Works taken out of Continue reading and not opened since
+					// ($lib/progress resumableProgress) hold no slot either.
+					var rm = JSON.parse(localStorage.getItem('ochorus:continue-removed') || '{}') || {};
 					// The newest of those that is a book (a bare key) is the book the
 					// reader is in ($lib/resumeBooks currentBookSlug): HomeResume
 					// shows it in the hero's place (design #10) and the strip leaves
 					// it out, so it is not one of the strip's slots.
 					var n = 0, cur = '', curAt = -1;
 					for (var k in pr)
-						if (pr[k] && pr[k].finished_at == null && !/^(bio|article):/.test(k) && ab.indexOf(k) < 0) {
+						if (pr[k] && pr[k].finished_at == null && !/^(bio|article):/.test(k) && ab.indexOf(k) < 0 && !(rm[k] != null && (pr[k].at || 0) <= rm[k])) {
 							n++;
 							if (k.indexOf(':') < 0 && (pr[k].at || 0) > curAt) {
 								cur = k;
@@ -170,8 +173,8 @@
 					}
 					if (cur || n || nudge) {
 						de.setAttribute('data-home-for', 'reader');
-						var cc = JSON.parse(localStorage.getItem('ochorus:continue-count') || '10');
-						if (typeof cc !== 'number' || !(cc % 1 === 0 && cc >= 4 && cc <= 10)) cc = 10;
+						var cc = JSON.parse(localStorage.getItem('ochorus:continue-count') || '12');
+						if (typeof cc !== 'number' || !(cc % 1 === 0 && cc >= 4 && cc <= 12)) cc = 12;
 						de.setAttribute('data-home-cards', String(Math.min(n, cc)));
 						if (nudge) de.setAttribute('data-home-nudge', nudge);
 					}
@@ -223,6 +226,21 @@
 		%sveltekit.head%
 	</head>
 	<body data-sveltekit-preload-data="hover">
+		<!-- A page drawn only in the browser (Settings, Notebook, Bookshelf, sign-in,
+		     a missing page) arrives with an empty body and no stylesheet: one or
+		     two blank seconds. This frame, the header's bar and a few quiet lines,
+		     stands there until the app draws. Never on a prerendered page. -->
+		<style>
+			.boot-frame { display: none; }
+			body:not(:has(.app-root)) > .boot-frame { display: block; position: fixed; inset: 0; background: #faf6ef; color: #6b5f4c; }
+			html[data-theme='dark'] body > .boot-frame { background: #16130f; color: #b8ad9a; }
+			html[data-theme='sepia'] body > .boot-frame { background: #f4ecd8; }
+			.boot-frame i { display: block; height: 1rem; margin: 1.25rem auto 0; width: min(40rem, 100% - 2.5rem); border-radius: 0.375rem; background: currentColor; opacity: 0.12; }
+			.boot-frame i:first-child { width: 100%; height: 4rem; margin: 0 0 3rem; border-radius: 0; opacity: 0.08; }
+			.boot-frame i:nth-child(2) { height: 2.25rem; }
+			@media print { .boot-frame { display: none !important; } }
+		</style>
+		<div class="boot-frame" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
 		<div style="display: contents">%sveltekit.body%</div>
 	</body>
 </html>

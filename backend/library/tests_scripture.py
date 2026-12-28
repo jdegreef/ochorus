@@ -80,6 +80,11 @@ class ScriptureTests(TestCase):
             ("II.Cor. ii. 14", "2 Corinthians 2:14"),
             ("I. Sam. xv. 22", "1 Samuel 15:22"),
             ("i. John 1:9", "1 John 1:9"),
+            # The number set tight against its book, and the short "Jn".
+            ("1John iii. 16", "1 John 3:16"),
+            ("1Cor 13:4", "1 Corinthians 13:4"),
+            ("1 Jn 3:16", "1 John 3:16"),
+            ("1Jn. 4:8", "1 John 4:8"),
             ("Gen1:3", "Genesis 1:3"),
             ("Ro15:5", "Romans 15:5"),
             # An outline numeral before a verse 3 John lacks: the Gospel.
@@ -97,6 +102,15 @@ class ScriptureTests(TestCase):
         # No space after the period, as typeset in some editions.
         out = annotate_references("<p>A new creature (II.Cor. v. 17).</p>")
         self.assertIn('data-ref="II.Cor. v. 17"', out)
+
+    def test_annotate_keeps_a_tight_number_in_the_reference(self):
+        from library.scripture import annotate_references
+
+        for ref in ("1John iii. 16", "1Peter 3:15"):
+            out = annotate_references(f"<p>Love laid down ({ref}).</p>")
+            self.assertIn(f'data-ref="{ref}"', out)
+        # A note's number before a book that takes none is left outside.
+        self.assertNotIn('data-ref="2Luke', annotate_references("<p>See 2Luke 3:4.</p>"))
 
     def test_a_verse_no_bundled_bible_prints_is_flagged_omitted(self):
         res = self.client.get("/api/library/scripture/?ref=Matthew 17:21")

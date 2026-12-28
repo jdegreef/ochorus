@@ -225,7 +225,7 @@
    "space-before-punct": 4
   },
   "godliness": {
-   "space-before-punct": 9
+   "space-before-punct": 6
   },
   "gods-way-of-peace": {
    "orphan-close-quote": 7
@@ -307,9 +307,6 @@
   },
   "jeremiah": {
    "orphan-close-quote": 2
-  },
-  "jesus-himself-2": {
-   "space-before-punct": 2
   },
   "john-ploughmans-pictures": {
    "word-fusion": 2

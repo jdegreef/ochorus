@@ -174,7 +174,7 @@
 								</span>
 							{/if}
 							<span class="mt-3 inline-block text-small font-semibold text-accent">
-								{t('book.beginReading')} <Arrow />
+								{t('book.beginReading')}&nbsp;<Arrow />
 							</span>
 						</span>
 					</a>
@@ -227,7 +227,7 @@
 									</span>
 									{#if s.book.word_count}
 										<span class="block text-small text-accent">
-											{readingTime(s.book.word_count)} <Arrow />
+											{readingTime(s.book.word_count)}&nbsp;<Arrow />
 										</span>
 									{/if}
 								</span>
@@ -297,7 +297,7 @@
 											{t('originals.startSeries').replace(
 												'%n%',
 												volumeNumeral(s.books[0].series_position, lang.current) ?? '1'
-											)} <Arrow />
+											)}&nbsp;<Arrow />
 										</a>
 									</div>
 									<ol class="series-covers">
@@ -322,7 +322,7 @@
 														+{s.books.length - shown.length}
 													</span>
 													<span class="text-small font-semibold text-accent">
-														{t('articles.seeAll').replace('%n%', String(s.books.length))} <Arrow />
+														{t('articles.seeAll').replace('%n%', String(s.books.length))}&nbsp;<Arrow />
 													</span>
 												</a>
 											</li>

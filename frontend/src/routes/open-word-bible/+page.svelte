@@ -341,7 +341,7 @@
 				<span>{say(COPY.publicDomain)}</span>
 			</p>
 			<div class="mt-6 flex flex-wrap gap-3">
-				<a class="btn btn-primary" href={localizeHref(`${BIBLE_PATH}/`)}>{say(COPY.readBible)} <Arrow /></a>
+				<a class="btn btn-primary" href={localizeHref(`${BIBLE_PATH}/`)}>{say(COPY.readBible)}&nbsp;<Arrow /></a>
 				<a class="btn btn-ghost" href={OWB_URL} rel="external noopener">
 					{say(COPY.visit)} <span aria-hidden="true">↗</span>
 				</a>
@@ -459,21 +459,21 @@
 				<a class="here-card card-lift" href={localizeHref(`${BIBLE_PATH}/`)}>
 					<span class="font-display text-body font-semibold text-text">{say(COPY.everyBook)}</span>
 					<span class="mt-1 block text-small text-muted">{say(COPY.everyBookText)}</span>
-					<span class="mt-2 block text-small font-semibold text-accent">{t('nav.bible')} <Arrow /></span>
+					<span class="mt-2 block text-small font-semibold text-accent">{t('nav.bible')}&nbsp;<Arrow /></span>
 				</a>
 			</li>
 			<li>
 				<a class="here-card card-lift" href={localizeHref(`/series/${BIBLE_SERIES}/`)}>
 					<span class="font-display text-body font-semibold text-text">{say(COPY.through)}</span>
 					<span class="mt-1 block text-small text-muted">{say(COPY.throughText)}</span>
-					<span class="mt-2 block text-small font-semibold text-accent">{t('bible.inOrder')} <Arrow /></span>
+					<span class="mt-2 block text-small font-semibold text-accent">{t('bible.inOrder')}&nbsp;<Arrow /></span>
 				</a>
 			</li>
 			<li>
 				<a class="here-card card-lift" href={localizeHref('/plans/')}>
 					<span class="font-display text-body font-semibold text-text">{say(COPY.daily)}</span>
 					<span class="mt-1 block text-small text-muted">{say(COPY.dailyText)}</span>
-					<span class="mt-2 block text-small font-semibold text-accent">{say(COPY.plansLink)} <Arrow /></span>
+					<span class="mt-2 block text-small font-semibold text-accent">{say(COPY.plansLink)}&nbsp;<Arrow /></span>
 				</a>
 			</li>
 			<li>

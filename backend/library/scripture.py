@@ -148,7 +148,13 @@ _ROMAN = r"(?=[ivxlc])c?(?:xc|xl|l?x{0,3})(?:ix|iv|v?i{0,3})"
 # "I. John iv. 17" and "II. Cor. v. 17": older prose puts a period after the
 # roman numeral, and without it here the candidate started at "John" — the
 # Gospel's verse, shown with full confidence (see `_numbered_prefix`).
-_BOOK_PREFIX = r"(?:(?:[1-3](?:st|nd|rd)?|I{1,3}|First|Second|Third)\s+|I{1,3}\.\s*)?"
+# "1John iii. 16" and "1Cor 13:4": the digit set tight against its book, only
+# where the book is one that takes a number (a footnote's "2Luke" is not).
+_GLUED_NUMBER = r"[1-3](?=(?:Sam|Ki|Kgs|Chr|Cor|Th|Tim|Pet|Jn|Jo?hn)[a-z]*\b)"
+_BOOK_PREFIX = (
+    r"(?:(?:[1-3](?:st|nd|rd)?|I{1,3}|First|Second|Third)\s+|I{1,3}\.\s*"
+    rf"|{_GLUED_NUMBER})?"
+)
 # The books that take one. A "Book c." followed by "1 Corinthians" is a LIST of
 # citations ("Romans 8. 1 Corinthians 13"), not the verse "Romans 8:1".
 _NUMBERED = "|".join(
@@ -211,12 +217,19 @@ _ROMAN_PREFIX = re.compile(r"\b(I{1,3}|i{1,3})\.\s*(?=[A-Z])")
 _ROMAN_VALUE = {"i": "1", "ii": "2", "iii": "3"}
 
 
-def _numbered_prefix(text: str) -> str:
-    """``text`` with "I. John" spelled "1 John" (likewise II., III.)."""
-    if "." not in text:
-        return text
-    return _ROMAN_PREFIX.sub(lambda m: _ROMAN_VALUE[m.group(1).lower()] + " ", text)
+# pythonbible reads neither "1John" nor "1 Jn", and then finds "John" (or
+# nothing): "1John iii. 16" opened the Gospel's John 3:16.
+_GLUED_PREFIX = re.compile(rf"\b({_GLUED_NUMBER})")
+_NUMBERED_JN = re.compile(r"\b([1-3]|I{1,3}) Jn\b\.?\s*(?=\d|[ivxlc]+\b)")
 
+
+def _numbered_prefix(text: str) -> str:
+    """``text`` with "I. John", "1John" and "1 Jn" spelled "1 John" (likewise
+    the other numbered books)."""
+    if "." in text:
+        text = _ROMAN_PREFIX.sub(lambda m: _ROMAN_VALUE[m.group(1).lower()] + " ", text)
+    text = _GLUED_PREFIX.sub(r"\1 ", text)
+    return _NUMBERED_JN.sub(r"\1 John ", text)
 
 
 # ~8k distinct candidates corpus-wide; 4096 thrashed (23% hits), so this needs

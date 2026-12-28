@@ -1,4 +1,4 @@
-import { allProgress } from './progress';
+import { allProgress, resumableProgress } from './progress';
 import { chapterPath } from './editionHref';
 import { isFinishedNow, resumeOrderOf, workSlugKey } from './reading-schema';
 import { workPercent } from './reading';
@@ -67,7 +67,7 @@ export type ResumeSermon = ResumeBase & {
 export function resumeBookOf(
 	books: CoverBook[],
 	slug: string,
-	progress: ReturnType<typeof allProgress> = allProgress()
+	progress: ReturnType<typeof allProgress> = resumableProgress()
 ): ResumeBook | null {
 	const book = books.find((b) => b.slug === slug);
 	if (!book) return null;
@@ -84,14 +84,14 @@ export function resumeBookOf(
  * `books`/`sermons` are the current-language catalogs the caller already has.
  * No slicing — the strip takes its own head; /reading shows them all.
  *
- * `progress` defaults to `allProgress()`; a caller that already read it (to
+ * `progress` defaults to `resumableProgress()` (less what the reader took out of Continue reading); a caller that already read it (to
  * decide something else on the same tick) passes it in to avoid a second
  * localStorage read + parse + sort.
  */
 export function buildResumeItems(
 	books: CoverBook[],
 	sermons: SermonSummary[],
-	progress: ReturnType<typeof allProgress> = allProgress()
+	progress: ReturnType<typeof allProgress> = resumableProgress()
 ): ResumeItem[] {
 	const bookBySlug = new Map(books.map((b) => [b.slug, b]));
 	const sermonBySlug = new Map(sermons.map((s) => [s.slug, s]));

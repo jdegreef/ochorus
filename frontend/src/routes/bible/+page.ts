@@ -15,7 +15,7 @@ import { getLang } from '#lib/lang.svelte.ts';
 import type { PageLoad } from './$types';
 
 // Prerenders to bible/index.html (isSlashedPath), reached by the footer's
-// More column and the Bible tab. Only the locales in BIBLE_LOCALES link it, so the
+// Library group and the Bible tab. Only the locales in BIBLE_LOCALES link it, so the
 // crawl bakes no copy where there is no Bible to show.
 export const prerender = true;
 export const trailingSlash = 'always';

@@ -2488,9 +2488,14 @@ class CoverAssetTests(SimpleTestCase):
         same door it came in the first time. This closes it: translate such a
         work and the build asks for its ground.
         """
+        # A translated row wearing a designed cover of ITS OWN, in its own
+        # language (`/covers/<lang>/<slug>.<ext>`, registered in DESIGNED: the
+        # Meat for the Believer covers, 2026-12-28), needs no ground: it has
+        # artwork with its own words, not a plate to fall back to.
         translated = {
             f["slug"] for f in self.books
             if f.get("language") != "en" and f["slug"] in DESIGNED_BY_SLUG
+            and _cover(f) not in DESIGNED
         }
         # EITHER designed-cover ground satisfies this. The requirement is that
         # a wordless ground EXISTS for the translations, not that it was cut

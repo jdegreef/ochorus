@@ -158,7 +158,7 @@
 				<a
 					class="mt-4 inline-block text-small font-semibold text-accent"
 					href={localizeHref(`/topics/${result.topic.slug}`)}
-					>{t('home.need.more').replace('%topic%', result.topic.title)} <Arrow /></a
+					>{t('home.need.more').replace('%topic%', result.topic.title)}&nbsp;<Arrow /></a
 				>
 			{:else if selected && failed}
 				<p class="mt-6 text-small text-muted">

@@ -14,8 +14,7 @@
 	import WelcomeProgress from '#lib/components/WelcomeProgress.svelte';
 	import WelcomePalette from '#lib/components/WelcomePalette.svelte';
 	import DashboardStats from '#lib/components/DashboardStats.svelte';
-	import TodaysReading from '#lib/components/TodaysReading.svelte';
-	import PlansProgress from '#lib/components/PlansProgress.svelte';
+	import DashPlans from '#lib/components/DashPlans.svelte';
 	import RecommendedNext from '#lib/components/RecommendedNext.svelte';
 	import FavoritesShelf from '#lib/components/FavoritesShelf.svelte';
 	import DailyShelf from '#lib/components/DailyShelf.svelte';
@@ -129,13 +128,10 @@
 	</div>
 </div>
 
-<!-- Today's plan day beside multi-plan progress — side by side where both
-     show and there is room, one full column when either hides (.dash-pair). -->
+<!-- Today's plan day as a feature card beside the reader's other plans: one
+     section, one heading (DashPlans). -->
 <div class="section-band" data-section="plans">
-	<div class="dash-pair page-col px-5">
-		<TodaysReading />
-		<PlansProgress />
-	</div>
+	<DashPlans />
 </div>
 
 <!-- Tonight, under 20 minutes: whole works to finish in one sitting —
@@ -146,11 +142,12 @@
 <DailyShelf />
 
 <!-- Today's word: a line from the library over a painting (English only),
-     beside the sermon of the day. -->
+     beside the sermon of the day as the pulpit band (its outline fills the
+     column), the two standing one height (.dash-pair.even). -->
 <div class="section-band" data-section="sermons">
-	<div class="dash-pair page-col px-5">
+	<div class="dash-pair even page-col px-5">
 		<HomeQuote />
-		<SermonOfTheDay />
+		<SermonOfTheDay band reserve section />
 	</div>
 </div>
 
@@ -203,6 +200,13 @@
 			width: auto;
 			margin-inline-start: 0;
 			padding-inline: 0;
+		}
+		/* A pair that stands one height: each card fills its stretched cell. */
+		.dash-pair.even {
+			align-items: stretch;
+		}
+		.dash-pair.even > .page-col > * {
+			height: 100%;
 		}
 		.dash-pair:not(:has(> *)) {
 			display: none;

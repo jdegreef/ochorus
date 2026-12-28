@@ -117,6 +117,7 @@
 		"@fontsource/pt-sans": "^5.3.1",
 		"@fontsource/pt-serif": "^5.3.1",
 		"@fontsource/tiro-devanagari-hindi": "^5.3.1",
+		"@fontsource/uncial-antiqua": "^5.3.1",
 		"@sentry/sveltekit": "^11.27.0",
 		"@supabase/supabase-js": "^2.120.0",
 		"qrcode-generator": "^2.0.4",

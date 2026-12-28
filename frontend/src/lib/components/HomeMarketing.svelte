@@ -21,7 +21,6 @@
 	import HomePhotoBand from '#lib/components/HomePhotoBand.svelte';
 	import { formatLifespan } from '#lib/library-public.ts';
 	import SectionHeader from '#lib/components/SectionHeader.svelte';
-	import HomeForGroups from '#lib/components/HomeForGroups.svelte';
 	import HomePlans from '#lib/components/HomePlans.svelte';
 	import HomeSermons from '#lib/components/HomeSermons.svelte';
 	import SignupBand from '#lib/components/SignupBand.svelte';
@@ -92,6 +91,8 @@
 		mounted = true;
 		return currentBook.watch();
 	});
+	/** HomeResume has drawn the streak beside the book. */
+	let nudged = $state(false);
 	const resuming = $derived(
 		mounted && !!currentBook.key && (!!currentBook.item || currentBook.pending)
 	);
@@ -119,7 +120,7 @@
 	     flag saw a book in progress (`data-home-resume`), until the block
 	     fills `.resume` (sibling selector, as `.home-hold` below). Nothing but
 	     the block inside `.resume`: whitespace would make it never `:empty`. -->
-	<div class="resume">{#if resuming}<HomeResume />{/if}</div>
+	<div class="resume">{#if resuming}<HomeResume bind:nudged />{/if}</div>
 	<div class="resume-hold">{@render resumeHold()}</div>
 	<!-- Hero: what the reader gets, beside a spread of the library's covers,
 	     on the page's own ground (HomeIntro). Hidden by the boot flag before
@@ -131,8 +132,8 @@
 	     without moving it. After `.personal`, so CSS can drop the hold the
 	     moment `.personal` fills (sibling selector, no :has). In the baked HTML
 	     for everyone, shown to no one else (display: none). -->
-	<div class="personal order-1"><ContinueReading exclude={resuming ? currentBook.key : undefined} /><ReadingNudge /></div>
-	<div class="home-hold order-1">{@render continueHold()}{@render nudgeHold()}</div>
+	<div class="personal order-1"><ContinueReading exclude={resuming ? currentBook.key : undefined} />{#if !(resuming && nudged)}<ReadingNudge />{/if}</div>
+	<div class="home-hold order-1">{@render continueHold()}<div class="hold-nudge">{@render nudgeHold()}</div></div>
 </div>
 
 <!-- Today (design #20): the day's verse, devotional reading and sermon in
@@ -195,7 +196,8 @@
 
 <div class="home-break" aria-hidden="true"><Fleuron /></div>
 
-<!-- For young readers and teens — the hubs this language has. -->
+<!-- For young readers and teens — the hubs this language has — and, where the
+     "Ochorus for …" pages are written, every group page: "Who Ochorus is for". -->
 <HomeAudienceHubs audiences={data.audiences ?? []} covers={data.hubCovers} />
 
 <!-- Authors: a row of faces with the name and dates under each, on the page's
@@ -256,9 +258,10 @@
      face, and the ministry behind the library. -->
 <HomePhotoBand />
 
-<!-- The leader behind the reader: one closing line for churches and
-     ministries and a link to the /for/ hub (design #27). -->
-<div class="pb-20"><HomeForGroups /></div>
+<!-- The leader behind the reader now has the "Who Ochorus is for" section
+     (HomeAudienceHubs) and the hero's line (HomeHeroFor); the page ends on
+     the photo band. -->
+<div class="pb-20" aria-hidden="true"></div>
 </div>
 
 <style>
@@ -318,6 +321,14 @@
 	   not a frame later at `data-home-ready`, or that frame shows both. */
 	:global(html[data-home-for='reader']:not([data-home-ready])) .personal:empty + .home-hold {
 		display: block;
+	}
+	/* With a book open and no plan, the streak sits beside the book (HomeResume),
+	   so its row is not held here, nor the strip at all when it is empty too. */
+	:global(html[data-home-resume]:not([data-home-plan])) .hold-nudge,
+	:global(html[data-home-resume][data-home-cards='0']:not([data-home-plan]):not([data-home-ready]))
+		.personal:empty
+		+ .home-hold {
+		display: none;
 	}
 	/* Design #10's swap, before the app runs: the hero hidden and the block's
 	   frame in its place, for a reader the boot flag saw a book open for. */

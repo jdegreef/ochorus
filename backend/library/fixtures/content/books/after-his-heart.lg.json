@@ -103,10 +103,12 @@
   "source_type": "ai_translation",
   "source_url": "",
   "attribution": "© James DeGreef ne Ochorus. Kya Ochorus Original, eky’obwereere okusoma n’okugabana. Ebyawandiikibwa ebijuliziddwa mu nkyusa eno ey’Oluganda biggiddwa mu Open Luganda Contemporary Bible (© Biblica, CC BY-SA 4.0).",
-  "cover_url": "/covers/art/after-his-heart.jpg",
+  "cover_url": "/covers/lg/after-his-heart.jpg",
   "pdf_url": "",
   "cover_color": "",
-  "series": null,
+  "series": [
+   "meat-for-the-believer"
+  ],
   "series_position": null,
   "sort_order": 355,
   "is_published": true,

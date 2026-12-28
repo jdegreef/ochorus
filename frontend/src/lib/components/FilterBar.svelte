@@ -14,26 +14,20 @@
 	 * `--pinned-offset` (`calc(var(--appnav-h, 0px) + {pinned}px)`), which group
 	 * headings, sticky era headings and every `scroll-margin-top` read.
 	 *
-	 * `pin="compact"` is for a row of many controls (Sermons): it pins
-	 * below sm (one line — search + Filters) and from md, and scrolls away
-	 * between sm and md, where the inline row wraps too tall to pin.
-	 *
 	 * On a SHORT touch screen (under 500px tall — a phone held sideways; the
-	 * same test as the tab bar's) no bar pins,
-	 * whatever `pin` says: with the nav above it, a ~90px bar left a 390px-tall
+	 * same test as the tab bar's) no bar pins:
+	 * with the nav above it, a ~90px bar left a 390px-tall
 	 * landscape phone about half its height to read in.
 	 */
 	let {
 		// Write-only: the parent reads it through bind:pinned.
 		pinned = $bindable(0),
 		el = $bindable(),
-		pin = 'always',
 		class: cls = '',
 		children
 	}: {
 		pinned?: number;
 		el?: HTMLElement;
-		pin?: 'always' | 'compact';
 		class?: string;
 		children: Snippet;
 	} = $props();
@@ -42,9 +36,7 @@
 	// Read after hydration: the page is prerendered, so the static HTML
 	// assumes the bar pins (the common case at both ends of the range). The
 	// queries match the stylesheet's below.
-	const unpinQ = mediaFlag(() =>
-		pin === 'compact' ? `(min-width: 640px) and (max-width: 767.98px), ${SHORT_TOUCH}` : SHORT_TOUCH
-	);
+	const unpinQ = mediaFlag(SHORT_TOUCH);
 	$effect(() => {
 		pinned = unpinQ.matches ? 0 : height;
 	});
@@ -54,7 +46,6 @@
 	bind:this={el}
 	bind:clientHeight={height}
 	class="filter-bar z-(--z-pinned) -mx-5 border-b border-border bg-bg px-5 pb-2.5 pt-3 {cls}"
-	class:filter-bar--compact={pin === 'compact'}
 >
 	{@render children()}
 </div>
@@ -63,11 +54,6 @@
 	.filter-bar {
 		position: sticky;
 		top: var(--appnav-h, 0px);
-	}
-	@media (min-width: 640px) and (max-width: 767.98px) {
-		.filter-bar--compact {
-			position: static;
-		}
 	}
 	@media (max-height: 499.98px) and (pointer: coarse) {
 		.filter-bar {

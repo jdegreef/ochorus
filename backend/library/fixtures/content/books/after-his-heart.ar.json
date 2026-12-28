@@ -103,10 +103,12 @@
   "source_type": "ai_translation",
   "source_url": "",
   "attribution": "© James DeGreef وOchorus. من إصدارات Ochorus الأصلية، مجّاني للقراءة والمشاركة. الشواهد الكتابية في هذه الطبعة العربية مقتبسة من الكتاب المقدّس المفتوح (Open Word Bible) بالعربيّة، وهو في الملك العام.",
-  "cover_url": "/covers/art/after-his-heart.jpg",
+  "cover_url": "/covers/ar/after-his-heart.jpg",
   "pdf_url": "",
   "cover_color": "",
-  "series": null,
+  "series": [
+   "meat-for-the-believer"
+  ],
   "series_position": null,
   "sort_order": 355,
   "is_published": true,

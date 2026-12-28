@@ -1,5 +1,4 @@
 <script lang="ts">
-	import { scrollEdges } from '#lib/actions/scrollEdges.ts';
 	import { onMount, untrack } from 'svelte';
 	import { page } from '$app/state';
 	import { chapterPath, planDayPath } from '#lib/editionHref.ts';
@@ -47,7 +46,8 @@
 	import { planMeta } from '#lib/emblemNames.ts';
 	import PlanShelfCard from '#lib/components/PlanShelfCard.svelte';
 	import { groupPlanDays, weeksOf, type PlanGroup } from '#lib/planGroups.ts';
-	import { elementVisible, jumpToSection } from '#lib/scrollSpy.svelte.ts';
+	import { elementVisible, jumpToSection, scrollSpy } from '#lib/scrollSpy.svelte.ts';
+	import { tabStrip } from '#lib/actions/tabStrip.ts';
 	import Icon from '#lib/components/Icon.svelte';
 	import PlanCalendar from '#lib/components/PlanCalendar.svelte';
 	import PlanRibbon from '#lib/components/PlanRibbon.svelte';
@@ -409,11 +409,15 @@
 	);
 	/** A chip opens the section it jumps to — a closed <details> would land the
 	 *  reader on a bare header — then jumps the shared way (reduced-motion aware). */
+	/** The book in view, lit in the pinned chips. The line sits a third of the
+	 *  way down, under the nav and the chips, where the eye is. */
+	const spy = scrollSpy(() => (grouped ? groups.map(groupId) : []), { line: 0.35 });
 	const openSection = (e: MouseEvent, id: string) => {
 		const el = document.getElementById(id);
 		if (!(el instanceof HTMLDetailsElement)) return;
 		e.preventDefault();
 		el.open = true;
+		spy.set(id);
 		jumpToSection(id);
 	};
 
@@ -877,14 +881,20 @@
 						</nav>
 					{:else if grouped}
 						<nav
-							class="plan-jump chip-scroller"
-							use:scrollEdges
+							class="plan-jump chip-scroller chip-scroller--line"
+							use:tabStrip={spy.active}
 							aria-label={t('nav.books')}
 							bind:clientHeight={jumpH}
 						>
 							{#each groups as g, gi (g.key)}
-								<a class="tag" href="#{groupId(g)}" onclick={(e) => openSection(e, groupId(g))} dir="auto"
-									>{groupLabels[gi].chip}</a
+								{@const here = spy.active === groupId(g)}
+								<a
+									class="tag"
+									class:is-here={here}
+									aria-current={here ? 'location' : undefined}
+									href="#{groupId(g)}"
+									onclick={(e) => openSection(e, groupId(g))}
+									dir="auto">{groupLabels[gi].chip}</a
 								>
 							{/each}
 						</nav>
@@ -1524,6 +1534,11 @@
 		z-index: 10;
 		padding-block: 0.5rem;
 		background: var(--bg);
+	}
+	.plan-jump .tag.is-here {
+		background: var(--accent);
+		border-color: var(--accent);
+		color: var(--accent-contrast);
 	}
 	/* The rail: one tick a day, a book's run per segment. */
 	.plan-rail {

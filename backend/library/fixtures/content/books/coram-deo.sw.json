@@ -79,10 +79,12 @@
   "source_type": "ai_translation",
   "source_url": "",
   "attribution": "© James DeGreef na Ochorus. Kazi Asilia ya Ochorus, ni bure kusoma na kushiriki. Nukuu za Maandiko zimetoka katika Open Word Bible (OWB), toleo la Balanced, kwa Kiswahili, iliyowekwa katika uwanja wa umma (CC0).",
-  "cover_url": "/covers/art/coram-deo.jpg",
+  "cover_url": "/covers/sw/coram-deo.jpg",
   "pdf_url": "",
   "cover_color": "",
-  "series": null,
+  "series": [
+   "meat-for-the-believer"
+  ],
   "series_position": null,
   "sort_order": 353,
   "is_published": true,

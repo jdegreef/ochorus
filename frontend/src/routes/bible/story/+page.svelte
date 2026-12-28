@@ -169,7 +169,7 @@
 				<a class="read-card card-lift" href={localizeHref(`/plans/${STORY_PLAN_SLUG}`)}>
 					<span class="font-display text-body font-semibold text-text">{t('bible.storyTitle')}</span>
 					<span class="mt-1 block text-small text-muted">{t('bible.storyPlan')}</span>
-					<span class="mt-2 block text-small font-semibold text-accent">{t('plans.title')} <Arrow /></span>
+					<span class="mt-2 block text-small font-semibold text-accent">{t('plans.title')}&nbsp;<Arrow /></span>
 				</a>
 			</li>
 			{/if}
@@ -178,7 +178,7 @@
 				<a class="read-card card-lift" href={localizeHref(`/books/${STORY_BOOK.slug}`)}>
 					<span class="font-display text-body font-semibold text-text">{data.book}</span>
 					<span class="mt-1 block text-small text-muted">{t('bible.storyForTeens')}</span>
-					<span class="mt-2 block text-small font-semibold text-accent">{t('home.startReading')} <Arrow /></span>
+					<span class="mt-2 block text-small font-semibold text-accent">{t('home.startReading')}&nbsp;<Arrow /></span>
 				</a>
 			</li>
 			{/if}

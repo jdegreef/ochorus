@@ -17,7 +17,8 @@ export type Era = { id: EraId; k: string; until: number; range: string };
 
 // `until` is the exclusive upper bound on birth year and is the single source
 // of truth; `range` is only its display form, kept on the same row so the two
-// can't drift.
+// can't drift. Both ends are years, never an open dash: "–599" read as minus
+// 599. The first is the Church's own beginning, and the last is this year.
 //
 // The first cut is 1480, not 1500: the Reformers had to land under "Puritans &
 // Reformers", and Luther (b. 1483), Zwingli (1484), Cranmer (1489) and Tyndale
@@ -31,12 +32,12 @@ export type Era = { id: EraId; k: string; until: number; range: string };
 // Julian and à Kempis. `early` keeps its id, so /biographies/era/early/ still
 // resolves — it now lists only the Fathers.
 export const ERAS: Era[] = [
-	{ id: 'early', k: 'bios.eraEarly', until: 600, range: '–599' },
+	{ id: 'early', k: 'bios.eraEarly', until: 600, range: '30–599' },
 	{ id: 'medieval', k: 'bios.eraMedieval', until: 1480, range: '600–1479' },
 	{ id: 'puritans', k: 'bios.eraPuritans', until: 1700, range: '1480–1699' },
 	{ id: 'awakenings', k: 'bios.eraAwakenings', until: 1800, range: '1700–1799' },
 	{ id: 'missionary', k: 'bios.eraMissionary', until: 1900, range: '1800–1899' },
-	{ id: 'modern', k: 'bios.eraModern', until: Infinity, range: '1900–' }
+	{ id: 'modern', k: 'bios.eraModern', until: Infinity, range: `1900–${new Date().getFullYear()}` }
 ];
 
 /**

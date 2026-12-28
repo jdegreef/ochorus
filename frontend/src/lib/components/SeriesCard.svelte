@@ -293,6 +293,7 @@
 	.book-list summary {
 		cursor: pointer;
 		width: fit-content;
+		padding-block: 0.125rem;
 	}
 	.book-list summary .count {
 		margin-inline-start: 0.35rem;

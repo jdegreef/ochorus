@@ -77,6 +77,7 @@ from __future__ import annotations
 
 import argparse
 import sys
+from itertools import pairwise
 from pathlib import Path
 
 BACKEND = Path(__file__).resolve().parent.parent
@@ -244,7 +245,25 @@ def derived_ground(source: Path, cut: Ground):
         ).filter(ImageFilter.GaussianBlur(radius=46))
         # Feathered in rather than pasted: the join has to read as depth of field.
         ground.paste(band, (0, seam), _feathered(bh, min(120, bh // 2), at_top=True))
-    if cut.zoom:
+    if cut.zoom and cut.zoom[0] < 1:
+        # Below 1 the picture is drawn SMALLER, over itself out of focus — the
+        # sky extension's move, on every edge at once. For a subject too big
+        # for the gap the layout leaves it (the key between "Opening Heaven"
+        # and the Ochorus mark), at the cost of a soft rim the matte mostly
+        # covers. `x`/`y` place it the same way: 0 the left or top edge.
+        scale, x, y = cut.zoom
+        sw, sh = round(W * scale), round(H * scale)
+        bed = ground.filter(ImageFilter.GaussianBlur(radius=30))
+        rim = min(W - sw, H - sh) // 2 or 1
+        mask = Image.new("L", (sw, sh), 0)
+        mask.paste(255, (rim, rim, sw - rim, sh - rim))
+        bed.paste(
+            ground.resize((sw, sh), Image.LANCZOS),
+            (round((W - sw) * x), round((H - sh) * y)),
+            mask.filter(ImageFilter.GaussianBlur(rim / 2)),
+        )
+        ground = bed
+    elif cut.zoom:
         scale, x, y = cut.zoom
         cw, ch = round(W / scale), round(H / scale)
         left, top = round((W - cw) * x), round((H - ch) * y)
@@ -259,7 +278,28 @@ def derived_ground(source: Path, cut: Ground):
         ground = ImageEnhance.Color(ground).enhance(saturation)
         ground = ImageEnhance.Contrast(ground).enhance(contrast)
         ground = ground.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
+    if cut.mist:
+        ground = _misted(ground, cut.mist)
     return ground
+
+
+def _misted(ground, colour):
+    """`ground` under a mist of `colour`: solid to 27% of the height, eased
+    out by 57%, clear to 80%, then up to 38% at the foot (``Ground.mist``)."""
+    stops = (
+        (0.0, 1.0), (0.27, 1.0), (0.33, 0.85), (0.42, 0.5), (0.50, 0.18),
+        (0.57, 0.0), (0.80, 0.0), (1.0, 0.38),
+    )
+
+    def alpha(f):
+        for (f0, a0), (f1, a1) in pairwise(stops):
+            if f <= f1:
+                return a0 + (a1 - a0) * (f - f0) / (f1 - f0)
+        return stops[-1][1]
+
+    mask = Image.new("L", (1, H))
+    mask.putdata([round(255 * alpha(y / (H - 1))) for y in range(H)])
+    return Image.composite(Image.new("RGB", (W, H), colour), ground, mask.resize((W, H)))
 
 
 # `scrimmed` moved to `library.covers`: the fixture gate that measures every

@@ -79,10 +79,12 @@
   "source_type": "ai_translation",
   "source_url": "",
   "attribution": "© James DeGreef and Ochorus. Uma obra original do Ochorus, livre para ler e compartilhar. As citações bíblicas são da Open Word Bible (OWB), edição Balanceada, dedicada ao domínio público (CC0).",
-  "cover_url": "/covers/art/coram-deo.jpg",
+  "cover_url": "/covers/pt/coram-deo.jpg",
   "pdf_url": "",
   "cover_color": "",
-  "series": null,
+  "series": [
+   "meat-for-the-believer"
+  ],
   "series_position": null,
   "sort_order": 353,
   "is_published": true,

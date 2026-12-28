@@ -325,7 +325,7 @@
 							minlength="6"
 							placeholder="••••••••"
 							aria-invalid={error ? 'true' : undefined}
-							aria-describedby="{error ? 'auth-error ' : ''}password-rule"
+							aria-describedby={[error && 'auth-error', mode !== 'signin' && 'password-rule'].filter(Boolean).join(' ') || undefined}
 							class="field w-full"
 						/>
 						<!-- A reveal, because the alternative on a phone keyboard is typing a
@@ -340,8 +340,10 @@
 							{showPassword ? t('login.hidePassword') : t('login.showPassword')}
 						</button>
 					</div>
-					<!-- Stated up front, not discovered when the browser rejects the form. -->
-					<p id="password-rule" class="mb-3 text-micro text-muted">{t('login.passwordRule')}</p>
+					<!-- Stated up front, not discovered when the browser rejects the form.
+					     Not when signing in: that password already exists. -->
+					{#if mode === 'signin'}<div class="mb-3"></div>
+					{:else}<p id="password-rule" class="mb-3 text-micro text-muted">{t('login.passwordRule')}</p>{/if}
 				{/if}
 
 				<!-- Rendered unconditionally, empty and zero-height when there is nothing
@@ -353,8 +355,7 @@
 				</p>
 
 				<button
-					class="btn btn-primary w-full"
-					class:pitch-cta={pitch && mode === 'signup'}
+					class="btn btn-primary btn-solid w-full"
 					type="submit"
 					disabled={busy || !auth.enabled}
 					aria-busy={busy ? 'true' : undefined}
@@ -446,14 +447,6 @@
 	}
 	/* The one solid primary on this page, only where it creates the account the
 	   pitch just sold — the same exception the footer invite makes (STYLE_GUIDE §5). */
-	.pitch-cta {
-		background: var(--accent);
-		border-color: var(--accent);
-		color: var(--accent-contrast);
-	}
-	.pitch-cta:hover:not(:disabled) {
-		background: color-mix(in srgb, var(--accent) 88%, var(--text));
-	}
 	.mail-badge {
 		display: flex;
 		height: 3.25rem;

@@ -51,7 +51,7 @@
 				<blockquote><p>“<QuoteText text={q.text} />”</p></blockquote>
 				<figcaption>
 					<a class="byline" href={`/quotes/${q.author.slug}/`}>{q.author.name}</a>
-					<a class="cite" href={quoteHref(q)}><cite>{citeLine(q)}</cite> <Arrow /></a>
+					<a class="cite" href={quoteHref(q)}><cite>{citeLine(q)}</cite>&nbsp;<Arrow /></a>
 				</figcaption>
 			</figure>
 		{/key}

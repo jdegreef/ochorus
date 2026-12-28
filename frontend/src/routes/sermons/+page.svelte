@@ -592,7 +592,7 @@
 	     a Filters button whose sheet holds the rest (four stacked controls were
 	     ~300px before the first sermon). `compact`: between sm and md the inline
 	     row wraps too tall to pin, so there it scrolls away (FilterBar). -->
-	<FilterBar bind:pinned={pinnedH} pin="compact" class="mb-8">
+	<FilterBar bind:pinned={pinnedH} class="mb-8">
 		<div class="filter-row">
 			<input
 				bind:value={filters.values.q}
@@ -602,8 +602,9 @@
 				aria-label={t('sermons.filterPlaceholder')}
 				class="filter-field grow search-field"
 			/>
-			<!-- Phone only: the same controls, as one-tap choices in a sheet. -->
+			<!-- Below lg: the same controls, as one-tap choices in a sheet. -->
 			<FilterSheet
+				until="lg"
 				count={sheetCount}
 				shown={filtered.length}
 				showLabel={t('sermons.showResults')}
@@ -626,15 +627,18 @@
 					value={filters.values.len}
 					onselect={(v) => (filters.values.len = v)}
 				/>
-				<SheetChoices
-					label={t('common.sort')}
-					options={SORTS.map((o) => ({ v: o.v, label: t(o.k) }))}
-					value={sort}
-					onselect={(v) => (filters.values.sort = v)}
-				/>
-				{@render groupSeg('w-full', 'flex-1')}
+				<!-- Phone only: from sm the bar has room for these two. -->
+				<div class="contents sm:hidden">
+					<SheetChoices
+						label={t('common.sort')}
+						options={SORTS.map((o) => ({ v: o.v, label: t(o.k) }))}
+						value={sort}
+						onselect={(v) => (filters.values.sort = v)}
+					/>
+					{@render groupSeg('w-full', 'flex-1')}
+				</div>
 			</FilterSheet>
-			<div class="hidden sm:contents">
+			<div class="hidden lg:contents">
 				{@render bookSelect('')}
 
 				<!-- How long it runs, in reading-time buckets (<10 / 10–30 / 30+ min) —
@@ -652,7 +656,8 @@
 						{/if}
 					{/each}
 				</select>
-
+			</div>
+			<div class="hidden sm:contents">
 				<select bind:value={filters.values.sort} class="filter-field" aria-label={t('common.sort')}>
 					{#each SORTS as o (o.v)}
 						<option value={o.v}>{t(o.k)}</option>

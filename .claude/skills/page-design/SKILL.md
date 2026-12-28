@@ -665,8 +665,8 @@ lists content types, **in the same order** everywhere:
       Its marks go in `SECTION_DESTS` (marks.test.ts), its hue alias in
       app.css (libraryPalette.test.ts `SECTIONS`). Check the bar still fits
       at 1024px and in the tablet band (`TABLET_MORE_SECTIONS`).
-- [ ] footer **Library** column (`primaryNav`, automatic) or **More** column
-      (`lib/components/SiteFooter.svelte`) — see "The footer is one band" below
+- [ ] footer **Library** group (`primaryNav`, automatic) or one of the other
+      groups (`lib/components/SiteFooter.svelte`) — see "The hills footer" below
 - [ ] `COMMANDS` in `lib/components/CommandPalette.svelte`
 - [ ] `SearchHit` kinds in `lib/library-public.ts` + the search page's kind tabs
       _(Articles: done — `ArticleHit` + facet rail, see F1. Scripture/Quotes still absent by design.)_
@@ -778,20 +778,21 @@ file mark each slot. Rules:
 - **Not on Home**: "How Ochorus works" and the library-figures + mission band.
   The figures belong to `/about`'s stats band (books and sermons there).
 
-### The footer is one band (design #3, founder-approved 2026-11)
+### The hills footer (founder-approved 2026-12-28)
 
-The footer had grown five bands (~930px on every page: "Before you go" cards,
-a large blessing, four link columns, language tiles, a legal bar, the
-"Ochorus for …" panel with 18 links and a "This week" strip). It is now ONE
-band: logo + mission line · **Library** (PRIMARY_NAV) · **More** (Series,
-young-reader hubs, A–Z, the English hubs, Originals, and ONE "For churches &
-ministries" link to the `/for/` hub) · a language switcher with About /
-Contact / Privacy / Send feedback / RSS under it — then the blessing and © as
-one small line. `footerChrome.test.ts` pins it (two `linkColumn`s, no
-`forPath(`, no generic cards). Rules:
+Design #3's one band (2026-11) had replaced a five-band footer; James asked for
+something more beautiful, saw 20 mockups and said to build the good ones. Now: `FooterHills` (inline
+SVG, a moonlit scene in the dark theme) runs into `.footer-ground.night-band`,
+which holds the blessing, four `linkColumn`s (Library · Start here · Look
+something up · About Ochorus), the language table, the family of sites, and a
+last line with the logo, mission, theme choice and ©. `footerChrome.test.ts`
+pins it. Rules:
 
-- **Don't add a band.** A new destination is a link in More, not a panel.
-- **The only card above the band is personal**: the sign-up invitation
+- **Don't add a row.** A new destination is a link in one of the four groups.
+- **The front hill's fill IS the ground's `--bg`**; change them together.
+- **"Look something up" exists only where `hubDests` has hubs** (English); in
+  every other language the A–Z sits at the end of Library.
+- **The only card above the hills is personal**: the sign-up invitation
   (signed out, not on /login) or the reader's current book (not where the page
   already shows it — `pageShowsBook`). No generic "Find your next book" /
   "Reading Plans" cards: they pointed at the page the reader was often on
@@ -801,11 +802,10 @@ one small line. `footerChrome.test.ts` pins it (two `linkColumn`s, no
   `/authors/` and `/fr/for/`. Keep those as real `<a href>`s. The
   `/for/<group>/` pages are reached through the `/for/` hub, which links them
   all — don't drop a group from `FOR_LINKS` without another link to it.
-- **The language switcher is a `<details>` of real links, not a `<select>`**:
-  a select that switches on `change` jumps language on the first arrow key
-  (WCAG 3.2.2), does nothing before hydration, and loses the links to every
-  locale home. The list opens in flow (the footer's `content-visibility`
-  would clip an overlay).
+- **The language switcher is a table of real links, always open**, not a
+  `<select>` and not folded: a select that switches on `change` jumps language
+  on the first arrow key (WCAG 3.2.2), does nothing before hydration, and loses
+  the links to every locale home.
 
 ## Adding a topic shelf (a topic ROW, not a new route)
 

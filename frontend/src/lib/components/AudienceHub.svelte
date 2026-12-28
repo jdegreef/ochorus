@@ -262,7 +262,7 @@
 									<span class="block font-display text-h3 font-semibold leading-snug text-text"
 										>{t(p.titleKey)}</span
 									>
-									<span class="mt-1 block text-small text-muted">{t(p.lineKey)} <Arrow /></span>
+									<span class="mt-1 block text-small text-muted">{t(p.lineKey)}&nbsp;<Arrow /></span>
 								</span>
 							</a>
 						</li>
@@ -463,7 +463,7 @@
 						<a
 							href={localizeHref(`/topics/${shelf.topic.slug}`)}
 							class="text-accent hover:underline"
-							>{t('audience.topicLink').replace('%topic%', shelf.topic.title)} <Arrow /></a
+							>{t('audience.topicLink').replace('%topic%', shelf.topic.title)}&nbsp;<Arrow /></a
 						>
 					</p>
 				{/if}

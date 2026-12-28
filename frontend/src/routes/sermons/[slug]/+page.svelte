@@ -105,6 +105,9 @@
 	// "I. / II. / III." homiletic points). Shown only when there's real structure
 	// to navigate.
 	let outline = $state<OutlineEntry[]>([]);
+	/** The head's two folds, on a phone only (see .phone-fold). */
+	let summaryOpen = $state(false);
+	let pointsOpen = $state(false);
 	let outlineOpen = $state(false);
 	// Where the popover hangs: measured from the toggle that opened it, so it
 	// drops just under that button instead of a guessed offset that sat over the
@@ -754,17 +757,46 @@
 		<!-- "In brief" as a standfirst: an invitation set under the title, not a
 		     boxed disclaimer. The heading stays for screen readers. -->
 		{#if sermon.summary}
-			<p class="standfirst" dir="auto" lang={contentLang(sermon.language)}>
+			{@const long = sermon.summary.length > 160}
+			<p
+				id="sermon-summary"
+				class="standfirst"
+				class:phone-fold={long && !summaryOpen}
+				dir="auto"
+				lang={contentLang(sermon.language)}
+			>
 				<span class="sr-only">{t('sermon.inBrief')}: </span>{sermon.summary}
 			</p>
+			{#if long}
+				<button
+					class="phone-more tap text-small font-semibold text-accent"
+					aria-expanded={summaryOpen}
+					aria-controls="sermon-summary"
+					onclick={() => (summaryOpen = !summaryOpen)}
+					>{summaryOpen ? t('search.showLess') : t('search.showMore')}</button
+				>
+			{/if}
 		{/if}
 
 		<!-- Main points (Sermon.main_points): the sermon's argument in 3–5 lines,
 		     in its own order, for the reader deciding whether to read 7,000 words. -->
 		{#if (sermon.main_points?.length ?? 0) >= 3}
 			<section class="main-points" aria-labelledby="main-points-heading">
-				<h2 id="main-points-heading" class="eyebrow text-muted">{t('sermon.mainPoints')}</h2>
-				<ol dir="auto" lang={contentLang(sermon.language)}>
+				<div class="flex items-center justify-between gap-3">
+					<h2 id="main-points-heading" class="eyebrow text-muted">{t('sermon.mainPoints')}</h2>
+					<button
+						class="phone-more tap text-small font-semibold text-accent"
+						aria-expanded={pointsOpen}
+						aria-controls="main-points-list"
+						aria-describedby="main-points-heading"
+						onclick={() => (pointsOpen = !pointsOpen)}
+						>{pointsOpen ? t('search.showLess') : t('search.showMore')}</button
+					>
+				</div>
+				<ol
+					id="main-points-list"
+					class:phone-hide={!pointsOpen}
+					dir="auto" lang={contentLang(sermon.language)}>
 					{#each sermon.main_points ?? [] as point, i (i)}
 						<li>{point}</li>
 					{/each}
@@ -1194,6 +1226,28 @@
 		padding: 0.875rem 1rem;
 		border: 1px solid var(--border);
 		border-radius: 0.5rem;
+	}
+	/* On a phone the summary keeps three lines and the points fold behind their
+	   heading, so the sermon starts on the first screen or just under it. All of
+	   it stays in the HTML, and without JavaScript nothing folds. */
+	.phone-more {
+		display: none;
+	}
+	@media (max-width: 639.98px) and (scripting: enabled) {
+		.phone-more {
+			display: inline-flex;
+			align-items: center;
+		}
+		.standfirst.phone-fold {
+			display: -webkit-box;
+			-webkit-box-orient: vertical;
+			-webkit-line-clamp: 3;
+			line-clamp: 3;
+			overflow: hidden;
+		}
+		.main-points .phone-hide {
+			display: none;
+		}
 	}
 	.main-points ol {
 		list-style: decimal;

@@ -724,6 +724,12 @@
 	.spine.absent::after {
 		display: none;
 	}
+	/* A finger needs 24px. The shelf already scrolls on a tablet. */
+	@media (pointer: coarse) {
+		.spine {
+			min-width: calc(1.5rem + var(--spine-w, 0) * 1.125rem);
+		}
+	}
 	@media (prefers-reduced-motion: reduce) {
 		.spine {
 			transition: none;

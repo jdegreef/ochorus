@@ -23,6 +23,7 @@
 	import * as m from '#lib/paraglide/messages.js';
 	import BookCover from '#lib/components/BookCover.svelte';
 	import ProgressBar from '#lib/components/ProgressBar.svelte';
+	import ReadingNudge, { cardHold as nudgeHold } from '#lib/components/ReadingNudge.svelte';
 
 	/**
 	 * "Continue reading" for a returning reader who is not signed in (design
@@ -30,7 +31,8 @@
 	 * in progress. The book the reader is in — its cover, title, chapter, a
 	 * thin meter and one Resume button to the chapter (the reader restores the
 	 * paragraph from this device's anchor) — and, when a reading plan is under
-	 * way, its day beside it.
+	 * way, its day beside it; with no plan, the reading streak takes that place
+	 * (`nudged`, so HomeMarketing does not draw it again below).
 	 *
 	 * The book is `#lib/currentBook.svelte`, the one the signed-in hero wears,
 	 * so the strip under this block (ContinueReading, told to leave it out)
@@ -40,6 +42,7 @@
 	 * picks it — only a STARTED one, never an invitation.
 	 */
 	const t = i18n.t;
+	let { nudged = $bindable(false) }: { nudged?: boolean } = $props();
 
 	const item = $derived(currentBook.item);
 	const href = $derived(item ? localizeHref(item.href) : '');
@@ -74,6 +77,9 @@
 		window.addEventListener('ochorus:sync', loadPlan);
 		return () => window.removeEventListener('ochorus:sync', loadPlan);
 	});
+	$effect.pre(() => {
+		nudged = !plan && !planLoading;
+	});
 	const planDay = $derived(plan ? m.home_resume_plan_day({ day: plan.day, total: plan.plan.day_count }) : '');
 </script>
 
@@ -105,6 +111,7 @@
 		<div class="resume-grid">
 			{@render bookHold()}
 			<div class="resume-hold-plan">{@render planHold()}</div>
+			<div class="resume-hold-nudge">{@render nudgeHold()}</div>
 		</div>
 	</section>
 {/snippet}
@@ -159,6 +166,8 @@
 			</div>
 		{:else if planLoading}
 			{@render planHold()}
+		{:else}
+			<ReadingNudge card />
 		{/if}
 	</div>
 </section>
@@ -221,5 +230,8 @@
 	}
 	:global(html[data-home-plan]) .resume-hold-plan {
 		display: block;
+	}
+	:global(html[data-home-plan]) .resume-hold-nudge {
+		display: none;
 	}
 </style>

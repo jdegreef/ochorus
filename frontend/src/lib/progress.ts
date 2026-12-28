@@ -6,6 +6,7 @@ import { undo, UNDO_MS } from './undo.svelte';
 import { addPending, clearPending } from './removals';
 import {
 	PROGRESS_KEY,
+	CONTINUE_REMOVED_KEY,
 	ANCHOR_KEY,
 	migrateLegacySermonState,
 	workKey,
@@ -54,6 +55,56 @@ function read(): ProgressMap {
 
 function write(map: ProgressMap) {
 	if (browser) safeSet(PROGRESS_KEY, JSON.stringify(map));
+}
+
+function readRemoved(): Record<string, number> {
+	if (!browser) return {};
+	try {
+		return JSON.parse(localStorage.getItem(CONTINUE_REMOVED_KEY) || '{}') || {};
+	} catch {
+		return {};
+	}
+}
+
+function writeRemoved(map: Record<string, number>) {
+	if (browser) safeSet(CONTINUE_REMOVED_KEY, JSON.stringify(map));
+}
+
+/**
+ * Every work's progress, less the unfinished ones the reader took out of
+ * "Continue reading" (the card's ×) and has not opened since. The resume
+ * surfaces (the strip, the home hero, /reading's list, the widget) read this;
+ * the Bookshelf and stats still read `allProgress`, so nothing is lost.
+ */
+export function resumableProgress(): ReturnType<typeof allProgress> {
+	const removed = readRemoved();
+	return allProgress().filter((p) => {
+		const at = removed[workSlugKey(p.kind, p.slug)];
+		return at == null || p.at > at || isFinishedNow(p);
+	});
+}
+
+/**
+ * Take a work out of "Continue reading" WITHOUT finishing it, with a short
+ * Undo. Its progress is kept; reading it again brings it back.
+ */
+export function offerRemoveFromContinue(slug: string, kind: WorkKind = 'book'): void {
+	if (!browser) return;
+	const key = workSlugKey(kind, slug);
+	const rec = read()[key];
+	if (!rec) return;
+	const removed = readRemoved();
+	removed[key] = rec.at;
+	writeRemoved(removed);
+	window.dispatchEvent(new CustomEvent('ochorus:sync'));
+	undo.offer({
+		restore: () => {
+			const now = readRemoved();
+			delete now[key];
+			writeRemoved(now);
+			window.dispatchEvent(new CustomEvent('ochorus:sync'));
+		}
+	});
 }
 
 /** All in-progress works, newest first — powers the "Continue reading" lists. */

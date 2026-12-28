@@ -152,6 +152,29 @@ def crop_recipe(art: Artwork) -> str:
 # now refuses an entry that disagrees with the live record, on every run.
 
 CURATED: dict[str, Artwork] = {
+    # Three Ochorus Originals that wore a drawn night scene (a dark blue sky,
+    # one warm light) beside shelf neighbours that are all museum landscapes;
+    # the founder asked for them to look like the others (2026-12-27). The
+    # drawn grounds are retired; every edition wears the painting.
+    "a-hidden-fire": Artwork(
+        "cma", 98442, "Hugh Huntington Howard", "Evening", "before 1919",
+        "Simeon Nsibambi's story: one man's hunger for God, burning quietly "
+        "before the East African Revival spread from it. A low sun glowing "
+        "through dark trees by still water, a fire seen through the woods "
+        "rather than in the open.",
+    ),
+    "tukutendereza": Artwork(
+        "aic", 262794, "Julie Hart Beers", "Looking upon the River", "1880",
+        "Lives from the East African Revival, which spread along the shores "
+        "and hills around Lake Victoria: tall trees opening onto wide, bright "
+        "water, light coming in from beyond them.",
+    ),
+    "growing-in-wisdom": Artwork(
+        "cma", 173640, "Jervis McEntee", "Autumn in the Catskills", "1873",
+        "A guide to study, life and wisdom for young people: tall trees grown "
+        "slowly toward the light, a stream running on beneath them, the woods "
+        "turned gold. Wisdom as a thing that grows over seasons.",
+    ),
     "waiting-on-god": Artwork(
         "met", 437914, "Simon de Vlieger", "Calm Sea", "after 1640",
         "Still water under a wide sky — waiting, held rather than idle.",
@@ -1763,24 +1786,16 @@ class Original(NamedTuple):
 # slug -> the ground we drew. Slugs match Book.slug (shared across languages).
 ORIGINAL_GROUND: dict[str, Original] = {
     # A Lamp For The Road: Forty Passages Every Christian Should Know (Ochorus
-    # Original, 2026-12-22): a traveller's lamp on a road at night.
-    # Generator: scripts/original_grounds/a_lamp_for_the_road.py.
+    # Original, 2026-12-22; redrawn 2026-12-28 as a 1930s travel poster, the
+    # founder's pick of thirty mockups). Wordless; the type is placed for it by
+    # the `poster` layout in cover-type.css.
+    # Generator: scripts/original_grounds/series_covers/lamproad.py.
     "a-lamp-for-the-road": Original(
-        "a70ff3ec878a2e5c1392855e657273c67609be3ee7bab3c2cb3900cf462bc020",
+        "262119a8884ef272adc54ab6c76ebde233da0c66a359270545f5f37fbeb8aad2",
         "Psalm 119:105, 'Your word is a lamp to guide my feet and a light for the "
-        "road I travel': a robed traveller with a staff on a road winding into dark "
-        "hills under the stars, a small oil lamp held low lighting only the next few "
-        "steps. No likeness.",
-    ),
-    # After His Heart: Spiritual Leadership in the Way of Jesus (Ochorus
-    # Original, 2026-11-20): a shepherd leading his flock over a ridge at dusk.
-    # Generator: scripts/original_grounds/after_his_heart.py.
-    "after-his-heart": Original(
-        "fd02d26eb27b2c2bd7b6a436eb9d1b8b8490217f0416dd28c21f44c7d3d430e6",
-        "Jeremiah 3:15, 'shepherds who are after my own heart', and John 10:4, 'he "
-        "walks on ahead, and the sheep follow him': dusk over low hills, the last light behind the far "
-        "ridge, and a robed shepherd with a crook walking ahead of his flock along "
-        "the near ridge. No likeness.",
+        "road I travel', as a 1930s travel poster: a robed traveller with a staff "
+        "and a lit lantern on a road winding over warm hills toward blue mountains "
+        "under a sunburst. No likeness.",
     ),
     # Not One Failed (Ochorus Originals series on the promises of God,
     # 2026-12-14): the children's edition of Book 3, in the Young Readers
@@ -1792,16 +1807,6 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "d90fa0e7346c5063a56c507a2b5752d8de57f0377b1f0f1dec7a64ffc7182deb",
         "Young Readers 'Storybook': a child with a lantern on the path to the "
         "lit house of Book 3's cover, a big moon low behind the hill.",
-    ),
-    # Coram Deo (Ochorus Original): a doorway of light standing alone under a
-    # night sky, one figure on the path toward it. Chosen by the founder
-    # 2026-11-16 from twenty open-door variations, replacing Gifford's Haverstraw
-    # Bay. Generator: scripts/original_grounds/coram_deo.py.
-    "coram-deo": Original(
-        "1f0b79bdf743843ba26e98800d0960866071f9de12d0ae869ebb6a7b329da6f8",
-        "Revelation 3:20 and the book's title, 'before the face of God': a lit "
-        "doorway standing on its own under a starry night, not set in any building, "
-        "and a small figure on the path that bends toward it. No likeness.",
     ),
     # A cracked clay jar lit from inside (2026-12-27).
     # Generator: scripts/original_grounds/christ_in_you.py.
@@ -1911,13 +1916,6 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "A 1930s travel poster: a canoe off a volcanic island in the South "
         "Seas, palms leaning over the sand.",
     ),
-    "growing-in-wisdom": Original(
-        "fe3a7ee388b67085b7aaceab5be296a9a50e20502cb234e5c8f6fc590f34c3b6",
-        "The Teens 'Editorial' system: a lone figure crests a dark ridge toward "
-        "a single dawn breaking over distant mountains, under a starfield — the "
-        "pursuit of wisdom. Deep night-blue with one warm light; the drama is in "
-        "the sky so the figure stays clear of the title.",
-    ),
     # Rooted 1–6 (ages 9–12). Loose watercolour on textured paper with a deckled
     # edge: one tree that visibly grows book by book, each volume in its own
     # landscape and palette under a shared painted frame. The founder chose this
@@ -1946,20 +1944,6 @@ ORIGINAL_GROUND: dict[str, Original] = {
     "rooted-6": Original(
         "0571cd2ba638736649c0165c308d3a13a6b80523aeb8a5110d762222df6599a2",
         "Bearing Fruit: a laden tree over a harvest field, windfalls at its foot.",
-    ),
-    # The two East African Revival Originals share one frame: the hills of
-    # Buganda at night under a faint Milky Way, lit by fire. One fire becomes
-    # many — the revival spreading hill to hill, and the fellowship meetings
-    # gathered around the fire.
-    "a-hidden-fire": Original(
-        "2da88d638edf683963f7b67daa79e986094164d379ab1476f8ee2cdea8bcbdc8",
-        "A single fire on a dark hillside, one figure seated beside it, sparks "
-        "rising: the hidden fire before it spread.",
-    ),
-    "tukutendereza": Original(
-        "7adbe65452786313e86f48c6fd676d8b3ef232882d9ffa9c56070bd97671f6f1",
-        "Fires on hill after hill into the distance, a circle gathered at the "
-        "nearest, the first dawn on the rim — the revival's fellowship spreading.",
     ),
     # Sons of the King 1–3 and Daughters of the King 1–3: sibling series in
     # dark ink (`covers.INK_DARK`). Loose watercolour plants frame a pale cream
@@ -2847,38 +2831,28 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "ddf429001d27be3333c00c772c657733e507e811e39ab5c7bc5ee7ae77ae6539",
         "Malakhi, 'My messenger', the book's Hebrew name, set large on a pale leaf.",
     ),
-    # A Catena on John (Ochorus Original): eleven small clay lamps along a dark
-    # ridge, one for each commentator in the book, joined by a fine gold chain
-    # (a catena) under a night sky going to dawn (John 1:5). Lamps and chain sit
-    # wholly below the title band; the ridge top stays above the subtitle band.
-    "catena-on-john": Original(
-        "3e0d936b45c4dc050bcf1dbd540270a6a8c742659b36336f8878afb9b90eb019",
-        "The book's own image: a chain of voices drawn as a chain of lamps. Drawn "
-        "as SVG and rendered with Chrome; generator scripts/original_grounds/catena.py.",
-    ),
-    # A Catena on Romans and A Catena on Matthew: the same series, each its own
-    # picture. Romans: seven lamps under a wine-dark sky before dawn, the
-    # morning star high (Romans 13:12) and a Roman aqueduct on the far hills.
-    # Matthew: four lamps on a lakeshore, a town on a hill across the water
-    # (Matthew 5:14–15). Same generator, same frame as John's.
-    "catena-on-romans": Original(
-        "abf40fbfd2b3f32cc1aba58c4f810cf77d31f9b81d13c6da365a4acb810f8c8c",
-        "The catena series' chain of lamps, one for each voice, below a road to Rome. Drawn "
-        "as SVG and rendered with Chrome; generator scripts/original_grounds/catena.py.",
+    # The Catena Commentaries (Ochorus Originals, 2026-12-28, the founder's pick
+    # 18 of thirty mockups): a pale page in each book's colour inside a woven
+    # two-strand border, the book's emblem in a gold ring above the type —
+    # David's lyre (Psalm 57:8), a city on a hill with a lamp on its stand
+    # (Matthew 5:14-15), John's eagle, the morning star over Roman arches
+    # (Romans 13:12). Generator: scripts/original_grounds/series_covers/interlace.py.
+    "catena-on-the-psalms": Original(
+        "c041c0c6d6166763be6a77aaef56b7eac2ddab785cce4a7ba4fb9672b6018d9b",
+        "The Catena Commentaries' woven border round David's lyre, on violet vellum.",
     ),
     "catena-on-matthew": Original(
-        "6da8bebd4055f92d8fefc251c35fa243fe8d24f53134be5345da8c16856962a3",
-        "The catena series' chain of lamps, one for each voice, before a town on a hill. Drawn "
-        "as SVG and rendered with Chrome; generator scripts/original_grounds/catena.py.",
+        "7eccfd7f1c9609b8c8d8958d6fb884d9c6e63c1e281954052776eaa5e24f55c5",
+        "The Catena Commentaries' woven border round a city on a hill, on green vellum.",
     ),
-    # A Catena on the Psalms (Ochorus Original): the John ground's family (night
-    # going to dawn, lamps on a gold chain), with seven lamps for its seven
-    # commentators and David's lyre at the middle of the chain (Psalm 57:8).
-    # Lyre and lamps sit below the subtitle band.
-    "catena-on-the-psalms": Original(
-        "f99ab680b9c1eceb5e7dfded18794cbf6e4d04f2755c379f39b176762f5b191f",
-        "The catena family's chain of lamps, here seven, around David's lyre at dawn. "
-        "Drawn as SVG and rendered with Chrome; generator scripts/original_grounds/catena.py.",
+    "catena-on-john": Original(
+        "fca1587f5a17fad86c2add314e541938ca171c6a09d765c547b4c63cbd93db11",
+        "The Catena Commentaries' woven border round John's eagle, on blue vellum.",
+    ),
+    "catena-on-romans": Original(
+        "12ce21b49a4334feeefd70eace66abd4ae5263ae173628b8aec2a082b983cede",
+        "The Catena Commentaries' woven border round the morning star over Roman "
+        "arches, on rose vellum.",
     ),
     "catena-aurea-matthew": Original(
         "3ef345b918d552c73c7cfa7a518dd5975e42fbdc77e7e82470a422f05b235372",
