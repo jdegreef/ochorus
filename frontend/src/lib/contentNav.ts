@@ -49,7 +49,7 @@ export type NavSection = 'books' | 'bible' | 'topics' | 'plans' | 'sermons' | 'b
  *  for every page that is not a section's. */
 export type Ornament = 'leaf' | 'lamp' | 'scroll' | 'anchor' | 'vine' | 'dove' | 'laurel';
 
-/** An English-only hub: the footer's More column and the palette, gated to
+/** An English-only hub: the footer's "Look something up" group and the palette, gated to
  *  English, and never the top nav (an entry point for search, not a primary
  *  journey). English-only because the content is lifted from / parsed against
  *  the English works, so there is no localized page to send anyone to. */
@@ -120,9 +120,13 @@ export const ENGLISH_HUBS: HubDest[] = [
 	{ href: '/glossary', labelKey: 'nav.glossary' }
 ];
 
+/** The footer group the hubs sit in, with the A–Z. Plain English, not a message:
+ *  the group exists only where `hubDests` has hubs, which is English. */
+export const HUBS_HEADING = 'Look something up';
+
 /** Book Series — every series in this language, hanging off Books. Not a top-nav
  *  slot (the Books page's rail and count link are its way in there), but every
- *  locale's footer More column and the palette offer it right after the
+ *  locale's footer (Start here) and the palette offer it right after the
  *  primary journeys: a series is translated content, so each locale has its own
  *  index. The trailing slash is added by `localizeHref` ($lib/canonicalRedirect isSlashedPath). */
 export const SERIES_DEST: HubDest = { href: '/series', labelKey: 'nav.series' };
@@ -143,12 +147,12 @@ export function hubDests(locale: string): HubDest[] {
 
 /** Authors & Books A–Z — the one page linking every writer and every book in
  *  a language ($lib/authorIndex), so the whole library is two clicks from any
- *  page. Every locale's footer More column and the palette offer it after
+ *  page. Every locale's footer and the palette offer it after
  *  Book Series. The trailing slash comes from `localizeHref` (isSlashedPath). */
 export const AZ_INDEX_DEST: HubDest = { href: '/authors', labelKey: 'nav.azIndex' };
 
 /** The young-reader hubs — /young-readers/ and /teens/ ($lib/audienceHub).
- *  Like Book Series, not a top-nav slot: every locale's footer More column,
+ *  Like Book Series, not a top-nav slot: every locale's footer (Start here),
  *  the palette and the phone's More sheet offer them right after Book Series
  *  (their books are translated, so each locale has its own copy). The trailing
  *  slash comes from `localizeHref` (isSlashedPath). */
@@ -156,7 +160,7 @@ export const AUDIENCE_DESTS: HubDest[] = AUDIENCE_HUBS;
 
 /** New to the Faith (/new/, $lib/newFaith): the page sent to someone who has
  *  just come to Christ. Not a top-nav slot (it is a door, not a shelf): the
- *  footer's More column, the palette and the phone's More sheet offer it, in
+ *  footer (Start here), the palette and the phone's More sheet offer it, in
  *  the languages it is written in only — elsewhere it has no page. The
  *  trailing slash comes from `localizeHref` (isSlashedPath). */
 export const NEW_FAITH_DEST: HubDest = { href: NEW_FAITH_PATH, labelKey: 'nav.newToFaith' };
