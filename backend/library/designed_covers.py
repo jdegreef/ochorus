@@ -331,6 +331,13 @@ class Ground(NamedTuple):
     #: same tuple): a light from the top and foot edges as well as one behind the
     #: title lets the photograph show between them.
     glow: tuple[tuple[float, float, float, float, float], ...] = ()
+    #: A mist of this colour (r, g, b) laid over the top of the finished ground,
+    #: solid behind the byline and the title and gone by the middle, with a
+    #: lighter one at the foot behind the mark. For a photograph set in DARK
+    #: ink from the TOP (`TYPE_TOP`): the words land on the mist, and the
+    #: picture shows clear below it. The founder's pick for The Key in My Hand
+    #: (option 3 of 20, 2026-12-28), after the bright Amazon edition.
+    mist: tuple[int, int, int] | None = None
     #: A last grade on the finished ground, as (brightness, saturation,
     #: contrast) — `ImageEnhance` factors, 1.0 leaving each alone — followed by
     #: an unsharp mask. For a photograph the founder found soft and hazy: these
@@ -524,20 +531,19 @@ DERIVED_GROUND: dict[str, Ground] = {
     ),
     # A key held out in two hands. The whole photograph down to above "Opening
     # Heaven" (~0.69), with the byline and the title painted out of the
-    # wrists, so the band is cut from the TOP of the cover and the out-of-focus
-    # extension above it is where the live title sits. That drops the key into
-    # the gap between the subtitle and the Ochorus mark: the old band started
-    # under the title (0.22), so the key's bow sat behind "Hand" and the cover
-    # was a pink wash of fingers. A zoom below 1 draws it at 0.88 about the
-    # key's centre so the bow clears the subtitle and the blade the mark, and
-    # it enlarges the 500px source 1.06x rather than the 1.56x before.
+    # wrists, so the band is cut from the TOP of the cover and the key lands
+    # between the subtitle and the Ochorus mark. A zoom below 1 draws it at
+    # 0.88 about the key's centre so the bow clears the subtitle and the blade
+    # the mark. Set in dark ink over a cream `mist`, bright like the Amazon
+    # edition, rather than white over a wash (founder, 2026-12-28).
     "the-key-in-my-hand": Ground(0.0, 0.69, 0.0, 1.0,
         erase=(
             Erase(0.28, 0.035, 0.72, 0.095, "dark"),
             Erase(0.12, 0.125, 0.88, 0.225, "dark"),
         ),
         zoom=(0.88, 0.48, 0.75),
-        grade=(1.0, 1.10, 1.10),
+        grade=(1.08, 1.0, 1.02),
+        mist=(248, 239, 232),
         source="3e1a5e8c26072334f96a3a1039808ab24d0e749aad148613c23948c987fb1b62",
     ),
     # A wooded river at dusk, from under "of Trust" to above the wordmark, the

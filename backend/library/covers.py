@@ -338,7 +338,6 @@ SCRIM_TINT: dict[str, str] = {
     "he-holds-my-tomorrows": "16 70 118",
     "soar-like-the-eagle-3": "150 62 8",
     "stepping-stones-2": "22 74 88",
-    "the-key-in-my-hand": "92 30 40",
 }
 
 #: Photographs worn bright, OUTSIDE THE CONTRAST GATE (`coverStyles.PHOTO_FADE`,
@@ -354,7 +353,6 @@ PHOTO_FADE: dict[str, float] = {
     "he-holds-my-tomorrows": 0.55,
     "soar-like-the-eagle-3": 0.8,
     "stepping-stones-2": 0.55,
-    "the-key-in-my-hand": 0.70,
 }
 
 
@@ -912,6 +910,7 @@ INK_DARK = frozenset({
     "sons-of-the-king-2",
     "sons-of-the-king-3",
     "faithful-with-little",
+    "the-key-in-my-hand",
 }) | OPEN_WORD_BIBLE
 
 #: The band a framed cover sets its title in, as fractions of the ground
@@ -993,6 +992,17 @@ DARK_INK_BOXES_BY_SLUG = {
         ("rule", (250, 415, 350, 520), 0.8, 3.0),
         ("subtitle", (57, 444, 543, 546), 0.90, AUTHOR_MIN_CONTRAST),
         ("mark", (228, 660, 372, 750), 0.95, 3.0),
+    ),
+    # Measured 2026-12-28 on all 16 twins (the glyphs' rows, plus ~4px): the
+    # byline and the title over the cream mist (`Ground.mist`). NOT the
+    # subtitle, the mark, or the third and fourth lines of the Luganda and
+    # Swahili titles. Those sit on the photograph, where a crease of the palm
+    # is as dark as the ink. That was the founder's pick (option 3 of 20,
+    # 2026-12-28), the same knowing exemption this cover had under
+    # `PHOTO_FADE`: the gate holds what the mist carries.
+    "the-key-in-my-hand": (
+        ("byline", (140, 98, 460, 138), AUTHOR_INK_OPACITY, AUTHOR_MIN_CONTRAST),
+        ("title", (52, 173, 548, 400), 1.0, TITLE_MIN),
     ),
 }
 

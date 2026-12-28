@@ -496,6 +496,9 @@ export const INK_DARK: ReadonlySet<string> = new Set([
 	// Picked by the founder from ten warm proofs (2026-11-01): Van Gogh, a wheat field
 	// lit behind the title (`curated_art.Artwork.glow`) so the type reads dark.
 	'faithful-with-little',
+	// Gareth Evans: the photograph bright under a cream mist at the top, like
+	// the Amazon edition (founder, 2026-12-28; `designed_covers.Ground.mist`).
+	'the-key-in-my-hand',
 	// The Open Word Bible books: a pale leaf with each book named low on it in
 	// Hebrew or Greek (scripts/original_grounds/scripture.py).
 	...OPEN_WORD_BIBLE
