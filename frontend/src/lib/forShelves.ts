@@ -10,6 +10,7 @@ import { building } from '$app/environment';
 import { error } from '@sveltejs/kit';
 import type { ForLocale } from './forLinks';
 import {
+	FOR_PAGES_BY_LOCALE,
 	SERIES_WEEKS,
 	forAuthors,
 	forLanguage,
@@ -36,6 +37,7 @@ import {
 	listSermons,
 	toCoverBook
 } from './library-public';
+import { INDEX_COVERS, type ForIndexData } from './forIndex';
 import { lang } from './lang.svelte';
 import { LIVE_LOCALES } from './live-locales.generated';
 
@@ -169,3 +171,16 @@ export async function buildForShelf(page: ForPage, locale: ForLocale, fetch: Fet
 	if (empty) error(500, `No published book on the '${locale}/${page.slug}' shelf '${empty.title}'.`);
 	return data;
 }
+
+/** The /for/ index's snapshot in one language, from that language's own book
+ *  list (no English fallback). */
+export async function buildForIndex(locale: ForLocale, fetch: Fetch): Promise<ForIndexData> {
+	const own = await listBooks(locale, fetch);
+	return {
+		books: own.length,
+		covers: Object.fromEntries(
+			FOR_PAGES_BY_LOCALE[locale].map((p) => [p.slug, forShelf(own, p.shelves[0]?.picks ?? []).slice(0, INDEX_COVERS)])
+		)
+	};
+}
+
