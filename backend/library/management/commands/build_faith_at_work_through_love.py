@@ -103,7 +103,7 @@ BOOK: dict[str, object] = {
         "works of mercy, and evangelism and mission. The last part is about walking "
         "together to the end of the road.</p>"
         "<p>Wesley speaks for himself in every lesson, in passages from his sermons, "
-        "letters, <em>Journal</em> and other works, kept as they were printed. The rest is in "
+        "letters, Journal and other works, kept as they were printed. The rest is in "
         "our own words, and each lesson points to where you can read further. Scripture is "
         "quoted from the Open Word Bible (OWB), Balanced edition, which is dedicated to the "
         "public domain.</p>"
