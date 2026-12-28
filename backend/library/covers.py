@@ -338,7 +338,7 @@ SCRIM_TINT: dict[str, str] = {
     "he-holds-my-tomorrows": "16 70 118",
     "soar-like-the-eagle-3": "150 62 8",
     "stepping-stones-2": "22 74 88",
-    "the-key-in-my-hand": "128 52 50",
+    "the-key-in-my-hand": "92 30 40",
 }
 
 #: Photographs worn bright, OUTSIDE THE CONTRAST GATE (`coverStyles.PHOTO_FADE`,
@@ -354,7 +354,7 @@ PHOTO_FADE: dict[str, float] = {
     "he-holds-my-tomorrows": 0.55,
     "soar-like-the-eagle-3": 0.8,
     "stepping-stones-2": 0.55,
-    "the-key-in-my-hand": 0.74,
+    "the-key-in-my-hand": 0.70,
 }
 
 
