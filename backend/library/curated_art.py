@@ -1816,6 +1816,14 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "the breaking of the outer man: a clay jar on a dark table, light coming "
         "out through its cracks. No likeness.",
     ),
+    # A lit cottage in the snow (2026-12-28).
+    # Generator: scripts/original_grounds/faith_at_work_through_love.py.
+    "faith-at-work-through-love": Original(
+        "48dead1e474b9c842b563d11e586242ce5c170bed65d77d6b450e120f2edf8f4",
+        "Galatians 5:6, and Wesley at eighty-one begging in the melting snow for "
+        "the poor (Journal, January 1785): footprints across the snow to a cottage "
+        "with its door open and lit. No likeness.",
+    ),
     "the-prayers-jesus-learned": Original(
         "6e3d4ee0c352435e30f9a937a45ae70bb59540b47ea028afae3e7ea9ed6f863d",
         "A Cloud of Praying Witnesses (2026-12-07): a spine and ribbon on a cream page.",

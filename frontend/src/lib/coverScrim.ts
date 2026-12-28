@@ -51,6 +51,7 @@ export const COVER_SCRIM: Record<string, number> = {
 	'ever-increasing-faith': 0.55,
 	'exhortation-to-the-heathen': 0.70,
 	'expository-thoughts-on-matthew': 0.70,
+	'faith-at-work-through-love': 0.50,
 	'finney-memoirs': 0.40,
 	'first-epistle-of-clement': 0.65,
 	'first-principles-of-the-reformation': 0.75,

@@ -305,6 +305,7 @@ TOPICS = [
             "james",
             "hebrews",
             "leviticus",
+            "faith-at-work-through-love",
         ],
     ),
     (
@@ -639,6 +640,7 @@ TOPICS = [
             "sermons-on-several-occasions",
             "plain-account-christian-perfection",
             "the-journal-of-john-wesley",
+            "faith-at-work-through-love",
             "susanna-wesley-clarke",
             "selected-sermons-whitefield",
             "godliness",
