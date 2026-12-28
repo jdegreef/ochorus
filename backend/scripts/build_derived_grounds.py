@@ -77,6 +77,7 @@ from __future__ import annotations
 
 import argparse
 import sys
+from itertools import pairwise
 from pathlib import Path
 
 BACKEND = Path(__file__).resolve().parent.parent
@@ -291,7 +292,7 @@ def _misted(ground, colour):
     )
 
     def alpha(f):
-        for (f0, a0), (f1, a1) in zip(stops, stops[1:]):
+        for (f0, a0), (f1, a1) in pairwise(stops):
             if f <= f1:
                 return a0 + (a1 - a0) * (f - f0) / (f1 - f0)
         return stops[-1][1]
