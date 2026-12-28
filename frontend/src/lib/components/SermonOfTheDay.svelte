@@ -31,7 +31,8 @@
 	let {
 		embedded = false,
 		reserve = false,
-		band = false
+		band = false,
+		section = false
 	}: {
 		embedded?: boolean;
 		reserve?: boolean;
@@ -43,6 +44,12 @@
 		 * box (the desktop rail, a phone) drops the outline by container width.
 		 */
 		band?: boolean;
+		/**
+		 * The band as a home section (`page-col` + top padding), for the
+		 * signed-in home's quote pair: there it stands beside the quote card,
+		 * the outline filling the column a short plate left empty.
+		 */
+		section?: boolean;
 	} = $props();
 
 	let pick = $state<SermonPick | null>(null);
@@ -105,7 +112,7 @@
 	});
 </script>
 
-{#if pick && band}
+{#snippet bandCard(pick: SermonPick)}
 	<a
 		href={localizeHref(`/sermons/${pick.slug}`)}
 		class="sotd-band night-band hover:no-underline"
@@ -139,7 +146,9 @@
 			initialsClass="text-h3"
 		/>
 	</a>
-{:else if band && reserve && !settled}
+{/snippet}
+
+{#snippet bandSkeleton()}
 	<!-- The band's shape while the pick lands: the eyebrow is the same every
 	     day, so it prints at build time; title and byline are bars. -->
 	<div class="sotd-band night-band" aria-hidden="true" bind:this={bandEl}>
@@ -160,6 +169,16 @@
 		</div>
 		<span class="sotd-face skeleton rounded-full"></span>
 	</div>
+{/snippet}
+
+{#if pick && band}
+	{#if section}<section class="page-col px-5 pt-14">
+			{@render bandCard(pick)}
+		</section>{:else}{@render bandCard(pick)}{/if}
+{:else if band && reserve && !settled}
+	{#if section}<section class="page-col px-5 pt-14" aria-hidden="true">
+			{@render bandSkeleton()}
+		</section>{:else}{@render bandSkeleton()}{/if}
 {:else if pick}
 	<section class={embedded ? '' : 'page-col px-5 pt-14'}>
 		<!-- The plate IS this panel's card, so the hover affordance the old

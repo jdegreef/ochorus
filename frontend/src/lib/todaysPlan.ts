@@ -5,7 +5,7 @@ import { planProgress } from './planProgress.svelte';
 /**
  * The plan day a reader is offered next: the next unread day of their most
  * recently started plan. Shared by the dashboard's "Today's reading"
- * (`TodaysReading`) and the logged-out home's "Continue reading" block
+ * (`DashPlans`) and the logged-out home's "Continue reading" block
  * (`HomeResume`), so the two cannot pick different plans or days.
  */
 export interface PlanToday {
@@ -39,7 +39,17 @@ export function pickPlan(plans: PlanSummary[], startedOnly = false): PlanSummary
 
 /** Resolve the picked plan's next day (one list and one plan request). */
 export async function todaysPlan(lang: string, startedOnly = false): Promise<PlanToday | null> {
-	const pick = pickPlan(await listPlans(lang), startedOnly);
+	return todaysPlanFrom(await listPlans(lang), lang, startedOnly);
+}
+
+/** `todaysPlan` over a plan list the caller already has (the home's plans
+ *  band lists the same catalog for its progress cards). */
+export async function todaysPlanFrom(
+	plans: PlanSummary[],
+	lang: string,
+	startedOnly = false
+): Promise<PlanToday | null> {
+	const pick = pickPlan(plans, startedOnly);
 	if (!pick) return null;
 	const next = planProgress.nextDay(pick.slug, pick.day_count);
 	const detail = await getPlan(pick.slug, lang);
