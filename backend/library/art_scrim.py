@@ -18,7 +18,7 @@ that draw a cover; `coverScrim.test.ts` fails if the two drift.
 
 ART_SCRIM: dict[str, float] = {
     "a-brand-plucked-from-the-fire": 0.75,
-    "a-hidden-fire": 0.75,
+    "a-hidden-fire": 0.65,
     "a-lamp-for-the-road": 0.75,
     "a-practical-view-of-christianity": 0.50,
     "a-retrospect-children": 0.15,
@@ -71,7 +71,7 @@ ART_SCRIM: dict[str, float] = {
     "george-muller-of-bristol": 0.10,
     "godliness": 0.75,
     "gods-way-of-peace": 0.70,
-    "growing-in-wisdom": 0.90,
+    "growing-in-wisdom": 0.70,
     "heretics": 0.60,
     "hide-it-post-it-say-it-children": 0.80,
     "holiness": 0.60,
@@ -239,7 +239,7 @@ ART_SCRIM: dict[str, float] = {
     "to-autolycus": 0.60,
     "treatise-on-the-love-of-god": 0.65,
     "treatises-of-cyprian": 0.65,
-    "tukutendereza": 0.30,
+    "tukutendereza": 0.60,
     "unspoken-sermons": 0.75,
     "watchman-nee-a-life": 0.65,
     "way-into-holiest": 0.75,

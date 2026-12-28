@@ -17,6 +17,12 @@
 		"year": "ca. 1670",
 		"credit": "Meyndert Hobbema, “Woodland Road” (ca. 1670). The Metropolitan Museum of Art, Open Access."
 	},
+	"a-hidden-fire": {
+		"artist": "Hugh Huntington Howard",
+		"title": "Evening",
+		"year": "before 1919",
+		"credit": "Hugh Huntington Howard, “Evening” (before 1919). The Cleveland Museum of Art, CC0."
+	},
 	"a-practical-view-of-christianity": {
 		"artist": "Samuel Scott",
 		"title": "The Building of Westminster Bridge",
@@ -334,6 +340,12 @@
 		"title": "Wheat Fields",
 		"year": "ca. 1670",
 		"credit": "Jacob van Ruisdael, “Wheat Fields” (ca. 1670). The Metropolitan Museum of Art, Open Access."
+	},
+	"growing-in-wisdom": {
+		"artist": "Jervis McEntee",
+		"title": "Autumn in the Catskills",
+		"year": "1873",
+		"credit": "Jervis McEntee, “Autumn in the Catskills” (1873). The Cleveland Museum of Art, CC0."
 	},
 	"heretics": {
 		"artist": "Gerrit Dou",
@@ -1312,6 +1324,12 @@
 		"title": "The Harvesters",
 		"year": "1565",
 		"credit": "Pieter Bruegel the Elder, “The Harvesters” (1565). The Metropolitan Museum of Art, Open Access."
+	},
+	"tukutendereza": {
+		"artist": "Julie Hart Beers",
+		"title": "Looking upon the River",
+		"year": "1880",
+		"credit": "Julie Hart Beers, “Looking upon the River” (1880). The Art Institute of Chicago, CC0."
 	},
 	"union-and-communion": {
 		"artist": "Charles-François Daubigny",

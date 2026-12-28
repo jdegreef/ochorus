@@ -152,6 +152,29 @@ def crop_recipe(art: Artwork) -> str:
 # now refuses an entry that disagrees with the live record, on every run.
 
 CURATED: dict[str, Artwork] = {
+    # Three Ochorus Originals that wore a drawn night scene (a dark blue sky,
+    # one warm light) beside shelf neighbours that are all museum landscapes;
+    # the founder asked for them to look like the others (2026-12-27). The
+    # drawn grounds are retired; every edition wears the painting.
+    "a-hidden-fire": Artwork(
+        "cma", 98442, "Hugh Huntington Howard", "Evening", "before 1919",
+        "Simeon Nsibambi's story: one man's hunger for God, burning quietly "
+        "before the East African Revival spread from it. A low sun glowing "
+        "through dark trees by still water, a fire seen through the woods "
+        "rather than in the open.",
+    ),
+    "tukutendereza": Artwork(
+        "aic", 262794, "Julie Hart Beers", "Looking upon the River", "1880",
+        "Lives from the East African Revival, which spread along the shores "
+        "and hills around Lake Victoria: tall trees opening onto wide, bright "
+        "water, light coming in from beyond them.",
+    ),
+    "growing-in-wisdom": Artwork(
+        "cma", 173640, "Jervis McEntee", "Autumn in the Catskills", "1873",
+        "A guide to study, life and wisdom for young people: tall trees grown "
+        "slowly toward the light, a stream running on beneath them, the woods "
+        "turned gold. Wisdom as a thing that grows over seasons.",
+    ),
     "waiting-on-god": Artwork(
         "met", 437914, "Simon de Vlieger", "Calm Sea", "after 1640",
         "Still water under a wide sky — waiting, held rather than idle.",
@@ -1891,13 +1914,6 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "A 1930s travel poster: a canoe off a volcanic island in the South "
         "Seas, palms leaning over the sand.",
     ),
-    "growing-in-wisdom": Original(
-        "fe3a7ee388b67085b7aaceab5be296a9a50e20502cb234e5c8f6fc590f34c3b6",
-        "The Teens 'Editorial' system: a lone figure crests a dark ridge toward "
-        "a single dawn breaking over distant mountains, under a starfield — the "
-        "pursuit of wisdom. Deep night-blue with one warm light; the drama is in "
-        "the sky so the figure stays clear of the title.",
-    ),
     # Rooted 1–6 (ages 9–12). Loose watercolour on textured paper with a deckled
     # edge: one tree that visibly grows book by book, each volume in its own
     # landscape and palette under a shared painted frame. The founder chose this
@@ -1926,20 +1942,6 @@ ORIGINAL_GROUND: dict[str, Original] = {
     "rooted-6": Original(
         "0571cd2ba638736649c0165c308d3a13a6b80523aeb8a5110d762222df6599a2",
         "Bearing Fruit: a laden tree over a harvest field, windfalls at its foot.",
-    ),
-    # The two East African Revival Originals share one frame: the hills of
-    # Buganda at night under a faint Milky Way, lit by fire. One fire becomes
-    # many — the revival spreading hill to hill, and the fellowship meetings
-    # gathered around the fire.
-    "a-hidden-fire": Original(
-        "2da88d638edf683963f7b67daa79e986094164d379ab1476f8ee2cdea8bcbdc8",
-        "A single fire on a dark hillside, one figure seated beside it, sparks "
-        "rising: the hidden fire before it spread.",
-    ),
-    "tukutendereza": Original(
-        "7adbe65452786313e86f48c6fd676d8b3ef232882d9ffa9c56070bd97671f6f1",
-        "Fires on hill after hill into the distance, a circle gathered at the "
-        "nearest, the first dawn on the rim — the revival's fellowship spreading.",
     ),
     # Sons of the King 1–3 and Daughters of the King 1–3: sibling series in
     # dark ink (`covers.INK_DARK`). Loose watercolour plants frame a pale cream

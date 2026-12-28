@@ -9,7 +9,6 @@
 // matches the files: run `npm run covers:bars`.
 
 export const GROUND_BARS: Record<string, number> = {
-	'a-hidden-fire': 0.110,
 	'a-lamp-for-the-road': 0.060,
 	'abide-in-christ': 0.040,
 	'against-the-arians': 0.025,
@@ -52,7 +51,6 @@ export const GROUND_BARS: Record<string, number> = {
 	'george-muller-of-bristol': 0.110,
 	'gleanings-among-the-sheaves': 0.020,
 	'grace-abounding': 0.020,
-	'growing-in-wisdom': 0.110,
 	'heretics': 0.110,
 	'hide-it-post-it-say-it-children': 0.110,
 	'holiness': 0.020,
@@ -123,7 +121,6 @@ export const GROUND_BARS: Record<string, number> = {
 	'the-unselfishness-of-god': 0.110,
 	'the-way-to-god': 0.015,
 	'till-he-come': 0.040,
-	'tukutendereza': 0.110,
 	'union-and-communion': 0.020,
 	'waiting-on-god': 0.020,
 	'watchman-nee-a-life': 0.040,
