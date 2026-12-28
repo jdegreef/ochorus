@@ -8,8 +8,8 @@
 -->
 <script lang="ts">
 	import { tick, type Snippet } from 'svelte';
-	import { scrollBehavior } from '$lib/reading';
-	import { jumpToSection, scrollSpy, SUBNAV_H_EST } from '$lib/scrollSpy.svelte';
+	import { scrollBehavior } from '#lib/reading.ts';
+	import { jumpToSection, scrollSpy, SUBNAV_H_EST } from '#lib/scrollSpy.svelte.ts';
 
 	let {
 		sections,

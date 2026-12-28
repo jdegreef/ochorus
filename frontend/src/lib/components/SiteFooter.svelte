@@ -10,21 +10,21 @@
 	 * is on. Its own component so footer work stops colliding with the root
 	 * layout's.
 	 */
-	import { page } from '$app/stores';
+	import { page } from '$app/state';
 	import { untrack } from 'svelte';
 	import { SvelteSet } from 'svelte/reactivity';
-	import Icon from '$lib/components/Icon.svelte';
-	import { lang } from '$lib/lang.svelte';
-	import { auth } from '$lib/auth.svelte';
-	import { WHATSAPP_CHANNEL_URL } from '$lib/config';
-	import { i18n } from '$lib/i18n.svelte';
-	import { footerLocales } from '$lib/footerLocales';
-	import { FOR_FOOTER, forIndexPath, forLocale } from '$lib/forLinks';
-	import { loginHref } from '$lib/loginHref';
-	import { seenOnView, withSource } from '$lib/signupSource';
-	import { bibleCredit, creditParts } from '$lib/bibleCredit';
-	import { localizeHref, deLocalizeHref, getTextDirection, locales } from '$lib/paraglide/runtime';
-	import { isUnmodifiedPrimaryClick } from '$lib/plainClick';
+	import Icon from '#lib/components/Icon.svelte';
+	import { lang } from '#lib/lang.svelte.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { WHATSAPP_CHANNEL_URL } from '#lib/config.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { footerLocales } from '#lib/footerLocales.ts';
+	import { FOR_FOOTER, forIndexPath, forLocale } from '#lib/forLinks.ts';
+	import { loginHref } from '#lib/loginHref.ts';
+	import { seenOnView, withSource } from '#lib/signupSource.ts';
+	import { bibleCredit, creditParts } from '#lib/bibleCredit.ts';
+	import { localizeHref, deLocalizeHref, getTextDirection, locales } from '#lib/paraglide/runtime.js';
+	import { isUnmodifiedPrimaryClick } from '#lib/plainClick.ts';
 	import {
 		primaryNav,
 		SERIES_DEST,
@@ -34,21 +34,21 @@
 		AZ_INDEX_DEST,
 		hubDests,
 		HUBS_HEADING
-	} from '$lib/contentNav';
+	} from '#lib/contentNav.ts';
 	// The slash-correct builder: /originals prerenders to originals/index.html.
-	import { localizeHref as pageHref } from '$lib/href';
-	import FooterHills from '$lib/components/FooterHills.svelte';
-	import { theme, THEME_OPTIONS } from '$lib/theme.svelte';
-	import { radioKeys } from '$lib/radioKeys';
-	import BrandMark from '$lib/components/BrandMark.svelte';
-	import type { currentBook as CurrentBookStore } from '$lib/currentBook.svelte';
-	import { blessingFor } from '$lib/benediction';
-	import { churchCalendar, resolveTradition } from '$lib/churchCalendar.svelte';
-	import { elementVisible } from '$lib/scrollSpy.svelte';
-	import { pageShowsBook } from '$lib/footerResume';
-	import { footerFeedback } from '$lib/footerFeedback.svelte';
-	import { LIVE_LOCALE_BOOKS } from '$lib/live-locales.generated';
-	import { FAMILY_SITES } from '$lib/familySites';
+	import { localizeHref as pageHref } from '#lib/href.ts';
+	import FooterHills from '#lib/components/FooterHills.svelte';
+	import { theme, THEME_OPTIONS } from '#lib/theme.svelte.ts';
+	import { radioKeys } from '#lib/radioKeys.ts';
+	import BrandMark from '#lib/components/BrandMark.svelte';
+	import type { currentBook as CurrentBookStore } from '#lib/currentBook.svelte.ts';
+	import { blessingFor } from '#lib/benediction.ts';
+	import { churchCalendar, resolveTradition } from '#lib/churchCalendar.svelte.ts';
+	import { elementVisible } from '#lib/scrollSpy.svelte.ts';
+	import { pageShowsBook } from '#lib/footerResume.ts';
+	import { footerFeedback } from '#lib/footerFeedback.svelte.ts';
+	import { LIVE_LOCALE_BOOKS } from '#lib/live-locales.generated.ts';
+	import { FAMILY_SITES } from '#lib/familySites.ts';
 	import type { Snippet } from 'svelte';
 
 	const t = i18n.t;
@@ -72,13 +72,13 @@
 		'data-theme-option'
 	);
 
-	const path = $derived(deLocalizeHref($page.url.pathname));
+	const path = $derived(deLocalizeHref(page.url.pathname));
 
 	// The personal next step. Signed out: the invitation (by `expectedUser`, so
 	// a member's stored session keeps it off the dashboard home draws before
 	// the session restores) — but not on /login, where the form IS the page.
 	// Home keeps it too, beside its SignupBand: sign-ups matter most there, and
-	// the footer's card is chosen for the reader ($lib/footerSignup), so it
+	// the footer's card is chosen for the reader (#lib/footerSignup), so it
 	// isn't the band's pitch repeated (founder call, 2026-11-13, reversing
 	// design review #16).
 	// Never under search: a reader there hasn't found what they came for yet,
@@ -106,7 +106,7 @@
 	const footerNear = elementVisible(() => footerEl, { rootMargin: '600px 0px' });
 	$effect(() => {
 		if (!wantResume || !footerNear.visible || currentBook) return;
-		void import('$lib/currentBook.svelte').then((m) => (currentBook = m.currentBook));
+		void import('#lib/currentBook.svelte.ts').then((m) => (currentBook = m.currentBook));
 	});
 	$effect(() => {
 		const store = currentBook;
@@ -147,7 +147,7 @@
 	const unfolded = new SvelteSet<string>();
 
 	const feedbackSignedOutHref = $derived(
-		withSource(localizeHref(loginHref($page.url.pathname, $page.url.search)), 'feedback')
+		withSource(localizeHref(loginHref(page.url.pathname, page.url.search)), 'feedback')
 	);
 </script>
 
@@ -156,16 +156,16 @@
 		<div class="chrome-col px-5 pt-8 pb-2">
 			{#if showInvite}
 				<!-- The sign-up card: a message chosen for this reader and this page
-				     ($lib/footerSignup), loaded only for a signed-out reader. -->
-				{#await import('$lib/components/FooterSignup.svelte') then { default: FooterSignup }}
+				     (#lib/footerSignup), loaded only for a signed-out reader. -->
+				{#await import('#lib/components/FooterSignup.svelte') then { default: FooterSignup }}
 					<FooterSignup />
 				{:catch}
 					<!-- The chunk didn't load (offline, or a deploy since this tab
 					     opened): no card, rather than an unhandled rejection. -->
 				{/await}
 			{:else if resume}
-				<!-- Lazy: WorkCard brings the cover stack ($lib/components/FooterResume). -->
-				{#await import('$lib/components/FooterResume.svelte') then { default: FooterResume }}
+				<!-- Lazy: WorkCard brings the cover stack (#lib/components/FooterResume). -->
+				{#await import('#lib/components/FooterResume.svelte') then { default: FooterResume }}
 					<div class="footer-resume-wrap"><FooterResume item={resume} /></div>
 				{/await}
 			{/if}
@@ -179,7 +179,7 @@
 	<div class="footer-ground night-band">
 		<!-- The closing word, first and large (footer ideas #12): the one part of the
 		     footer only Ochorus would have. Verbatim from this locale's own Bible
-		     ($lib/benediction; none where that Bible lacks it). lang/dir so it is
+		     (#lib/benediction.ts; none where that Bible lacks it). lang/dir so it is
 		     voiced and set in its own language; bdi keeps the verse span's own order
 		     inside an RTL line. -->
 		{#if blessing}
@@ -301,7 +301,7 @@
 					{/if}
 					<li><a href="{localizeHref('/legal')}#privacy">{t('footer.legal')}</a></li>
 					<li><a href={localizeHref('/rss/')}>RSS</a></li>
-					<!-- Only once a channel exists ($lib/config). -->
+					<!-- Only once a channel exists (#lib/config.ts). -->
 					{#if WHATSAPP_CHANNEL_URL}
 						<li><a href={WHATSAPP_CHANNEL_URL} target="_blank" rel="noopener">WhatsApp</a></li>
 					{/if}
@@ -317,7 +317,7 @@
 				     locale's home that each page carries. Each locale is named in its
 				     OWN language (the autonym a reader scans for), lang on the name so a
 				     screen reader voices it in that language, with how many books wait
-				     there (baked at build, $lib/live-locales.generated).
+				     there (baked at build, #lib/live-locales.generated.ts).
 				     The click goes through lang.choose(), not set(): a reader-initiated
 				     switch MUST record the choice, or the next profile pull adopts the
 				     account's saved locale and bounces them back to English
@@ -435,7 +435,7 @@
      feedbackOpen is only ever set from the signed-in branch above. -->
 {#if feedbackOpen}
 	<!-- Loaded on first open: most visits never send feedback. -->
-	{#await import('$lib/components/FeedbackDialog.svelte') then { default: FeedbackDialog }}
+	{#await import('#lib/components/FeedbackDialog.svelte') then { default: FeedbackDialog }}
 		<FeedbackDialog onClose={() => (feedbackOpen = false)} />
 	{/await}
 {/if}

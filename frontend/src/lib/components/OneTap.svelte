@@ -1,14 +1,14 @@
 <script lang="ts">
-	import { page } from '$app/stores';
-	import { auth } from '$lib/auth.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { listen } from '$lib/listen.svelte';
-	import { readerUi } from '$lib/readerUi.svelte';
-	import { signInSheet } from '$lib/signInSheet.svelte';
-	import { cancelOneTap, oneTapAllowedOn, promptOneTap } from '$lib/oneTap';
+	import { page } from '$app/state';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { listen } from '#lib/listen.svelte.ts';
+	import { readerUi } from '#lib/readerUi.svelte.ts';
+	import { signInSheet } from '#lib/signInSheet.svelte.ts';
+	import { cancelOneTap, oneTapAllowedOn, promptOneTap } from '#lib/oneTap.ts';
 
 	/**
-	 * When to offer Google One Tap ($lib/oneTap): a signed-out reader, on a page
+	 * When to offer Google One Tap (#lib/oneTap): a signed-out reader, on a page
 	 * that doesn't already ask its own way, a few seconds after arriving so the
 	 * page is read before anything is asked. Not over the sign-up panel, focus
 	 * mode or Listen, the same places the layout's own prompts keep out of. And
@@ -30,7 +30,7 @@
 			!signInSheet.open &&
 			!readerUi.focus &&
 			listen.status === 'idle' &&
-			oneTapAllowedOn($page.url.pathname)
+			oneTapAllowedOn(page.url.pathname)
 	);
 
 	$effect(() => {

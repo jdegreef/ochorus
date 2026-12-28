@@ -1,5 +1,5 @@
 /**
- * The two halves of $lib/chapterSeed that only the build exercises: the load's
+ * The two halves of #lib/chapterSeed that only the build exercises: the load's
  * seed lookup must not touch `document` outside the browser, and a chapter read
  * through `unrecorded` must not be inlined by SvelteKit's own load fetch. The
  * second runs the real `create_universal_fetch` (a SvelteKit internal, which is
@@ -8,11 +8,17 @@
  */
 import { describe, expect, it, vi } from 'vitest';
 
-// A compile-time constant SvelteKit's Vite plugin defines; the internal reads it.
+// Compile-time constants SvelteKit's Vite plugin defines; the internals read them.
 vi.hoisted(() => {
-	(globalThis as Record<string, unknown>).__SVELTEKIT_SERVER_TRACING_ENABLED__ = false;
+	Object.assign(globalThis, {
+		__SVELTEKIT_SERVER_TRACING_ENABLED__: false,
+		__SVELTEKIT_PAYLOAD__: { base: '', assets: '' },
+		__SVELTEKIT_APP_DIR__: '_app',
+		__SVELTEKIT_HASH_ROUTING__: false,
+		__SVELTEKIT_DEV__: false
+	});
 });
-vi.mock('$app/environment', () => ({ browser: false, dev: false, building: true, version: 'test' }));
+vi.mock('$app/env', () => ({ browser: false, dev: false, building: true, version: 'test' }));
 
 import { chapterFetch, takeChapterSeed, unrecorded } from './chapterSeed';
 // @ts-expect-error — an untyped internal module, imported by path on purpose.

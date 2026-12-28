@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import { getAdminEmailMetrics, type EmailMetricRow } from '$lib/library-admin';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import { getAdminEmailMetrics, type EmailMetricRow } from '#lib/library-admin.ts';
 
 	// Both by_step and by_broadcast rows share the metric fields; the label comes
 	// from either `step` or `name`, so one table snippet serves both.

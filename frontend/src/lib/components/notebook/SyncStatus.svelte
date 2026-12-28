@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { page } from '$app/stores';
-	import { i18n } from '$lib/i18n.svelte';
-	import * as m from '$lib/paraglide/messages.js';
-	import { auth } from '$lib/auth.svelte';
-	import { localizeHref } from '$lib/href';
-	import { loginHref } from '$lib/loginHref';
-	import { journalSync } from '$lib/journalSyncState.svelte';
-	import { readingSync } from '$lib/readingSync';
+	import { page } from '$app/state';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import * as m from '#lib/paraglide/messages.js';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { loginHref } from '#lib/loginHref.ts';
+	import { journalSync } from '#lib/journalSyncState.svelte.ts';
+	import { readingSync } from '#lib/readingSync.ts';
 
 	/**
 	 * One line under the Notebook's date saying where the reader's writing is:
@@ -45,7 +45,7 @@
 		<span aria-hidden="true">📱</span>
 		{t('notebook.syncDevice')}
 		{#if auth.enabled}
-			<a href={localizeHref(loginHref($page.url.pathname, $page.url.search))}>{t('notebook.syncSignIn')}</a>
+			<a href={localizeHref(loginHref(page.url.pathname, page.url.search))}>{t('notebook.syncSignIn')}</a>
 		{/if}
 	{:else if status === 'offline'}
 		<span aria-hidden="true">⚡</span>

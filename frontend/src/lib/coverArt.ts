@@ -208,7 +208,7 @@ export function isArtCover(url: string | null | undefined): boolean {
  * The words used to be IN this file, and moving them out is what let a cover be
  * set in a webfont: an SVG served through `<img>` renders in a document that
  * cannot reach the page's fonts, so every generated cover in the library came
- * out in Georgia. See `$lib/coverStyles`.
+ * out in Georgia. See `#lib/coverStyles`.
  *
  * The extension is the whole test, and it is the same one `generate_covers`
  * uses to decide what it may redraw (`is_generated`). A `.jpg`/`.png` under

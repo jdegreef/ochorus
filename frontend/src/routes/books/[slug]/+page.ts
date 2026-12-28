@@ -79,11 +79,11 @@
 // og:image. The content-race, not a skipped build: verified 6 of 8 sampled
 // book pages still advertising ochorus.com artwork while the API served
 // /covers/. This touch re-prerenders now the migration is live.
-import { getBook, listBooks } from '$lib/library-public';
-import { getLang } from '$lib/lang.svelte';
-import { orNotFound } from '$lib/loadHelpers';
-import { localizeHref } from '$lib/href';
-import { retiredBookPath } from '$lib/retiredBooks';
+import { getBook, listBooks } from '#lib/library-public.ts';
+import { getLang } from '#lib/lang.svelte.ts';
+import { orNotFound } from '#lib/loadHelpers.ts';
+import { localizeHref } from '#lib/href.ts';
+import { retiredBookPath } from '#lib/retiredBooks.ts';
 import { redirect } from '@sveltejs/kit';
 import type { EntryGenerator, PageLoad } from './$types';
 
@@ -100,7 +100,7 @@ export const entries: EntryGenerator = async () => {
 };
 
 export const load: PageLoad = async ({ params, fetch }) => {
-	// A book retired as a duplicate ($lib/retiredBooks): old links land on the
+	// A book retired as a duplicate (#lib/retiredBooks): old links land on the
 	// work that replaced it. (render.yaml 301s the English URL; this covers the
 	// localized ones and the app.)
 	const moved = retiredBookPath(params.slug);

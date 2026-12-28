@@ -1,10 +1,10 @@
 <script lang="ts">
-	import * as m from '$lib/paraglide/messages.js';
-	import type { BookSummary, EditionRung, HubAudience } from '$lib/library-public';
-	import { SITE_URL } from '$lib/config';
-	import { contentLang, readingMinutes } from '$lib/reading';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
+	import * as m from '#lib/paraglide/messages.js';
+	import type { BookSummary, EditionRung, HubAudience } from '#lib/library-public.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { contentLang, readingMinutes } from '#lib/reading.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 	import BookCover from './BookCover.svelte';
 	import EditionLadder from './EditionLadder.svelte';
 	import ShareButton from './ShareButton.svelte';

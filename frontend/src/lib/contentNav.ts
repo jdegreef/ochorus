@@ -1,8 +1,8 @@
-import type { IconName } from '$lib/components/Icon.svelte';
-import { ORIGINALS_PATH } from '$lib/originals';
-import { AUDIENCE_HUBS } from '$lib/audienceHubs';
-import { BIBLE_PATH, bibleIn } from '$lib/bible';
-import { NEW_FAITH_PATH, newFaithIn } from '$lib/newFaithLocales';
+import type { IconName } from '#lib/components/Icon.svelte';
+import { ORIGINALS_PATH } from '#lib/originals.ts';
+import { AUDIENCE_HUBS } from '#lib/audienceHubs.ts';
+import { BIBLE_PATH, bibleIn } from '#lib/bible.ts';
+import { NEW_FAITH_PATH, newFaithIn } from '#lib/newFaithLocales.ts';
 
 /**
  * The one ordered source for the reader-facing content-type lists.
@@ -70,7 +70,7 @@ export const PRIMARY_NAV: NavDest[] = [
 ];
 
 /** The Bible — the Open Word Bible's books in canonical order (/bible/,
- *  `$lib/bible`). A primary section, but only in the locales whose Bible books
+ *  `#lib/bible`). A primary section, but only in the locales whose Bible books
  *  have shipped (`bibleIn`): the page 404s elsewhere, so a link there would
  *  send the prerender crawl to a 404. It sits between Books and Topics — its 66
  *  books are kept off the Books shelves (`splitBible`), and this tab is where a
@@ -107,7 +107,7 @@ export const TABLET_MORE_SECTIONS: readonly NavSection[] = ['bible', 'biographie
 /** A section's entry — its icon, ornament and the rest. */
 export const sectionDest = (section: NavSection): NavDest => SECTION_DESTS.find((d) => d.section === section)!;
 
-/* Not listed here on purpose: the "Ochorus for …" landing pages ($lib/forLinks)
+/* Not listed here on purpose: the "Ochorus for …" landing pages (#lib/forLinks)
  * are pitches to a group of readers, not content destinations, so they sit in
  * the footer (one link to their /for/ hub) — not the palette or the More sheet. */
 
@@ -128,7 +128,7 @@ export const HUBS_HEADING = 'Look something up';
  *  slot (the Books page's rail and count link are its way in there), but every
  *  locale's footer (Start here) and the palette offer it right after the
  *  primary journeys: a series is translated content, so each locale has its own
- *  index. The trailing slash is added by `localizeHref` ($lib/canonicalRedirect isSlashedPath). */
+ *  index. The trailing slash is added by `localizeHref` (#lib/canonicalRedirect isSlashedPath). */
 export const SERIES_DEST: HubDest = { href: '/series', labelKey: 'nav.series' };
 
 /** Ochorus Originals — the house imprint's shelf. Not an English-only hub: its
@@ -146,19 +146,19 @@ export function hubDests(locale: string): HubDest[] {
 }
 
 /** Authors & Books A–Z — the one page linking every writer and every book in
- *  a language ($lib/authorIndex), so the whole library is two clicks from any
+ *  a language (#lib/authorIndex.ts), so the whole library is two clicks from any
  *  page. Every locale's footer and the palette offer it after
  *  Book Series. The trailing slash comes from `localizeHref` (isSlashedPath). */
 export const AZ_INDEX_DEST: HubDest = { href: '/authors', labelKey: 'nav.azIndex' };
 
-/** The young-reader hubs — /young-readers/ and /teens/ ($lib/audienceHub).
+/** The young-reader hubs — /young-readers/ and /teens/ (#lib/audienceHub.ts).
  *  Like Book Series, not a top-nav slot: every locale's footer (Start here),
  *  the palette and the phone's More sheet offer them right after Book Series
  *  (their books are translated, so each locale has its own copy). The trailing
  *  slash comes from `localizeHref` (isSlashedPath). */
 export const AUDIENCE_DESTS: HubDest[] = AUDIENCE_HUBS;
 
-/** New to the Faith (/new/, $lib/newFaith): the page sent to someone who has
+/** New to the Faith (/new/, #lib/newFaith): the page sent to someone who has
  *  just come to Christ. Not a top-nav slot (it is a door, not a shelf): the
  *  footer (Start here), the palette and the phone's More sheet offer it, in
  *  the languages it is written in only — elsewhere it has no page. The

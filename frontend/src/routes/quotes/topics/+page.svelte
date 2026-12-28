@@ -1,14 +1,14 @@
 <script lang="ts">
-	import type { QuoteTopicSummary } from '$lib/library-public';
-	import { quoteTopicHref, onPhrase } from '$lib/library-public';
-	import { SITE_URL } from '$lib/config';
-	import { jsonLd, breadcrumbLd, hreflangFor, absUrl } from '$lib/seo';
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import EmptyState from '$lib/components/EmptyState.svelte';
-	import AccountCta from '$lib/components/AccountCta.svelte';
-	import { i18n } from '$lib/i18n.svelte';
+	import type { QuoteTopicSummary } from '#lib/library-public.ts';
+	import { quoteTopicHref, onPhrase } from '#lib/library-public.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { jsonLd, breadcrumbLd, hreflangFor, absUrl } from '#lib/seo.ts';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import EmptyState from '#lib/components/EmptyState.svelte';
+	import AccountCta from '#lib/components/AccountCta.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	// English literals, like the /quotes index it sits beside: what it lists is
 	// not localized.

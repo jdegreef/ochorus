@@ -1,10 +1,10 @@
 /**
- * New to the Faith's sections for one language ($lib/newFaith), as a static
+ * New to the Faith's sections for one language (#lib/newFaith), as a static
  * JSON file written at build time: only the rows the page shows, where the
  * page's own load would inline five whole lists into its HTML.
  */
 import { error, json } from '@sveltejs/kit';
-import { NEW_FAITH_LOCALES, loadNewFaithData, newFaithIn } from '$lib/newFaith';
+import { NEW_FAITH_LOCALES, loadNewFaithData, newFaithIn } from '#lib/newFaith.ts';
 import type { EntryGenerator } from './$types';
 
 export const prerender = true;

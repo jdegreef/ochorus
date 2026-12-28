@@ -1,11 +1,11 @@
 <script lang="ts">
-	import { page } from '$app/stores';
-	import Icon from '$lib/components/Icon.svelte';
-	import type { IconName } from '$lib/components/Icon.svelte';
-	import { auth } from '$lib/auth.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { accountHref } from '$lib/accountNav';
+	import { page } from '$app/state';
+	import Icon from '#lib/components/Icon.svelte';
+	import type { IconName } from '#lib/components/Icon.svelte';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { accountHref } from '#lib/accountNav.ts';
 	import {
 		PRIMARY_NAV,
 		SERIES_DEST,
@@ -14,10 +14,10 @@
 		ORIGINALS_DEST,
 		AZ_INDEX_DEST,
 		BIBLE_NAV
-	} from '$lib/contentNav';
-	import { holdFlag, TABBAR_FLAG } from '$lib/presenceFlag';
+	} from '#lib/contentNav.ts';
+	import { holdFlag, TABBAR_FLAG } from '#lib/presenceFlag.ts';
 	import { goto } from '$app/navigation';
-	import { appNav } from '$lib/appNav.svelte';
+	import { appNav } from '#lib/appNav.svelte.ts';
 
 	/**
 	 * The phone app bar, in thumb reach; the layout decides where it shows.
@@ -45,7 +45,7 @@
 		AZ_INDEX_DEST,
 		BIBLE_NAV
 	].map((d) => d.href);
-	const routeId = $derived($page.route.id ?? '');
+	const routeId = $derived(page.route.id ?? '');
 	const under = (prefixes: string[]) => prefixes.some((p) => routeId === p || routeId.startsWith(`${p}/`));
 
 	type Tab = { href: string; label: string; icon: IconName; active: boolean; section?: string };
@@ -78,7 +78,7 @@
 	// the Books front, as its href says.
 	const inLibrary = $derived(under(LIBRARY));
 	$effect(() => {
-		if (inLibrary) appNav.rememberSection('library', $page.url.pathname + $page.url.search);
+		if (inLibrary) appNav.rememberSection('library', page.url.pathname + page.url.search);
 	});
 	function onTab(e: MouseEvent, tab: Tab) {
 		if (!tab.section || e.metaKey || e.ctrlKey) return;
@@ -139,12 +139,12 @@
      sheet unmounts with its drawer (DrawerShell renders nothing while closed),
      so mounting it only while open changes nothing on screen. -->
 {#if moreOpen}
-	{#await import('$lib/components/MoreSheet.svelte') then { default: MoreSheet }}
+	{#await import('#lib/components/MoreSheet.svelte') then { default: MoreSheet }}
 		<MoreSheet bind:open={moreOpen} />
 	{/await}
 {/if}
 {#if feedbackOpen}
-	{#await import('$lib/components/FeedbackDialog.svelte') then { default: FeedbackDialog }}
+	{#await import('#lib/components/FeedbackDialog.svelte') then { default: FeedbackDialog }}
 		<FeedbackDialog source="fab" onClose={() => (feedbackOpen = false)} />
 	{/await}
 {/if}

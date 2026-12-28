@@ -21,7 +21,7 @@ const { setLocale } = vi.hoisted(() => ({ setLocale: vi.fn() }));
 
 // The real setLocale navigates (Paraglide's `url` strategy), which jsdom cannot
 // do — and the property under test is what gets RECORDED, not the navigation.
-vi.mock('$lib/paraglide/runtime', () => ({
+vi.mock('#lib/paraglide/runtime.js', () => ({
 	getLocale: () => 'en',
 	setLocale,
 	locales: ['en', 'es', 'sw', 'lg', 'pt', 'ar']

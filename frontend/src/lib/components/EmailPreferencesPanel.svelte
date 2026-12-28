@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { ApiError } from '$lib/api';
-	import { i18n } from '$lib/i18n.svelte';
-	import { lang } from '$lib/lang.svelte';
-	import { localizeHref } from '$lib/href';
-	import type { EmailPreferences, EmailPreferencesUpdate } from '$lib/library-public';
+	import { ApiError } from '#lib/api.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { lang } from '#lib/lang.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import type { EmailPreferences, EmailPreferencesUpdate } from '#lib/library-public.ts';
 
 	/**
 	 * The email preference controls: which emails Ochorus sends, their language,

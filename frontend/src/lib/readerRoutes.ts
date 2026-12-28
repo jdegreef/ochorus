@@ -28,7 +28,7 @@ export const READER_ROUTE_IDS = [
 	'/sermons/[slug]'
 ] as const;
 
-/** Whether a route id (as given by `$page.route.id`) is a reading surface. */
+/** Whether a route id (as given by `page.route.id`) is a reading surface. */
 export function isReaderRoute(routeId: string | null | undefined): boolean {
 	return !!routeId && (READER_ROUTE_IDS as readonly string[]).includes(routeId);
 }

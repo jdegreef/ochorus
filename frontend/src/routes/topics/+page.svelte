@@ -1,19 +1,19 @@
 <script lang="ts">
-	import { isSermonTile, type BookTile, type TopicSummary } from '$lib/library-public';
-	import { SITE_URL } from '$lib/config';
-	import { breadcrumbLd, itemList, hreflangAll } from '$lib/seo';
-	import Seo from '$lib/components/Seo.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import CoverStrip from '$lib/components/CoverStrip.svelte';
-	import Emblem from '$lib/components/Emblem.svelte';
-	import GroupHeading from '$lib/components/GroupHeading.svelte';
-	import { topicMeta } from '$lib/emblemNames';
-	import { groupTopics, topicGroupKey } from '$lib/topicGroups';
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import EmptyState from '$lib/components/EmptyState.svelte';
-	import NeedFinder from '$lib/components/NeedFinder.svelte';
-	import { availableNeeds } from '$lib/needFinder';
+	import { isSermonTile, type BookTile, type TopicSummary } from '#lib/library-public.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { breadcrumbLd, itemList, hreflangAll } from '#lib/seo.ts';
+	import Seo from '#lib/components/Seo.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import CoverStrip from '#lib/components/CoverStrip.svelte';
+	import Emblem from '#lib/components/Emblem.svelte';
+	import GroupHeading from '#lib/components/GroupHeading.svelte';
+	import { topicMeta } from '#lib/emblemNames.ts';
+	import { groupTopics, topicGroupKey } from '#lib/topicGroups.ts';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import EmptyState from '#lib/components/EmptyState.svelte';
+	import NeedFinder from '#lib/components/NeedFinder.svelte';
+	import { availableNeeds } from '#lib/needFinder.ts';
 
 	let { data } = $props();
 	const topics = $derived<TopicSummary[]>(data.topics);

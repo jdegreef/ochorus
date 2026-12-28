@@ -1,6 +1,6 @@
 import { error, redirect } from '@sveltejs/kit';
-import { legacyAdminPath } from '$lib/adminSections';
-import { localizeHref } from '$lib/paraglide/runtime';
+import { legacyAdminPath } from '#lib/adminSections.ts';
+import { localizeHref } from '#lib/paraglide/runtime.js';
 import type { PageLoad } from './$types';
 
 // Pages that lived under /admin/… before the admin split into Admin, Content,

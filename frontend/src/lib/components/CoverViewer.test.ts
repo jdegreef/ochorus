@@ -2,7 +2,7 @@ import { flushSync, mount, unmount } from 'svelte';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
 import CoverViewer from './CoverViewer.svelte';
-import type { BookSummary } from '$lib/library-public';
+import type { BookSummary } from '#lib/library-public.ts';
 
 /**
  * The book page's full-cover view: the cover whole and large, so its small

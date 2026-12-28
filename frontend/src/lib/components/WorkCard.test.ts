@@ -1,6 +1,6 @@
 import { flushSync, mount, unmount, type Component } from 'svelte';
 import { afterEach, describe, expect, it } from 'vitest';
-import type { ResumeItem } from '$lib/resumeItems';
+import type { ResumeItem } from '#lib/resumeItems.ts';
 import WorkCard from './WorkCard.svelte';
 import PlaceholderHost from '../../test/WorkCardPlaceholderHost.svelte';
 

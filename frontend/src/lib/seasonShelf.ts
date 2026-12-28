@@ -5,7 +5,7 @@
  * own books and none is shown an English stand-in (CLAUDE.md: no fallback).
  *
  * The rows are cut at build time with the rest of the home snapshot
- * ($lib/homeShelves); which one shows is decided in the browser, on the
+ * (#lib/homeShelves); which one shows is decided in the browser, on the
  * reader's own date and church calendar.
  */
 import { localDayNumber } from './dailyArticles';

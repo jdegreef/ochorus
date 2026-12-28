@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
-// No `$app/environment` mock here: the default test stand-in has building=false,
+// No `$app/env` mock here: the default test stand-in has building=false,
 // which is the runtime path where withTimeout applies a request timeout. (The
 // sibling api.test.ts mocks building=true to exercise the prerender retry loop,
 // where the timeout is deliberately NOT applied — so the two concerns live in

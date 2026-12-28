@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { auth } from '$lib/auth.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import ModalShell from '$lib/components/ModalShell.svelte';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import ModalShell from '#lib/components/ModalShell.svelte';
 
 	/**
 	 * Sign-out was asked for, but changes on this device haven't reached the

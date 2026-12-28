@@ -1,4 +1,4 @@
-import type { Quote, QuoteTopicPage } from '$lib/library-public';
+import type { Quote, QuoteTopicPage } from '#lib/library-public.ts';
 
 /**
  * The /quotes "wall of lines": a few themes, each shown as its shortest

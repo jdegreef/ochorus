@@ -3,8 +3,8 @@
  * (/for-shelves/fr/index.json), from that language's own book list.
  */
 import { error, json } from '@sveltejs/kit';
-import { FOR_LOCALES, forLocale } from '$lib/forLinks';
-import { buildForIndex } from '$lib/forShelves';
+import { FOR_LOCALES, forLocale } from '#lib/forLinks.ts';
+import { buildForIndex } from '#lib/forShelves.ts';
 import type { EntryGenerator } from './$types';
 
 export const prerender = true;

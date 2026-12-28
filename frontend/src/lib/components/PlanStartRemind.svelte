@@ -1,11 +1,11 @@
 <script lang="ts">
-	import { auth } from '$lib/auth.svelte';
-	import PlanEmailBlockedNote from '$lib/components/PlanEmailBlockedNote.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { planCalendarHref } from '$lib/planView';
-	import { planSchedules } from '$lib/planSchedules.svelte';
-	import { askForPlanEmail, planRemindTime, turnOffPlanEmail, turnOnPlanEmail } from '$lib/planEmail';
-	import { seenOnView } from '$lib/signupSource';
+	import { auth } from '#lib/auth.svelte.ts';
+	import PlanEmailBlockedNote from '#lib/components/PlanEmailBlockedNote.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { planCalendarHref } from '#lib/planView.ts';
+	import { planSchedules } from '#lib/planSchedules.svelte.ts';
+	import { askForPlanEmail, planRemindTime, turnOffPlanEmail, turnOnPlanEmail } from '#lib/planEmail.ts';
+	import { seenOnView } from '#lib/signupSource.ts';
 
 	/**
 	 * The daily reminder, offered at the moment of starting (design review #24):

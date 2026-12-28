@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { savePerPr, type BatchSettings } from '$lib/jobBatch';
+	import { savePerPr, type BatchSettings } from '#lib/jobBatch.ts';
 
 	// How the next queue press ships: items per PR (for "Queue all"), urgent
 	// (taken before older jobs) and a note the worker reads. Folded by default so

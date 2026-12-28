@@ -1,9 +1,9 @@
-import { loadLlmsData } from '$lib/llmsData';
-import { buildLlmsTxt } from '$lib/llmsTxt';
+import { loadLlmsData } from '#lib/llmsData.ts';
+import { buildLlmsTxt } from '#lib/llmsTxt.ts';
 
 export const prerender = true;
 
-// The short AI-assistant map of the site (llmstxt.org); see $lib/llmsTxt.
+// The short AI-assistant map of the site (llmstxt.org); see #lib/llmsTxt.
 export async function GET() {
 	const body = buildLlmsTxt(await loadLlmsData(false));
 	return new Response(body, {

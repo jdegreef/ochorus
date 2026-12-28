@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it } from 'vitest';
-import { getLocale, overwriteGetLocale } from '$lib/paraglide/runtime';
+import { getLocale, overwriteGetLocale } from '#lib/paraglide/runtime.js';
 import { i18n, loadUiCatalog } from './i18n.svelte';
 
 /**

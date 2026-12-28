@@ -1,8 +1,8 @@
 <script lang="ts">
-	import type { JourneyLandmark, JourneyMapConfig } from '$lib/journeyMaps';
-	import { MAP_HEIGHT, MAP_WIDTH } from '$lib/journeyMaps';
-	import { journeyStates, roadPath, type ReaderPlace } from '$lib/journeyMap';
-	import { i18n } from '$lib/i18n.svelte';
+	import type { JourneyLandmark, JourneyMapConfig } from '#lib/journeyMaps.ts';
+	import { MAP_HEIGHT, MAP_WIDTH } from '#lib/journeyMaps.ts';
+	import { journeyStates, roadPath, type ReaderPlace } from '#lib/journeyMap.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	/**
 	 * An allegory's road, drawn: each place a stop, each stop a link to the

@@ -1,41 +1,41 @@
 <script lang="ts">
-	import { bookChapterPath } from '$lib/reading-schema';
-	import ForPromo from '$lib/components/ForPromo.svelte';
-	import { TOPIC_FOR } from '$lib/forPromos';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
+	import ForPromo from '#lib/components/ForPromo.svelte';
+	import { TOPIC_FOR } from '#lib/forPromos.ts';
 	import { onMount } from 'svelte';
-	import { authorPath } from '$lib/originals';
+	import { authorPath } from '#lib/originals.ts';
 	import { afterNavigate } from '$app/navigation';
-	import { onPhrase, type TopicDetail } from '$lib/library-public';
-	import { SITE_URL } from '$lib/config';
-	import { readJSON, writeJSON } from '$lib/persisted';
-	import { absUrl, jsonLd, breadcrumbLd, hreflangExact, pickQa, toQa } from '$lib/seo';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { tabStrip } from '$lib/actions/tabStrip';
-	import { scrollEdges } from '$lib/actions/scrollEdges';
-	import { radioKeys } from '$lib/radioKeys';
+	import { onPhrase, type TopicDetail } from '#lib/library-public.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { readJSON, writeJSON } from '#lib/persisted.ts';
+	import { absUrl, jsonLd, breadcrumbLd, hreflangExact, pickQa, toQa } from '#lib/seo.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { tabStrip } from '#lib/actions/tabStrip.ts';
+	import { scrollEdges } from '#lib/actions/scrollEdges.ts';
+	import { radioKeys } from '#lib/radioKeys.ts';
 	import type { Snapshot } from './$types';
-	import BookCard from '$lib/components/BookCard.svelte';
-	import SeriesCard from '$lib/components/SeriesCard.svelte';
-	import { seriesFromBooks } from '$lib/series';
-	import BookListRow from '$lib/components/BookListRow.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import SermonCard from '$lib/components/SermonCard.svelte';
-	import ArticleCard from '$lib/components/ArticleCard.svelte';
-	import PersonCard from '$lib/components/PersonCard.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
-	import EmptyState from '$lib/components/EmptyState.svelte';
-	import FavoriteButton from '$lib/components/FavoriteButton.svelte';
-	import ShareButton from '$lib/components/ShareButton.svelte';
-	import { scopedSearchHref } from '$lib/searchState';
-	import QandA from '$lib/components/QandA.svelte';
-	import { topicMeta } from '$lib/emblemNames';
-	import GroupHeading from '$lib/components/GroupHeading.svelte';
-	import { portraitPosition } from '$lib/portraits';
-	import { groupBooksByAuthor } from '$lib/topicBookGroups';
-	import { topicSectionOrder, topicLeadsWithSeries, type TopicSectionKind } from '$lib/topicSections';
-	import { BOOK_SORTS, BOOK_SORT_LABEL, matchesBookQuery, sortBooks, type BookSort } from '$lib/bookSort';
+	import BookCard from '#lib/components/BookCard.svelte';
+	import SeriesCard from '#lib/components/SeriesCard.svelte';
+	import { seriesFromBooks } from '#lib/series.ts';
+	import BookListRow from '#lib/components/BookListRow.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import SermonCard from '#lib/components/SermonCard.svelte';
+	import ArticleCard from '#lib/components/ArticleCard.svelte';
+	import PersonCard from '#lib/components/PersonCard.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
+	import EmptyState from '#lib/components/EmptyState.svelte';
+	import FavoriteButton from '#lib/components/FavoriteButton.svelte';
+	import ShareButton from '#lib/components/ShareButton.svelte';
+	import { scopedSearchHref } from '#lib/searchState.ts';
+	import QandA from '#lib/components/QandA.svelte';
+	import { topicMeta } from '#lib/emblemNames.ts';
+	import GroupHeading from '#lib/components/GroupHeading.svelte';
+	import { portraitPosition } from '#lib/portraits.ts';
+	import { groupBooksByAuthor } from '#lib/topicBookGroups.ts';
+	import { topicSectionOrder, topicLeadsWithSeries, type TopicSectionKind } from '#lib/topicSections.ts';
+	import { BOOK_SORTS, BOOK_SORT_LABEL, matchesBookQuery, sortBooks, type BookSort } from '#lib/bookSort.ts';
 
 	let { data } = $props();
 	const t = i18n.t;
@@ -590,7 +590,7 @@
 		</section>
 	{/if}
 
-	<!-- The quote themes this shelf reads as ($lib/topicQuotes): the lines these
+	<!-- The quote themes this shelf reads as (#lib/topicQuotes): the lines these
 	     writers are remembered for, on the same theme. English only, as the
 	     quote pages are. -->
 	{#if data.quoteThemes?.length}

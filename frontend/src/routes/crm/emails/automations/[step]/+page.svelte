@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import EmailBlocksEditor from '$lib/components/EmailBlocksEditor.svelte';
-	import EmailPreview from '$lib/components/EmailPreview.svelte';
-	import MergeTagMenu from '$lib/components/MergeTagMenu.svelte';
-	import { apiErrorDetail } from '$lib/api';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import EmailBlocksEditor from '#lib/components/EmailBlocksEditor.svelte';
+	import EmailPreview from '#lib/components/EmailPreview.svelte';
+	import MergeTagMenu from '#lib/components/MergeTagMenu.svelte';
+	import { apiErrorDetail } from '#lib/api.ts';
 	import {
 		getLifecycleEmail,
 		lifecycleEmailAction,
@@ -14,7 +14,7 @@
 		type LifecycleAction,
 		type LifecycleDetail,
 		type LifecycleStatus
-	} from '$lib/library-admin';
+	} from '#lib/library-admin.ts';
 
 	let { data } = $props();
 	const step = $derived(data.step);

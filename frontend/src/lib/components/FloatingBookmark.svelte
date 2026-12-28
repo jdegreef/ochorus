@@ -11,8 +11,8 @@
 	 * continue past it — books, contemporaries, related reading — and a bookmark
 	 * control has nothing to point at once the text is behind you.
 	 */
-	import Icon from '$lib/components/Icon.svelte';
-	import { i18n } from '$lib/i18n.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	let {
 		bookmark,

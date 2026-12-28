@@ -1,27 +1,27 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { page } from '$app/stores';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { getLang } from '$lib/lang.svelte';
+	import { page } from '$app/state';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
 	import {
 		listAuthors,
 		listBooks,
 		listSermons,
 		type BookSummary,
 		type SermonSummary
-	} from '$lib/library-public';
-	import { missedDetail, recoverSlug } from '$lib/slugMatch';
-	import { dayNumber, pickByDay } from '$lib/dailyPicks';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import SermonCard from '$lib/components/SermonCard.svelte';
-	import { LISTEN_ENABLED } from '$lib/listenFlag';
-	import EmptyArt from '$lib/components/EmptyArt.svelte';
-	import BrandGlyph from '$lib/components/BrandGlyph.svelte';
+	} from '#lib/library-public.ts';
+	import { missedDetail, recoverSlug } from '#lib/slugMatch.ts';
+	import { dayNumber, pickByDay } from '#lib/dailyPicks.ts';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import SermonCard from '#lib/components/SermonCard.svelte';
+	import { LISTEN_ENABLED } from '#lib/listenFlag.ts';
+	import EmptyArt from '#lib/components/EmptyArt.svelte';
+	import BrandGlyph from '#lib/components/BrandGlyph.svelte';
 
 	const t = i18n.t;
 
-	const status = $derived($page.status);
+	const status = $derived(page.status);
 	const isNotFound = $derived(status === 404);
 	const title = $derived(isNotFound ? t('error.notFoundTitle') : t('error.genericTitle'));
 	const message = $derived(isNotFound ? t('error.notFoundMessage') : t('error.genericMessage'));
@@ -30,7 +30,7 @@
 	// seeds a search rather than being thrown away: "/books/the-imitaton" →
 	// "the imitaton". Hyphens and slashes out, extension and locale prefix off.
 	const searchSeed = $derived(
-		$page.url.pathname
+		page.url.pathname
 			.replace(/^\/[a-z]{2}(-[a-z]+)?(?=\/|$)/, '')
 			.replace(/\.[a-z0-9]{1,5}$/i, '')
 			.split('/')
@@ -60,12 +60,12 @@
 	const hasPicks = $derived(bookPicks.length > 0 || sermonPicks.length > 0);
 
 	// A near-miss slug — /authors/charles-spurgeon/ for /authors/charles-h-spurgeon/
-	// — is recovered from the shelf it should have named ($lib/slugMatch): a
+	// — is recovered from the shelf it should have named (#lib/slugMatch): a
 	// unique alias forwards, anything else near is offered as "Did you mean…".
 	// The book and sermon shelves are already fetched for the picks; the
 	// authors list only on an author 404.
 	type Guess = { slug: string; name: string; sub: string };
-	const missed = $derived(isNotFound ? missedDetail($page.url.pathname) : null);
+	const missed = $derived(isNotFound ? missedDetail(page.url.pathname) : null);
 	let guesses = $state<Guess[]>([]);
 
 	onMount(async () => {
@@ -92,7 +92,7 @@
 					}));
 		const { forward, suggestions } = recoverSlug(missed.slug, shelf);
 		if (forward) {
-			location.replace(missed.withSlug(forward.slug) + $page.url.search + $page.url.hash);
+			location.replace(missed.withSlug(forward.slug) + page.url.search + page.url.hash);
 			return;
 		}
 		guesses = suggestions;

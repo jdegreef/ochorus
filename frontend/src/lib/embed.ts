@@ -1,4 +1,4 @@
-import type { ThemePref } from '$lib/theme.svelte';
+import type { ThemePref } from '#lib/theme.svelte.ts';
 
 /**
  * The church-website widget: "Today from Ochorus" — the day's verse, reading

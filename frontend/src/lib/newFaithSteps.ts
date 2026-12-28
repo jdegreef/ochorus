@@ -2,9 +2,9 @@ import { DeviceSet } from './deviceSet.svelte';
 import { NEW_FAITH_STEPS_KEY, NEW_FAITH_WORDS_KEY } from './reading-schema';
 
 /**
- * New to the Faith's "Your first seven days" (/new/, $lib/newFaith): a short
+ * New to the Faith's "Your first seven days" (/new/, #lib/newFaith): a short
  * list of small things for someone's first week. Kept on this device only,
- * like the reader's other stores ($lib/persisted), and gentle by design: it
+ * like the reader's other stores (#lib/persisted), and gentle by design: it
  * counts what is done and never what was missed — no streak, no dates, no
  * "you're behind" (a missed day must not read as a failure to someone new).
  *

@@ -1,12 +1,12 @@
 <script lang="ts">
-	import { bookChapterPath } from '$lib/reading-schema';
-	import { localizeHref } from '$lib/href';
-	import { assetSrcset, assetUrl } from '$lib/assetUrl';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import { i18n } from '$lib/i18n.svelte';
-	import { numeral, volumeLabel } from '$lib/series';
-	import { plateSrcset } from '$lib/plates';
-	import type { SeriesBook, SeriesPlate } from '$lib/library-public';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { assetSrcset, assetUrl } from '#lib/assetUrl.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { numeral, volumeLabel } from '#lib/series.ts';
+	import { plateSrcset } from '#lib/plates.ts';
+	import type { SeriesBook, SeriesPlate } from '#lib/library-public.ts';
 
 	/**
 	 * "From the pages": the full-page plates inside an illustrated series

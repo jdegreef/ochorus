@@ -1,7 +1,7 @@
-import { browser } from '$app/environment';
-import { listBooks, toCoverBook, type BookSummary, type CoverBook } from '$lib/library-public';
-import { allProgress, resumableProgress } from '$lib/progress';
-import { RESUME_BOOKS_KEY, isFinishedNow, workSlugKey } from '$lib/reading-schema';
+import { browser } from '$app/env';
+import { listBooks, toCoverBook, type BookSummary, type CoverBook } from '#lib/library-public.ts';
+import { allProgress, resumableProgress } from '#lib/progress.ts';
+import { RESUME_BOOKS_KEY, isFinishedNow, workSlugKey } from '#lib/reading-schema.ts';
 
 /**
  * The book list the home page's personal blocks (Continue reading, Recommended

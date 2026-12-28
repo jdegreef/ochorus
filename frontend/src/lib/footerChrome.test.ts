@@ -87,7 +87,7 @@ describe('language switcher', () => {
 	});
 
 	it('prints the count beside the autonym, and nothing for a language with none', () => {
-		expect(FOOTER).toContain("import { LIVE_LOCALE_BOOKS } from '$lib/live-locales.generated'");
+		expect(FOOTER).toContain("import { LIVE_LOCALE_BOOKS } from '#lib/live-locales.generated.ts'");
 		expect(FOOTER).toMatch(/\{#if LIVE_LOCALE_BOOKS\[l\.code\]\}/);
 	});
 

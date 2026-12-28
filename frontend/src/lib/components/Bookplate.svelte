@@ -1,11 +1,11 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
-	import type { CoverStyleId } from '$lib/coverStyles';
-	import { EX_LIBRIS, PLATE_FACES, SCRIPT_SHEET, plateWords, textScripts } from '$lib/bookplate';
-	import { linkScriptFonts } from '$lib/fontSheets';
-	import { i18n } from '$lib/i18n.svelte';
-	import { getLocale } from '$lib/paraglide/runtime';
-	import Fleuron from '$lib/components/Fleuron.svelte';
+	import type { CoverStyleId } from '#lib/coverStyles.ts';
+	import { EX_LIBRIS, PLATE_FACES, SCRIPT_SHEET, plateWords, textScripts } from '#lib/bookplate.ts';
+	import { linkScriptFonts } from '#lib/fontSheets.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { getLocale } from '#lib/paraglide/runtime.js';
+	import Fleuron from '#lib/components/Fleuron.svelte';
 
 	/**
 	 * An ex libris bookplate: EX LIBRIS, the house leaf, the owner's name, the

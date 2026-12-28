@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { OG_LOCALES, fitTitle, hreflangTag, truncateMeta, type Hreflang } from '$lib/seo';
-	import { getLocale } from '$lib/paraglide/runtime';
-	import { SITE_URL } from '$lib/config';
+	import { OG_LOCALES, fitTitle, hreflangTag, truncateMeta, type Hreflang } from '#lib/seo.ts';
+	import { getLocale } from '#lib/paraglide/runtime.js';
+	import { SITE_URL } from '#lib/config.ts';
 
 	// Site-wide social-card fallback. Pages with their own art (a book cover, a
 	// portrait, a sermon's og twin) pass `ogImage`; everything else — the home
@@ -56,7 +56,7 @@
 		 *  with jsonLd() so `<` is escaped before it reaches {@html}. */
 		structuredData?: string[];
 		/** Keep this page out of search results (it stays crawlable, so its
-		 *  links are still followed) — a thin page, see `$lib/thinPages`. */
+		 *  links are still followed) — a thin page, see `#lib/thinPages`. */
 		noindex?: boolean;
 	} = $props();
 

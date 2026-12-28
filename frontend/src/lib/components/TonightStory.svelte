@@ -1,14 +1,14 @@
 <script lang="ts">
-	import { bookChapterPath } from '$lib/reading-schema';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
 	import { onMount } from 'svelte';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import { readingTime } from '$lib/reading';
-	import { dayIndex } from '$lib/quoteText';
-	import type { HubPerson } from '$lib/library-public';
-	import Portrait from '$lib/components/Portrait.svelte';
-	import { tableQuestion } from '$lib/tableQuestions';
-	import { lang } from '$lib/lang.svelte';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { readingTime } from '#lib/reading.ts';
+	import { dayIndex } from '#lib/quoteText.ts';
+	import type { HubPerson } from '#lib/library-public.ts';
+	import Portrait from '#lib/components/Portrait.svelte';
+	import { tableQuestion } from '#lib/tableQuestions.ts';
+	import { lang } from '#lib/lang.svelte.ts';
 
 	/**
 	 * "Tonight's story": one true story a day from the people strip, for a

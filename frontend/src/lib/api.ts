@@ -1,4 +1,4 @@
-import { building } from '$app/environment';
+import { building } from '$app/env';
 import { englishDownloadedOffline, readDownloaded, storeDownloaded } from './appOffline.svelte';
 import { serviceKeyHeaders } from './buildApi';
 import { API_BASE_URL } from './config';
@@ -63,7 +63,7 @@ async function errorBody(res: Response): Promise<unknown> {
  * data-sveltekit-fetched>`) and replays it on hydration, so the API is not asked
  * at all. (The chapter routes are the one exception: their response is nearly
  * all prose the page already shows, so they hydrate from a seed plus the DOM
- * instead — $lib/chapterSeed.) A request that does not match what the
+ * instead — #lib/chapterSeed.) A request that does not match what the
  * prerender recorded (a signed-in reader's Authorization header, a different
  * language) just goes to the network as before. Build-side CORS for these
  * fetches: see `handleFetch` in hooks.server.ts.
@@ -71,7 +71,7 @@ async function errorBody(res: Response): Promise<unknown> {
 export type Fetch = typeof fetch;
 
 /** A GET to the API origin carrying no credentials — the only requests the web
- * build may answer from anything but the API itself ($lib/buildFetch). */
+ * build may answer from anything but the API itself (#lib/buildFetch). */
 export function isAnonymousApiGet(request: Request, apiOrigin: string): boolean {
 	return (
 		request.method === 'GET' &&
@@ -211,7 +211,7 @@ async function requestJSON<T>(path: string, init: RequestInit, f?: Fetch): Promi
 	// edition's book or chapter answers from the phone's copy first (refreshed
 	// in the background when online) — what the service worker does for the
 	// website. Never an authenticated or non-library request. `IS_APP` is a
-	// build-time constant, so the website has none of this. See $lib/appOffline.
+	// build-time constant, so the website has none of this. See #lib/appOffline.
 	if (IS_APP && isPublicLibraryRead(path, init) && !headers.has('Authorization')) {
 		const stored = await readDownloaded(path);
 		if (stored !== undefined) {
@@ -254,7 +254,7 @@ async function requestJSON<T>(path: string, init: RequestInit, f?: Fetch): Promi
 /**
  * A public library read as TEXT, from the network only: never the app's
  * downloaded copy, never with the reader's token. What a download stores
- * ($lib/offlineBooks in the app) — the same retries and timeout as every other
+ * (#lib/offlineBooks in the app) — the same retries and timeout as every other
  * read, so one hung request cannot leave a download in progress for good.
  */
 export async function apiFetchText(path: string): Promise<string> {
@@ -355,7 +355,7 @@ const inFlight = new Map<string, Promise<unknown>>();
  * synchronously as the call starts. `AdminResource` reads it straight after
  * calling its fetcher (before any `await`), which is how an admin page's last
  * response can be shown again on the next visit without every one of the ~40
- * call sites naming a cache key ($lib/adminResource.svelte).
+ * call sites naming a cache key (#lib/adminResource.svelte).
  */
 let lastGetPath: string | null = null;
 

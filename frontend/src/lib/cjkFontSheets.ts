@@ -4,10 +4,10 @@ import zhFonts from './fonts-zh.css?url';
 
 /**
  * The Korean, Japanese and Chinese script sheets, by locale — the part of
- * `SCRIPT_FONTS` ($lib/fontSheets) the native app does not bundle. The app
+ * `SCRIPT_FONTS` (#lib/fontSheets) the native app does not bundle. The app
  * build loads this module as an empty map (cjk-fonts.js, `cjkFontsPlugin`), so
  * the sheets' ~37 MB of woff2 never enter it; the app downloads those faces
- * on demand instead ($lib/cjkFonts). The website links them as before.
+ * on demand instead (#lib/cjkFonts). The website links them as before.
  */
 const CJK_SHEETS: Readonly<Record<string, string>> = {
 	ko: koFonts,

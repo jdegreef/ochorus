@@ -6,7 +6,7 @@
  * (routes/for-shelves). Each language's page is built from that language's
  * own lists (no English fallback), so a French page shows only French works.
  */
-import { building } from '$app/environment';
+import { building } from '$app/env';
 import { error } from '@sveltejs/kit';
 import type { ForLocale } from './forLinks';
 import {
@@ -164,7 +164,7 @@ export async function buildForShelf(page: ForPage, locale: ForLocale, fetch: Fet
 		languages
 	};
 	// A shelf with none of its picks published: fail the build rather than ship
-	// a bare heading (the picks need replacing in $lib/forPages). An empty plan,
+	// a bare heading (the picks need replacing in #lib/forPages). An empty plan,
 	// guide or offline section is not an error — the page drops it, and a
 	// button that pointed there goes to its fallback page instead (forHref).
 	// CI's API, seeded from the fixture alone, has only a few plans.

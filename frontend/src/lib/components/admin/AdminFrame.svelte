@@ -2,17 +2,17 @@
 	The admin's shared frame: the rail (the system switch, then the open
 	system's menu) beside the page. Each system's +layout.svelte (/admin,
 	/content, /languages, /crm) wraps its pages in it, so the four read as one
-	admin with one menu list ($lib/adminSections).
+	admin with one menu list (#lib/adminSections).
 -->
 <script lang="ts">
-	import { page } from '$app/stores';
-	import { deLocalizeUrl } from '$lib/paraglide/runtime';
+	import { page } from '$app/state';
+	import { deLocalizeUrl } from '#lib/paraglide/runtime.js';
 	import type { Snippet } from 'svelte';
-	import { auth } from '$lib/auth.svelte';
-	import { ADMIN_SECTIONS, ADMIN_SYSTEMS, opensSection, systemOfPath } from '$lib/adminSections';
-	import { SCRIPT_FONTS, linkSheet } from '$lib/fontSheets';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { ADMIN_SECTIONS, ADMIN_SYSTEMS, opensSection, systemOfPath } from '#lib/adminSections.ts';
+	import { SCRIPT_FONTS, linkSheet } from '#lib/fontSheets.ts';
 	import { onMount } from 'svelte';
-	import { prefetchAdmin } from '$lib/adminResource.svelte';
+	import { prefetchAdmin } from '#lib/adminResource.svelte.ts';
 	import {
 		DEFAULT_ENGAGEMENT_RANGE,
 		getAdminCoverage,
@@ -20,19 +20,19 @@
 		getAdminLanguageHealth,
 		getAdminStats,
 		getAdminStatus
-	} from '$lib/library-admin';
+	} from '#lib/library-admin.ts';
 
 	let { children }: { children: Snippet } = $props();
 
 	// The path without its locale prefix (`/es/content/books` → `/content/books`).
-	const path = $derived(deLocalizeUrl($page.url).pathname);
+	const path = $derived(deLocalizeUrl(page.url).pathname);
 
 	// Admin reviews every language's text on English pages, and each script's
-	// faces load only on its own locale's pages ($lib/fontSheets) — so take all.
+	// faces load only on its own locale's pages (#lib/fontSheets) — so take all.
 	onMount(() => Object.values(SCRIPT_FONTS).forEach(linkSheet));
 
 	// Only the sections the signed-in user can reach (the list and the rule live
-	// in $lib/adminSections, shared with the Help page's "Where things live").
+	// in #lib/adminSections, shared with the Help page's "Where things live").
 	const visible = $derived(ADMIN_SECTIONS.filter((s) => opensSection(s, auth)));
 	// The systems in the switch: only those the viewer can open something in,
 	// each linking to its first section the viewer can open.
@@ -61,7 +61,7 @@
 
 	// The heavier pages' first request, started when the pointer rests on (or
 	// focus reaches) their menu link, so the page opens on data instead of
-	// "Loading…" ($lib/adminResource prefetchAdmin). SvelteKit already preloads
+	// "Loading…" (#lib/adminResource prefetchAdmin). SvelteKit already preloads
 	// the page's code on hover; the data is fetched by the page itself, so it
 	// needs this. Each call must match the page's own first request exactly.
 	// At most once a minute per link, and only after a short rest, so sweeping

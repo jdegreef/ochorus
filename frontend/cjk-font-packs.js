@@ -7,7 +7,7 @@
  *
  *   * the build (cjk-fonts.js: the website's copy of the files, and the
  *     `virtual:cjk-fonts/<lang>` pack the app reads);
- *   * the app ($lib/cjkFonts: which files to fetch, and from where).
+ *   * the app (#lib/cjkFonts: which files to fetch, and from where).
  */
 
 /** Locale → the @fontsource packages its `fonts-<locale>.css` imports. */

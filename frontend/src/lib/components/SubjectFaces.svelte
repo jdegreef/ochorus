@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import { ERAS, eraOf } from '$lib/eras';
-	import { formatLifespan, type AuthorBio, type BookSummary } from '$lib/library-public';
-	import { firstSentence } from '$lib/firstSentence';
-	import Portrait from '$lib/components/Portrait.svelte';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { ERAS, eraOf } from '#lib/eras.ts';
+	import { formatLifespan, type AuthorBio, type BookSummary } from '#lib/library-public.ts';
+	import { firstSentence } from '#lib/firstSentence.ts';
+	import Portrait from '#lib/components/Portrait.svelte';
 
 	/**
 	 * A series whose every volume is ABOUT a person (The Key Teachings of …):

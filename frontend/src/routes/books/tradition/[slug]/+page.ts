@@ -1,14 +1,14 @@
 import { error } from '@sveltejs/kit';
-import { getLang } from '$lib/lang.svelte';
-import { listBooks, listHubs } from '$lib/library-public';
-import { traditionBooks, traditionsWithBooks } from '$lib/bookHubs';
+import { getLang } from '#lib/lang.svelte.ts';
+import { listBooks, listHubs } from '#lib/library-public.ts';
+import { traditionBooks, traditionsWithBooks } from '#lib/bookHubs.ts';
 import type { EntryGenerator, PageLoad } from './$types';
 
 // Trailing-slash canonical -> prerenders to tradition/<slug>/index.html, served
 // as a directory index by the static host (see books/[slug] for the full note).
 export const trailingSlash = 'always';
 
-// Every English tradition with enough books ($lib/bookHubs). Another locale's
+// Every English tradition with enough books (#lib/bookHubs). Another locale's
 // pages are reached by the crawl, through links that check the same floor
 // against that locale's books. An API lagging this deploy builds none.
 export const entries: EntryGenerator = async () => {

@@ -1,12 +1,12 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
-	import Emblem from '$lib/components/Emblem.svelte';
-	import { track } from '$lib/analytics';
-	import { FOR_LINKS, forIndexPath, forLabel, forPath } from '$lib/forLinks';
-	import { FOR_META } from '$lib/forMeta';
-	import { HOME_HERO_FOR, HOME_HERO_GROUPS, PROMO_WORDS, promoLocale } from '$lib/forPromos';
-	import { FOR_EVENT } from '$lib/forSections';
-	import { lang } from '$lib/lang.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import Emblem from '#lib/components/Emblem.svelte';
+	import { track } from '#lib/analytics.ts';
+	import { FOR_LINKS, forIndexPath, forLabel, forPath } from '#lib/forLinks.ts';
+	import { FOR_META } from '#lib/forMeta.ts';
+	import { HOME_HERO_FOR, HOME_HERO_GROUPS, PROMO_WORDS, promoLocale } from '#lib/forPromos.ts';
+	import { FOR_EVENT } from '#lib/forSections.ts';
+	import { lang } from '#lib/lang.svelte.ts';
 
 	/**
 	 * The hero's way in to the group pages (HomeIntro): "Reading with others?",

@@ -4,7 +4,7 @@
 	 * field was focused last (`getTarget`), at the cursor. The field's own input
 	 * event carries the change, so its binding updates as if it had been typed.
 	 */
-	import { getMergeTags, type MergeTag } from '$lib/library-admin';
+	import { getMergeTags, type MergeTag } from '#lib/library-admin.ts';
 
 	let {
 		getTarget,

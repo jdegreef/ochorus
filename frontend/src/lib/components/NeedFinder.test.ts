@@ -2,8 +2,8 @@ import { flushSync, mount, tick, unmount } from 'svelte';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
 const loadNeedPicks = vi.fn();
-vi.mock('$lib/needFinder', async (importOriginal) => ({
-	...(await importOriginal<typeof import('$lib/needFinder')>()),
+vi.mock('#lib/needFinder.ts', async (importOriginal) => ({
+	...(await importOriginal<typeof import('#lib/needFinder.ts')>()),
 	loadNeedPicks: (...args: unknown[]) => loadNeedPicks(...args)
 }));
 

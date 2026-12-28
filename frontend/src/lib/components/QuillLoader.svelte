@@ -2,11 +2,11 @@
 	// "Working on it", drawn as the logo: the book still and the quill lifting
 	// and dipping like a pen (logo ideas #9, 2026-12-07). It stands where a
 	// spinner would — beside a busy button's label, or alone while a page waits.
-	// Bold cut ($lib/brand/boldCut.js), since it is always small. Decorative:
+	// Bold cut (#lib/brand/boldCut.js), since it is always small. Decorative:
 	// the busy control's aria-busy (or the page's own text) carries the state.
 	// Under reduced motion the global block stills it, leaving the plain mark.
-	import { BOOK_CLIP_ID, MARK_SYMBOL_ID, QUILL_CLIP_ID } from '$lib/brand/lockup';
-	import { boldPad, boldStroke, MARK_H, MARK_W } from '$lib/brand/boldCut.js';
+	import { BOOK_CLIP_ID, MARK_SYMBOL_ID, QUILL_CLIP_ID } from '#lib/brand/lockup.ts';
+	import { boldPad, boldStroke, MARK_H, MARK_W } from '#lib/brand/boldCut.js';
 
 	let {
 		size = '1.15em',

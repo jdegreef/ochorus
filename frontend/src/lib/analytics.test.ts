@@ -6,16 +6,15 @@ function plausibleScripts(): HTMLScriptElement[] {
 
 /**
  * Load a fresh analytics module with the given public env applied. analytics.ts
- * reads env at module-eval, so we resetModules first — then mutate the SAME
- * post-reset `env` instance the re-imported module will see. Mutating the
- * top-level import instead would miss: resetModules gives analytics a new,
- * empty env-public stand-in. (Mirrors listen.finish.test.ts, which re-stubs its
- * globals after resetModules for the same reason.)
+ * reads env at module-eval, so the modules are reset and `$app/env/public`
+ * mocked before it is imported again.
  */
 async function loadAnalytics(publicEnv: Record<string, string> = {}) {
 	vi.resetModules();
-	const { env } = await import('$env/dynamic/public');
-	Object.assign(env, publicEnv);
+	vi.doMock('$app/env/public', async (original) => ({
+		...(await original<object>()),
+		...publicEnv
+	}));
 	return import('./analytics');
 }
 

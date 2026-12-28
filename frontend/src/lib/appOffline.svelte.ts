@@ -4,17 +4,17 @@
  * The website reads its downloads through the service worker, which answers
  * `/api/library/…` and images from the `ochorus-offline` cache before the
  * network. The app has no service worker (iOS's app web view runs none), so it
- * stores a download on the phone ($lib/platform's offline files) and answers
+ * stores a download on the phone (#lib/platform's offline files) and answers
  * from it here, at the two places the reader asks for things:
  *
- * - **API reads**: `$lib/api` asks `readDownloaded` before the network, for a
+ * - **API reads**: `#lib/api` asks `readDownloaded` before the network, for a
  *   public library GET only. A path in the downloaded set (the edition's book
  *   and chapter responses, recorded as `apiKeys` in the metadata list) is
  *   answered from its stored copy, which is refreshed in the background when
  *   online — the service worker's offlineThenSWR. The set is indexed
  *   synchronously from that list, so a path nobody downloaded costs a Set
  *   lookup and nothing else.
- * - **Images**: `$lib/assetUrl` asks `localAsset` for a site path. A saved one
+ * - **Images**: `#lib/assetUrl` asks `localAsset` for a site path. A saved one
  *   (cover, its variants, chapter illustrations — `images` in the metadata)
  *   gets its file's URL in the app; anything else loads from the website as
  *   before. The map is `$state`, so a cover re-renders when its book is
@@ -25,7 +25,7 @@
  * the network first and is marked broken offline). Nothing here runs on the
  * website: every entry point checks `IS_APP`, a build-time constant.
  */
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { readOfflineList, type OfflineBook } from './offlineList';
 import { IS_APP, offlineFileBase, offlineReadText, offlineWriteText } from './platform';
 import { apiFile, imageFile, offlineFileUrl } from './platform/offlineFiles';
@@ -84,7 +84,7 @@ export function localAsset(path: string): string | undefined {
 }
 
 /**
- * A downloaded API response for `path` (path + query, as $lib/api requests
+ * A downloaded API response for `path` (path + query, as #lib/api requests
  * it), parsed — or undefined, and the caller asks the network as usual. The
  * caller only asks for public library GETs, and refreshes a hit itself.
  */

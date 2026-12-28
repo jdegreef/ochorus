@@ -1,6 +1,6 @@
 /**
  * How the web build's load `fetch`es reach the API (wired in hooks.server.ts):
- * chapters from their batched run ($lib/chapterBatch), then a repeated request
+ * chapters from their batched run (#lib/chapterBatch), then a repeated request
  * from the first answer, then the API.
  *
  * Repeats are safe to answer from memory because the API can't change under

@@ -393,9 +393,9 @@ jobs:
 
       - name: Compile i18n messages
         working-directory: frontend
-        # Paraglide output ($lib/paraglide) is gitignored (generated), so it must
+        # Paraglide output (#lib/paraglide) is gitignored (generated), so it must
         # be compiled before svelte-check, which would otherwise fail on the
-        # $lib/paraglide/* imports.
+        # #lib/paraglide/* imports.
         run: npx @inlang/paraglide-js compile --project ./project.inlang --outdir ./src/lib/paraglide
 
       - name: Lint (eslint)
@@ -513,7 +513,7 @@ jobs:
         working-directory: frontend
         run: npx @inlang/paraglide-js compile --project ./project.inlang --outdir ./src/lib/paraglide
 
-      # PRERENDER_CONCURRENCY: pages rendered at once (svelte.config.js). Only
+      # PRERENDER_CONCURRENCY: pages rendered at once (kit.config.js). Only
       # CI raises it — this API is a throwaway; production's build crawls the
       # live one and stays at 1.
       # PARALLEL_CARDS: the postbuild share-card scripts as three lanes at once

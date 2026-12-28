@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { i18n } from '$lib/i18n.svelte';
-	import type { SavedSummary } from '$lib/savedSummary';
-	import { getLang } from '$lib/lang.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import type { SavedSummary } from '#lib/savedSummary.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
 
 	/**
 	 * The left-hand pitch on /login when the reader arrived from a My Bookshelf or

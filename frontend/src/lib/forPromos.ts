@@ -9,7 +9,7 @@ import type { ForSection } from './forSections';
  * you". One table, so a new group page is wired in by editing it, and
  * forPromos.test.ts holds every slug and section to the pages that exist.
  *
- * The pages are written in English and French only ($lib/forLinks), so a line
+ * The pages are written in English and French only (#lib/forLinks), so a line
  * shows only to readers in those two languages, as the footer row does.
  */
 export const FOR_PLACES = [

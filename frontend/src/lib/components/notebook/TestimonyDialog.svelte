@@ -1,17 +1,17 @@
 <script lang="ts">
 	import { onDestroy } from 'svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import ModalShell from '$lib/components/ModalShell.svelte';
-	import * as m from '$lib/paraglide/messages.js';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import type { JournalEntry } from '$lib/journal';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import ModalShell from '#lib/components/ModalShell.svelte';
+	import * as m from '#lib/paraglide/messages.js';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import type { JournalEntry } from '#lib/journal.ts';
 	import {
 		renderTestimonyCard,
 		shareTestimonyCard,
 		testimonyText,
 		type TestimonyLabels,
 		type TestimonyOptions
-	} from '$lib/testimonyCard';
+	} from '#lib/testimonyCard.ts';
 
 	/**
 	 * Share an answered prayer as a testimony card — previewed first, because a

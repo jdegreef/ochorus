@@ -1,11 +1,11 @@
 <script lang="ts">
-	import Icon from '$lib/components/Icon.svelte';
-	import { favorites, type FavoriteKind } from '$lib/favorites.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { auth } from '$lib/auth.svelte';
-	import { accountHref } from '$lib/accountNav';
-	import { withSource } from '$lib/signupSource';
-	import { signupNudge } from '$lib/signupNudge.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import { favorites, type FavoriteKind } from '#lib/favorites.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { accountHref } from '#lib/accountNav.ts';
+	import { withSource } from '#lib/signupSource.ts';
+	import { signupNudge } from '#lib/signupNudge.svelte.ts';
 
 	/**
 	 * The one save control for an author / book / plan / sermon, so "saved"

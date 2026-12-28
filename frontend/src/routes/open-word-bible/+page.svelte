@@ -1,11 +1,11 @@
 <script lang="ts">
-	import { toBookTile, type BookSummary, type SeriesDetail } from '$lib/library-public';
-	import { SITE_URL } from '$lib/config';
-	import { jsonLd, breadcrumbLd, absUrl, hreflangExact } from '$lib/seo';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { BIBLE_PATH, BIBLE_SERIES, bibleIn, bibleText, type BibleText } from '$lib/bible';
+	import { toBookTile, type BookSummary, type SeriesDetail } from '#lib/library-public.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { jsonLd, breadcrumbLd, absUrl, hreflangExact } from '#lib/seo.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { BIBLE_PATH, BIBLE_SERIES, bibleIn, bibleText, type BibleText } from '#lib/bible.ts';
 	import {
 		OWB_FAN,
 		OWB_LANGUAGES,
@@ -13,10 +13,10 @@
 		OWB_PATH,
 		OWB_READ_URL,
 		OWB_URL
-	} from '$lib/openWordBible';
-	import Seo from '$lib/components/Seo.svelte';
-	import CoverStrip from '$lib/components/CoverStrip.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
+	} from '#lib/openWordBible.ts';
+	import Seo from '#lib/components/Seo.svelte';
+	import CoverStrip from '#lib/components/CoverStrip.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
 
 	/**
 	 * The Open Word Bible: what the translation is, how it is made, and where

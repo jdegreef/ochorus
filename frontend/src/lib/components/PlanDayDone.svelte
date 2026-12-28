@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { planProgress } from '$lib/planProgress.svelte';
-	import { i18n } from '$lib/i18n.svelte';
+	import { planProgress } from '#lib/planProgress.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	/** A plan day's "Mark day done" — or, once it is, the quiet ✓ that says so. */
 	let { slug, day, oncomplete }: { slug: string; day: number; oncomplete: () => void } = $props();

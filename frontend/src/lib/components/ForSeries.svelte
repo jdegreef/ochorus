@@ -1,17 +1,17 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import GroupHeading from '$lib/components/GroupHeading.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import { downloadFile } from '$lib/dataExport';
-	import type { ForChrome } from '$lib/forChrome';
-	import type { ForSermon } from '$lib/forPages';
-	import { seriesDates, seriesICS } from '$lib/forSeries';
-	import { hrefInLocale } from '$lib/editionHref';
-	import { IS_APP } from '$lib/platform';
-	import { nextMonday } from '$lib/planTogether';
-	import { readingTime } from '$lib/reading';
-	import { absUrl } from '$lib/seo';
-	import { localToday } from '$lib/streak';
+	import GroupHeading from '#lib/components/GroupHeading.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import { downloadFile } from '#lib/dataExport.ts';
+	import type { ForChrome } from '#lib/forChrome.ts';
+	import type { ForSermon } from '#lib/forPages.ts';
+	import { seriesDates, seriesICS } from '#lib/forSeries.ts';
+	import { hrefInLocale } from '#lib/editionHref.ts';
+	import { IS_APP } from '#lib/platform/index.ts';
+	import { nextMonday } from '#lib/planTogether.ts';
+	import { readingTime } from '#lib/reading.ts';
+	import { absUrl } from '#lib/seo.ts';
+	import { localToday } from '#lib/streak.ts';
 
 	/**
 	 * A sermon series on an "Ochorus for …" page, drawn as what it is — a
@@ -19,7 +19,7 @@
 	 * stops on a line (across on a wide screen, down on a phone). Once the
 	 * leader picks the first meeting, each stop carries its date, and the whole
 	 * series goes onto their calendar as a file they can pass to the group
-	 * ($lib/forSeries). Links are in the page's language, not the reader's UI
+	 * (#lib/forSeries). Links are in the page's language, not the reader's UI
 	 * one: the series is that language's sermons. The phone apps' WebView
 	 * can't save a file, so there the dates show without the download.
 	 */

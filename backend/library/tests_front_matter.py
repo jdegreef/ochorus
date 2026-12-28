@@ -1,4 +1,4 @@
-"""``front_matter`` — the Python twin of `$lib/frontMatter`, and the
+"""``front_matter`` — the Python twin of `#lib/frontMatter`, and the
 ``/api/library/books/story-starts/`` map the sitemap reads from it.
 
 The title cases are the frontend test's own, so the two patterns cannot drift

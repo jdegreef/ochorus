@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { BookSummary } from '$lib/library-public';
+	import type { BookSummary } from '#lib/library-public.ts';
 	import { onMount } from 'svelte';
 	import {
 		CANON_FILTERS,
@@ -12,16 +12,16 @@
 		testamentKey,
 		type BiblePlace,
 		type CanonSlot
-	} from '$lib/bible';
-	import { bibleChapters, canonStrip } from '$lib/bibleHub';
-	import { i18n } from '$lib/i18n.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { localizeHref } from '$lib/href';
-	import { scrollEdges } from '$lib/actions/scrollEdges';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { chapterCount, readingMinutes, readingTime } from '$lib/reading';
-	import { pickDailyChapter, type DailyChapter } from '$lib/dailyChapter';
-	import { bookChapterPath } from '$lib/reading-schema';
+	} from '#lib/bible.ts';
+	import { bibleChapters, canonStrip } from '#lib/bibleHub.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { scrollEdges } from '#lib/actions/scrollEdges.ts';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { chapterCount, readingMinutes, readingTime } from '#lib/reading.ts';
+	import { pickDailyChapter, type DailyChapter } from '#lib/dailyChapter.ts';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
 
 	/**
 	 * The /bible hub's canon strip: all 66 books as a shelf of slim spines, one
@@ -32,7 +32,7 @@
 	 * the canon's shape stays whole however much of it has shipped.
 	 *
 	 * The spine names are the canon's short names in the page's language
-	 * ($lib/bibleNames, via `canonStrip`).
+	 * (#lib/bibleNames, via `canonStrip`).
 	 * On a phone each row scrolls sideways, snapping to a division.
 	 *
 	 * A spine's two kinds of length both show: its thickness is the book's
@@ -60,7 +60,7 @@
 	 * across, and a row too wide for the column still scrolls. The card holds
 	 * the book's chapters as a grid — Psalm 23 two moves from the hub — the
 	 * read ones quieter, the reader's own marked. The book holding today's
-	 * chapter of the day ($lib/dailyChapter, the home page's Today card) wears
+	 * chapter of the day (#lib/dailyChapter, the home page's Today card) wears
 	 * a ribbon, with a line over the strip leading to the chapter. Quick
 	 * filters (`matchesCanonFilter`) dim the books that don't match rather than
 	 * remove them, so the canon keeps its shape.

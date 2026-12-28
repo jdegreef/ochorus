@@ -1,23 +1,23 @@
 <script lang="ts">
-	import { assetUrl } from '$lib/assetUrl';
-	import { define } from '$lib/define.svelte';
-	import { mediaFlag } from '$lib/mediaFlag.svelte';
-	import { PHONE } from '$lib/breakpoints';
-	import ForPromo from '$lib/components/ForPromo.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import ProgressBar from '$lib/components/ProgressBar.svelte';
-	import { readerBookmark } from '$lib/readerBookmark.svelte';
-	import { hydrateSrc } from '$lib/hydrateSrc';
+	import { assetUrl } from '#lib/assetUrl.ts';
+	import { define } from '#lib/define.svelte.ts';
+	import { mediaFlag } from '#lib/mediaFlag.svelte.ts';
+	import { PHONE } from '#lib/breakpoints.ts';
+	import ForPromo from '#lib/components/ForPromo.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import ProgressBar from '#lib/components/ProgressBar.svelte';
+	import { readerBookmark } from '#lib/readerBookmark.svelte.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
 	import { onMount, tick, type Component } from 'svelte';
-	import { holdFlag, READING_FLAG } from '$lib/presenceFlag';
-	import { type Sermon, type SermonSummary, formatLifespan, isTranslated, listSermons } from '$lib/library-public';
-	import { MEASURE_REM, readerPrefs } from '$lib/readerPrefs.svelte';
-	import { readerUi } from '$lib/readerUi.svelte';
-	import { nextBarHidden } from '$lib/readerAutohide';
-	import FocusExit from '$lib/components/FocusExit.svelte';
-	import LanguageFallbackNotice from '$lib/components/LanguageFallbackNotice.svelte';
-	import { editionSeo, languageFallback } from '$lib/languageFallback';
-	import { i18n } from '$lib/i18n.svelte';
+	import { holdFlag, READING_FLAG } from '#lib/presenceFlag.ts';
+	import { type Sermon, type SermonSummary, formatLifespan, isTranslated, listSermons } from '#lib/library-public.ts';
+	import { MEASURE_REM, readerPrefs } from '#lib/readerPrefs.svelte.ts';
+	import { readerUi } from '#lib/readerUi.svelte.ts';
+	import { nextBarHidden } from '#lib/readerAutohide.ts';
+	import FocusExit from '#lib/components/FocusExit.svelte';
+	import LanguageFallbackNotice from '#lib/components/LanguageFallbackNotice.svelte';
+	import { editionSeo, languageFallback } from '#lib/languageFallback.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 	import {
 		contentLang,
 		readingTime,
@@ -25,36 +25,36 @@
 		minutesLeft as minutesLeftOf,
 		preachedYear,
 		HEADER_OFFSET
-	} from '$lib/reading';
-	import { getLang } from '$lib/lang.svelte';
-	import { hasLocalizedSermonCard } from '$lib/sermonOgLocales';
-	import { listen } from '$lib/listen.svelte';
-	import { scripture } from '$lib/scripture.svelte';
-	import { page } from '$app/stores';
+	} from '#lib/reading.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { hasLocalizedSermonCard } from '#lib/sermonOgLocales.ts';
+	import { listen } from '#lib/listen.svelte.ts';
+	import { scripture } from '#lib/scripture.svelte.ts';
+	import { page } from '$app/state';
 	import { replaceState } from '$app/navigation';
-	import { wantsListen, withoutListen } from '$lib/listenOnArrival';
-	import { buildOutline, type OutlineEntry } from '$lib/sermonOutline';
-	import { scrollSpy, jumpToSection } from '$lib/scrollSpy.svelte';
-	import { absUrl, jsonLd, breadcrumbLd, truncateMeta, stripHtml, faqPage, toQa, publisherLd, authorNodeId } from '$lib/seo';
-	import { focusTrap } from '$lib/actions/focusTrap';
-	import { dismissable } from '$lib/actions/dismissable';
-	import { hasNativeShare, nativeShare, shareLinks } from '$lib/share';
-	import { favorites } from '$lib/favorites.svelte';
-	import { localizeHref } from '$lib/href';
-	import { authorLdType, authorPath } from '$lib/originals';
-	import { portraitPosition } from '$lib/portraits';
-	import Reader from '$lib/components/Reader.svelte';
-	import ReaderControls from '$lib/components/ReaderControls.svelte';
-	import ReaderSiteLinks from '$lib/components/ReaderSiteLinks.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import CitePanel from '$lib/components/CitePanel.svelte';
-	import ScriptureEpigraph from '$lib/components/ScriptureEpigraph.svelte';
-	import FootFeedback from '$lib/components/FootFeedback.svelte';
-	import { auth } from '$lib/auth.svelte';
-	import { adminWorkHref } from '$lib/adminLinks';
+	import { wantsListen, withoutListen } from '#lib/listenOnArrival.ts';
+	import { buildOutline, type OutlineEntry } from '#lib/sermonOutline.ts';
+	import { scrollSpy, jumpToSection } from '#lib/scrollSpy.svelte.ts';
+	import { absUrl, jsonLd, breadcrumbLd, truncateMeta, stripHtml, faqPage, toQa, publisherLd, authorNodeId } from '#lib/seo.ts';
+	import { focusTrap } from '#lib/actions/focusTrap.ts';
+	import { dismissable } from '#lib/actions/dismissable.ts';
+	import { hasNativeShare, nativeShare, shareLinks } from '#lib/share.ts';
+	import { favorites } from '#lib/favorites.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { authorLdType, authorPath } from '#lib/originals.ts';
+	import { portraitPosition } from '#lib/portraits.ts';
+	import Reader from '#lib/components/Reader.svelte';
+	import ReaderControls from '#lib/components/ReaderControls.svelte';
+	import ReaderSiteLinks from '#lib/components/ReaderSiteLinks.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import CitePanel from '#lib/components/CitePanel.svelte';
+	import ScriptureEpigraph from '#lib/components/ScriptureEpigraph.svelte';
+	import FootFeedback from '#lib/components/FootFeedback.svelte';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { adminWorkHref } from '#lib/adminLinks.ts';
 
-	// A page of reading text is open (app.css CANDLELIGHT; $lib/presenceFlag).
+	// A page of reading text is open (app.css CANDLELIGHT; #lib/presenceFlag).
 	$effect(() => holdFlag(document.documentElement, READING_FLAG));
 
 	let { data } = $props();
@@ -142,7 +142,7 @@
 	};
 	const saved = $derived(favorites.has('sermon', sermon.slug));
 	const shareLabel = $derived(`${sermon.title} — ${sermon.author_name}`);
-	// Share from the "⋯" group ($lib/share, as ShareButton): the OS sheet
+	// Share from the "⋯" group (#lib/share, as ShareButton): the OS sheet
 	// where there is one. Where there isn't — or it fails for any reason but
 	// a dismissal — the row becomes Copy link and the fallback targets appear
 	// under it, with the menu left open to pick from.
@@ -237,23 +237,21 @@
 	}
 
 	// Arrived from a "Listen" link (the home page's sermon rows,
-	// $lib/listenOnArrival): start once the reader is ready, as its own button
+	// #lib/listenOnArrival): start once the reader is ready, as its own button
 	// would, then drop the request from the URL so a reload or a copied link
 	// doesn't start speaking again. Keyed by slug, so a later sermon reached in
 	// the same page instance gets its own start.
 	let listenAskedFor = '';
 	$effect(() => {
-		if (!reader || listenAskedFor === sermon.slug || !wantsListen($page.url)) return;
+		if (!reader || listenAskedFor === sermon.slug || !wantsListen(page.url)) return;
 		listenAskedFor = sermon.slug;
 		if (listen.offered && listen.status === 'idle') reader.startListening();
 		// Before the client router is ready (a fresh load of the link) SvelteKit
 		// refuses to rewrite the URL; the request then stays in it, which only
 		// means a reload asks again.
-		try {
-			replaceState(withoutListen($page.url), $page.state);
-		} catch {
+		replaceState(withoutListen(page.url), page.state).catch(() => {
 			/* leave the URL as it is */
-		}
+		});
 	});
 
 	$effect(() => {
@@ -460,7 +458,7 @@
 	let ReflectBox = $state<Component<Record<string, unknown>> | null>(null);
 	onMount(() => {
 		if (!faqItems.length) return;
-		import('$lib/components/notebook/ReflectBox.svelte').then(
+		import('#lib/components/notebook/ReflectBox.svelte').then(
 			(mod) => (ReflectBox = mod.default as unknown as Component<Record<string, unknown>>)
 		);
 	});
@@ -471,7 +469,7 @@
 		author: sermon.author_name,
 		book: sermon.title,
 		chapter: '',
-		url: $page.url.href
+		url: page.url.href
 	});
 </script>
 

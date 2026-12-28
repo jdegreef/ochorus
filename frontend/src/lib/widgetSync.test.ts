@@ -12,10 +12,10 @@ const m = vi.hoisted(() => ({
 	})),
 	listBooks: vi.fn(async (_lang: string) => [] as unknown[])
 }));
-vi.mock('$lib/platform', () => ({ setWidgetSnapshot: m.setWidgetSnapshot }));
-vi.mock('$lib/todayPicks', () => ({ loadDayVerse: m.loadDayVerse }));
-vi.mock('$lib/library-public', async (original) => ({
-	...(await original<typeof import('$lib/library-public')>()),
+vi.mock('#lib/platform/index.ts', () => ({ setWidgetSnapshot: m.setWidgetSnapshot }));
+vi.mock('#lib/todayPicks.ts', () => ({ loadDayVerse: m.loadDayVerse }));
+vi.mock('#lib/library-public.ts', async (original) => ({
+	...(await original<typeof import('#lib/library-public.ts')>()),
 	listBooks: m.listBooks
 }));
 

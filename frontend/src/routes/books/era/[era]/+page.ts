@@ -1,15 +1,15 @@
 import { error } from '@sveltejs/kit';
-import { getLang } from '$lib/lang.svelte';
-import { listBooks, listHubs } from '$lib/library-public';
-import { eraBooks, erasWithBooks, eraTwin } from '$lib/bookHubs';
-import { eraById } from '$lib/eras';
+import { getLang } from '#lib/lang.svelte.ts';
+import { listBooks, listHubs } from '#lib/library-public.ts';
+import { eraBooks, erasWithBooks, eraTwin } from '#lib/bookHubs.ts';
+import { eraById } from '#lib/eras.ts';
 import type { EntryGenerator, PageLoad } from './$types';
 
 // Trailing-slash canonical -> prerenders to era/<era>/index.html, served as a
 // directory index by the static host (see books/[slug] for the full note).
 export const trailingSlash = 'always';
 
-// Every era with enough English books ($lib/bookHubs); other locales are
+// Every era with enough English books (#lib/bookHubs); other locales are
 // reached by the crawl through links that check the same floor.
 export const entries: EntryGenerator = async () => {
 	try {

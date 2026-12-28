@@ -19,22 +19,22 @@ The app bundle is copied into two native projects, which are committed:
 
 ## How the code tells them apart
 
-- `IS_APP` from `$lib/platform` is `true` only in the app bundle. It is a
+- `IS_APP` from `#lib/platform` is `true` only in the app bundle. It is a
   build-time constant, so the website ships none of the app-only branches.
-- `$lib/platform/` is the one place that talks to Capacitor. ESLint rejects a
+- `#lib/platform/` is the one place that talks to Capacitor. ESLint rejects a
   `@capacitor/*` import anywhere else, so new native features (share sheet,
   deep links, offline files, native sign-in) get a function there with a web
   and a native implementation, and the rest of the app calls that function.
 - The app bundle keeps the website's paths (`/books/humility/`,
   `/es/books`), so a link to ochorus.com can open the same page in the app
   once Universal Links / App Links are set up.
-- `$lib/platform` today: `canShare` / `share` / `shareFile` (the OS share
+- `#lib/platform` today: `canShare` / `share` / `shareFile` (the OS share
   sheet — every share action, quote and testimony cards included),
   `setWidgetSnapshot` (the home-screen widgets, see "Home-screen widgets"), `authStorage`
   (where supabase-js keeps the session, see "Sign-in in the app"),
   `googleIdToken` and `APP_PLATFORM` (Google sign-in on Android, same section), `onBack`
   (what Android's Back closes first), `openExternal` (the
-  system browser), `setStatusBar` (called by `$lib/theme` beside
+  system browser), `setStatusBar` (called by `#lib/theme` beside
   `<meta name="theme-color">`) and `startAppShell` (once, from the root
   layout), plus the offline-files functions behind downloaded books
   (`offlineReadText` / `offlineWriteText` / `offlineSaveFile` /
@@ -61,7 +61,7 @@ heavy stays on the website:
   `scripts/app-bundle.mjs`), plus the website's service worker and the legacy
   `.woff` twin of every font that also ships a `.woff2` (every app web view
   takes woff2).
-- `$lib/assetUrl` is the one helper that points a path under those folders at
+- `#lib/assetUrl` is the one helper that points a path under those folders at
   `PUBLIC_SITE_URL` (`app-env/.env`): `assetUrl` for a `src`, `assetSrcset`
   for a `srcset`, `assetHtml` for a chapter or sermon body's illustrations. On
   the website `IS_APP` is false and each returns its input. Use it wherever an
@@ -71,7 +71,7 @@ heavy stays on the website:
   data-driven `<img>` that skips it.
 - The origin is read once, at build time, by `appAssetOrigin()`
   (`app-target.js`): vite.config.ts bakes it into the bundle
-  (`APP_ASSET_ORIGIN` in `$lib/platform`) and svelte.config.js adds exactly
+  (`APP_ASSET_ORIGIN` in `#lib/platform`) and kit.config.js adds exactly
   that origin to the app's CSP `img-src`, so the two cannot disagree. An app
   build without a valid `PUBLIC_SITE_URL` fails. The website's `img-src` stays
   `self`.
@@ -87,12 +87,12 @@ of any other language never draws a glyph of them. So the app does not bundle
 them; it downloads a language's pack (~12–14 MB) the first time that reader
 needs it:
 
-- **What decides.** `neededCjk` (`$lib/cjkFonts`): the app's locale, the
+- **What decides.** `neededCjk` (`#lib/cjkFonts`): the app's locale, the
   phone's own first language (skipped when the phone asks to save data), and
   the language of every downloaded book. The root layout asks at launch, when
   the app's language changes, when the connection comes back and when the app
   returns to the foreground (`startCjkFonts`); a download of a book in one of
-  the three languages asks too (`$lib/offlineBooks`), alongside its chapters.
+  the three languages asks too (`#lib/offlineBooks`), alongside its chapters.
   At launch, and when a downloaded book is removed, a pack nothing needs any
   more is deleted (`pruneCjkFonts`; a book still downloading keeps its own).
   Chinese, Japanese or Korean text outside the reader's own languages (a
@@ -118,7 +118,7 @@ needs it:
   and what each file is called. `cjk-fonts.js` (build only) parses their
   sheets. Its Vite plugin (`cjkFontsPlugin`) serves each pack's slice list to
   the app as `virtual:cjk-fonts/<lang>` (~60–80 KB, its own chunk) and, in the
-  app build only, loads `$lib/cjkFontSheets` (the links to `fonts-ja.css` /
+  app build only, loads `#lib/cjkFontSheets` (the links to `fonts-ja.css` /
   `fonts-ko.css` / `fonts-zh.css`) as an empty map, so their woff2 never enter
   `build-app/` and `SCRIPT_FONTS` links no sheet for those locales. The
   website is unchanged. `cjkFontPacks.test.ts` holds the list to those sheets
@@ -151,8 +151,8 @@ the Cache API. It goes to the phone's own storage instead:
 - **Where.** `offline/` in the app's Library/NoCloud on iOS (persistent, not a
   cache the OS clears, and excluded from iCloud backups, as Apple asks of
   content that can be downloaded again); the app's private files directory on
-  Android. `$lib/platform` (`native.ts`) is the only code that touches it.
-- **What.** `$lib/offlineBooks` fetches the edition's book response and every
+  Android. `#lib/platform` (`native.ts`) is the only code that touches it.
+- **What.** `#lib/offlineBooks` fetches the edition's book response and every
   chapter's (`bookApiPath` / `chapterApiPath` from `library-public.ts` — the
   very paths `getBook` / `getChapterWithLang` request) and writes each as text
   under `api/<encodeURIComponent(path)>.json`. Then the cover, its `-320` /
@@ -162,8 +162,8 @@ the Cache API. It goes to the phone's own storage instead:
   (`ochorus:offline-books`) records the stored API paths (`apiKeys`) and image
   paths (`images`) — relative keys only: the folder's absolute location changes
   across iOS app updates, so it is resolved at each launch, never stored
-  (`$lib/platform/offlineFiles.ts` has the naming rule).
-- **Reading.** `$lib/api`'s `requestJSON` asks `$lib/appOffline` first for a
+  (`#lib/platform/offlineFiles.ts` has the naming rule).
+- **Reading.** `#lib/api`'s `requestJSON` asks `#lib/appOffline` first for a
   public library GET (no `Authorization`): a path in the downloaded set (a Set
   indexed synchronously from the metadata) is answered from its stored text,
   which is refreshed in the background when online — the service worker's
@@ -172,7 +172,7 @@ the Cache API. It goes to the phone's own storage instead:
   edition saved through the English fallback, because the page's language has
   no row): that is answered with the 404 the API gave, so the loaders' own
   fallback finds the stored English and labels it English.
-- **Images.** `$lib/assetUrl` in the app returns a saved image's local URL
+- **Images.** `#lib/assetUrl` in the app returns a saved image's local URL
   (`Capacitor.convertFileSrc` of the folder: `capacitor://localhost/_capacitor_file_/…`
   on iOS, `https://localhost/_capacitor_file_/…` on Android — same origin, so
   the CSP's `img-src 'self'` admits it), else the website's. The map is
@@ -183,7 +183,7 @@ the Cache API. It goes to the phone's own storage instead:
   also recorded (a wordless `/covers/art/` ground every language wears, a
   work's illustrations). Downloading an edition again drops what the book no
   longer has, and keeps the earlier copy of any piece that fails this time.
-  Requests go through `$lib/api` (`apiFetchText`: its retries and 15 s
+  Requests go through `#lib/api` (`apiFetchText`: its retries and 15 s
   timeout), and the native image download has its own timeouts, so one silent
   server cannot leave a download "in progress" for good.
 - **Getting there offline.** Home's shelves need the network, so offline it
@@ -204,15 +204,15 @@ to the app (its pages live at `capacitor://localhost` / `https://localhost`,
 and there are no Universal Links / App Links yet), so the app never waits for
 one:
 
-- **On when configured.** `authEnabled` (`$lib/supabase`) needs
+- **On when configured.** `authEnabled` (`#lib/supabase`) needs
   `PUBLIC_SUPABASE_URL` and `PUBLIC_SUPABASE_ANON_KEY` in `app-env/.env`;
   with either empty the app shows no sign-in and reads signed-out.
   `detectSessionInUrl` is off in the app — nothing ever lands back on it.
 - **Session storage.** supabase-js keeps the session in the phone's own
   key-value store (`@capacitor/preferences`: UserDefaults / SharedPreferences),
   not in the web view's localStorage, which iOS may purge.
-  `$lib/platform/authStorage.ts` writes a copy to localStorage too, only for
-  the two synchronous first-paint readers (app.html's boot flag, `$lib/auth`'s
+  `#lib/platform/authStorage.ts` writes a copy to localStorage too, only for
+  the two synchronous first-paint readers (app.html's boot flag, `#lib/auth`'s
   `storedSessionUser`); the store is the truth. Token refresh, sign-out and the
   API's Bearer token all go through supabase-js, so they use it unchanged.
 - **Codes instead of links** (`auth.emailCodes`). "Email me a sign-in code"
@@ -225,15 +225,15 @@ one:
 - **Google, on Android only.** Google refuses its OAuth page in an embedded
   web view and One Tap's script does not run there (`ONE_TAP_ENABLED` stays
   off), so the app signs in with the phone's own Google account:
-  `googleIdToken` in `$lib/platform` opens Android's Credential Manager
+  `googleIdToken` in `#lib/platform` opens Android's Credential Manager
   sheet through `@capgo/capacitor-social-login` (8.x, the Capacitor 8 line)
   and returns Google's ID token, which `auth.signInWithGoogle` trades with
-  `signInWithIdToken` and a nonce (`$lib/nonce`), exactly as One Tap does on
+  `signInWithIdToken` and a nonce (`#lib/nonce`), exactly as One Tap does on
   the website. A new account is credited to the prompt the reader followed
   by the auth listener, as for Google on the website; a closed sheet
   returns null and shows nothing. `auth.googleEnabled` is true in the app
   only when `APP_PLATFORM` is `android` and `app-env/.env` has
-  `PUBLIC_GOOGLE_CLIENT_ID` (`GOOGLE_CLIENT_ID` in `$lib/config`), the OAuth **web** client ID (the website's, which
+  `PUBLIC_GOOGLE_CLIENT_ID` (`GOOGLE_CLIENT_ID` in `#lib/config`), the OAuth **web** client ID (the website's, which
   Supabase's Google provider already lists, and the audience of the token
   Android returns). `capacitor.config.ts` keeps the plugin's other providers
   out of the build (Facebook's SDK would add the AD_ID permission).
@@ -243,7 +243,7 @@ one:
   `PUBLIC_APPLE_SIGN_IN=true` in `app-env/.env` (iOS only; not on Android or
   the website, founder decision 2026-12-16), and `auth.googleEnabled` on iOS
   needs `PUBLIC_GOOGLE_IOS_CLIENT_ID` (an **iOS** OAuth client) *and* Apple on.
-  `appleSignIn` in `$lib/platform` opens Apple's sheet through the same
+  `appleSignIn` in `#lib/platform` opens Apple's sheet through the same
   plugin; `auth.signInWithApple` trades its ID token with `signInWithIdToken`
   and a nonce, as for Google. Apple shares the reader's name on the first
   sign-in only: it becomes the display name if the profile has none.
@@ -296,19 +296,19 @@ chapter and a progress bar, tap → that chapter, where the reader restores the
 paragraph from its own saved anchor.
 
 - **The data.** The web view builds a small JSON snapshot
-  (`$lib/widgetSnapshot`: `WidgetSnapshot`, version 1) and hands it to the phone
-  through `setWidgetSnapshot` in `$lib/platform` — the app's own plugin,
+  (`#lib/widgetSnapshot`: `WidgetSnapshot`, version 1) and hands it to the phone
+  through `setWidgetSnapshot` in `#lib/platform` — the app's own plugin,
   `OchorusWidgets`, with no npm package. It holds words already in the
   reader's UI language (the labels come from the message catalogues; the verse
   and book in their own language), `rtl`, absolute `https://ochorus.com/…`
   links, the next three local days' verses (each dated `YYYY-MM-DD`) and the
   current book. No token, no account, nothing about other books.
-  `$lib/widgetSync` (app only, loaded lazily by the root layout) sends it on
+  `#lib/widgetSync` (app only, loaded lazily by the root layout) sends it on
   launch, on a new day, after each navigation, after an account sync, and as
   the app goes to the background — and only when it changed (or an hour has
   passed, so a cover download that failed offline is retried). The verse is
   chosen exactly as the home Today card chooses it (`loadDayVerse` in
-  `$lib/todayPicks`); the book is the home hero's (`currentBookSlug` against
+  `#lib/todayPicks`); the book is the home hero's (`currentBookSlug` against
   the device's resume cache, else the shared `libraryBooks` list for a place
   synced from another device). Fetched verses are kept in
   localStorage (`ochorus:widget-verses`), so a day costs one shelf request (and
@@ -486,11 +486,11 @@ versions are their own, the core packages stay on one version) do:
 - **Android Back** first closes the topmost open overlay, else goes back in
   history, and leaves the app from the home page or when there is nothing to
   go back to. Overlays register a close callback with `onBack` while open
-  (`$lib/platform/back.ts`): `focusTrap` (sheets, dialogs, the palette,
+  (`#lib/platform/back.ts`): `focusTrap` (sheets, dialogs, the palette,
   scripture/define popovers) and `dismissable` (menus, the hamburger nav,
   the Aa panel) do it for every user, and the selection bar does its own. A
   new kind of overlay built on neither should call `onBack` too.
-- **Finding your way without browser chrome** (`$lib/appNav.svelte.ts`, on in
+- **Finding your way without browser chrome** (`#lib/appNav.svelte.ts`, on in
   the app and in the website added to a home screen): the top bar grows a Back
   button named for where it goes (history first, else the page's breadcrumb
   parent, else Home, so it never exits) and a "•••" page menu (Forward,
@@ -506,7 +506,7 @@ versions are their own, the core packages stay on one version) do:
   a reader page stays in the app, and so does an app page linked with
   `target="_blank"` (a `data-sveltekit-reload` link gets a full load).
   `mailto:` / `tel:` are left to the system.
-  The rule is `$lib/platform/links.ts` (`linkTarget`), unit-tested.
+  The rule is `#lib/platform/links.ts` (`linkTarget`), unit-tested.
 - **Share.** Every share action opens the native share sheet. Image cards are
   written to the app's cache (`@capacitor/filesystem`) and shared as files;
   if the image cannot go, the card's words go through the sheet instead.
@@ -516,7 +516,7 @@ versions are their own, the core packages stay on one version) do:
 ## Listen outside the page (lock screen, notification, Control Centre)
 
 Listen reads aloud with the browser's `speechSynthesis` — no audio files, no
-native TTS plugin. `$lib/listenMedia` publishes each reading to the
+native TTS plugin. `#lib/listenMedia` publishes each reading to the
 **Media Session API** while it plays: title (chapter / sermon), artist
 (author), album (book), artwork (the book's cover raster and webp variants, a
 sermon's share card, then the house icon), play state, an **estimated** clock
@@ -546,14 +546,14 @@ Making them visible needs one of (follow-ups, each needing device testing):
    from the Listen tap, paused/resumed with Listen and removed on stop, which
    claims the media session in Chrome Android / desktop. Unverified effects on
    iOS's audio session (could duck or stop the speech), and a battery cost.
-2. **Native, in the app** (`$lib/platform`): Android needs a
+2. **Native, in the app** (`#lib/platform`): Android needs a
    `MediaSessionCompat` + a foreground media service with a notification
    (and a background-safe speech engine — the WebView's `speechSynthesis` is
    unreliable there and stops with the activity); iOS needs
    `MPNowPlayingInfoCenter` + `MPRemoteCommandCenter` with an
    `AVAudioSession` of category `.playback`, and a Live Activity for "time
    left in the chapter". Either is a local plugin under `local-plugins/` and
-   a new `$lib/platform` function feeding it the same `ListenMedia`.
+   a new `#lib/platform` function feeding it the same `ListenMedia`.
 
 ## What the app does not do yet (the roadmap)
 

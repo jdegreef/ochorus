@@ -1,18 +1,18 @@
-import { deLocalizeHref } from '$lib/paraglide/runtime';
-import { auth } from '$lib/auth.svelte';
-import { noteSignupSourceUndoable } from '$lib/signupSource';
-import { signInSheet } from '$lib/signInSheet.svelte';
-import { IS_APP } from '$lib/platform';
-import { ADMIN_ROOTS } from '$lib/adminRoutes';
-import { makeNonce } from '$lib/nonce';
-import { GOOGLE_CLIENT_ID as CLIENT_ID } from '$lib/config';
+import { deLocalizeHref } from '#lib/paraglide/runtime.js';
+import { auth } from '#lib/auth.svelte.ts';
+import { noteSignupSourceUndoable } from '#lib/signupSource.ts';
+import { signInSheet } from '#lib/signInSheet.svelte.ts';
+import { IS_APP } from '#lib/platform/index.ts';
+import { ADMIN_ROOTS } from '#lib/adminRoutes.ts';
+import { makeNonce } from '#lib/nonce.ts';
+import { GOOGLE_CLIENT_ID as CLIENT_ID } from '#lib/config.ts';
 
 /**
  * Google One Tap: the "Continue as Grace" prompt Google shows a reader who is
  * already signed in to Google. One tap, no form, no email round trip — and
  * the account is made (or signed in) without leaving the page.
  *
- * Env-gated like Plausible ($lib/analytics): the root layout mounts OneTap only
+ * Env-gated like Plausible (#lib/analytics): the root layout mounts OneTap only
  * when PUBLIC_GOOGLE_CLIENT_ID is set, so until then nothing loads and no
  * request goes to Google (render.yaml says where the ID comes from and the two
  * dashboard settings it needs).

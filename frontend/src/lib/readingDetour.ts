@@ -1,4 +1,4 @@
-import type { NavigationTarget } from '@sveltejs/kit';
+import type { NavigationTarget } from '$app/navigation';
 import { isReaderRoute } from './readerRoutes';
 import { appNav } from './appNav.svelte';
 

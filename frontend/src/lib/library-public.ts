@@ -1,4 +1,4 @@
-import { building } from '$app/environment';
+import { building } from '$app/env';
 import { apiFetch, ApiError, type Fetch } from './api';
 import { authorIndexable } from './thinPages';
 import type { ScriptureResult } from './scripture.svelte';
@@ -12,7 +12,7 @@ import {
 	requireFields,
 	SERMON_FIELDS
 } from './payloadGuards';
-import { bookChapterPath } from '$lib/reading-schema';
+import { bookChapterPath } from '#lib/reading-schema.ts';
 
 export interface Author {
 	slug: string;
@@ -111,7 +111,7 @@ export interface BookSummary {
  * What a book's cover and card draw — a `BookSummary` without the fields they
  * never read. Two places store or inline it, so its size is not free: the home
  * page's build-time snapshot (inlined into every locale's front page, see
- * `$lib/homeShelves`) and the reader's resume cache (`$lib/resumeBooks`). Every
+ * `#lib/homeShelves`) and the reader's resume cache (`#lib/resumeBooks`). Every
  * other caller passes a full `BookSummary`, which fits.
  *
  * EVERY `BookSummary` field is classified, carried or dropped, and the check
@@ -1098,7 +1098,7 @@ export const listBooks = (language = 'en', f?: Fetch) =>
 	apiFetch<BookSummary[]>(`/api/library/books/?language=${language}`, {}, f);
 
 /** `{slug: order}` for the books whose own text starts past a leading preface,
- *  dedication or apology (backend `front_matter`, the twin of `$lib/frontMatter`).
+ *  dedication or apology (backend `front_matter`, the twin of `#lib/frontMatter`).
  *  English only; other languages answer `{}`. The sitemap's opening chapters. */
 export const listStoryStarts = (language = 'en', f?: Fetch) =>
 	apiFetch<Record<string, number>>(`/api/library/books/story-starts/?language=${language}`, {}, f);
@@ -1147,7 +1147,7 @@ export const getAuthor = (slug: string, language = 'en') =>
 /** An author plus the language their biography is actually in — see getChapterWithLang. */
 /** Whether an author page has enough of the writer's OWN in its language to
  * be indexed — a bio (it no longer falls back to English), or at least
- * `AUTHOR_MIN_WORKS` books and sermons (`authorIndexable`, $lib/thinPages).
+ * `AUTHOR_MIN_WORKS` books and sermons (`authorIndexable`, #lib/thinPages).
  * Without it the page is a name, dates and a card or two, and is kept out of
  * the index; the sitemap's author entries apply the same rule. */
 export const hasOwnContent = (
@@ -1162,7 +1162,7 @@ export const getAuthorWithLang = (slug: string, language = 'en', f?: Fetch) =>
 	);
 
 /** A book edition's API path — also what a download stores it under
- * ($lib/offlineBooks), so the two must stay one function. */
+ * (#lib/offlineBooks), so the two must stay one function. */
 export const bookApiPath = (slug: string, language: string) =>
 	`/api/library/books/${slug}/?language=${language}`;
 
@@ -1178,16 +1178,16 @@ export const getBook = async (slug: string, language = 'en', f?: Fetch) =>
 export const getBookExact = async (slug: string, language: string) =>
 	requireFields<BookDetail>(`book ${slug}`, await apiFetch<BookDetail>(bookApiPath(slug, language)), BOOK_FIELDS);
 
-/** A chapter's API path. The build's chapter batcher ($lib/chapterBatch) must
+/** A chapter's API path. The build's chapter batcher (#lib/chapterBatch) must
  * recognise exactly this shape, so its test builds requests with it; a
- * download ($lib/offlineBooks) stores each chapter under it. */
+ * download (#lib/offlineBooks) stores each chapter under it. */
 export const chapterApiPath = (slug: string, order: number, language: string) =>
 	`/api/library/books/${slug}/chapters/${order}/?language=${language}`;
 
 /**
  * A run of one book edition's chapters, each exactly as the single-chapter
  * endpoint serves it: chapters `from`..`from + limit - 1`. For the web build's
- * chapter batcher ($lib/chapterBatch); the API caps `limit` (CHAPTER_BATCH_MAX).
+ * chapter batcher (#lib/chapterBatch); the API caps `limit` (CHAPTER_BATCH_MAX).
  */
 export const getChapterRun = (
 	slug: string,
@@ -1384,7 +1384,7 @@ export interface ArticleSummary {
 	lead_book?: CoverBook | null;
 	/** `guide` for a reader's guide to one book, else `article` — the index's
 	 *  Questions / Book guides switch. Optional for the same reason; read it
-	 *  through `isGuide()` in `$lib/articleIndex`, which falls back to the slug. */
+	 *  through `isGuide()` in `#lib/articleIndex`, which falls back to the slug. */
 	kind?: 'guide' | 'article';
 }
 
@@ -1562,7 +1562,7 @@ export interface PlanDay {
 	/** How many chapters the day reads, from `chapter_order` on, in its one
 	 *  book: 1 but on a several-chapter day (Bible in a Year), whose titles and
 	 *  length are the run's. Optional: an older API omits it — read as 1
-	 *  (`$lib/planRun`). */
+	 *  (`#lib/planRun`). */
 	chapter_count?: number;
 	/** Optional: an API predating article days omits it (rolling-deploy skew). */
 	article_slug?: string;
@@ -2141,7 +2141,7 @@ export interface TimeFit {
 
 /** Something to read in the time there is: the window in words (the caller
  *  converts minutes at the reader's pace), the reader's local day as `seed`,
- *  and their in-progress books as `slug:order` pairs (`$lib/timeFit`). */
+ *  and their in-progress books as `slug:order` pairs (`#lib/timeFit`). */
 export const getTimeFit = (
 	q: { language: string; minWords: number; maxWords: number; seed: number; reading: string },
 	f?: Fetch
@@ -2522,7 +2522,7 @@ export interface QuoteGame {
 	choices: QuoteGameChoice[];
 }
 
-/** The puzzle for `date` — the reader's LOCAL `YYYY-MM-DD` ($lib/streak
+/** The puzzle for `date` — the reader's LOCAL `YYYY-MM-DD` (#lib/streak
  *  `localToday`), so the game turns over at their midnight, not the server's. */
 export const getQuoteGame = (date: string, f?: Fetch) =>
 	apiFetch<QuoteGame>(`/api/library/quotes/game/${date}/`, {}, f);

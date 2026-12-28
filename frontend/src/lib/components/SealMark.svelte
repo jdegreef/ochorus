@@ -1,5 +1,5 @@
 <script lang="ts" module>
-	import type { SealId, SealState } from '$lib/seals';
+	import type { SealId, SealState } from '#lib/seals.ts';
 
 	/** Each seal's wax (app.css, --wax-*) and the emblem struck in it. */
 	export const SEAL_WAX: Record<SealId, string> = {

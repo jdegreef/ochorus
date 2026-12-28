@@ -1,5 +1,5 @@
 /**
- * The app's side of each $lib/platform function: Capacitor plugins. Loaded
+ * The app's side of each #lib/platform function: Capacitor plugins. Loaded
  * only by index.ts behind `IS_APP` (a dynamic import of a build-time-dead
  * branch), so none of this — nor any @capacitor/* package — reaches the
  * website's bundle. ./web.ts is the website's side.
@@ -132,7 +132,7 @@ export async function googleIdToken(
 
 /** A native Sign in with Apple's outcome: Apple's ID token, the one-time
  *  authorization code (good for about five minutes: the API trades it to
- *  revoke the app's access, $lib/auth), and the name Apple shares on the first
+ *  revoke the app's access, #lib/auth), and the name Apple shares on the first
  *  sign-in only (the plugin keeps it for later ones); or why there is none. */
 export type AppleSignInResult =
 	| { idToken: string; authorizationCode: string; givenName: string; familyName: string }
@@ -399,7 +399,7 @@ export function startAppShell(hooks: AppShellHooks): void {
 	});
 
 	// Android's Back: close the topmost open overlay (each registers through
-	// $lib/platform's onBack while open), else go back, else (home page, or
+	// #lib/platform's onBack while open), else go back, else (home page, or
 	// nothing to go back to) leave the app.
 	void App.addListener('backButton', ({ canGoBack }) => {
 		if (backStack.pop()) return;

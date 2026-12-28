@@ -1,26 +1,26 @@
 import { flushSync, mount, unmount } from 'svelte';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import type { BookSummary } from '$lib/library-public';
-import { FIRST_VISIT_ARMS } from '$lib/signupBand';
+import type { BookSummary } from '#lib/library-public.ts';
+import { FIRST_VISIT_ARMS } from '#lib/signupBand.ts';
 
 /**
  * The progress band names the reader's book, and draws that caption ONCE: from
  * the cached in-progress summaries when they have it, else only after the book
  * list lands — never a generic caption rewritten in place a moment later.
  */
-vi.mock('$lib/auth.svelte', () => ({ auth: { enabled: true, initialized: true, user: null } }));
-vi.mock('$lib/lang.svelte', () => ({ getLang: () => 'en' }));
+vi.mock('#lib/auth.svelte.ts', () => ({ auth: { enabled: true, initialized: true, user: null } }));
+vi.mock('#lib/lang.svelte.ts', () => ({ getLang: () => 'en' }));
 const resume = vi.hoisted(() => ({
 	cachedResumeBooks: vi.fn(),
 	libraryBooks: vi.fn(),
 	unfinishedBookSlugs: vi.fn()
 }));
-vi.mock('$lib/resumeBooks', () => resume);
+vi.mock('#lib/resumeBooks.ts', () => resume);
 const BOOK_PROGRESS = [
 	{ slug: 'all-of-grace', kind: 'book', order: 3, paragraph_index: 0, language: 'en', at: 1 }
 ];
 const progressRows = vi.hoisted(() => ({ rows: [] as unknown[] }));
-vi.mock('$lib/progress', () => ({ allProgress: () => progressRows.rows }));
+vi.mock('#lib/progress.ts', () => ({ allProgress: () => progressRows.rows }));
 
 const { default: SignupBand } = await import('./SignupBand.svelte');
 

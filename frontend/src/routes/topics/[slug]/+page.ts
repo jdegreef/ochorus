@@ -20,10 +20,10 @@
 // "If") as included works; replaced with published shelf titles (Growing in Wisdom, etc.)
 // and dropped the two dead slugs from the shelf membership. Topic pages are prerendered
 // per topic, so /topics/for-teens/ must rebuild to bake the corrected grounded Q&A.
-import { getTopic, listQuoteTopics, listTopics } from '$lib/library-public';
-import { quoteThemesFor } from '$lib/topicQuotes';
-import { orNotFound } from '$lib/loadHelpers';
-import { getLang } from '$lib/lang.svelte';
+import { getTopic, listQuoteTopics, listTopics } from '#lib/library-public.ts';
+import { quoteThemesFor } from '#lib/topicQuotes.ts';
+import { orNotFound } from '#lib/loadHelpers.ts';
+import { getLang } from '#lib/lang.svelte.ts';
 import type { EntryGenerator, PageLoad } from './$types';
 
 // Trailing-slash canonical -> prerenders to topics/<slug>/index.html, which the
@@ -88,7 +88,7 @@ export const load: PageLoad = async ({ params, fetch }) => {
 	// a page that will never exist. Books, chapters, sermons and authors have
 	// always done this; topics and plans were the two that missed it.
 	const lang = getLang();
-	// The quote themes this shelf reads as ($lib/topicQuotes), for its "Quotes
+	// The quote themes this shelf reads as (#lib/topicQuotes), for its "Quotes
 	// on …" links: English only, as the quote pages are, and only themes with a
 	// page (the list the quote route prerenders from). Global fetch, so the list
 	// is not inlined; a failure just drops the links.

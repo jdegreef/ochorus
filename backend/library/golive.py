@@ -197,7 +197,7 @@ def verify_deployed(lang: Language) -> dict:
     THE SIGNAL IS THE PAGES CHILD. `sitemap.xml` is a `<sitemapindex>` over
     per-type children whose NAMES carry no locale — chapters used to supply a
     per-locale `sitemap-chapters-<code>.xml`, but chapters are no longer
-    advertised (frontend `$lib/sitemap`). So we fetch a child and read the locale
+    advertised (frontend `#lib/sitemap`). So we fetch a child and read the locale
     out of its URLs. `sitemap-pages.xml` is the right child: it lists the static
     app pages for EVERY advertised locale unconditionally (`/<code>/…`), so its
     presence answers exactly "did this locale's build land" — a locale cannot be

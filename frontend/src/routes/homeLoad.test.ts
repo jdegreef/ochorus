@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import type { HomeShelves } from '$lib/homeShelves';
+import type { HomeShelves } from '#lib/homeShelves.ts';
 
 /**
  * The home page's two halves of one contract: the endpoint writes a snapshot
@@ -8,7 +8,7 @@ import type { HomeShelves } from '$lib/homeShelves';
  * quietly at runtime, so an offline reader gets a shorter page, not an error.
  */
 const env = vi.hoisted(() => ({ building: false }));
-vi.mock('$app/environment', () => ({
+vi.mock('$app/env', () => ({
 	browser: true,
 	dev: false,
 	version: 'test',
@@ -16,9 +16,9 @@ vi.mock('$app/environment', () => ({
 		return env.building;
 	}
 }));
-vi.mock('$lib/lang.svelte', () => ({ getLang: () => 'fr' }));
+vi.mock('#lib/lang.svelte.ts', () => ({ getLang: () => 'fr' }));
 const homeShelves = vi.hoisted(() => vi.fn());
-vi.mock('$lib/homeShelves', () => ({ homeShelves }));
+vi.mock('#lib/homeShelves.ts', () => ({ homeShelves }));
 
 const { load } = await import('./+page');
 const { load: aboutLoad } = await import('./about/+page');

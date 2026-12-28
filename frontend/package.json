@@ -3,6 +3,9 @@
 	"private": true,
 	"version": "0.1.0",
 	"type": "module",
+	"imports": {
+		"#lib/*": "./src/lib/*"
+	},
 	"engines": {
 		"node": "22.x"
 	},
@@ -15,7 +18,7 @@
 		"app:android": "node scripts/build-app.mjs && cap open android",
 		"paraglide": "paraglide-js compile --project ./project.inlang --outdir ./src/lib/paraglide",
 		"prepare": "npm run paraglide && svelte-kit sync || echo ''",
-		"check": "npm run paraglide && svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"check": "npm run paraglide && svelte-kit sync && svelte-check --tsconfig ./tsconfig.json && tsc --noEmit -p src/service-worker",
 		"lint": "npm run paraglide && eslint .",
 		"format:changed": "bash ../scripts/format-changed.sh frontend",
 		"check:slashes": "node scripts/check-slashes.mjs",
@@ -48,8 +51,8 @@
 		"@playwright/test": "^1.66.1",
 		"@resvg/resvg-js": "^2.6.2",
 		"@sentry/bundler-plugins": "^11.0.0",
-		"@sveltejs/adapter-static": "^3.0.11",
-		"@sveltejs/kit": "^2.70.4",
+		"@sveltejs/adapter-static": "^4.0.0",
+		"@sveltejs/kit": "^3.0.0",
 		"@sveltejs/vite-plugin-svelte": "^7.4.0",
 		"@tailwindcss/vite": "^4.3.5",
 		"@types/node": "^26.6.12",

@@ -9,7 +9,7 @@
  * a book, and is pure so it can be tested without a page.
  */
 
-import { CANON } from '$lib/sermonCanon';
+import { CANON } from '#lib/sermonCanon.ts';
 import {
 	BIBLE_CLOSING_CHAPTERS,
 	BIBLE_INTRO_CHAPTERS,
@@ -19,23 +19,23 @@ import {
 	resumeOrderOf,
 	type FinishFields,
 	type ProgressRecord
-} from '$lib/reading-schema';
+} from '#lib/reading-schema.ts';
 
 /** The series whose books the hub lists. */
 export const BIBLE_SERIES = 'the-bible';
 /** The hub's path; prerenders to bible/index.html (isSlashedPath). */
 export const BIBLE_PATH = '/bible';
 /**
- * The Story of the Bible ($lib/bibleStory); prerenders to
+ * The Story of the Bible (#lib/bibleStory); prerenders to
  * bible/story/index.html. Here, not beside the story, so the hub can link it
  * without pulling the story's prose into its own chunk.
  */
 export const BIBLE_STORY_PATH = `${BIBLE_PATH}/story`;
 
-// BIBLE_LOCALES and bibleIn live in $lib/bibleLocales (no imports, so
-// $lib/originals can ask them without an import cycle); re-exported here.
-import { bibleIn } from '$lib/bibleLocales';
-export { BIBLE_LOCALES, bibleIn, bibleText, type BibleLocale, type BibleText } from '$lib/bibleLocales';
+// BIBLE_LOCALES and bibleIn live in #lib/bibleLocales (no imports, so
+// #lib/originals can ask them without an import cycle); re-exported here.
+import { bibleIn } from '#lib/bibleLocales.ts';
+export { BIBLE_LOCALES, bibleIn, bibleText, type BibleLocale, type BibleText } from '#lib/bibleLocales.ts';
 
 /** Whether `book` is one of the Bible's books (the `the-bible` series). */
 export const isBibleBook = (book: { series?: { slug: string } | null }) =>

@@ -29,7 +29,7 @@ const inner = lockup
 export const LOCKUP_SYMBOL = `<symbol id="${LOCKUP_SYMBOL_ID}" viewBox="${LOCKUP_VIEWBOX}" fill="currentColor">${inner}</symbol>`;
 
 /** The book-and-quill alone (no name), for BrandGlyph's small bold cut. Its
- *  <symbol> lives in $lib/brand/markSymbol, which BrandSprite loads after
+ *  <symbol> lives in #lib/brand/markSymbol, which BrandSprite loads after
  *  mount: only a few small, late-drawn marks use it, so its ~2.7 KB of path
  *  stays out of what every page downloads first. */
 export const MARK_SYMBOL_ID = 'ochorus-mark';

@@ -1,15 +1,15 @@
 /**
  * The Today card's and season calendar's data for one locale, as a static
- * JSON file written at build time ($lib/todaySnapshot says why).
+ * JSON file written at build time (#lib/todaySnapshot says why).
  */
 import { error, json } from '@sveltejs/kit';
-import { locales } from '$lib/paraglide/runtime';
-import { getBookExact, listSermonPicks } from '$lib/library-public';
-import { ApiError } from '$lib/api';
-import { bibleIn } from '$lib/bible';
-import { DAILY_CHAPTER_PATH } from '$lib/dailyChapter';
-import { SEASON_DOORS, snapshotShelf, type CalendarSeason } from '$lib/seasonCalendar';
-import type { SnapshotShelf, TodaySnapshot } from '$lib/todaySnapshot';
+import { locales } from '#lib/paraglide/runtime.js';
+import { getBookExact, listSermonPicks } from '#lib/library-public.ts';
+import { ApiError } from '#lib/api.ts';
+import { bibleIn } from '#lib/bible.ts';
+import { DAILY_CHAPTER_PATH } from '#lib/dailyChapter.ts';
+import { SEASON_DOORS, snapshotShelf, type CalendarSeason } from '#lib/seasonCalendar.ts';
+import type { SnapshotShelf, TodaySnapshot } from '#lib/todaySnapshot.ts';
 import type { EntryGenerator } from './$types';
 
 export const prerender = true;

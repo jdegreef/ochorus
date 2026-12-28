@@ -1,8 +1,3 @@
-/// <reference types="@sveltejs/kit" />
-/// <reference no-default-lib="true"/>
-/// <reference lib="esnext" />
-/// <reference lib="webworker" />
-
 /**
  * Ochorus offline service worker.
  *
@@ -36,9 +31,12 @@
  * so the client can prompt before applying an update.
  */
 
-import { build, version } from '$service-worker';
+import { version } from '$app/env';
+import { immutable } from '$app/manifest';
+import { self as sw } from '$app/service-worker';
 
-const sw = self as unknown as ServiceWorkerGlobalScope;
+/** Every hashed file of this build, as the site-root path it is served at. */
+const build = immutable.map((file) => `/${file.path}`);
 
 const CACHE = `ochorus-cache-${version}`;
 const OFFLINE = 'ochorus-offline';
@@ -84,7 +82,7 @@ const APP_SHELL = '/';
 
 /**
  * The router-booting SPA fallback (`adapter-static`'s `fallback: '200.html'`,
- * see svelte.config.js). Unlike the prerendered `/`, it carries no route data
+ * see kit.config.js). Unlike the prerendered `/`, it carries no route data
  * and renders whatever URL it is served at — which is exactly what an offline
  * deep link needs.
  *
@@ -111,7 +109,7 @@ const SPA_SHELL = '/200.html';
  * ahead of a choice nobody made.
  */
 // Not the per-locale font sheets: Korean's alone is ~100 KB of @font-face rules
-// linked only on Korean pages (see $lib/fonts-ko.css), and every `fonts-*.css`
+// linked only on Korean pages (see #lib/fonts-ko.css), and every `fonts-*.css`
 // is split out the same way. Precaching one would charge every reader who
 // installs the worker for the very cost it was split out of app.css to avoid;
 // a reader gets their locale's sheet on its first page, like any other asset.
@@ -356,8 +354,8 @@ async function navigationFetch(event: FetchEvent): Promise<Response> {
 }
 
 /**
- * The build files a page document loads: entry, route chunks, stylesheets (and
- * `/_app/env.js` in the SPA fallback). Root-absolute, as `paths.relative` is off.
+ * The build files a page document loads: entry, route chunks, stylesheets.
+ * Root-absolute, as `paths.relative` is off.
  */
 const PAGE_ASSET = /\/_app\/[\w./-]+?\.(?:js|css)(?=["'\s)?#])/g;
 
@@ -457,7 +455,7 @@ async function staleWhileRevalidate(request: Request): Promise<Response> {
 	// Offline with no copy: answer a network error, as the network would. This
 	// was `cached`, i.e. undefined, and a worker that answers nothing is its own
 	// error ("Returned response is null", Sentry OCHORUS-WEB-6/-7/-8) rather
-	// than the plain failure $lib/api retries and reports as offline.
+	// than the plain failure #lib/api retries and reports as offline.
 	const network = fetch(request)
 		.then((res) => {
 			if (res.ok) cache.put(request, res.clone());

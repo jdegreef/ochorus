@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { goto } from '$app/navigation';
-	import { localizeHref } from '$lib/href';
-	import { PRINTED_PLAN_LINK } from '$lib/planTogether';
+	import { localizeHref } from '#lib/href.ts';
+	import { PRINTED_PLAN_LINK } from '#lib/planTogether.ts';
 
 	/**
 	 * A short link printed on paper (Canvas Church Oak Bay's 2027 booklet): the
@@ -13,7 +13,7 @@
 	 * navigation, which a meta refresh does not see.
 	 */
 	const to = localizeHref(PRINTED_PLAN_LINK);
-	onMount(() => goto(to, { replaceState: true }));
+	onMount(() => goto(to, { replace: true }));
 </script>
 
 <svelte:head>

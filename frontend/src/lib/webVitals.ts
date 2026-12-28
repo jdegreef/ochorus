@@ -1,6 +1,6 @@
-import { browser } from '$app/environment';
-import { ANALYTICS_ENABLED, track } from '$lib/analytics';
-import { afterLoadWhenIdle } from '$lib/idle';
+import { browser } from '$app/env';
+import { ANALYTICS_ENABLED, track } from '#lib/analytics.ts';
+import { afterLoadWhenIdle } from '#lib/idle.ts';
 import type { INPMetricWithAttribution } from 'web-vitals/attribution';
 import type { LCPMetric, TTFBMetric } from 'web-vitals';
 

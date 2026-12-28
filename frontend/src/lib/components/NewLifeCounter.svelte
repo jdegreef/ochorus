@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import Icon from '$lib/components/Icon.svelte';
+	import Icon from '#lib/components/Icon.svelte';
 	import {
 		MILESTONES,
 		dayOfLife,
@@ -8,11 +8,11 @@
 		isoDay,
 		newLife,
 		type Milestone
-	} from '$lib/newFaithLife.svelte';
-	import type { NewFaithCopy } from '$lib/newFaith';
+	} from '#lib/newFaithLife.svelte.ts';
+	import type { NewFaithCopy } from '#lib/newFaith.ts';
 
 	/**
-	 * New to the Faith's "Day 12 of your new life" ($lib/newFaithLife): ask,
+	 * New to the Faith's "Day 12 of your new life" (#lib/newFaithLife): ask,
 	 * once and gently, the day they believed; then count it, mark the
 	 * milestones on a short track, and at Day 7, 30, 100 and a year offer a
 	 * keepsake card to save, or to send back to the friend who sent the page.
@@ -68,7 +68,7 @@
 		busy = true;
 		onaction?.(`milestone-${m}-${sender ? 'send' : 'save'}`);
 		try {
-			const { shareMilestone } = await import('$lib/newFaithKeepsakes');
+			const { shareMilestone } = await import('#lib/newFaithKeepsakes.ts');
 			const result = await shareMilestone(
 				{
 					eyebrow: fill(copy.dayShort, m),

@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { i18n } from '$lib/i18n.svelte';
-	import { customShelves } from '$lib/customShelves.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { customShelves } from '#lib/customShelves.svelte.ts';
 
 	/**
 	 * Put one book on the reader's own shelves: each shelf a toggle (✓ when the

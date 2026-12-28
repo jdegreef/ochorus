@@ -1,4 +1,4 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { readJSON, writeJSON } from './persisted';
 
 /**
@@ -81,7 +81,7 @@ export const MARGIN: Record<Margin, string> = {
 
 // NOTE: browse-page width is no longer derived from the reading measure. The
 // page shell is driven by the independent `pageWidth` store (see
-// $lib/pageWidth.svelte) and the shared `.page-col` class; MEASURE below stays
+// #lib/pageWidth.svelte) and the shared `.page-col` class; MEASURE below stays
 // purely the prose column inside a chapter.
 
 /**
@@ -188,7 +188,7 @@ interface Stored {
 	candlelightChosen: boolean;
 	preferModern: boolean;
 	/** Read the Original beside its Modern English edition ("Side by side"),
-	 *  where the work has one and the screen is wide ($lib/parallelReading). */
+	 *  where the work has one and the screen is wide (#lib/parallelReading). */
 	parallel: boolean;
 	/** The young-reader-layout settings the reader has set themselves — those
 	 *  the layer leaves alone. */

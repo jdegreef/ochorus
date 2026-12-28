@@ -3,7 +3,7 @@
  *
  * Hydration re-runs the page's load in the browser, and SvelteKit feeds that
  * second run by inlining every response the prerender's load read into the
- * HTML (`<script data-sveltekit-fetched>`, see `Fetch` in $lib/api). For a
+ * HTML (`<script data-sveltekit-fetched>`, see `Fetch` in #lib/api). For a
  * chapter that response is almost all `body_html` — the very prose the page has
  * just rendered — so every chapter page shipped its text twice: on a long
  * chapter (sermons-on-several-occasions/5) 45 KB of the built page's 141 KB,
@@ -29,7 +29,7 @@
  * and the load fetches as it always did.
  */
 
-import { browser, building, dev } from '$app/environment';
+import { browser, building, dev } from '$app/env';
 import type { Fetch } from './api';
 import type { Chapter } from './library-public';
 import { CHAPTER_FIELDS, requireFields } from './payloadGuards';

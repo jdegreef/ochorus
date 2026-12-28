@@ -1,6 +1,6 @@
-import { getPreachingText, getSermon, listSermons } from '$lib/library-public';
-import { getLang } from '$lib/lang.svelte';
-import { orNotFound } from '$lib/loadHelpers';
+import { getPreachingText, getSermon, listSermons } from '#lib/library-public.ts';
+import { getLang } from '#lib/lang.svelte.ts';
+import { orNotFound } from '#lib/loadHelpers.ts';
 import type { EntryGenerator, PageLoad } from './$types';
 
 // Trailing-slash canonical -> prerenders to sermons/<slug>/index.html, which the

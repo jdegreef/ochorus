@@ -11,7 +11,7 @@
 // week doesn't read A, B, C; each preacher's own sermons take turns on the
 // days that preacher comes round, so the whole shelf is reached over time.
 
-import { hash, localDayNumber } from '$lib/dailyArticles';
+import { hash, localDayNumber } from '#lib/dailyArticles.ts';
 
 /** The day's sermon, or null on an empty shelf. */
 export function pickDailySermon<T extends { slug: string; author: { slug: string } }>(

@@ -15,7 +15,7 @@
  *                  production answers that with the 404 shell until the edge
  *                  301 (docs/seo-edge-rules.md) catches it first
  *   * a real file → served with its content type
- *   * a client-only app route ($lib/shellRoutes, every locale) → build/200.html
+ *   * a client-only app route (#lib/shellRoutes, every locale) → build/200.html
  *     with status 200 — render.yaml's bare and `/:lang` rewrites
  *   * anything else → build/404.html with status 404 (Render's not-found page:
  *     the same SPA shell, so the app still renders its own not-found UI, but

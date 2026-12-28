@@ -10,10 +10,10 @@ See also `backend/CLAUDE.md` and `frontend/CLAUDE.md`.
 - **SvelteKit static-adapter SPA + prerendered SEO pages**, talking to a
   *standalone* **Django REST (DRF) API**. Postgres on Supabase, deployed on
   Render. SvelteKit is **not** the server: no `+page.server.ts`, no form
-  actions, no `locals`. Page data comes from the Django API via `$lib/api.ts`.
+  actions, no `locals`. Page data comes from the Django API via `#lib/api.ts`.
 - **Phone apps**: the same reader, built a second way (`npm run app:build`, no
   prerender) and wrapped by Capacitor for iOS + Android. Native APIs only via
-  `$lib/platform`; see `frontend/MOBILE.md`.
+  `#lib/platform`; see `frontend/MOBILE.md`.
 - **Auth**: a Supabase JWT (localStorage) sent as a Bearer token and validated
   by Django (`accounts.authentication.SupabaseJWTAuthentication` — lenient: a
   bad token resolves to anonymous, never a 500). Admin is gated by an email
@@ -41,7 +41,7 @@ See also `backend/CLAUDE.md` and `frontend/CLAUDE.md`.
   admin. Don't add one back (founder decision, 2026-12-07). Search is separate:
   an AI translation's chapters (past the opening) stay out of the sitemap and
   hreflang, and the Modern English edition is `noindex` (`MODERN_EDITIONS_INDEXED`
-  in `$lib/seo`) — opening those up is an SEO decision of its own.
+  in `#lib/seo`) — opening those up is an SEO decision of its own.
 
 ## Covers
 

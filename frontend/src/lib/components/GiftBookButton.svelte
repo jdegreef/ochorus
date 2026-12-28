@@ -1,11 +1,11 @@
 <script lang="ts">
-	import Icon from '$lib/components/Icon.svelte';
-	import GiftSheet from '$lib/components/GiftSheet.svelte';
-	import { i18n } from '$lib/i18n.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import GiftSheet from '#lib/components/GiftSheet.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	/**
 	 * The book page's "Give this book": opens the gift sheet (GiftSheet,
-	 * $lib/gift) for this one book.
+	 * #lib/gift) for this one book.
 	 * Sits in the `.action-strip` like Share: icon-only in the wide row, an
 	 * icon over a short label ("Give") in the narrow strip.
 	 */

@@ -7,11 +7,11 @@ import {
 	type BibleBookLinks,
 	type PlanSummary,
 	type SeriesDetail
-} from '$lib/library-public';
-import { BIBLE_SERIES, bibleIn, biblePlans } from '$lib/bible';
-import { BIBLE_TOPIC_LOCALES, bibleTopics } from '$lib/bibleHub';
-import { orNotFound } from '$lib/loadHelpers';
-import { getLang } from '$lib/lang.svelte';
+} from '#lib/library-public.ts';
+import { BIBLE_SERIES, bibleIn, biblePlans } from '#lib/bible.ts';
+import { BIBLE_TOPIC_LOCALES, bibleTopics } from '#lib/bibleHub.ts';
+import { orNotFound } from '#lib/loadHelpers.ts';
+import { getLang } from '#lib/lang.svelte.ts';
 import type { PageLoad } from './$types';
 
 // Prerenders to bible/index.html (isSlashedPath), reached by the footer's

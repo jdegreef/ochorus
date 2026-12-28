@@ -1,8 +1,8 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { readJSON, writeJSON } from './persisted';
 
 /**
- * A small set of strings kept on this device ($lib/persisted) and shared,
+ * A small set of strings kept on this device (#lib/persisted) and shared,
  * reactively, by every component that reads it: New to the Faith's first-week
  * ticks and its known words.
  *
@@ -36,7 +36,7 @@ export class DeviceSet {
 
 	/** Add or remove `item`, and save. */
 	toggle(item: string) {
-		// Re-read first ($lib/persisted): another tab may have written since.
+		// Re-read first (#lib/persisted): another tab may have written since.
 		this.#read();
 		this.list = this.has(item) ? this.list.filter((x) => x !== item) : [...this.list, item];
 		writeJSON(this.key, this.list);

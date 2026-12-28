@@ -1,5 +1,5 @@
 <script lang="ts" module>
-	import { i18n as captionI18n } from '$lib/i18n.svelte';
+	import { i18n as captionI18n } from '#lib/i18n.svelte.ts';
 
 	/**
 	 * A book's chapter meter as a caption — "Chapter 3 / 12 · 25%". Worded here,
@@ -24,14 +24,14 @@
 </script>
 
 <script lang="ts">
-	import BookCover from '$lib/components/BookCover.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import ProgressBar from '$lib/components/ProgressBar.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { offerRemoveFromContinue, unmarkFinished } from '$lib/progress';
-	import type { ResumeItem } from '$lib/resumeItems';
-	import { sermonCoverFace } from '$lib/sermonArt';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import ProgressBar from '#lib/components/ProgressBar.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { offerRemoveFromContinue, unmarkFinished } from '#lib/progress.ts';
+	import type { ResumeItem } from '#lib/resumeItems.ts';
+	import { sermonCoverFace } from '#lib/sermonArt.ts';
 
 	/**
 	 * One resume card: a cover (a book's, or one set from a sermon), the title and

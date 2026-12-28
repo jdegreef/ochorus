@@ -4,10 +4,10 @@ import {
   listSeries,
   type AuthorBio,
   type SeriesSummary,
-} from "$lib/library-public";
-import { KEY_TEACHINGS } from "$lib/keyTeachings";
-import { orNotFound } from "$lib/loadHelpers";
-import { getLang } from "$lib/lang.svelte";
+} from "#lib/library-public.ts";
+import { KEY_TEACHINGS } from "#lib/keyTeachings.ts";
+import { orNotFound } from "#lib/loadHelpers.ts";
+import { getLang } from "#lib/lang.svelte.ts";
 import type { EntryGenerator, PageLoad } from "./$types";
 
 // Prerendered like topics: one entry per English series. The localized pages

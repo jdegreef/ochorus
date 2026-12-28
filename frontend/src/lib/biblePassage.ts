@@ -7,17 +7,17 @@
  * library prints, never a guess the resolver might refuse. A query this cannot
  * read still goes to the resolver and then to search on submit, as before.
  *
- * The names are the canon's in the hub's language ($lib/bibleNames) and a few
+ * The names are the canon's in the hub's language (#lib/bibleNames) and a few
  * common short forms; a Spanish, French, Portuguese, Swahili or Amharic
  * reader's box also takes the English names.
  * Accents are optional ("Genesis", "Exodo").
  */
-import { CANON } from '$lib/sermonCanon';
-import { canonIn } from '$lib/bibleNames';
-import { bibleIn, type BibleLocale } from '$lib/bibleLocales';
-import { bibleChapterCount, bibleChapterOrder } from '$lib/bible';
-import { chapterLabel } from '$lib/bibleNames';
-import { bookChapterPath } from '$lib/reading-schema';
+import { CANON } from '#lib/sermonCanon.ts';
+import { canonIn } from '#lib/bibleNames.ts';
+import { bibleIn, type BibleLocale } from '#lib/bibleLocales.ts';
+import { bibleChapterCount, bibleChapterOrder } from '#lib/bible.ts';
+import { chapterLabel } from '#lib/bibleNames.ts';
+import { bookChapterPath } from '#lib/reading-schema.ts';
 
 type HubBook = { slug: string; title: string; chapter_count?: number; series_position?: number | null };
 

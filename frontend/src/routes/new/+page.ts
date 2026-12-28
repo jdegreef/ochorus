@@ -1,18 +1,18 @@
-import { building } from '$app/environment';
+import { building } from '$app/env';
 import { error } from '@sveltejs/kit';
-import { getLang } from '$lib/lang.svelte';
-import { IS_APP } from '$lib/platform';
+import { getLang } from '#lib/lang.svelte.ts';
+import { IS_APP } from '#lib/platform/index.ts';
 import {
 	loadCopy,
 	loadNewFaithData,
 	newFaithData,
 	newFaithIn,
 	type NewFaithData
-} from '$lib/newFaith';
+} from '#lib/newFaith.ts';
 import type { PageLoad } from './$types';
 
-// New to the Faith ($lib/newFaith): prerendered to [/<l>]/new/index.html in
-// each language it is written in (svelte.config.js seeds them), so its links
+// New to the Faith (#lib/newFaith): prerendered to [/<l>]/new/index.html in
+// each language it is written in (kit.config.js seeds them), so its links
 // carry the slash (isSlashedPath). A language with no copy file has no page.
 export const prerender = true;
 export const trailingSlash = 'always';

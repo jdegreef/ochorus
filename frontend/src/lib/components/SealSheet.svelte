@@ -1,11 +1,11 @@
 <script lang="ts">
-	import type { Seal } from '$lib/seals';
-	import { ERAS } from '$lib/eras';
-	import { getLang } from '$lib/lang.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { sealFamily, sealName, sealNext, sealRule } from '$lib/sealData';
-	import ModalShell from '$lib/components/ModalShell.svelte';
-	import SealMark from '$lib/components/SealMark.svelte';
+	import type { Seal } from '#lib/seals.ts';
+	import { ERAS } from '#lib/eras.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { sealFamily, sealName, sealNext, sealRule } from '#lib/sealData.ts';
+	import ModalShell from '#lib/components/ModalShell.svelte';
+	import SealMark from '#lib/components/SealMark.svelte';
 
 	/**
 	 * One seal's own sheet: what it marks, and either when and with what it was

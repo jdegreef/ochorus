@@ -1,9 +1,9 @@
 <script lang="ts">
-	import type { ArticleSummary } from '$lib/library-public';
-	import { localizeHref } from '$lib/href';
-	import { readingTime } from '$lib/reading';
-	import { isGuide } from '$lib/articleIndex';
-	import { i18n } from '$lib/i18n.svelte';
+	import type { ArticleSummary } from '#lib/library-public.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { readingTime } from '#lib/reading.ts';
+	import { isGuide } from '#lib/articleIndex.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 	import BookCover from './BookCover.svelte';
 
 	const t = i18n.t;

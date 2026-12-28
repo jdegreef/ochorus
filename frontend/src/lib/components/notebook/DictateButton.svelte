@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { onDestroy } from 'svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { dictation } from '$lib/dictation.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { dictation } from '#lib/dictation.svelte.ts';
 
 	/**
 	 * Speak instead of type, anywhere the Notebook takes writing — a note, a

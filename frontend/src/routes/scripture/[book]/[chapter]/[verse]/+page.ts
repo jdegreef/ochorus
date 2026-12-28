@@ -1,5 +1,5 @@
-import { getScripturePage, listScripturePages } from '$lib/library-public';
-import { orNotFound } from '$lib/loadHelpers';
+import { getScripturePage, listScripturePages } from '#lib/library-public.ts';
+import { orNotFound } from '#lib/loadHelpers.ts';
 import type { EntryGenerator, PageLoad } from './$types';
 
 export const prerender = true;

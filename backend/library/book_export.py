@@ -635,7 +635,7 @@ def colophon_mark() -> str:
     """The house mark that closes every downloaded book (logo ideas #12): the
     book and quill, small and gold, in its bold cut — the same traced drawing
     with an outline in its own colour so the hairlines hold at 14mm
-    (frontend ``$lib/brand/boldCut.js``; 24 units ≈ its weight at ~30px).
+    (frontend ``#lib/brand/boldCut.js``; 24 units ≈ its weight at ~30px).
     Inline SVG, so the EPUB carries no extra file (its manifest item says
     ``properties="svg"``) and the print HTML needs nothing fetched."""
     src = _BRAND_MARK.read_text(encoding="utf-8")

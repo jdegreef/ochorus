@@ -1,17 +1,17 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
-	import { auth } from '$lib/auth.svelte';
-	import PlanEmailBlockedNote from '$lib/components/PlanEmailBlockedNote.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { planCalendarHref } from '$lib/planView';
-	import { planSchedules } from '$lib/planSchedules.svelte';
+	import { auth } from '#lib/auth.svelte.ts';
+	import PlanEmailBlockedNote from '#lib/components/PlanEmailBlockedNote.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { planCalendarHref } from '#lib/planView.ts';
+	import { planSchedules } from '#lib/planSchedules.svelte.ts';
 	import {
 		declinePlanEmail,
 		planEmailDeclined,
 		planRemindTime,
 		turnOffPlanEmail,
 		turnOnPlanEmail
-	} from '$lib/planEmail';
+	} from '#lib/planEmail.ts';
 
 	/**
 	 * The end of a plan day, for a SIGNED-IN reader whose plan doesn't email

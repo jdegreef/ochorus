@@ -21,7 +21,7 @@ const BOOK = 'godliness';
 
 /**
  * The reader's sticky bar, and so the line a restored paragraph is parked on.
- * Mirrors `HEADER_OFFSET` in `$lib/reading.ts`, which cannot be imported here:
+ * Mirrors `HEADER_OFFSET` in `#lib/reading.ts`, which cannot be imported here:
  * that module pulls in a rune module, and this spec runs outside the Svelte
  * compiler. Keep the two in step — a change there wants a change here.
  */

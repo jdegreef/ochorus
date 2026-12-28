@@ -1,4 +1,4 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { readJSON, writeJSON } from './persisted';
 import { track } from './analytics';
 import {
@@ -23,7 +23,7 @@ type InstallWindow = Window & { __ochorusInstall?: BeforeInstallPromptEvent };
 const KEY = 'ochorus:install';
 
 /**
- * The "Add to home screen" offer (rules in $lib/installPrompt). `init` runs
+ * The "Add to home screen" offer (rules in #lib/installPrompt). `init` runs
  * once from the root layout. Chrome's install event is caught by app.html's
  * boot script, before the app has loaded, and picked up here; a later one is
  * caught here. `touch` runs on every navigation, so "30 minutes away" means

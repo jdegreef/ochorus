@@ -44,7 +44,7 @@ from .contemporize import MODERN_LANGUAGE
 #: The Public Domain Mark — what `license` points at for a public-domain work.
 PUBLIC_DOMAIN_MARK = "https://creativecommons.org/publicdomain/mark/1.0/"
 
-#: The house imprint's author row (see the reader's $lib/originals).
+#: The house imprint's author row (see the reader's #lib/originals).
 ORIGINALS_SLUG = "ochorus-originals"
 
 #: Words in a rights note that reserve something, or name the house as author.

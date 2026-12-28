@@ -1,17 +1,17 @@
 <script lang="ts">
-	import Icon from '$lib/components/Icon.svelte';
+	import Icon from '#lib/components/Icon.svelte';
 	import { tick } from 'svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { segmentsFromSelection } from '$lib/rangeMarks';
-	import { readerProse } from '$lib/listenText';
-	import { HIGHLIGHT_COLORS } from '$lib/reading-schema';
-	import { shareQuoteCard } from '$lib/quoteCard';
-	import { paragraphUrl } from '$lib/paragraphAnchor';
-	import { onBack, share as shareSheet } from '$lib/platform';
-	import { clampPopoverLeft, HEADER_OFFSET } from '$lib/reading';
-	import type { Segment } from '$lib/marks.svelte';
-	import { publishHeight } from '$lib/actions/publishHeight';
-	import { portal } from '$lib/actions/portal';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { segmentsFromSelection } from '#lib/rangeMarks.ts';
+	import { readerProse } from '#lib/listenText.ts';
+	import { HIGHLIGHT_COLORS } from '#lib/reading-schema.ts';
+	import { shareQuoteCard } from '#lib/quoteCard.ts';
+	import { paragraphUrl } from '#lib/paragraphAnchor.ts';
+	import { onBack, share as shareSheet } from '#lib/platform/index.ts';
+	import { clampPopoverLeft, HEADER_OFFSET } from '#lib/reading.ts';
+	import type { Segment } from '#lib/marks.svelte.ts';
+	import { publishHeight } from '#lib/actions/publishHeight.ts';
+	import { portal } from '#lib/actions/portal.ts';
 
 	/**
 	 * The bar's size before it has ever been drawn — its max-width and two rows.
@@ -109,7 +109,7 @@
 	const DEFINE_SETTLE_MS = 250;
 
 	/** The page's address pointed at the paragraph the selection starts in, so
-	 *  a copied or shared quote lands on its own words (`$lib/paragraphAnchor`). */
+	 *  a copied or shared quote lands on its own words (`#lib/paragraphAnchor`). */
 	const quoteUrl = () => paragraphUrl(cite.url, segments[0]?.p);
 
 	function attribution(): string {
@@ -244,7 +244,7 @@
 		}
 	}
 
-	/** `postcard` picks the card's second style (`$lib/postcardCard`); the
+	/** `postcard` picks the card's second style (`#lib/postcardCard`); the
 	 *  plain quote card stays the default the first button makes. */
 	async function quoteCard(style: 'quote' | 'postcard' = 'quote') {
 		if (cardBusy) return;
@@ -270,7 +270,7 @@
 			if (style === 'postcard') {
 				// Imported on tap: most readers never send one, so it stays out of
 				// the reader's bundle.
-				const { sharePostcard } = await import('$lib/postcardCard');
+				const { sharePostcard } = await import('#lib/postcardCard.ts');
 				await sharePostcard({ ...card, color: cite.color, year: cite.year });
 			} else {
 				await shareQuoteCard({ ...card, ground: cite.ground });

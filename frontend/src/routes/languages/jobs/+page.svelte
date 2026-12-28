@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import { auth } from '$lib/auth.svelte';
-	import { actOnJob, adminEditionHref, getJobsBoard } from '$lib/library-admin';
-	import type { JobBoardRow, JobBoardStatus, JobsBoard } from '$lib/library-admin';
-	import { relativeTime } from '$lib/relativeTime';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { actOnJob, adminEditionHref, getJobsBoard } from '#lib/library-admin.ts';
+	import type { JobBoardRow, JobBoardStatus, JobsBoard } from '#lib/library-admin.ts';
+	import { relativeTime } from '#lib/relativeTime.ts';
 
 	// The Refresh button asks the server to skip its ~2-minute cached read once.
 	let refresh = false;

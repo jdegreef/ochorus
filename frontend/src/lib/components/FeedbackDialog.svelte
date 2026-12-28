@@ -8,11 +8,11 @@
 	 * page is a book/sermon/…) so a language note carries "which book, which
 	 * chapter" without asking. Signed-in only — the parent gates on `auth.user`.
 	 */
-	import { i18n } from '$lib/i18n.svelte';
-	import ModalShell from '$lib/components/ModalShell.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { feedbackContext } from '$lib/feedbackContext';
-	import { submitFeedback, type FeedbackCategory, type FeedbackSource } from '$lib/library-public';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import ModalShell from '#lib/components/ModalShell.svelte';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { feedbackContext } from '#lib/feedbackContext.ts';
+	import { submitFeedback, type FeedbackCategory, type FeedbackSource } from '#lib/library-public.ts';
 
 	/** When the dialog is opened from a text selection (highlight-to-feedback):
 	 *  the quote to comment on, plus the work context the reader gives us

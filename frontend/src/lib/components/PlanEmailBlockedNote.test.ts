@@ -1,6 +1,6 @@
 import { flushSync, mount, tick, unmount } from 'svelte';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import type { EmailPreferences } from '$lib/library-public';
+import type { EmailPreferences } from '#lib/library-public.ts';
 
 /**
  * The note under a plan's "Email me" switch when the reader's email settings
@@ -12,7 +12,7 @@ const api = vi.hoisted(() => ({
 	getPlanRemindersBlocked: vi.fn(),
 	saveMyEmailPreferences: vi.fn()
 }));
-vi.mock('$lib/library-public', () => api);
+vi.mock('#lib/library-public.ts', () => api);
 
 const { default: PlanEmailBlockedNote } = await import('./PlanEmailBlockedNote.svelte');
 

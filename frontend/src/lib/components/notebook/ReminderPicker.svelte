@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { i18n } from '$lib/i18n.svelte';
-	import { formatRemind, parseRemind } from '$lib/journal';
-	import { weekdayName } from '$lib/prayerRemind';
-	import { DEFAULT_REMINDER_TIME } from '$lib/reminder';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { formatRemind, parseRemind } from '#lib/journal.ts';
+	import { weekdayName } from '#lib/prayerRemind.ts';
+	import { DEFAULT_REMINDER_TIME } from '#lib/reminder.ts';
 
 	/**
 	 * Choose a reminder — every day, or one day a week, at a time — for a single

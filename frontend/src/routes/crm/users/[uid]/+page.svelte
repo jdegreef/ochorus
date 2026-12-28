@@ -1,15 +1,15 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
-	import { ApiError, apiErrorDetail } from '$lib/api';
-	import { auth } from '$lib/auth.svelte';
-	import ReaderEmailPanel from '$lib/components/ReaderEmailPanel.svelte';
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import { workPath } from '$lib/editionHref';
-	import ReadingHeatmap from '$lib/components/ReadingHeatmap.svelte';
-	import type { FavoriteKind } from '$lib/favorites.svelte';
-	import { deleteAdminUser, formatDateTime, formatDuration, getAdminUser, maskEmail, type UserTimelineEvent } from '$lib/library-admin';
-	import type { WorkKind } from '$lib/reading-schema';
+	import { ApiError, apiErrorDetail } from '#lib/api.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import ReaderEmailPanel from '#lib/components/ReaderEmailPanel.svelte';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import { workPath } from '#lib/editionHref.ts';
+	import ReadingHeatmap from '#lib/components/ReadingHeatmap.svelte';
+	import type { FavoriteKind } from '#lib/favorites.svelte.ts';
+	import { deleteAdminUser, formatDateTime, formatDuration, getAdminUser, maskEmail, type UserTimelineEvent } from '#lib/library-admin.ts';
+	import type { WorkKind } from '#lib/reading-schema.ts';
 
 	let { data } = $props();
 

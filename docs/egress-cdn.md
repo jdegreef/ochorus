@@ -29,7 +29,7 @@ The other half — a rate bound on anonymous reads — must **not** live in Djan
 A per-IP app throttle can't tell an abusive crawl from the site's own prerender
 build, which fetches every content URL from a single build IP with no token. And
 `frontend/src/lib/api.ts` retries only `>= 500`/network during prerender, so a
-`429` throws and `svelte.config.js` fails the build. An app throttle therefore
+`429` throws and `kit.config.js` fails the build. An app throttle therefore
 breaks deploys (and 429s readers behind a shared NAT). Bound and cache at the
 edge instead — it also *caches*, which is the bigger win.
 

@@ -1,10 +1,10 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
 	import type { Snippet } from 'svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { reflectionFor, type EntrySource } from '$lib/journal';
-	import { journal } from '$lib/journal.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { reflectionFor, type EntrySource } from '#lib/journal.ts';
+	import { journal } from '#lib/journal.svelte.ts';
 	import EntryComposer from './EntryComposer.svelte';
 	import RichText from './RichText.svelte';
 

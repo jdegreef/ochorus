@@ -1,10 +1,10 @@
 <script lang="ts">
-	import Icon from '$lib/components/Icon.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { dismissable } from '$lib/actions/dismissable';
-	import { menuShift } from '$lib/menuShift';
-	import { getLocale } from '$lib/paraglide/runtime';
-	import { nativeShare, shareLinks, WHATSAPP_FIRST_LOCALES, type ShareLink } from '$lib/share';
+	import Icon from '#lib/components/Icon.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { dismissable } from '#lib/actions/dismissable.ts';
+	import { menuShift } from '#lib/menuShift.ts';
+	import { getLocale } from '#lib/paraglide/runtime.js';
+	import { nativeShare, shareLinks, WHATSAPP_FIRST_LOCALES, type ShareLink } from '#lib/share.ts';
 
 	/**
 	 * The one share control for a leaf page (book / sermon / article / author /

@@ -1,16 +1,16 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { fullLifeDiscriminates, type AuthorBio, type BookSummary } from '$lib/library-public';
-	import { SITE_URL } from '$lib/config';
-	import { absUrl, jsonLd, breadcrumbLd, hreflangAll, hreflangExact, truncateMeta } from '$lib/seo';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { eraOf, eraById } from '$lib/eras';
-	import { bookEraPath, eraBooks, hasPage } from '$lib/bookHubs';
-	import AuthorBioCard from '$lib/components/AuthorBioCard.svelte';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
-	import EmptyState from '$lib/components/EmptyState.svelte';
-	import Seo from '$lib/components/Seo.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { fullLifeDiscriminates, type AuthorBio, type BookSummary } from '#lib/library-public.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { absUrl, jsonLd, breadcrumbLd, hreflangAll, hreflangExact, truncateMeta } from '#lib/seo.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { eraOf, eraById } from '#lib/eras.ts';
+	import { bookEraPath, eraBooks, hasPage } from '#lib/bookHubs.ts';
+	import AuthorBioCard from '#lib/components/AuthorBioCard.svelte';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
+	import EmptyState from '#lib/components/EmptyState.svelte';
+	import Seo from '#lib/components/Seo.svelte';
 
 	const t = i18n.t;
 

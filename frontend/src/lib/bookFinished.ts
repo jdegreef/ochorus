@@ -1,5 +1,5 @@
-import type { BookDetail, BookSummary, PlanSummary } from '$lib/library-public';
-import { isImprint } from '$lib/originals';
+import type { BookDetail, BookSummary, PlanSummary } from '#lib/library-public.ts';
+import { isImprint } from '#lib/originals.ts';
 
 /**
  * Where a reader can go from a book they have just finished (BookFinished):

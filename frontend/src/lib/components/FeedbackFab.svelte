@@ -13,16 +13,16 @@
 	 * On a wide screen it says what it is — "+ Send feedback" — in the margin
 	 * beside the page column, never wider than that margin; a bare "+" in the
 	 * corner of a browse page read as "add something". Once the footer's own
-	 * "Send feedback" link scrolls into view it steps aside ($lib/footerFeedback),
+	 * "Send feedback" link scrolls into view it steps aside (#lib/footerFeedback),
 	 * so it never floats over the footer's last rows duplicating that link.
 	 */
-	import { page } from '$app/stores';
-	import { auth } from '$lib/auth.svelte';
-	import { readerUi } from '$lib/readerUi.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { pageWidth } from '$lib/pageWidth.svelte';
-	import { footerFeedback } from '$lib/footerFeedback.svelte';
-	import { isAdminRoute } from '$lib/adminRoutes';
+	import { page } from '$app/state';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { readerUi } from '#lib/readerUi.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { pageWidth } from '#lib/pageWidth.svelte.ts';
+	import { footerFeedback } from '#lib/footerFeedback.svelte.ts';
+	import { isAdminRoute } from '#lib/adminRoutes.ts';
 
 	const t = i18n.t;
 	let open = $state(false);
@@ -35,7 +35,7 @@
 			!!auth.user &&
 			!readerUi.focus &&
 			(!footerFeedback.reached || focused) &&
-			!isAdminRoute($page.route.id ?? '')
+			!isAdminRoute(page.route.id ?? '')
 	);
 </script>
 
@@ -58,7 +58,7 @@
 
 {#if open}
 	<!-- The button paints with the page; the dialog's code loads on first open. -->
-	{#await import('$lib/components/FeedbackDialog.svelte') then { default: FeedbackDialog }}
+	{#await import('#lib/components/FeedbackDialog.svelte') then { default: FeedbackDialog }}
 		<FeedbackDialog source="fab" onClose={() => (open = false)} />
 	{/await}
 {/if}

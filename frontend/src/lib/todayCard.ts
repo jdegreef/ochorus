@@ -8,7 +8,7 @@
 // blocks: home is prerendered, and a build-time pick would freeze on the day
 // of the deploy.
 
-import { localDayNumber } from '$lib/dailyArticles';
+import { localDayNumber } from '#lib/dailyArticles.ts';
 
 export type Verse = { text: string; ref: string };
 

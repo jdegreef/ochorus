@@ -137,7 +137,7 @@ function postPrompt(source: SignupSource, kind: 'seen' | 'started'): void {
 /** Count a prompt as seen — once per page session per source. */
 export function promptSeen(source: SignupSource): void {
 	// A crawler rendering the page saw no prompt: count it in neither Plausible
-	// nor the API (whose write it would cost) — see $lib/crawler.
+	// nor the API (whose write it would cost) — see #lib/crawler.
 	if (seen.has(source) || isCrawler()) return;
 	seen.add(source);
 	track('Signup prompt seen', { source });

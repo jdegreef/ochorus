@@ -1,5 +1,5 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
 	/**
 	 * "From my reading" — the Notebook's clippings: every highlight, margin note
 	 * and bookmark the reader made in a book, sermon, article or biography, quoted from
@@ -7,14 +7,14 @@
 	 * grew its own writing (the journal); the loading and filtering are unchanged.
 	 */
 	import { onMount } from 'svelte';
-	import { getArticle, getBook, getChapter, getSermon, getAuthor, type BookDetail } from '$lib/library-public';
-	import { getLang, localeName } from '$lib/lang.svelte';
-	import { editionHref, workPath } from '$lib/editionHref';
-	import { bookmarks, byPosition } from '$lib/bookmarks.svelte';
-	import { marks } from '$lib/marks.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { chapterLabel } from '$lib/reading';
+	import { getArticle, getBook, getChapter, getSermon, getAuthor, type BookDetail } from '#lib/library-public.ts';
+	import { getLang, localeName } from '#lib/lang.svelte.ts';
+	import { editionHref, workPath } from '#lib/editionHref.ts';
+	import { bookmarks, byPosition } from '#lib/bookmarks.svelte.ts';
+	import { marks } from '#lib/marks.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { chapterLabel } from '#lib/reading.ts';
 	import {
 		MODERN_EDITION,
 		baseEdition,
@@ -22,9 +22,9 @@
 		type Mark,
 		type WorkKind,
 	bookChapterPath
-} from '$lib/reading-schema';
-	import { createLimiter, NOTEBOOK_CONCURRENCY } from '$lib/limiter';
-	import { paragraphs, groupMarks, type Highlight as HL } from '$lib/markText';
+} from '#lib/reading-schema.ts';
+	import { createLimiter, NOTEBOOK_CONCURRENCY } from '#lib/limiter.ts';
+	import { paragraphs, groupMarks, type Highlight as HL } from '#lib/markText.ts';
 
 	const t = i18n.t;
 
@@ -192,7 +192,7 @@
 	);
 
 	// paragraphs() / groupMarks() (and the HL type) are shared with the in-reader
-	// notes drawer via $lib/markText.
+	// notes drawer via #lib/markText.
 
 	/**
 	 * How a block's edition is named, or '' for the one the page is already in.

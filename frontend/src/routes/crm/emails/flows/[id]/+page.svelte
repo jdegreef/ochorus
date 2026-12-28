@@ -1,14 +1,14 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import EmailBlocksEditor from '$lib/components/EmailBlocksEditor.svelte';
-	import EmailPreview from '$lib/components/EmailPreview.svelte';
-	import LibrarySlugPicker from '$lib/components/LibrarySlugPicker.svelte';
-	import MergeTagMenu from '$lib/components/MergeTagMenu.svelte';
-	import { ApiError, apiErrorDetail } from '$lib/api';
-	import { localeName } from '$lib/lang.svelte';
-	import { locales } from '$lib/paraglide/runtime';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import EmailBlocksEditor from '#lib/components/EmailBlocksEditor.svelte';
+	import EmailPreview from '#lib/components/EmailPreview.svelte';
+	import LibrarySlugPicker from '#lib/components/LibrarySlugPicker.svelte';
+	import MergeTagMenu from '#lib/components/MergeTagMenu.svelte';
+	import { ApiError, apiErrorDetail } from '#lib/api.ts';
+	import { localeName } from '#lib/lang.svelte.ts';
+	import { locales } from '#lib/paraglide/runtime.js';
 	import {
 		addAutomationEmail,
 		automationAction,
@@ -25,7 +25,7 @@
 		type AutomationStep,
 		type BroadcastBlock,
 		type LibraryBlockType
-	} from '$lib/library-admin';
+	} from '#lib/library-admin.ts';
 
 	let { data } = $props();
 	const id = $derived(data.id);

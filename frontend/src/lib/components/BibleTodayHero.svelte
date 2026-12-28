@@ -1,21 +1,21 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import type { BookSummary } from '$lib/library-public';
-	import { loadDayVerse, type TodayPicks } from '$lib/todayPicks';
-	import { pickDailyChapter, type DailyChapter } from '$lib/dailyChapter';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { lang } from '$lib/lang.svelte';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
+	import type { BookSummary } from '#lib/library-public.ts';
+	import { loadDayVerse, type TodayPicks } from '#lib/todayPicks.ts';
+	import { pickDailyChapter, type DailyChapter } from '#lib/dailyChapter.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { lang } from '#lib/lang.svelte.ts';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
 
 	/**
 	 * The /bible hub's opening: the day's verse, set large, and the chapter
 	 * of the day beside it on its book's painted art — the first thing the eye
 	 * lands on is Scripture, not a heading and a paragraph.
 	 *
-	 * Both picks are the home page's Today card's ($lib/todayPicks,
-	 * $lib/dailyChapter), so the two pages never disagree about today. They
+	 * Both picks are the home page's Today card's (#lib/todayPicks,
+	 * #lib/dailyChapter), so the two pages never disagree about today. They
 	 * are chosen by the reader's LOCAL date, so after mount: the prerender
 	 * draws the box at its size with nothing in it (no shift when it fills),
 	 * and a language or a day with no OWB verse keeps only the chapter. With

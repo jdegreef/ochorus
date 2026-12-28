@@ -6,13 +6,13 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 // has no context for) and assert the attribution it receives, because a card
 // that leaves the site under the wrong citation is the one failure this whole
 // component exists to prevent.
-vi.mock('$lib/quoteCard', () => ({
+vi.mock('#lib/quoteCard.ts', () => ({
 	shareQuoteCard: vi.fn(() => Promise.resolve('downloaded' as const))
 }));
 
 import QuoteCard from './QuoteCard.svelte';
-import { shareQuoteCard } from '$lib/quoteCard';
-import type { Quote } from '$lib/library-public';
+import { shareQuoteCard } from '#lib/quoteCard.ts';
+import type { Quote } from '#lib/library-public.ts';
 
 const mockShare = vi.mocked(shareQuoteCard);
 

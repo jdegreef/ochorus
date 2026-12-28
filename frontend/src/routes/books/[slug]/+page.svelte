@@ -1,14 +1,14 @@
 <script lang="ts">
-	import { scriptureLinkHref } from '$lib/scriptureLink';
-	import { assetUrl } from '$lib/assetUrl';
-	import ForPromo from '$lib/components/ForPromo.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import ReadBar from '$lib/components/ReadBar.svelte';
-	import { coverWash, isArtCover, isPlateCover, shareCard, shareImage } from '$lib/coverArt';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import { authorLdType, authorPath, isImprint } from '$lib/originals';
-	import { type BookDetail, type ChapterToc, formatLifespan, isTranslated } from '$lib/library-public';
-	import { getProgressRecord, restartWork } from '$lib/progress';
+	import { scriptureLinkHref } from '#lib/scriptureLink.ts';
+	import { assetUrl } from '#lib/assetUrl.ts';
+	import ForPromo from '#lib/components/ForPromo.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import ReadBar from '#lib/components/ReadBar.svelte';
+	import { coverWash, isArtCover, isPlateCover, shareCard, shareImage } from '#lib/coverArt.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import { authorLdType, authorPath, isImprint } from '#lib/originals.ts';
+	import { type BookDetail, type ChapterToc, formatLifespan, isTranslated } from '#lib/library-public.ts';
+	import { getProgressRecord, restartWork } from '#lib/progress.ts';
 	import {
 		bookChapterPath,
 		furthestOf,
@@ -16,8 +16,8 @@
 		lastFinishOf,
 		resumeOrderOf,
 		type ProgressRecord
-	} from '$lib/reading-schema';
-	import { readerPrefs } from '$lib/readerPrefs.svelte';
+	} from '#lib/reading-schema.ts';
+	import { readerPrefs } from '#lib/readerPrefs.svelte.ts';
 	import {
 		bookTimeLeft,
 		chapterCount,
@@ -28,7 +28,7 @@
 		readingTime,
 		listenTime,
 		workPercent
-	} from '$lib/reading';
+	} from '#lib/reading.ts';
 	import {
 		absUrl,
 		jsonLd,
@@ -43,54 +43,54 @@
 		personId,
 		authorNodeId,
 		hreflangTag
-	} from '$lib/seo';
-	import QandA from '$lib/components/QandA.svelte';
-	import LanguageFallbackNotice from '$lib/components/LanguageFallbackNotice.svelte';
-	import { editionSeo, languageFallback } from '$lib/languageFallback';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { getLang, localeName } from '$lib/lang.svelte';
-	import { scopedSearchHref } from '$lib/searchState';
-	import { seriesAges, seriesLabel, seriesPosition, volumeTitle } from '$lib/series';
-	import { scrollSpy, elementVisible, realignHashOnMeasure, subnavOffset } from '$lib/scrollSpy.svelte';
-	import { tabStrip } from '$lib/actions/tabStrip';
-	import { CONTENTS_COLLAPSE_AT, contentsWindow } from '$lib/contentsWindow';
-	import { chapterBars, chapterRangeText } from '$lib/chapterLengths';
-	import { partEnds, partGroups, partLine } from '$lib/bookParts';
-	import { chapterGridFor, chapterNumber } from '$lib/chapterGrid';
-	import BookCard from '$lib/components/BookCard.svelte';
-	import { editionFamily, RUNG_LABEL } from '$lib/audienceHub';
-	import SeriesSegments from '$lib/components/SeriesSegments.svelte';
-	import BibleBookNav from '$lib/components/BibleBookNav.svelte';
-	import { BIBLE_SERIES } from '$lib/bible';
-	import JourneyMap from '$lib/components/JourneyMap.svelte';
-	import { journeyMapFor } from '$lib/journeyMaps';
-	import type { BookSummary } from '$lib/library-public';
-	import PersonCard from '$lib/components/PersonCard.svelte';
-	import SermonCard from '$lib/components/SermonCard.svelte';
-	import { sermonsOnHref } from '$lib/sermonsOn';
-	import Portrait from '$lib/components/Portrait.svelte';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import CoverViewer from '$lib/components/CoverViewer.svelte';
-	import PaintingSheet from '$lib/components/PaintingSheet.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import { listen } from '$lib/listen.svelte';
-	import { listenBookFor, requestBookListen } from '$lib/listenBook';
-	import FavoriteButton from '$lib/components/FavoriteButton.svelte';
-	import ShareButton from '$lib/components/ShareButton.svelte';
-	import GiftBookButton from '$lib/components/GiftBookButton.svelte';
-	import CitePanel from '$lib/components/CitePanel.svelte';
-	import AboutThisText from '$lib/components/AboutThisText.svelte';
-	import AddToShelfButton from '$lib/components/AddToShelfButton.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
-	import BookDownloadMenu from '$lib/components/BookDownloadMenu.svelte';
-	import { distinctTitle, downloadFormats, omitsAuthor, titleWithFormats } from '$lib/bookSeo';
-	import { storyStart } from '$lib/frontMatter';
-	import ProgressBar from '$lib/components/ProgressBar.svelte';
-	import { auth } from '$lib/auth.svelte';
-	import { adminWorkHref } from '$lib/adminLinks';
-	import { longestWordEm } from '$lib/titleFit';
+	} from '#lib/seo.ts';
+	import QandA from '#lib/components/QandA.svelte';
+	import LanguageFallbackNotice from '#lib/components/LanguageFallbackNotice.svelte';
+	import { editionSeo, languageFallback } from '#lib/languageFallback.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { getLang, localeName } from '#lib/lang.svelte.ts';
+	import { scopedSearchHref } from '#lib/searchState.ts';
+	import { seriesAges, seriesLabel, seriesPosition, volumeTitle } from '#lib/series.ts';
+	import { scrollSpy, elementVisible, realignHashOnMeasure, subnavOffset } from '#lib/scrollSpy.svelte.ts';
+	import { tabStrip } from '#lib/actions/tabStrip.ts';
+	import { CONTENTS_COLLAPSE_AT, contentsWindow } from '#lib/contentsWindow.ts';
+	import { chapterBars, chapterRangeText } from '#lib/chapterLengths.ts';
+	import { partEnds, partGroups, partLine } from '#lib/bookParts.ts';
+	import { chapterGridFor, chapterNumber } from '#lib/chapterGrid.ts';
+	import BookCard from '#lib/components/BookCard.svelte';
+	import { editionFamily, RUNG_LABEL } from '#lib/audienceHub.ts';
+	import SeriesSegments from '#lib/components/SeriesSegments.svelte';
+	import BibleBookNav from '#lib/components/BibleBookNav.svelte';
+	import { BIBLE_SERIES } from '#lib/bible.ts';
+	import JourneyMap from '#lib/components/JourneyMap.svelte';
+	import { journeyMapFor } from '#lib/journeyMaps.ts';
+	import type { BookSummary } from '#lib/library-public.ts';
+	import PersonCard from '#lib/components/PersonCard.svelte';
+	import SermonCard from '#lib/components/SermonCard.svelte';
+	import { sermonsOnHref } from '#lib/sermonsOn.ts';
+	import Portrait from '#lib/components/Portrait.svelte';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import CoverViewer from '#lib/components/CoverViewer.svelte';
+	import PaintingSheet from '#lib/components/PaintingSheet.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import { listen } from '#lib/listen.svelte.ts';
+	import { listenBookFor, requestBookListen } from '#lib/listenBook.ts';
+	import FavoriteButton from '#lib/components/FavoriteButton.svelte';
+	import ShareButton from '#lib/components/ShareButton.svelte';
+	import GiftBookButton from '#lib/components/GiftBookButton.svelte';
+	import CitePanel from '#lib/components/CitePanel.svelte';
+	import AboutThisText from '#lib/components/AboutThisText.svelte';
+	import AddToShelfButton from '#lib/components/AddToShelfButton.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
+	import BookDownloadMenu from '#lib/components/BookDownloadMenu.svelte';
+	import { distinctTitle, downloadFormats, omitsAuthor, titleWithFormats } from '#lib/bookSeo.ts';
+	import { storyStart } from '#lib/frontMatter.ts';
+	import ProgressBar from '#lib/components/ProgressBar.svelte';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { adminWorkHref } from '#lib/adminLinks.ts';
+	import { longestWordEm } from '#lib/titleFit.ts';
 
 	let { data } = $props();
 	const t = i18n.t;
@@ -189,7 +189,7 @@
 	// browser can read aloud at all (`listen.offered`: always in the prerender).
 	const listenWhole = $derived(listenBookFor(book) && listen.offered);
 	/** Where a first read opens: past a leading preface / dedication / apology
-	 *  (`$lib/frontMatter`), which is offered beside the button instead. Null
+	 *  (`#lib/frontMatter`), which is offered beside the button instead. Null
 	 *  when the book opens on the work itself. */
 	const storyOrder = $derived(storyStart(book.chapters, book.language));
 	const readOrder = $derived(
@@ -235,7 +235,7 @@
 	let showAllChapters = $state(false);
 	// A book of the Bible lists its chapters as numbered chips (1 … 150 for
 	// Psalms) — its titles are only "<Book> <n>" — with the full list a tap
-	// away for a reader who wants each chapter's length ($lib/chapterGrid).
+	// away for a reader who wants each chapter's length (#lib/chapterGrid).
 	let contentsAsList = $state(false);
 	const chipGrid = $derived(chapterGridFor(book) && !contentsAsList);
 	// A book in parts (`Book.parts`, The Pilgrim's Progress) lists each part
@@ -465,7 +465,7 @@
 			// book on this shelf; without these the page answers to one name only.
 			alternateName: book.alternate_titles?.length ? book.alternate_titles : undefined,
 			author: {
-				// The imprint is a publisher, not a person (see $lib/originals).
+				// The imprint is a publisher, not a person (see #lib/originals).
 				'@type': authorLdType(book.author.slug),
 				// The same node the author page declares, so the two join by id
 				// rather than by a matching name.
@@ -692,7 +692,7 @@
 	// The chapter they're in wins over "read" (a reader who went back to
 	// reread is IN that chapter), and only a reader with a place (`resuming`,
 	// the read verb's own test) has one.
-	// An allegory's road, for the books that have one drawn ($lib/journeyMaps):
+	// An allegory's road, for the books that have one drawn (#lib/journeyMaps):
 	// the reader's place on it is the same saved place the contents mark.
 	const journeyMap = $derived(journeyMapFor(book.slug, book.language));
 	const journeyPlace = $derived({
@@ -768,7 +768,7 @@
 			     follows any cover — painting, plate or designed raster — without a fake
 			     spine drawn over the artwork) and a slim page-edge on the fore-edge. -->
 			<div class="book-hero-cover">
-				<!-- data-cover-landing: where a tapped shelf cover flies to ($lib/coverFlight). -->
+				<!-- data-cover-landing: where a tapped shelf cover flies to (#lib/coverFlight). -->
 				<div class="hero-cover" data-cover-landing>
 					<BookCover {book} priority />
 					<!-- Tap the cover to see it whole, large enough to read its small
@@ -1007,7 +1007,7 @@
 						{#if listenWhole}
 							<!-- A book of the Bible, listened to straight through: its first
 							     chapter opens already reading aloud, and the reader's roll-over
-							     carries it chapter by chapter ($lib/listenBook). A plain link to
+							     carries it chapter by chapter (#lib/listenBook). A plain link to
 							     that chapter without the script, or opened in a new tab. -->
 							<a
 								href={readHref(firstOrder)}
@@ -1094,7 +1094,7 @@
 						<ShareButton url={canonical} title="{book.title} — {book.author.name}" showLabel />
 					</div>
 					<!-- Give it to someone, with a note: a link that carries the gift
-					     ($lib/gift) to /gift. Icon-only in the row, like Share. -->
+					     (#lib/gift) to /gift. Icon-only in the row, like Share. -->
 					<div class="icon-in-row">
 						<GiftBookButton slug={book.slug} language={book.language} title={book.title} />
 					</div>
@@ -1505,7 +1505,7 @@
 
 	<!-- The road (The Pilgrim's Progress, Part One): each place a stop linked
 	     to its chapter, the reader's place on it from this device. Only for a
-	     book with a map drawn ($lib/journeyMaps), and only in its language. -->
+	     book with a map drawn (#lib/journeyMaps), and only in its language. -->
 	{#if journeyMap}
 		<section id="journey" class="jump-anchor mt-10" aria-labelledby="journey-heading">
 			<h2 id="journey-heading" class="section-heading no-rule">{journeyMap.title}</h2>
@@ -1914,7 +1914,7 @@
 	}
 	/* Beside the cover on a 320px phone the title column is ~150px, narrower
 	   than one long word at h1 size ("Lamentations" rendered "Lamentatio" and
-	   widened the page). `.title-fit` ($lib/titleFit) sizes the title so its
+	   widened the page). `.title-fit` (#lib/titleFit) sizes the title so its
 	   longest word fits; breaking stays the last resort for a word too long
 	   even at its floor. */
 	.book-hero h1 {

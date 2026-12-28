@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { bookChapterPath } from '$lib/reading-schema';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
 	/**
 	 * The reader-feedback queue. Read what people submitted, filter by status and
 	 * category, and triage one item — change its status, note it, or take it.
@@ -8,17 +8,17 @@
 	 * with per-row action state. Gating is UX only — the Django API
 	 * (`RequireCapability` on `feedback`) enforces every request.
 	 */
-	import { ApiError } from '$lib/api';
-	import { auth } from '$lib/auth.svelte';
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
+	import { ApiError } from '#lib/api.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
 	import {
 		getFeedbackQueue,
 		triageFeedback,
 		fileBodyFixJob,
 		FEEDBACK_TRIAGE_STATUSES,
 		type FeedbackItem
-	} from '$lib/library-admin';
+	} from '#lib/library-admin.ts';
 
 	const CATEGORIES = ['language', 'content', 'feature', 'bug', 'other'] as const;
 	const SOURCES = ['menu', 'fab', 'highlight'] as const;

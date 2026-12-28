@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import { formatLifespan, type AuthorBio, type BookSummary } from '$lib/library-public';
-	import { subjectSlug, teacherNeeds } from '$lib/keyTeachings';
-	import Portrait from '$lib/components/Portrait.svelte';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { formatLifespan, type AuthorBio, type BookSummary } from '#lib/library-public.ts';
+	import { subjectSlug, teacherNeeds } from '#lib/keyTeachings.ts';
+	import Portrait from '#lib/components/Portrait.svelte';
 
 	/**
 	 * The Key Teachings' "Find your teacher by need": a row of needs (learning

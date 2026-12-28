@@ -1,14 +1,14 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { getDailyShelf, type DailyEntry } from '$lib/library-public';
-	import { dateKey } from '$lib/dailyDate';
-	import { getLang } from '$lib/lang.svelte';
-	import { longDate } from '$lib/longDate';
-	import { contentLang } from '$lib/reading';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import SectionHeader from '$lib/components/SectionHeader.svelte';
+	import { getDailyShelf, type DailyEntry } from '#lib/library-public.ts';
+	import { dateKey } from '#lib/dailyDate.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { longDate } from '#lib/longDate.ts';
+	import { contentLang } from '#lib/reading.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import SectionHeader from '#lib/components/SectionHeader.svelte';
 
 	const t = i18n.t;
 

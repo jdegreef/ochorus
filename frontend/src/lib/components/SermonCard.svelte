@@ -1,8 +1,8 @@
 <script lang="ts">
-	import type { SermonSummary } from '$lib/library-public';
-	import { localizeHref } from '$lib/href';
-	import { readingTime } from '$lib/reading';
-	import Portrait from '$lib/components/Portrait.svelte';
+	import type { SermonSummary } from '#lib/library-public.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { readingTime } from '#lib/reading.ts';
+	import Portrait from '#lib/components/Portrait.svelte';
 
 	/**
 	 * A sermon on a SHELF — the one row for "here is a sermon, go read it".

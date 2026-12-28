@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { assetUrl } from '$lib/assetUrl';
-	import { i18n } from '$lib/i18n.svelte';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import ModalShell from '$lib/components/ModalShell.svelte';
+	import { assetUrl } from '#lib/assetUrl.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import ModalShell from '#lib/components/ModalShell.svelte';
 
 	/**
 	 * The painting under a book's cover, whole and without the type, with its

@@ -1,11 +1,11 @@
 <script lang="ts">
-	import Icon from '$lib/components/Icon.svelte';
-	import { NAME_MAX, NOTE_MAX, senderLink } from '$lib/newFaithLife.svelte';
-	import type { NewFaithCopy } from '$lib/newFaith';
+	import Icon from '#lib/components/Icon.svelte';
+	import { NAME_MAX, NOTE_MAX, senderLink } from '#lib/newFaithLife.svelte.ts';
+	import type { NewFaithCopy } from '#lib/newFaith.ts';
 
 	/**
 	 * "Add your name and a note" (/new/'s share section): the page's link,
-	 * carrying the sender's name and a line of their own ($lib/newFaithLife),
+	 * carrying the sender's name and a line of their own (#lib/newFaithLife),
 	 * so the friend who opens it is greeted by them at the top of the page,
 	 * and can send their Day 7 card back to them. Nothing is stored anywhere:
 	 * the words travel in the link itself.

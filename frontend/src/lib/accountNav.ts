@@ -1,6 +1,6 @@
-import type { IconName } from '$lib/components/Icon.svelte';
-import { localizeHref } from '$lib/href';
-import { loginHref, withSignup } from '$lib/loginHref';
+import type { IconName } from '#lib/components/Icon.svelte';
+import { localizeHref } from '#lib/href.ts';
+import { loginHref, withSignup } from '#lib/loginHref.ts';
 
 /**
  * The reader's own pages, in one list for every surface that offers them —

@@ -11,15 +11,15 @@ const { gotoSpy, searchSpy, completeSpy } = vi.hoisted(() => ({
 	completeSpy: vi.fn()
 }));
 vi.mock('$app/navigation', () => ({ goto: gotoSpy, preloadCode: vi.fn() }));
-vi.mock('$lib/library-public', async (orig) => ({
-	...(await orig<typeof import('$lib/library-public')>()),
+vi.mock('#lib/library-public.ts', async (orig) => ({
+	...(await orig<typeof import('#lib/library-public.ts')>()),
 	search: searchSpy,
 	searchComplete: completeSpy
 }));
 
 import CommandPalette from './CommandPalette.svelte';
-import { auth } from '$lib/auth.svelte';
-import { paletteUi } from '$lib/paletteUi.svelte';
+import { auth } from '#lib/auth.svelte.ts';
+import { paletteUi } from '#lib/paletteUi.svelte.ts';
 
 let app: ReturnType<typeof mount> | null = null;
 

@@ -3,8 +3,8 @@
  * built from the shelf the page already loads — no request of their own.
  * Pure, so the route stays markup and these stay tested (sermonShelf.test.ts).
  */
-import type { SermonSummary } from '$lib/library-public';
-import { bibleBookSlug, sermonCountsByBook, SERMONS_ON_FLOOR } from '$lib/sermonsOn';
+import type { SermonSummary } from '#lib/library-public.ts';
+import { bibleBookSlug, sermonCountsByBook, SERMONS_ON_FLOOR } from '#lib/sermonsOn.ts';
 
 type Shelf = Pick<SermonSummary, 'author' | 'scripture_book' | 'scripture_book_order'>[];
 type Preacher = SermonSummary['author'];

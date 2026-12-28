@@ -1,18 +1,18 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { page } from '$app/state';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { contentLang } from '$lib/reading';
-	import { localizeHref } from '$lib/href';
-	import { getPlan, type PlanDetail } from '$lib/library-public';
-	import { PLAN_QUESTIONS, QUESTION_PLANS } from '$lib/journal';
-	import { bookletWeeks, dayLabeller, weekLine } from '$lib/planBooklet';
-	import { parseIsoDay, planRule } from '$lib/planSchedule';
-	import { nextMonday, togetherFromQuery, type Together } from '$lib/planTogether';
-	import { planDayPath } from '$lib/editionHref';
-	import { IS_APP } from '$lib/platform';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { contentLang } from '#lib/reading.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { getPlan, type PlanDetail } from '#lib/library-public.ts';
+	import { PLAN_QUESTIONS, QUESTION_PLANS } from '#lib/journal.ts';
+	import { bookletWeeks, dayLabeller, weekLine } from '#lib/planBooklet.ts';
+	import { parseIsoDay, planRule } from '#lib/planSchedule.ts';
+	import { nextMonday, togetherFromQuery, type Together } from '#lib/planTogether.ts';
+	import { planDayPath } from '#lib/editionHref.ts';
+	import { IS_APP } from '#lib/platform/index.ts';
 
 	/**
 	 * A plan a week to a page, for whoever leads a home group through it: the

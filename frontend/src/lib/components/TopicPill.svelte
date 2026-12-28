@@ -11,7 +11,7 @@
 	// only tints the ground and edge (via color-mix), never the text, so the
 	// title keeps --text's contrast in every theme.
 	import type { ClassValue } from 'svelte/elements';
-	import { hydrateSrc } from '$lib/hydrateSrc';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
 
 	let {
 		href,

@@ -1,15 +1,15 @@
 <script lang="ts">
-	import { pagedSnapshot } from '$lib/paging.svelte';
-	import type { BookSummary } from '$lib/library-public';
-	import { SITE_URL } from '$lib/config';
-	import { itemList, hreflangAll } from '$lib/seo';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import BooksShelf from '$lib/components/BooksShelf.svelte';
-	import AzIndex from '$lib/components/AzIndex.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import { shelfSplit } from '$lib/bible';
-	import { getLang } from '$lib/lang.svelte';
+	import { pagedSnapshot } from '#lib/paging.svelte.ts';
+	import type { BookSummary } from '#lib/library-public.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { itemList, hreflangAll } from '#lib/seo.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import BooksShelf from '#lib/components/BooksShelf.svelte';
+	import AzIndex from '#lib/components/AzIndex.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import { shelfSplit } from '#lib/bible.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
 
 	const t = i18n.t;
 

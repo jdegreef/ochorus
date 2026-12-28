@@ -21,7 +21,7 @@ import { readJSON, writeJSON } from './persisted';
  *    its totals start behind: compare sign-ups since its launch, not all-time.
  *
  * The band's button carries the arm it shows as its sign-up source
- * (`$lib/signupSource`), so the arm the reader clicked is the one Django
+ * (`#lib/signupSource`), so the arm the reader clicked is the one Django
  * records create-only against the new account.
  *
  * Storage goes through `persisted` (browser-guarded, and it flags

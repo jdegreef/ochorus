@@ -1,17 +1,17 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
 	import { onDestroy, tick } from 'svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import * as m from '$lib/paraglide/messages.js';
-	import { localizeHref } from '$lib/href';
-	import { readJSON, writeJSON } from '$lib/persisted';
-	import { DAILY_DRAFT_KEY } from '$lib/reading-schema';
-	import { localToday } from '$lib/streak';
-	import { longDate } from '$lib/longDate';
-	import { lookupScripture, type ScriptureResult } from '$lib/scripture.svelte';
-	import { appendPhrase, dictation } from '$lib/dictation.svelte';
-	import DictateButton from '$lib/components/notebook/DictateButton.svelte';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import * as m from '#lib/paraglide/messages.js';
+	import { localizeHref } from '#lib/href.ts';
+	import { readJSON, writeJSON } from '#lib/persisted.ts';
+	import { DAILY_DRAFT_KEY } from '#lib/reading-schema.ts';
+	import { localToday } from '#lib/streak.ts';
+	import { longDate } from '#lib/longDate.ts';
+	import { lookupScripture, type ScriptureResult } from '#lib/scripture.svelte.ts';
+	import { appendPhrase, dictation } from '#lib/dictation.svelte.ts';
+	import DictateButton from '#lib/components/notebook/DictateButton.svelte';
 	import {
 		DAILY_STEPS,
 		composeDaily,
@@ -19,8 +19,8 @@
 		dailyVerse,
 		prayersByPerson,
 		type DailyStep
-	} from '$lib/journal';
-	import { journal } from '$lib/journal.svelte';
+	} from '#lib/journal.ts';
+	import { journal } from '#lib/journal.svelte.ts';
 
 	/**
 	 * The daily prayer: four short movements — Adore, Confess, Thanks, Ask —

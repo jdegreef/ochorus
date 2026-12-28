@@ -1,21 +1,21 @@
 <script lang="ts">
-	import { assetSrcset, assetUrl } from '$lib/assetUrl';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import { CONTACT_EMAIL, SITE_URL } from '$lib/config';
-	import { hreflangAll, jsonLd, organizationLd } from '$lib/seo';
-	import { TEAM, roleKey } from '$lib/team';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { LIVE_LOCALES } from '$lib/live-locales.generated';
-	import ForPromo from '$lib/components/ForPromo.svelte';
-	import Seo from '$lib/components/Seo.svelte';
+	import { assetSrcset, assetUrl } from '#lib/assetUrl.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import { CONTACT_EMAIL, SITE_URL } from '#lib/config.ts';
+	import { hreflangAll, jsonLd, organizationLd } from '#lib/seo.ts';
+	import { TEAM, roleKey } from '#lib/team.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { LIVE_LOCALES } from '#lib/live-locales.generated.ts';
+	import ForPromo from '#lib/components/ForPromo.svelte';
+	import Seo from '#lib/components/Seo.svelte';
 	import type { PageProps } from './$types';
 
 	let { data }: PageProps = $props();
 
 	const t = i18n.t;
 
-	// The hero's crops, through $lib/assetUrl (the app loads /about/ from the site).
+	// The hero's crops, through #lib/assetUrl (the app loads /about/ from the site).
 	const heroWide = assetSrcset('/about/hero-wide-1000.jpg 1000w, /about/hero-wide.jpg 1600w');
 	const hero = {
 		src: assetUrl('/about/hero-tall.jpg'),
@@ -357,7 +357,7 @@
 </section>
 
 <!-- ============================ TEAM =============================
-     The people who run Ochorus, by name ($lib/team: real people only, as the
+     The people who run Ochorus, by name (#lib/team: real people only, as the
      founder gave them). Before the partner, whom the intro line introduces. -->
 <section id="team" class="scroll-mt-24 bg-surface-2">
 	<div class="mx-auto max-w-5xl px-5 py-16 sm:py-20">

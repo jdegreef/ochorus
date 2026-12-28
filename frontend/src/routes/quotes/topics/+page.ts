@@ -1,5 +1,5 @@
-import { listQuoteTopics } from '$lib/library-public';
-import { loadShelf } from '$lib/loadShelf';
+import { listQuoteTopics } from '#lib/library-public.ts';
+import { loadShelf } from '#lib/loadShelf.ts';
 import type { PageLoad } from './$types';
 
 export const prerender = true;

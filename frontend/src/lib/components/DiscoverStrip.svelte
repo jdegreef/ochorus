@@ -1,12 +1,12 @@
 <script lang="ts">
-	import type { CoverBook } from '$lib/library-public';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import BookCard from '$lib/components/BookCard.svelte';
-	import SectionHeader from '$lib/components/SectionHeader.svelte';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { contentLang } from '$lib/reading';
+	import type { CoverBook } from '#lib/library-public.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import BookCard from '#lib/components/BookCard.svelte';
+	import SectionHeader from '#lib/components/SectionHeader.svelte';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { contentLang } from '#lib/reading.ts';
 
 	/**
 	 * The "Discover your next book" six-book strip, shared by the logged-out home

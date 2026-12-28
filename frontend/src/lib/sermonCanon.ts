@@ -1,4 +1,4 @@
-import { HEAT_LEVELS } from '$lib/scriptureIndex';
+import { HEAT_LEVELS } from '#lib/scriptureIndex.ts';
 
 /**
  * The Sermons shelf's "Browse by Scripture" grid (design review #21): the 66

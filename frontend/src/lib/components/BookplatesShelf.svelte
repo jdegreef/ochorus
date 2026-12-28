@@ -1,14 +1,14 @@
 <script lang="ts">
-	import type { BookSummary } from '$lib/library-public';
-	import type { ProgressRecord, WorkKind } from '$lib/reading-schema';
-	import { finishedPlates, plateDate, plateName, plateStyle } from '$lib/bookplate';
-	import { auth } from '$lib/auth.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import Bookplate from '$lib/components/Bookplate.svelte';
-	import BookplateNameField from '$lib/components/BookplateNameField.svelte';
-	import BookplateSave from '$lib/components/BookplateSave.svelte';
+	import type { BookSummary } from '#lib/library-public.ts';
+	import type { ProgressRecord, WorkKind } from '#lib/reading-schema.ts';
+	import { finishedPlates, plateDate, plateName, plateStyle } from '#lib/bookplate.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import Bookplate from '#lib/components/Bookplate.svelte';
+	import BookplateNameField from '#lib/components/BookplateNameField.svelte';
+	import BookplateSave from '#lib/components/BookplateSave.svelte';
 
 	/**
 	 * "Bookplates" on the Bookshelf: a plate for every finished book, newest

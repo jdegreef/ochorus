@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { computeSeals, type Seal } from '$lib/seals';
-	import { loadSealInput, sealName, sealNext, sealRule } from '$lib/sealData';
-	import { sealsPref } from '$lib/sealsPref.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import SealMark from '$lib/components/SealMark.svelte';
+	import { computeSeals, type Seal } from '#lib/seals.ts';
+	import { loadSealInput, sealName, sealNext, sealRule } from '#lib/sealData.ts';
+	import { sealsPref } from '#lib/sealsPref.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import SealMark from '#lib/components/SealMark.svelte';
 
 	/**
 	 * The seals this book pressed, in the finish panel (BookFinished): the ones

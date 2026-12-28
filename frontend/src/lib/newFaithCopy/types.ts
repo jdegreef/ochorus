@@ -2,9 +2,9 @@ import type { ForChrome } from '../forChrome';
 import type { StepKey } from '../newFaithSteps';
 
 /**
- * The words of the New to the Faith page (/new/, `$lib/newFaith`), one file per
+ * The words of the New to the Faith page (/new/, `#lib/newFaith`), one file per
  * language beside this one. Written as content, not catalogue keys, for the
- * reason the "Ochorus for …" pages are ($lib/forPages): it is a page of prose
+ * reason the "Ochorus for …" pages are (#lib/forPages): it is a page of prose
  * the founder is still shaping, and a page's worth of prose in every catalogue
  * would load on every page of the site (bundle-budget.json's largestCatalogue)
  * when only this one reads it. Each language's file loads lazily, on this page
@@ -12,7 +12,7 @@ import type { StepKey } from '../newFaithSteps';
  *
  * A language with no file has no page: the route 404s and nothing links to it
  * (no English fallback — root CLAUDE.md). Adding a language is one new file
- * plus its code in `NEW_FAITH_LOCALES` ($lib/newFaithLocales; a test checks
+ * plus its code in `NEW_FAITH_LOCALES` (#lib/newFaithLocales; a test checks
  * the two agree).
  *
  * Every sentence is addressed to the new believer, in the second person. The
@@ -60,7 +60,7 @@ export interface NewFaithCopy {
 	};
 	/** "Three things that are true of you now", each [line, reference], the
 	 *  reference as this language writes it, in TRUTHS' order
-	 *  ($lib/newFaithVerses). */
+	 *  (#lib/newFaithVerses). */
 	truths: { heading: string; note: string; items: [string, string][] };
 	/** "However you feel is normal". */
 	feelings: { heading: string; body: string };
@@ -74,7 +74,7 @@ export interface NewFaithCopy {
 	/** The page's close: three small columns, each [when, what]. */
 	closeSteps: { tonight: [string, string]; tomorrow: [string, string]; sunday: [string, string] };
 
-	/** "Having a hard day?" ($lib/components/HardDay): the button, the
+	/** "Having a hard day?" (#lib/components/HardDay): the button, the
 	 *  question, its four answers, and the dialog's chrome. */
 	hardDay: {
 		button: string;
@@ -83,7 +83,7 @@ export interface NewFaithCopy {
 		readNext: string;
 		close: string;
 	};
-	/** "Day %n% of your new life" ($lib/newFaithLife). `since` holds `%d%`,
+	/** "Day %n% of your new life" (#lib/newFaithLife). `since` holds `%d%`,
 	 *  the date; `send` and `sendMessage` hold `%name%` and `%n%`. */
 	newLife: {
 		ask: string;
@@ -103,7 +103,7 @@ export interface NewFaithCopy {
 		sendMessage: string;
 		later: string;
 	};
-	/** The sender's own link: name and note ($lib/components/SenderLink),
+	/** The sender's own link: name and note (#lib/components/SenderLink),
 	 *  and the greeting it opens with (`banner`, `%name%`). */
 	sender: {
 		heading: string;
@@ -149,10 +149,10 @@ export interface NewFaithCopy {
 		free: string;
 	};
 
-	/** "Send a first book, with a note from you": the gift sheet ($lib/gift)
+	/** "Send a first book, with a note from you": the gift sheet (#lib/gift)
 	 *  over the page's books. */
 	gift: { heading: string; body: string; button: string; choose: string };
-	/** "Your first seven days" ($lib/newFaithSteps). `count` holds `%n%` (done)
+	/** "Your first seven days" (#lib/newFaithSteps). `count` holds `%n%` (done)
 	 *  and `%m%` (all); each item is [title, hint]. */
 	steps: {
 		heading: string;
@@ -203,7 +203,7 @@ export interface NewFaithCopy {
 		back: string;
 		next: string;
 	};
-	/** "Ten verses to hold on to" ($lib/newFaithVerses): only where its verse
+	/** "Ten verses to hold on to" (#lib/newFaithVerses): only where its verse
 	 *  text is, which is English. `version` names the Bible quoted. */
 	verses?: {
 		heading: string;
@@ -212,7 +212,7 @@ export interface NewFaithCopy {
 		/** Over the day's verse, once the plan has begun ("Today's verse"). */
 		today?: string;
 		/** Keeping them: each as a lock screen (on one of the four `grounds`,
-		 *  $lib/newFaithKeepsakes), all ten as printed wallet cards. */
+		 *  #lib/newFaithKeepsakes), all ten as printed wallet cards. */
 		keep?: {
 			heading: string;
 			note: string;

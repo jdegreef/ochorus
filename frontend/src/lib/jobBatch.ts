@@ -1,6 +1,6 @@
 /** Batch filing for the translation queue: the settings a "Queue all" press
  *  files with, its batch id, and the POST fields they become. */
-import type { JobBatchOptions } from '$lib/library-admin';
+import type { JobBatchOptions } from '#lib/library-admin.ts';
 
 /** The settings a batch press files with; `perPr` is remembered per browser. */
 export interface BatchSettings {

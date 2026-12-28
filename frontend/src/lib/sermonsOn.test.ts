@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { SermonSummary } from '$lib/library-public';
+import type { SermonSummary } from '#lib/library-public.ts';
 import {
 	SERMONS_ON_FLOOR,
 	bibleBookSlug,

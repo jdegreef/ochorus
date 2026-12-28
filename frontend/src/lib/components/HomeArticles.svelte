@@ -1,20 +1,20 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { listArticles, type ArticleSummary } from '$lib/library-public';
-	import { localDayNumber, pickDailyArticles } from '$lib/dailyArticles';
-	import { getLang } from '$lib/lang.svelte';
-	import { longDate } from '$lib/longDate';
-	import { readingTime } from '$lib/reading';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import SectionHeader from '$lib/components/SectionHeader.svelte';
-	import { isGuide } from '$lib/articleIndex';
+	import { listArticles, type ArticleSummary } from '#lib/library-public.ts';
+	import { localDayNumber, pickDailyArticles } from '#lib/dailyArticles.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { longDate } from '#lib/longDate.ts';
+	import { readingTime } from '#lib/reading.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import SectionHeader from '#lib/components/SectionHeader.svelte';
+	import { isGuide } from '#lib/articleIndex.ts';
 
 	const t = i18n.t;
 
 	/**
 	 * "Eight for today" — a numbered two-column list of eight articles that
-	 * turns over every day (see $lib/dailyArticles for the pick). Fetched
+	 * turns over every day (see #lib/dailyArticles for the pick). Fetched
 	 * CLIENT-SIDE, like SermonOfTheDay: the home page is prerendered, and a
 	 * build-time pick would freeze on the day of the last deploy.
 	 *

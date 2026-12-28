@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
-	import { focusTrap } from '$lib/actions/focusTrap';
-	import { portal } from '$lib/actions/portal';
+	import { focusTrap } from '#lib/actions/focusTrap.ts';
+	import { portal } from '#lib/actions/portal.ts';
 
 	/**
 	 * The shared shell for a centred modal dialog — DrawerShell's sibling for
@@ -14,7 +14,7 @@
 	 * transformed ancestor (the page-turn pager) or a backdrop-filtered bar —
 	 * and it still covers the viewport. The overlay is this component's ONLY
 	 * root element, which is what makes moving it safe: see
-	 * `$lib/actions/portal`.
+	 * `#lib/actions/portal`.
 	 *
 	 * Mount it while the dialog is open (`{#if open}<ModalShell …>`); it has no
 	 * `open` prop of its own. The card scrolls within the viewport when its

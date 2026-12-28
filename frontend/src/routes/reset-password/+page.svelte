@@ -1,9 +1,9 @@
 <script lang="ts">
-	import QuillLoader from '$lib/components/QuillLoader.svelte';
-	import { auth } from '$lib/auth.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/paraglide/runtime';
-	import { authErrorKey } from '$lib/authErrors';
+	import QuillLoader from '#lib/components/QuillLoader.svelte';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import { authErrorKey } from '#lib/authErrors.ts';
 
 	const t = i18n.t;
 

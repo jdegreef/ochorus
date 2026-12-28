@@ -5,13 +5,13 @@ import { describe, expect, it, vi } from 'vitest';
  * the era (the rest are an empty, noindexed state) — and falls back to every
  * locale, not to none, when the API can't say.
  */
-vi.mock('$lib/lang.svelte', () => ({ getLang: () => 'en' }));
+vi.mock('#lib/lang.svelte.ts', () => ({ getLang: () => 'en' }));
 const presence = vi.hoisted(() => vi.fn());
-vi.mock('$lib/library-public', () => ({
+vi.mock('#lib/library-public.ts', () => ({
 	listAuthors: async () => [],
 	listEraPresence: presence
 }));
-vi.mock('$lib/shelfPack', () => ({ listShelfBooks: async () => [] }));
+vi.mock('#lib/shelfPack.ts', () => ({ listShelfBooks: async () => [] }));
 
 const { load } = await import('./[era]/+page');
 const run = (era: string) =>

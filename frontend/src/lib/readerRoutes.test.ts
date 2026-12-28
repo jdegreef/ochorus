@@ -23,7 +23,7 @@ describe('isReaderRoute', () => {
 	});
 
 	it('tolerates a null route id', () => {
-		// `$page.route.id` is null before the first navigation resolves, and a
+		// `page.route.id` is null before the first navigation resolves, and a
 		// throw there would take the whole nav down.
 		expect(isReaderRoute(null)).toBe(false);
 		expect(isReaderRoute(undefined)).toBe(false);
@@ -38,7 +38,7 @@ describe('the reading surfaces are named in one place', () => {
 		'%s asks the helper rather than matching route ids itself',
 		(file) => {
 			const src = read(file);
-			expect(src, `${file}: import isReaderRoute from $lib/readerRoutes.`).toMatch(
+			expect(src, `${file}: import isReaderRoute from #lib/readerRoutes.`).toMatch(
 				/isReaderRoute/
 			);
 			expect(

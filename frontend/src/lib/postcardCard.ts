@@ -23,8 +23,8 @@
 // postcard reads from the right: the message on the right half, the stamp and
 // the address on the left.
 
-import { channels, inkSafe } from "$lib/coverArt";
-import { graphemes } from "$lib/gift";
+import { channels, inkSafe } from "#lib/coverArt.ts";
+import { graphemes } from "#lib/gift.ts";
 import {
   type CardShareResult,
   cardScript,
@@ -35,7 +35,7 @@ import {
   SIZE,
   trimQuote,
   wrapLines,
-} from "$lib/quoteCard";
+} from "#lib/quoteCard.ts";
 
 export interface PostcardOptions {
   quote: string;

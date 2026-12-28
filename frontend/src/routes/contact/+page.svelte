@@ -1,11 +1,11 @@
 <script lang="ts">
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import { CONTACT_EMAIL, SITE_URL } from '$lib/config';
-	import { hreflangAll, jsonLd } from '$lib/seo';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import ForPromo from '$lib/components/ForPromo.svelte';
-	import Seo from '$lib/components/Seo.svelte';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import { CONTACT_EMAIL, SITE_URL } from '#lib/config.ts';
+	import { hreflangAll, jsonLd } from '#lib/seo.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import ForPromo from '#lib/components/ForPromo.svelte';
+	import Seo from '#lib/components/Seo.svelte';
 
 	const t = i18n.t;
 

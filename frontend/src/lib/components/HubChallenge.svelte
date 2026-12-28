@@ -1,16 +1,16 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import type { HubChallenge, SeriesSummary } from '$lib/library-public';
-	import { challengeState } from '$lib/audienceHub';
-	import { SITE_URL } from '$lib/config';
-	import { allProgress } from '$lib/progress';
-	import { readingActivity } from '$lib/readingActivity.svelte';
-	import { currentStreak, localToday } from '$lib/streak';
-	import { chapterPath } from '$lib/editionHref';
-	import { splitSeriesTitle } from '$lib/series';
-	import { seriesMeta } from '$lib/emblemNames';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
+	import type { HubChallenge, SeriesSummary } from '#lib/library-public.ts';
+	import { challengeState } from '#lib/audienceHub.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { allProgress } from '#lib/progress.ts';
+	import { readingActivity } from '#lib/readingActivity.svelte.ts';
+	import { currentStreak, localToday } from '#lib/streak.ts';
+	import { chapterPath } from '#lib/editionHref.ts';
+	import { splitSeriesTitle } from '#lib/series.ts';
+	import { seriesMeta } from '#lib/emblemNames.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 	import CoverStrip from './CoverStrip.svelte';
 	import ProgressBar from './ProgressBar.svelte';
 	import Icon from './Icon.svelte';

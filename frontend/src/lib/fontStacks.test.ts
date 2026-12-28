@@ -14,7 +14,7 @@ const APP_CSS = stripComments(readFileSync(join(process.cwd(), 'src/app.css'), '
 /** The site styles. Their own file, so nothing reading app.css's declarations
  *  as THE house stack (the share-card script, the gates here) sees a style. */
 const SITE_CSS = stripComments(readFileSync(join(process.cwd(), 'src/lib/site-fonts.css'), 'utf-8'));
-/** The font sheets app.css leaves out ($lib/fontSheets): each non-Latin
+/** The font sheets app.css leaves out (#lib/fontSheets): each non-Latin
  *  script's, linked on its locale's pages, and the reader's optional faces,
  *  linked once chosen (see app.css's header for why). Their imports count as
  *  the app's own: a stack that names Amiri is satisfied by fonts-ar.css on the

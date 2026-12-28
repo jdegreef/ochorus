@@ -4,11 +4,11 @@
 	target. Every block links to the fuller page its numbers summarise.
 -->
 <script lang="ts">
-	import Sparkline from '$lib/components/Sparkline.svelte';
-	import TrendChip from '$lib/components/TrendChip.svelte';
-	import ProgressBar from '$lib/components/ProgressBar.svelte';
-	import { levelProgress, pulseTiles, shortDate } from '$lib/adminDashboard';
-	import type { AdminTrends } from '$lib/library-admin';
+	import Sparkline from '#lib/components/Sparkline.svelte';
+	import TrendChip from '#lib/components/TrendChip.svelte';
+	import ProgressBar from '#lib/components/ProgressBar.svelte';
+	import { levelProgress, pulseTiles, shortDate } from '#lib/adminDashboard.ts';
+	import type { AdminTrends } from '#lib/library-admin.ts';
 
 	let { trends }: { trends: AdminTrends } = $props();
 

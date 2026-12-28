@@ -2,7 +2,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 // api.ts only retries while `building` — simulate a prerender build. (The
 // default test stand-in in src/test/app-environment.ts has building=false.)
-vi.mock('$app/environment', () => ({
+vi.mock('$app/env', () => ({
 	browser: false,
 	dev: false,
 	building: true,

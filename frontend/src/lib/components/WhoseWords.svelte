@@ -1,16 +1,16 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { SITE_URL } from '$lib/config';
-	import { ApiError } from '$lib/api';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import EmptyState from '$lib/components/EmptyState.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import Portrait from '$lib/components/Portrait.svelte';
-	import QuoteCard from '$lib/components/QuoteCard.svelte';
-	import QuoteText from '$lib/components/QuoteText.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { citeLine, getQuoteGame, quoteHref, type QuoteGame } from '$lib/library-public';
-	import { share as shareSheet } from '$lib/platform';
+	import { SITE_URL } from '#lib/config.ts';
+	import { ApiError } from '#lib/api.ts';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import EmptyState from '#lib/components/EmptyState.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import Portrait from '#lib/components/Portrait.svelte';
+	import QuoteCard from '#lib/components/QuoteCard.svelte';
+	import QuoteText from '#lib/components/QuoteText.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { citeLine, getQuoteGame, quoteHref, type QuoteGame } from '#lib/library-public.ts';
+	import { share as shareSheet } from '#lib/platform/index.ts';
 	import {
 		gameStreak,
 		loadLog,
@@ -18,13 +18,13 @@
 		recordResult,
 		resultLine,
 		type GameLog
-	} from '$lib/quoteGame';
-	import { localToday } from '$lib/streak';
+	} from '#lib/quoteGame.ts';
+	import { localToday } from '#lib/streak.ts';
 
 	/**
 	 * "Whose words?" — the day's quotation, four writers, one guess
 	 * (/quotes/game/). Everything here waits for the browser: the puzzle is the
-	 * reader's LOCAL date ($lib/streak `localToday`, as /today keys its
+	 * reader's LOCAL date (#lib/streak `localToday`, as /today keys its
 	 * devotionals), so a prerendered puzzle would freeze on the deploy's day.
 	 * The page around it prerenders; this fills in after mount.
 	 */

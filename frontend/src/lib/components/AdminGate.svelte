@@ -1,6 +1,6 @@
 <!--
 	The loading / not-authorised / failed shell every admin page draws around its
-	content, paired with `$lib/adminResource.svelte.ts`.
+	content, paired with `#lib/adminResource.svelte.ts`.
 
 	Unifying it fixes a divergence, not just a duplication. The dashboard's
 	denied panel distinguishes *signed out* from *signed in without access* and
@@ -12,11 +12,11 @@
 -->
 <script lang="ts" generics="T">
 	import type { Snippet } from 'svelte';
-	import { page } from '$app/stores';
-	import { localizeHref } from '$lib/paraglide/runtime';
-	import { loginHref as buildLoginHref } from '$lib/loginHref';
-	import { auth } from '$lib/auth.svelte';
-	import type { AdminResource } from '$lib/adminResource.svelte';
+	import { page } from '$app/state';
+	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import { loginHref as buildLoginHref } from '#lib/loginHref.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import type { AdminResource } from '#lib/adminResource.svelte.ts';
 
 	let {
 		resource,
@@ -49,7 +49,7 @@
 	// Come back here after signing in, not to the dashboard: the copied-from
 	// original hard-coded /admin, which dropped you a click away from wherever
 	// you were actually headed.
-	const loginHref = $derived(buildLoginHref($page.url.pathname, $page.url.search));
+	const loginHref = $derived(buildLoginHref(page.url.pathname, page.url.search));
 </script>
 
 {#if resource.loading && !resource.data}

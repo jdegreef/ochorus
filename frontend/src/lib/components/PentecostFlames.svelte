@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { watchToday } from '$lib/today';
-	import { FLAME_PATH } from '$lib/flamePath';
-	import { feastDay } from '$lib/liturgical';
-	import { churchCalendar } from '$lib/churchCalendar.svelte';
+	import { watchToday } from '#lib/today.ts';
+	import { FLAME_PATH } from '#lib/flamePath.ts';
+	import { feastDay } from '#lib/liturgical.ts';
+	import { churchCalendar } from '#lib/churchCalendar.svelte.ts';
 
 	/**
 	 * Whit Sunday: three small tongues of fire over the header's logo ("there
@@ -13,7 +13,7 @@
 	 *
 	 * Decided on mount, not at render: the prerendered SEO pages are built
 	 * once, on the build's own day, and must not carry its feast into every
-	 * other day. Re-checked as the day turns ($lib/today), so a tab left open
+	 * other day. Re-checked as the day turns (#lib/today), so a tab left open
 	 * across midnight lights (and puts out) the flames with it. Decorative (aria-hidden);
 	 * the flames flicker up once and then burn still.
 	 */

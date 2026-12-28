@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { scrollEdges } from '$lib/actions/scrollEdges';
-	import Arrow from '$lib/components/Arrow.svelte';
+	import { scrollEdges } from '#lib/actions/scrollEdges.ts';
+	import Arrow from '#lib/components/Arrow.svelte';
 	import { onMount } from 'svelte';
 	import {
 		listAuthors,
@@ -11,25 +11,25 @@
 		type BookSummary,
 		type PlanSummary,
 		type SermonSummary
-	} from '$lib/library-public';
-	import { favorites } from '$lib/favorites.svelte';
-	import { allProgress } from '$lib/progress';
+	} from '#lib/library-public.ts';
+	import { favorites } from '#lib/favorites.svelte.ts';
+	import { allProgress } from '#lib/progress.ts';
 	import {
 		LEDGER_KINDS,
 		buildLedger,
 		buildShelves,
 		type LedgerKind,
 		type LedgerRow
-	} from '$lib/bookshelf';
-	import { getLang } from '$lib/lang.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import Portrait from '$lib/components/Portrait.svelte';
-	import { relativeTime } from '$lib/relativeTime';
-	import SectionHeader from '$lib/components/SectionHeader.svelte';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import ProgressBar from '$lib/components/ProgressBar.svelte';
-	import Icon from '$lib/components/Icon.svelte';
+	} from '#lib/bookshelf.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import Portrait from '#lib/components/Portrait.svelte';
+	import { relativeTime } from '#lib/relativeTime.ts';
+	import SectionHeader from '#lib/components/SectionHeader.svelte';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import ProgressBar from '#lib/components/ProgressBar.svelte';
+	import Icon from '#lib/components/Icon.svelte';
 
 	/**
 	 * "Bookshelf" on the signed-in home — a ledger of what the reader keeps:

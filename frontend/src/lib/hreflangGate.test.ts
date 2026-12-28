@@ -49,7 +49,7 @@ describe('hreflang is gated on the advertised locales', () => {
 		// Guards the direction of the fix: hreflangAll must be built from
 		// ADVERTISED_LOCALES, not from every configured UI locale.
 		const { ADVERTISED_LOCALES } = await import('./advertised-locales');
-		const { locales } = await import('$lib/paraglide/runtime');
+		const { locales } = await import('#lib/paraglide/runtime.js');
 		const { hreflangAll } = await import('./seo');
 		const advertised = hreflangAll('/books').alternates.map((a) => a.loc);
 		expect(advertised).toEqual([...ADVERTISED_LOCALES]);

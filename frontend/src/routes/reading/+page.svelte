@@ -7,17 +7,17 @@
 		type BookSummary,
 		type SermonSummary,
 		type PlanSummary
-	} from '$lib/library-public';
-	import { buildResumeItems, type ResumeItem } from '$lib/resumeItems';
-	import { buildPlanRows, type PlanRow } from '$lib/planRows';
-	import { getLang } from '$lib/lang.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import SectionHeader from '$lib/components/SectionHeader.svelte';
-	import WorkCard from '$lib/components/WorkCard.svelte';
-	import PlanCard from '$lib/components/PlanCard.svelte';
-	import EmptyState from '$lib/components/EmptyState.svelte';
+	} from '#lib/library-public.ts';
+	import { buildResumeItems, type ResumeItem } from '#lib/resumeItems.ts';
+	import { buildPlanRows, type PlanRow } from '#lib/planRows.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import SectionHeader from '#lib/components/SectionHeader.svelte';
+	import WorkCard from '#lib/components/WorkCard.svelte';
+	import PlanCard from '#lib/components/PlanCard.svelte';
+	import EmptyState from '#lib/components/EmptyState.svelte';
 
 	/**
 	 * "Reading" — everything the reader has started, split into what's still in

@@ -15,14 +15,14 @@ import {
 import type { appNav as AppNavStore } from './appNav.svelte';
 
 /**
- * The installed app's history ledger (the pure arithmetic is $lib/appNavCore),
- * loaded by $lib/appNav only in the app: never part of the website's bundle
+ * The installed app's history ledger (the pure arithmetic is #lib/appNavCore),
+ * loaded by #lib/appNav only in the app: never part of the website's bundle
  * in a browser tab. Its answers are in `ledger`.
  */
 
 const KEY = 'ochorus:appnav';
-/** SvelteKit's own index on each history entry (its HISTORY_INDEX constant). */
-const HISTORY_INDEX = 'sveltekit:history';
+/** Where SvelteKit keeps its own numbering on each history entry (its HISTORY_METADATA_KEY). */
+const HISTORY_METADATA = 'sveltekit:metadata';
 
 type Nav = typeof AppNavStore;
 
@@ -35,7 +35,8 @@ export const ledger = $state({
 });
 
 function historyIndex(): number {
-	const i = (history.state as Record<string, unknown> | null)?.[HISTORY_INDEX];
+	const entry = history.state as Record<string, { historyIndex?: unknown } | undefined> | null;
+	const i = entry?.[HISTORY_METADATA]?.historyIndex;
 	return typeof i === 'number' ? i : 0;
 }
 
@@ -115,6 +116,6 @@ export function goBack(target: { href?: string } | null) {
 	if (!target) return;
 	// Up, not back: replace this entry, so the next Back goes up again
 	// instead of returning here.
-	if (target.href) void goto(target.href, { replaceState: true });
+	if (target.href) void goto(target.href, { replace: true });
 	else history.back();
 }

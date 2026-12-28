@@ -1,7 +1,7 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
-	import type { ArticleLink } from '$lib/library-public';
-	import { localizeHref } from '$lib/href';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import type { ArticleLink } from '#lib/library-public.ts';
+	import { localizeHref } from '#lib/href.ts';
 
 	let { article, cta }: { article: ArticleLink; cta: string } = $props();
 </script>

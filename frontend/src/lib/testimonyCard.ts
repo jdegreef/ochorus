@@ -5,7 +5,7 @@
 // hex-ok-file: the card's fixed palette (see quoteCard.ts) — it renders a PNG
 // that leaves the site and has no theme to follow.
 
-import { daysWaited, type JournalEntry } from '$lib/journal';
+import { daysWaited, type JournalEntry } from '#lib/journal.ts';
 import {
 	CARD_SERIF,
 	cardScript,
@@ -22,7 +22,7 @@ import {
 	trimQuote,
 	wrapLines,
 	type CardShareResult
-} from '$lib/quoteCard';
+} from '#lib/quoteCard.ts';
 
 /** Words the card sets, in the reader's language (the caller translates). */
 export interface TestimonyLabels {

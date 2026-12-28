@@ -1,68 +1,68 @@
 <script lang="ts">
-	import { mediaFlag } from '$lib/mediaFlag.svelte';
-	import { SHORT_TOUCH } from '$lib/breakpoints';
+	import { mediaFlag } from '#lib/mediaFlag.svelte.ts';
+	import { SHORT_TOUCH } from '#lib/breakpoints.ts';
 	import '../app.css';
 	import { onMount, untrack } from 'svelte';
-	import { page } from '$app/stores';
+	import { page } from '$app/state';
 	import { afterNavigate, beforeNavigate, goto, onNavigate } from '$app/navigation';
 	import { updated } from '$app/state';
-	import { flyCover, noteCoverTap } from '$lib/coverFlight';
-	import { turnChapter } from '$lib/chapterTurn';
-	import { midBook } from '$lib/midBook.svelte';
-	import { crossesLocale } from '$lib/localeNavigation';
-	import { theme } from '$lib/theme.svelte';
-	import { readerUi } from '$lib/readerUi.svelte';
-	import { paletteUi } from '$lib/paletteUi.svelte';
-	import { readerPrefs } from '$lib/readerPrefs.svelte';
-	import { siteFont } from '$lib/siteFont.svelte';
-	import { palette } from '$lib/palette.svelte';
-	import { readingGoal } from '$lib/readingGoal.svelte';
-	import { listen } from '$lib/listen.svelte';
-	import { browser } from '$app/environment';
-	import { API_BASE_URL, SITE_URL } from '$lib/config';
-	import { IS_APP, startAppShell } from '$lib/platform';
-	import { lang } from '$lib/lang.svelte';
-	import { heroSearch } from '$lib/heroSearch.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { auth } from '$lib/auth.svelte';
-	import { pwa } from '$lib/pwa.svelte';
-	import { initAnalytics } from '$lib/analytics';
-	import { reportAiReferral } from '$lib/aiReferral';
-	import { initWebVitals, notePageView } from '$lib/webVitals';
-	import { install } from '$lib/install.svelte';
-	import { appNav } from '$lib/appNav.svelte';
-	import { localizeHref, getLocale, getTextDirection } from '$lib/paraglide/runtime';
-	import AccountMenu from '$lib/components/AccountMenu.svelte';
-	import QuickSettings from '$lib/components/QuickSettings.svelte';
-	import FeedbackFab from '$lib/components/FeedbackFab.svelte';
-	import { MEASURE } from '$lib/readerPrefs.svelte';
-	import { pageWidth } from '$lib/pageWidth.svelte';
-	import { isReaderRoute } from '$lib/readerRoutes';
-	import { embedTheme, isEmbedPath, isEmbedRoute } from '$lib/embed';
-	import { lazyComponent, onIdle } from '$lib/lazyComponent.svelte';
-	import { signInSheet } from '$lib/signInSheet.svelte';
-	import { ONE_TAP_ENABLED } from '$lib/oneTap';
-	import { hasHeldPlanEmail } from '$lib/planEmailHeld';
-	import TabBar from '$lib/components/TabBar.svelte';
-	import { isAdminRoute } from '$lib/adminRoutes';
-	import Icon from '$lib/components/Icon.svelte';
-	import type { IconName } from '$lib/components/Icon.svelte';
+	import { flyCover, noteCoverTap } from '#lib/coverFlight.ts';
+	import { turnChapter } from '#lib/chapterTurn.ts';
+	import { midBook } from '#lib/midBook.svelte.ts';
+	import { crossesLocale } from '#lib/localeNavigation.ts';
+	import { theme } from '#lib/theme.svelte.ts';
+	import { readerUi } from '#lib/readerUi.svelte.ts';
+	import { paletteUi } from '#lib/paletteUi.svelte.ts';
+	import { readerPrefs } from '#lib/readerPrefs.svelte.ts';
+	import { siteFont } from '#lib/siteFont.svelte.ts';
+	import { palette } from '#lib/palette.svelte.ts';
+	import { readingGoal } from '#lib/readingGoal.svelte.ts';
+	import { listen } from '#lib/listen.svelte.ts';
+	import { browser } from '$app/env';
+	import { API_BASE_URL, SITE_URL } from '#lib/config.ts';
+	import { IS_APP, startAppShell } from '#lib/platform/index.ts';
+	import { lang } from '#lib/lang.svelte.ts';
+	import { heroSearch } from '#lib/heroSearch.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { pwa } from '#lib/pwa.svelte.ts';
+	import { initAnalytics } from '#lib/analytics.ts';
+	import { reportAiReferral } from '#lib/aiReferral.ts';
+	import { initWebVitals, notePageView } from '#lib/webVitals.ts';
+	import { install } from '#lib/install.svelte.ts';
+	import { appNav } from '#lib/appNav.svelte.ts';
+	import { localizeHref, getLocale, getTextDirection } from '#lib/paraglide/runtime.js';
+	import AccountMenu from '#lib/components/AccountMenu.svelte';
+	import QuickSettings from '#lib/components/QuickSettings.svelte';
+	import FeedbackFab from '#lib/components/FeedbackFab.svelte';
+	import { MEASURE } from '#lib/readerPrefs.svelte.ts';
+	import { pageWidth } from '#lib/pageWidth.svelte.ts';
+	import { isReaderRoute } from '#lib/readerRoutes.ts';
+	import { embedTheme, isEmbedPath, isEmbedRoute } from '#lib/embed.ts';
+	import { lazyComponent, onIdle } from '#lib/lazyComponent.svelte.ts';
+	import { signInSheet } from '#lib/signInSheet.svelte.ts';
+	import { ONE_TAP_ENABLED } from '#lib/oneTap.ts';
+	import { hasHeldPlanEmail } from '#lib/planEmailHeld.ts';
+	import TabBar from '#lib/components/TabBar.svelte';
+	import { isAdminRoute } from '#lib/adminRoutes.ts';
+	import Icon from '#lib/components/Icon.svelte';
+	import type { IconName } from '#lib/components/Icon.svelte';
 	import {
 		primaryNav,
 		SERIES_DEST,
 		ORIGINALS_DEST,
 		TABLET_MORE_SECTIONS,
 		hubDests
-	} from '$lib/contentNav';
-	import { localizeHref as localizeSlashed } from '$lib/href';
-	import type { NavSection } from '$lib/contentNav';
-	import { BIBLE_PATH, isBibleBook } from '$lib/bible';
-	import LibrarySections from '$lib/components/LibrarySections.svelte';
-	import { openSearchKeyboard } from '$lib/searchKeyboard';
-	import BrandMark from '$lib/components/BrandMark.svelte';
-	import BrandSprite from '$lib/components/BrandSprite.svelte';
-	import SiteFooter from '$lib/components/SiteFooter.svelte';
-	import { dismissable } from '$lib/actions/dismissable';
+	} from '#lib/contentNav.ts';
+	import { localizeHref as localizeSlashed } from '#lib/href.ts';
+	import type { NavSection } from '#lib/contentNav.ts';
+	import { BIBLE_PATH, isBibleBook } from '#lib/bible.ts';
+	import LibrarySections from '#lib/components/LibrarySections.svelte';
+	import { openSearchKeyboard } from '#lib/searchKeyboard.ts';
+	import BrandMark from '#lib/components/BrandMark.svelte';
+	import BrandSprite from '#lib/components/BrandSprite.svelte';
+	import SiteFooter from '#lib/components/SiteFooter.svelte';
+	import { dismissable } from '#lib/actions/dismissable.ts';
 	// Preload the primary Latin subsets of the two brand fonts (display + body).
 	// @fontsource already ships them font-display:swap; preloading fetches them on
 	// the critical path so the hero/headings (Fraunces) and body copy (Hanken)
@@ -73,13 +73,13 @@
 	import hankenLatin from '@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2?url';
 	// Each non-Latin script's faces, and the reader's optional ones, as their own
 	// stylesheets: @font-face rules only the pages that draw them should wait on
-	// (see app.css's header and $lib/fontSheets).
-	import { SCRIPT_FONTS, READER_FONTS_SHEET, READER_SHEET_FONTS, linkSheet } from '$lib/fontSheets';
+	// (see app.css's header and #lib/fontSheets).
+	import { SCRIPT_FONTS, READER_FONTS_SHEET, READER_SHEET_FONTS, linkSheet } from '#lib/fontSheets.ts';
 
 	let { children } = $props();
 	const t = i18n.t;
 
-	// The church-website widget ($lib/embed): a bare card inside another
+	// The church-website widget (#lib/embed): a bare card inside another
 	// site's iframe. No nav, footer or tab bar, and nothing that prompts —
 	// no One Tap, install or update toasts, feedback button or service worker
 	// — and its look is the one the host page asked for (?theme=), not the
@@ -88,40 +88,41 @@
 	// church's page, so Supabase is never loaded there. By path as well as by
 	// route: a 404 under /embed/ is a frameable document too (render.yaml), so
 	// it must not grow the site's nav and sign-in inside someone else's page.
-	const embedded = $derived(isEmbedRoute($page.route.id) || isEmbedPath($page.url.pathname));
+	const embedded = $derived(isEmbedRoute(page.route.id) || isEmbedPath(page.url.pathname));
 
 	// The phone app's native shell (safe areas, outside links, Android's Back,
 	// the splash) — before the first render, so <html data-app> is on when the
 	// page first paints. Compiled out of the website (IS_APP is a constant).
 	if (IS_APP && browser) {
 		startAppShell({
-			navigate: (path) => goto(path),
-			isRoot: () => $page.route.id === '/',
+			// A path with no page of ours (goto refuses it) is a plain load.
+			navigate: (path) => goto(path).catch(() => location.assign(path)),
+			isRoot: () => page.route.id === '/',
 			siteUrl: SITE_URL
 		});
 	}
 
 	// The rarely-used global overlays load on first use, not with every page
-	// ($lib/lazyComponent): the triggers stay here, the code comes when one fires.
+	// (#lib/lazyComponent): the triggers stay here, the code comes when one fires.
 	// ⌘K palette — on the shortcut or the nav's search button (paletteUi.open).
-	const commandPalette = lazyComponent(() => import('$lib/components/CommandPalette.svelte'));
+	const commandPalette = lazyComponent(() => import('#lib/components/CommandPalette.svelte'));
 	// The sign-up sheet — when a prompt opens it (signInSheet.open).
-	const signInSheetUi = lazyComponent(() => import('$lib/components/SignInSheet.svelte'));
+	const signInSheetUi = lazyComponent(() => import('#lib/components/SignInSheet.svelte'));
 	// The toast stack (an aria-live region, so mounted before its first message)
 	// and One Tap (which waits seconds before asking anyway) — on idle after load.
-	const pwaToasts = lazyComponent(() => import('$lib/components/PwaToasts.svelte'));
-	const oneTap = lazyComponent(() => import('$lib/components/OneTap.svelte'));
+	const pwaToasts = lazyComponent(() => import('#lib/components/PwaToasts.svelte'));
+	const oneTap = lazyComponent(() => import('#lib/components/OneTap.svelte'));
 	// The logo's feast marks (Pentecost's flames, the Christmas star, the Easter
 	// lily) burn a few days a year, so their code, and the church calendar's,
 	// comes on idle, not with every page.
-	const logoMarks = lazyComponent(() => import('$lib/components/LogoMarks.svelte'));
+	const logoMarks = lazyComponent(() => import('#lib/components/LogoMarks.svelte'));
 	// The installed app's own way around (no browser chrome there): the "•••"
 	// page menu and the edge swipe — never loaded on the website in a tab.
 	// The swipe is the home-screen web app's only: the native app's web view
 	// does it itself (iOS's back-forward gesture, Android's system Back).
-	let chrome = $state<typeof import('$lib/appChrome')>();
+	let chrome = $state<typeof import('#lib/appChrome.ts')>();
 	$effect(() => {
-		if (appNav.enabled && !embedded && !chrome) void import('$lib/appChrome').then((m) => (chrome = m));
+		if (appNav.enabled && !embedded && !chrome) void import('#lib/appChrome.ts').then((m) => (chrome = m));
 	});
 	// iOS only: there an installed web app has no back gesture at all; the
 	// native app's web view has its own, and Android's system Back already
@@ -130,9 +131,9 @@
 	// "Back to reading" — on the website too: a detour out of a chapter loses
 	// the place in a browser tab just as easily. What notices the detour (and
 	// draws the pill) loads with the first reading surface.
-	let detour = $state<typeof import('$lib/readingDetour')>();
+	let detour = $state<typeof import('#lib/readingDetour.ts')>();
 	$effect(() => {
-		if (inReader && !detour) void import('$lib/readingDetour').then((m) => (detour = m));
+		if (inReader && !detour) void import('#lib/readingDetour.ts').then((m) => (detour = m));
 	});
 	$effect(() => {
 		if (paletteUi.open) commandPalette.load();
@@ -151,12 +152,12 @@
 
 	// The phone's home-screen widgets (Today, Continue) are fed from here, once
 	// the page is idle; app only — the website's bundle has none of it.
-	let widgetSync: typeof import('$lib/widgetSync') | undefined;
+	let widgetSync: typeof import('#lib/widgetSync.ts') | undefined;
 	if (IS_APP) {
 		onMount(() => {
 			let stop: (() => void) | undefined;
 			const cancelIdle = onIdle(() => {
-				void import('$lib/widgetSync').then((m) => {
+				void import('#lib/widgetSync.ts').then((m) => {
 					widgetSync = m;
 					stop = m.startWidgetSync();
 				});
@@ -169,15 +170,15 @@
 	}
 
 	// Chinese, Japanese and Korean fonts are not in the app's bundle: fetch the
-	// packs this phone needs ($lib/cjkFonts) — the locale's, the phone's own
+	// packs this phone needs (#lib/cjkFonts) — the locale's, the phone's own
 	// language's, every downloaded book's — at launch and as the locale changes
 	// (it does nothing for a navigation that keeps the locale). App only; the
 	// website links fonts-<lang>.css instead.
 	if (IS_APP) {
 		$effect(() => {
 			const locale = getLocale();
-			void $page.url.pathname;
-			void import('$lib/cjkFonts').then((m) => m.startCjkFonts(locale));
+			void page.url.pathname;
+			void import('#lib/cjkFonts.ts').then((m) => m.startCjkFonts(locale));
 		});
 	}
 
@@ -206,7 +207,7 @@
 			};
 			document.addEventListener('animationend', inked);
 		}
-		theme.init(embedded ? embedTheme($page.url.searchParams.get('theme')) : undefined);
+		theme.init(embedded ? embedTheme(page.url.searchParams.get('theme')) : undefined);
 		siteFont.init();
 		palette.init();
 		readerPrefs.init();
@@ -218,29 +219,29 @@
 		// set. The script self-tracks SPA route changes from here on.
 		initAnalytics();
 		// A visit an AI assistant sent (ChatGPT, Perplexity…) is counted as its
-		// own channel, once per load — $lib/aiReferral.
+		// own channel, once per load — #lib/aiReferral.
 		if (!embedded) reportAiReferral();
 		// Field INP attribution (`Slow tap` events) and, sampled, the first load's
-		// LCP + TTFB (`Page load`); loads after idle, off with analytics — see $lib/webVitals.
+		// LCP + TTFB (`Page load`); loads after idle, off with analytics — see #lib/webVitals.
 		initWebVitals(getLocale());
 		if (!embedded) install.init();
 		if (!embedded) appNav.init();
 	});
 
 	// A plan's daily email asked for while signed out is turned on here, the
-	// moment an account exists, however it arrived ($lib/planEmail). Loaded only
+	// moment an account exists, however it arrived (#lib/planEmail). Loaded only
 	// when a choice is held, so the plan schedules stay out of every page's bundle.
 	$effect(() => {
 		// untrack: applying writes the plan schedules, which this shouldn't depend on.
 		if (auth.user && untrack(hasHeldPlanEmail))
-			void import('$lib/planEmail').then((m) => m.applyHeldPlanEmail());
+			void import('#lib/planEmail.ts').then((m) => m.applyHeldPlanEmail());
 	});
 
 	// A navigation into another locale must be a full document load: the
 	// locale (messages, <html lang/dir>) is fixed per document, so a client-side
 	// hop between /ar/… and /… kept the old one's direction. Cancelled and
 	// re-issued as a real load — a history PUSH, so a cross-locale goto loses
-	// replaceState/keepFocus (none exists today; use location.replace for one).
+	// its options (none exists today; use location.replace for one).
 	// Links you write by hand: also mark them data-sveltekit-reload, which
 	// stops a hover preload running the target's load in the wrong locale.
 	beforeNavigate(({ from, to, type, cancel }) => {
@@ -249,7 +250,7 @@
 		appNav.leaving(
 			document.querySelector('main h1')?.textContent || document.title
 		);
-		detour?.noteDetour(from, to, type, $page.data);
+		detour?.noteDetour(from, to, type, page.data);
 		// The church widget's document may sit in any site's frame (render.yaml
 		// lets only [/<lang>]/embed/* be framed). A client-side hop out of it —
 		// an error page's link, say — would bring the full site, sign-in
@@ -268,7 +269,7 @@
 			return;
 		}
 		if (type === 'leave' || type === 'popstate' || !to) return;
-		// A deploy since this tab opened ($lib/staleBuild noticed a missing file
+		// A deploy since this tab opened (#lib/staleBuild noticed a missing file
 		// and `updated.check()` confirmed it): load the new build rather than
 		// ask the old one for files that are gone. Back/Forward are left to
 		// SvelteKit, which reloads by itself if the route file is missing.
@@ -277,7 +278,7 @@
 		location.assign(to.url.href);
 	});
 
-	// A tapped cover flies into the book page it opens ($lib/coverFlight;
+	// A tapped cover flies into the book page it opens (#lib/coverFlight;
 	// the tap is noted by <svelte:document> below).
 	onNavigate(flyCover);
 	onNavigate(turnChapter);
@@ -359,12 +360,12 @@
 	// A book of the Bible's page belongs to the Bible tab, not Books: its book
 	// is off the Books shelves (`splitBible`). Read off the page's own data.
 	const onBibleBook = $derived(
-		($page.route.id ?? '').startsWith('/books/[slug]') &&
-			!!($page.data as { book?: { series?: { slug: string } | null } }).book &&
-			isBibleBook(($page.data as { book: { series?: { slug: string } | null } }).book)
+		(page.route.id ?? '').startsWith('/books/[slug]') &&
+			!!(page.data as { book?: { series?: { slug: string } | null } }).book &&
+			isBibleBook((page.data as { book: { series?: { slug: string } | null } }).book)
 	);
 	const isActive = (href: string) => {
-		const route = $page.route.id ?? '';
+		const route = page.route.id ?? '';
 		if (href === '/') return route === '/';
 		if (onBibleBook) return href === BIBLE_PATH;
 		return route.startsWith(href) || (href === '/books' && route.startsWith(SERIES_DEST.href));
@@ -373,7 +374,7 @@
 	/** The library section whose front page this is, if it is one: phones get
 	 *  the row of sections there (LibrarySections). Not on an error. */
 	const sectionFront = $derived(
-		$page.error ? undefined : primaryNav(lang.current).find((d) => d.href === $page.route.id)?.href
+		page.error ? undefined : primaryNav(lang.current).find((d) => d.href === page.route.id)?.href
 	);
 
 	// Tablet "More ▾" (768–1023px only, by app.css): the destinations the
@@ -405,7 +406,7 @@
 	function rememberSection(url: URL | undefined) {
 		// Not a chapter or sermon: a section returns to a shelf page, not into
 		// the text (the reader keeps its own place, and Continue offers it).
-		if (!url || isReaderRoute($page.route.id)) return;
+		if (!url || isReaderRoute(page.route.id)) return;
 		for (const item of NAV) {
 			if (item.href !== '/' && isActive(item.href)) appNav.rememberSection(item.href, url.pathname + url.search);
 		}
@@ -428,7 +429,7 @@
 	let navEl = $state<HTMLElement>();
 
 	/** Reading surfaces carry their OWN slim bar instead of the site chrome. */
-	const inReader = $derived(isReaderRoute($page.route.id));
+	const inReader = $derived(isReaderRoute(page.route.id));
 	// The site nav and footer step away on the reading surfaces (design #7) and
 	// in focus mode: a chapter or a sermon is read under ONE slim bar of its
 	// own, whose "⋯" group carries the site's destinations (ReaderSiteLinks)
@@ -436,7 +437,7 @@
 	// prerendered page paints without them — nothing comes or goes on hydrate.
 	// An ERROR under a reader route (a 404 chapter or sermon) keeps the chrome:
 	// the reader page, and its bar, never mounts there.
-	const siteChrome = $derived(!embedded && !(inReader && !$page.error) && !readerUi.focus);
+	const siteChrome = $derived(!embedded && !(inReader && !page.error) && !readerUi.focus);
 	// The app's status-bar strip matches what sits under it (app.css,
 	// `data-app-top`): the pinned nav, or the page's own ground where there is
 	// no nav.
@@ -450,7 +451,7 @@
 	// they live in its "More" sheet (app.css); a signed-in avatar stays.
 	// Not in the admin either: it's a working console, where the bar and its
 	// floating + only cover the tables (the top bar's menu comes back without it).
-	const inAdmin = $derived(isAdminRoute($page.route.id ?? ''));
+	const inAdmin = $derived(isAdminRoute(page.route.id ?? ''));
 	const withTabBar = $derived(siteChrome && listen.status === 'idle' && !inAdmin);
 
 	// Publish the bar's RENDERED height so the handful of pages with their own
@@ -607,10 +608,11 @@
 							// palette (a desktop pop-over, still ⌘K) hid its results under
 							// the keyboard there (phone review 2026-12-18).
 							if (window.matchMedia('(max-width: 639.98px)').matches) {
-								// The keyboard opens with the tap ($lib/searchKeyboard);
-								// keepFocus, or arriving would close it again.
-								if (($page.route.id ?? '') !== '/search') openSearchKeyboard(t('nav.search'));
-								goto(localizeSlashed('/search'), { keepFocus: true });
+								// The keyboard opens with the tap (#lib/searchKeyboard);
+								// no focus reset, or arriving would close it again. That
+								// option also keeps the scroll position, so go to the top.
+								if ((page.route.id ?? '') !== '/search') openSearchKeyboard(t('nav.search'));
+								goto(localizeSlashed('/search'), { reset: false }).then(() => window.scrollTo(0, 0));
 							} else paletteUi.openPalette();
 						}}
 						onpointerenter={() => commandPalette.load()}
@@ -672,7 +674,7 @@
 <!-- Sign-out asked for with changes still on this device only (both the
      account dropdown and settings route through auth.signOut). -->
 {#if auth.signOutBlocked}
-	{#await import('$lib/components/UnsyncedSignOutDialog.svelte') then { default: UnsyncedSignOutDialog }}
+	{#await import('#lib/components/UnsyncedSignOutDialog.svelte') then { default: UnsyncedSignOutDialog }}
 		<UnsyncedSignOutDialog />
 	{/await}
 {/if}
@@ -680,7 +682,7 @@
 <!-- Sign in with Apple just made a new account behind Hide My Email: ask once
      whether the reader already has one (iPhone app only; see auth.appleRelayPrompt). -->
 {#if auth.appleRelayPrompt}
-	{#await import('$lib/components/AppleRelayPrompt.svelte') then { default: AppleRelayPrompt }}
+	{#await import('#lib/components/AppleRelayPrompt.svelte') then { default: AppleRelayPrompt }}
 		<AppleRelayPrompt />
 	{/await}
 {/if}

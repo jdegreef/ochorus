@@ -1,14 +1,14 @@
-import { pickByDay } from '$lib/dailyPicks';
-import { editionKind } from '$lib/edition';
-import { DEFAULT_WPM } from '$lib/readingPace.svelte';
-import type { SermonFaceSource } from '$lib/sermonArt';
+import { pickByDay } from '#lib/dailyPicks.ts';
+import { editionKind } from '#lib/edition.ts';
+import { DEFAULT_WPM } from '#lib/readingPace.svelte.ts';
+import type { SermonFaceSource } from '#lib/sermonArt.ts';
 import {
 	toCoverBook,
 	type AuthorBio,
 	type BookSummary,
 	type CoverBook,
 	type SermonSummary
-} from '$lib/library-public';
+} from '#lib/library-public.ts';
 
 /**
  * "Tonight, under 20 minutes" (idea #27): whole works a reader can FINISH in

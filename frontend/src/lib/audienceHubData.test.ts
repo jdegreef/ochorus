@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 
 const listAudienceLanguages = vi.hoisted(() => vi.fn());
-vi.mock('$lib/library-public', () => ({ listAudienceLanguages, getAudienceShelf: vi.fn() }));
+vi.mock('#lib/library-public.ts', () => ({ listAudienceLanguages, getAudienceShelf: vi.fn() }));
 
 const { hubLanguages } = await import('./audienceHubData');
 

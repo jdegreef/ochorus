@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { assetUrl } from '$lib/assetUrl';
+	import { assetUrl } from '#lib/assetUrl.ts';
 	import type { Snippet } from 'svelte';
-	import { eraById, eraOf } from '$lib/eras';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import { i18n } from '$lib/i18n.svelte';
-	import { initials, portraitPosition } from '$lib/portraits';
+	import { eraById, eraOf } from '#lib/eras.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { initials, portraitPosition } from '#lib/portraits.ts';
 
 	/**
 	 * The author page's masthead, laid out as the book page's hero (design

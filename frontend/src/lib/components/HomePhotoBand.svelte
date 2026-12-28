@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { assetSrcset, assetUrl } from '$lib/assetUrl';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
+	import { assetSrcset, assetUrl } from '#lib/assetUrl.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import Arrow from '#lib/components/Arrow.svelte';
 
 	/**
 	 * The home page's one photograph of living readers (homepage beauty #7):

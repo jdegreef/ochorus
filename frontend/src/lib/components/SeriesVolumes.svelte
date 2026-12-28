@@ -1,11 +1,11 @@
 <script lang="ts">
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { chapterCount, readingTime } from '$lib/reading';
-	import { volumeLabel, volumeName, type BookProgress } from '$lib/series';
-	import type { SeriesBook } from '$lib/library-public';
-	import { assetUrl } from '$lib/assetUrl';
-	import { API_BASE_URL } from '$lib/config';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { chapterCount, readingTime } from '#lib/reading.ts';
+	import { volumeLabel, volumeName, type BookProgress } from '#lib/series.ts';
+	import type { SeriesBook } from '#lib/library-public.ts';
+	import { assetUrl } from '#lib/assetUrl.ts';
+	import { API_BASE_URL } from '#lib/config.ts';
 	import BookCover from './BookCover.svelte';
 	import Icon from './Icon.svelte';
 

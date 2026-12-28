@@ -2,7 +2,7 @@
 	One admin inventory list — books, sermons, authors, plans, topics, articles,
 	quotes or series — over `GET /api/admin/catalog/<kind>/`. Each route under
 	/admin/<kind> is this component with its kind; the columns, labels and links
-	are `$lib/adminCatalog`'s.
+	are `#lib/adminCatalog`'s.
 
 	The filters live in the URL (`?q=&language=&status=&source=&sort=&page=`), so
 	a filtered list is a link: bookmark it, send it, come back to it with Back.
@@ -10,9 +10,9 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
 	import { goto } from '$app/navigation';
-	import { page } from '$app/stores';
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
+	import { page } from '$app/state';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
 	import {
 		CATALOG,
 		SOURCE_LABELS,
@@ -22,21 +22,21 @@
 		type CatalogKind,
 		type CatalogQuery,
 		type CatalogRow
-	} from '$lib/adminCatalog';
-	import { auth } from '$lib/auth.svelte';
-	import { getAdminCatalog, setBulkPublished } from '$lib/library-admin';
-	import { hrefInLocale } from '$lib/editionHref';
-	import { nameOfLanguage } from '$lib/languageNames';
+	} from '#lib/adminCatalog.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { getAdminCatalog, setBulkPublished } from '#lib/library-admin.ts';
+	import { hrefInLocale } from '#lib/editionHref.ts';
+	import { nameOfLanguage } from '#lib/languageNames.ts';
 
 	let { kind }: { kind: CatalogKind } = $props();
 
 	const cfg = $derived(CATALOG[kind]);
-	const query = $derived(queryFromUrl($page.url.searchParams));
+	const query = $derived(queryFromUrl(page.url.searchParams));
 
 	const res = adminResource(
 		() => getAdminCatalog(kind, query),
 		'Something went wrong loading this list.',
-		() => `${kind}${$page.url.search}`
+		() => `${kind}${page.url.search}`
 	);
 
 	// The search box is debounced into the URL, so typing doesn't fire a request
@@ -69,10 +69,9 @@
 	function setQuery(patch: CatalogQuery, replace = false) {
 		const next = { ...query, ...patch };
 		if (!('page' in patch)) next.page = 1;
-		void goto(`${$page.url.pathname}${urlSearch(next)}`, {
-			replaceState: replace,
-			keepFocus: true,
-			noScroll: !('page' in patch)
+		// The keyboard stays where it is; a new page of rows starts at the top.
+		void goto(`${page.url.pathname}${urlSearch(next)}`, { replace, reset: false }).then(() => {
+			if ('page' in patch) window.scrollTo(0, 0);
 		});
 	}
 
@@ -96,17 +95,17 @@
 	// Tied to the URL it was made on: a new filter, sort or page is a new list,
 	// so the selection simply stops applying (no effect clearing it).
 	let selection = $state<{ url: string; rows: Record<string, CatalogRow> }>({ url: '', rows: {} });
-	const selected = $derived(selection.url === $page.url.search ? selection.rows : {});
+	const selected = $derived(selection.url === page.url.search ? selection.rows : {});
 	const selectedRows = $derived(Object.values(selected));
 	function toggleRow(r: CatalogRow, on: boolean) {
 		const rows = { ...selected };
 		if (on) rows[rowKey(r)] = r;
 		else delete rows[rowKey(r)];
-		selection = { url: $page.url.search, rows };
+		selection = { url: page.url.search, rows };
 	}
 	function toggleAll(rows: CatalogRow[], on: boolean) {
 		selection = {
-			url: $page.url.search,
+			url: page.url.search,
 			rows: on ? Object.fromEntries(rows.map((r) => [rowKey(r), r])) : {}
 		};
 	}

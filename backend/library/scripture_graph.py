@@ -386,7 +386,7 @@ def link_url(page: dict) -> str:
     """Where a reference in running text links: the Bible-CHAPTER page, with the
     verse as an anchor (``/scripture/john/3/#v16``) when it names one.
 
-    Verse pages are noindexed (``$lib/thinPages`` ``scriptureIndexable``: a verse
+    Verse pages are noindexed (``#lib/thinPages`` ``scriptureIndexable``: a verse
     and a handful of excerpts is too thin to rank), so a link from every chapter,
     sermon and article to one spent the site's most numerous internal links on
     pages Google is told to drop. The chapter page lists the same verse (its
@@ -411,7 +411,7 @@ def page_url(page: dict) -> str:
 
 
 #: The series whose books are the Bible itself, each at its canonical number
-#: (``build_owb_book`` files them under it; the reader's ``$lib/bible``
+#: (``build_owb_book`` files them under it; the reader's ``#lib/bible``
 #: BIBLE_SERIES).
 BIBLE_SERIES = "the-bible"
 

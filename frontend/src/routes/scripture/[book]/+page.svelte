@@ -1,19 +1,19 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { bibleTextPath } from '$lib/reading-schema';
-	import { scriptureBookHref, scripturePageHref, type ScriptureBookPage } from '$lib/library-public';
-	import { scriptureBookCardUrl } from '$lib/verseCard';
-	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH } from '$lib/coverArt';
-	import { SITE_URL } from '$lib/config';
-	import { breadcrumbLd, collectionPage, hreflangFor } from '$lib/seo';
-	import { citedAuthors, relativeHeat, scriptureHead } from '$lib/scriptureIndex';
-	import { authorPath } from '$lib/originals';
-	import { withTrailingSlash } from '$lib/href';
-	import Seo from '$lib/components/Seo.svelte';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
-	import ScriptureChapterChips from '$lib/components/ScriptureChapterChips.svelte';
-	import CitingPassages from '$lib/components/CitingPassages.svelte';
-	import { i18n } from '$lib/i18n.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { bibleTextPath } from '#lib/reading-schema.ts';
+	import { scriptureBookHref, scripturePageHref, type ScriptureBookPage } from '#lib/library-public.ts';
+	import { scriptureBookCardUrl } from '#lib/verseCard.ts';
+	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH } from '#lib/coverArt.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { breadcrumbLd, collectionPage, hreflangFor } from '#lib/seo.ts';
+	import { citedAuthors, relativeHeat, scriptureHead } from '#lib/scriptureIndex.ts';
+	import { authorPath } from '#lib/originals.ts';
+	import { withTrailingSlash } from '#lib/href.ts';
+	import Seo from '#lib/components/Seo.svelte';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
+	import ScriptureChapterChips from '#lib/components/ScriptureChapterChips.svelte';
+	import CitingPassages from '#lib/components/CitingPassages.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	const t = i18n.t;
 

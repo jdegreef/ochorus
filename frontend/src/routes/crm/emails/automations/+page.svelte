@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import { apiErrorDetail } from '$lib/api';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import { apiErrorDetail } from '#lib/api.ts';
 	import {
 		getAutoEmails,
 		listLifecycleEmails,
@@ -15,7 +15,7 @@
 		type AutoEmails,
 		type BroadcastStatus,
 		type DigestSection
-	} from '$lib/library-admin';
+	} from '#lib/library-admin.ts';
 
 	const auto = adminResource(getAutoEmails, "Couldn't load the automated emails.");
 	const lifecycle = adminResource(listLifecycleEmails, "Couldn't load the onboarding emails.");

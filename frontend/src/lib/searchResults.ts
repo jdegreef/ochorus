@@ -13,14 +13,14 @@
  * per-type caps and the "20 of 400" counting had no test at all before, and the
  * counting is the half that has been wrong twice.
  */
-import { portraitPosition } from '$lib/portraits';
+import { portraitPosition } from '#lib/portraits.ts';
 import { authorPath } from './originals';
-import { quoteHitHref, scripturePageHref } from '$lib/library-public';
-import type { AnswerHit, CoverFace, SearchHit, SearchType } from '$lib/library-public';
+import { quoteHitHref, scripturePageHref } from '#lib/library-public.ts';
+import type { AnswerHit, CoverFace, SearchHit, SearchType } from '#lib/library-public.ts';
 import { chapterName } from './reading';
 import { foldText } from './searchNormalize';
 import { sermonArt } from './sermonArt';
-import { bookChapterPath } from '$lib/reading-schema';
+import { bookChapterPath } from '#lib/reading-schema.ts';
 
 /** One flat shape for every hit type, so the list renders uniformly. */
 export interface Row {

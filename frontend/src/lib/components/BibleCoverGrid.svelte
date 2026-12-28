@@ -1,14 +1,14 @@
 <script lang="ts">
 	import { tick } from 'svelte';
-	import type { BibleBookLinks, BookSummary } from '$lib/library-public';
-	import { bibleChapterCount, type BiblePlace } from '$lib/bible';
-	import { chapterCount } from '$lib/reading';
-	import { i18n } from '$lib/i18n.svelte';
-	import BookCard from '$lib/components/BookCard.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import BibleChapterPanel from '$lib/components/BibleChapterPanel.svelte';
-	import BibleListenLink from '$lib/components/BibleListenLink.svelte';
-	import BibleMoreLinks from '$lib/components/BibleMoreLinks.svelte';
+	import type { BibleBookLinks, BookSummary } from '#lib/library-public.ts';
+	import { bibleChapterCount, type BiblePlace } from '#lib/bible.ts';
+	import { chapterCount } from '#lib/reading.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import BookCard from '#lib/components/BookCard.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import BibleChapterPanel from '#lib/components/BibleChapterPanel.svelte';
+	import BibleListenLink from '#lib/components/BibleListenLink.svelte';
+	import BibleMoreLinks from '#lib/components/BibleMoreLinks.svelte';
 
 	/**
 	 * One division of the /bible hub as painted covers (the wide-screen default,

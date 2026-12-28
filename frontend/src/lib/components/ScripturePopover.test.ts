@@ -2,7 +2,7 @@ import { flushSync, mount, unmount } from 'svelte';
 import { afterEach, describe, expect, it } from 'vitest';
 
 import ScripturePopover from './ScripturePopover.svelte';
-import { scripture } from '$lib/scripture.svelte';
+import { scripture } from '#lib/scripture.svelte.ts';
 
 /**
  * "Read the whole chapter": the popover over a reference in any classic or

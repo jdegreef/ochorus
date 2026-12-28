@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { onMount, untrack } from 'svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import { knownWords } from '$lib/newFaithSteps';
-	import type { KeyWord, NewFaithCopy } from '$lib/newFaith';
+	import Icon from '#lib/components/Icon.svelte';
+	import { knownWords } from '#lib/newFaithSteps.ts';
+	import type { KeyWord, NewFaithCopy } from '#lib/newFaith.ts';
 
 	/**
 	 * New to the Faith's ten words as flashcards (/new/, where the words are):

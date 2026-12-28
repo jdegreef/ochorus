@@ -4,15 +4,15 @@
 	headings as the rail.
 -->
 <script lang="ts">
-	import { auth } from '$lib/auth.svelte';
-	import { localizeHref } from '$lib/paraglide/runtime';
-	import { loginHref } from '$lib/loginHref';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { localizeHref } from '#lib/paraglide/runtime.js';
+	import { loginHref } from '#lib/loginHref.ts';
 	import {
 		ADMIN_SECTIONS,
 		ADMIN_SYSTEMS,
 		opensSection,
 		type AdminSystemKey
-	} from '$lib/adminSections';
+	} from '#lib/adminSections.ts';
 
 	let { system }: { system: AdminSystemKey } = $props();
 

@@ -1,4 +1,4 @@
-import { building } from '$app/environment';
+import { building } from '$app/env';
 import { AUDIENCE_HUBS, type AudienceHubConfig } from './audienceHub';
 import {
 	getAudienceShelf,

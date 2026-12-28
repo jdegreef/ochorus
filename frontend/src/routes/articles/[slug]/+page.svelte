@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { pagedSnapshot } from '$lib/paging.svelte';
-	import ArticleDetail from '$lib/components/ArticleDetail.svelte';
-	import ArticleTopicShelf from '$lib/components/ArticleTopicShelf.svelte';
+	import { pagedSnapshot } from '#lib/paging.svelte.ts';
+	import ArticleDetail from '#lib/components/ArticleDetail.svelte';
+	import ArticleTopicShelf from '#lib/components/ArticleTopicShelf.svelte';
 
 	// One route, two pages: an article reader or a topic-filtered shelf. The load
 	// function tags which (data.kind); each branch is a self-contained component

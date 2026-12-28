@@ -55,7 +55,7 @@ export const FOR_LEAD: Record<string, ForSection[]> = {
 };
 
 /** The groups that run a church's or a ministry's website, whose pages offer
- *  the "Today from Ochorus" widget ($lib/embed). A parent, a homeschool family
+ *  the "Today from Ochorus" widget (#lib/embed). A parent, a homeschool family
  *  or a new believer has no site to put it on. */
 export const EMBED_GROUPS: readonly string[] = [
 	'churches',
@@ -108,5 +108,5 @@ export const navSections = (order: ForSection[]): Exclude<ForSection, 'quote'>[]
 	order.filter((s): s is Exclude<ForSection, 'quote'> => s !== 'quote');
 
 /** The Plausible custom event the pages report their tools' use under, with
- *  `{ group, action }` props — short labels only ($lib/analytics). */
+ *  `{ group, action }` props — short labels only (#lib/analytics). */
 export const FOR_EVENT = 'For page';

@@ -5,11 +5,11 @@ Nothing resized a portrait. `frederick-brotherton-meyer.jpg` is ~110 KB at
 at 96px on the biographies cards — Lighthouse measured 547 KiB of wasted image
 bytes on the home page alone, most of it portraits shipped at ~8× their painted
 size. So every portrait gets small WebP variants, and the portrait `<img>`s ask
-for them through `srcset` + `sizes` (see `$lib/portraits.portraitSrcset`).
+for them through `srcset` + `sizes` (see `#lib/portraits.portraitSrcset`).
 
 The variants are named by convention — `<portrait>-96.webp` — and derived on the
 committed source here, exactly like the covers (`build_cover_assets.py`); the
-widths live in `PORTRAIT_WIDTHS` and are mirrored in `$lib/portraits`. A test
+widths live in `PORTRAIT_WIDTHS` and are mirrored in `#lib/portraits`. A test
 (`CoverAssetTests` sibling in `tests_fixture`) makes the promise keepable: every
 portrait must ship its variants, or an `<img>` would point `srcset` at a 404.
 

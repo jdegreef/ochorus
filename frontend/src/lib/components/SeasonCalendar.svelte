@@ -1,18 +1,18 @@
 <script lang="ts">
 	import { onMount, tick } from 'svelte';
-	import { watchToday } from '$lib/today';
-	import { dateKey } from '$lib/dailyDate';
-	import { getLang } from '$lib/lang.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { lookupScripture } from '$lib/scripture.svelte';
-	import { churchCalendar } from '$lib/churchCalendar.svelte';
-	import { calendarKeys, doorPath, loadCalendar, type Calendar, type Door } from '$lib/seasonCalendar';
-	import SectionHeader from '$lib/components/SectionHeader.svelte';
+	import { watchToday } from '#lib/today.ts';
+	import { dateKey } from '#lib/dailyDate.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { lookupScripture } from '#lib/scripture.svelte.ts';
+	import { churchCalendar } from '#lib/churchCalendar.svelte.ts';
+	import { calendarKeys, doorPath, loadCalendar, type Calendar, type Door } from '#lib/seasonCalendar.ts';
+	import SectionHeader from '#lib/components/SectionHeader.svelte';
 
 	/**
 	 * The Advent / Lent calendar (design #34) on /today: a door for each day of
-	 * the season ($lib/seasonCalendar). Past doors stand open on the day's
+	 * the season (#lib/seasonCalendar). Past doors stand open on the day's
 	 * reading and its Scripture reference; today's is lit and leads, with its
 	 * reading set out above the grid (in English with the verse in the house
 	 * Bible's words, tagged OWB); later doors are shut and say when they open.

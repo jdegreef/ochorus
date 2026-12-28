@@ -1,4 +1,4 @@
-import { deLocalizeHref } from '$lib/paraglide/runtime';
+import { deLocalizeHref } from '#lib/paraglide/runtime.js';
 
 /**
  * Where the header's "Sign in" link should point, given the page the reader is

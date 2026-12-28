@@ -4,7 +4,7 @@
 	 * would throw away text the reader typed (a note, a Notebook entry). Nothing
 	 * is lost without it: the draft stays until they choose Discard.
 	 */
-	import { i18n } from '$lib/i18n.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	let { onKeep, onDiscard }: { onKeep: () => void; onDiscard: () => void } = $props();
 	const t = i18n.t;

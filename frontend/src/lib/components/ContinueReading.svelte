@@ -1,5 +1,5 @@
 <script lang="ts" module>
-	import { placeholder as cardHold } from '$lib/components/WorkCard.svelte';
+	import { placeholder as cardHold } from '#lib/components/WorkCard.svelte';
 
 	/**
 	 * The strip's space, held before the app runs. This page's strip is drawn
@@ -19,22 +19,22 @@
 
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { listSermons, type CoverBook, type SermonSummary } from '$lib/library-public';
+	import { listSermons, type CoverBook, type SermonSummary } from '#lib/library-public.ts';
 	import {
 		cachedResumeBooks,
 		knownAbsent,
 		libraryBooks,
 		recordSermonList,
 		unfinishedBookSlugs
-	} from '$lib/resumeBooks';
-	import { isFinishedNow, workSlugKey } from '$lib/reading-schema';
-	import { resumableProgress } from '$lib/progress';
-	import { buildResumeItems, type ResumeItem } from '$lib/resumeItems';
-	import { getLang } from '$lib/lang.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import WorkCard, { placeholder } from '$lib/components/WorkCard.svelte';
-	import SectionHeader from '$lib/components/SectionHeader.svelte';
-	import { continueCount, MAX_CONTINUE_COUNT } from '$lib/continueCount.svelte';
+	} from '#lib/resumeBooks.ts';
+	import { isFinishedNow, workSlugKey } from '#lib/reading-schema.ts';
+	import { resumableProgress } from '#lib/progress.ts';
+	import { buildResumeItems, type ResumeItem } from '#lib/resumeItems.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import WorkCard, { placeholder } from '#lib/components/WorkCard.svelte';
+	import SectionHeader from '#lib/components/SectionHeader.svelte';
+	import { continueCount, MAX_CONTINUE_COUNT } from '#lib/continueCount.svelte.ts';
 
 	/**
 	 * In-progress works (books and sermons) with a resume link. Progress comes
@@ -45,7 +45,7 @@
 	 *
 	 * This strip sits ABOVE the hero, so it must not arrive late and shove the
 	 * front page down. Books draw at mount from this build's cache of the
-	 * reader's in-progress books (`$lib/resumeBooks`); any in-progress work not
+	 * reader's in-progress books (`#lib/resumeBooks`); any in-progress work not
 	 * drawable yet — a cache miss, a changed cover set, a sermon — holds its
 	 * card's space AND its place with a placeholder until its list lands: the
 	 * strip is drawn as slots in recency order, so a card never moves under the
@@ -77,7 +77,7 @@
 	// Lists still in flight — while one is, its works get placeholders.
 	let loadingBooks = $state(false);
 	let loadingSermons = $state(false);
-	// Works this language's last lists lacked (see `$lib/resumeBooks`). Read
+	// Works this language's last lists lacked (see `#lib/resumeBooks`). Read
 	// from storage here, once per fetch and once per landed list — not inside
 	// the derived below, which would re-parse it on every recompute.
 	let absent = $state<Set<string>>(new Set());

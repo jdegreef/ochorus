@@ -1,4 +1,4 @@
-import type { OnNavigate } from '@sveltejs/kit';
+import type { OnNavigate } from '$app/navigation';
 import { canViewTransition, ignoreSkip } from './crossfade';
 import { isPlainPrimaryClick } from './plainClick';
 

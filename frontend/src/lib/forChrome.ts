@@ -8,9 +8,9 @@ import type { ReadingDays } from './planSchedule';
 /**
  * The words the "Ochorus for …" template draws around each page's copy — its
  * section headings and their lines, the numbers strip, the invite kit — in
- * every language the pages are written in ($lib/forLinks `FOR_LOCALES`). Kept
+ * every language the pages are written in (#lib/forLinks `FOR_LOCALES`). Kept
  * with the copy rather than in the catalogues for the copy's own reason
- * ($lib/forPages): two languages, not every catalogue.
+ * (#lib/forPages): two languages, not every catalogue.
  */
 export interface ForChrome {
 	/** The group switcher's first chip and its label. */
@@ -44,7 +44,7 @@ export interface ForChrome {
 	inviteBody: string;
 	inviteSubject: string;
 	invite: { copy: string; copied: string; selected: string; announced: string; email: string };
-	/** The church-website widget's section ($lib/embed, ForEmbed). */
+	/** The church-website widget's section (#lib/embed, ForEmbed). */
 	embedHeading: string;
 	embedBody: string;
 	embed: {
@@ -70,7 +70,7 @@ export interface ForChrome {
 	/** The jump bar: its label, and each section's name on it. */
 	jumpLabel: string;
 	nav: Record<Exclude<ForSection, 'quote'>, string>;
-	/** "Start a reading group", the plans section's tool ($lib/planTogether). */
+	/** "Start a reading group", the plans section's tool (#lib/planTogether). */
 	together: {
 		heading: string;
 		body: string;

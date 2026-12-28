@@ -1,14 +1,14 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import * as m from '$lib/paraglide/messages.js';
-import { overwriteGetLocale, getLocale } from '$lib/paraglide/runtime';
-import { i18n } from '$lib/i18n.svelte';
+import * as m from '#lib/paraglide/messages.js';
+import { overwriteGetLocale, getLocale } from '#lib/paraglide/runtime.js';
+import { i18n } from '#lib/i18n.svelte.ts';
 import settings from '../../project.inlang/settings.json';
 
 /**
  * `t()` serves the raw locale catalogue (messages/<locale>.json) instead of
  * Paraglide's compiled message functions, so a page loads one language's
- * strings rather than all of them ($lib/i18n). Pin that the swap changed no
+ * strings rather than all of them (#lib/i18n). Pin that the swap changed no
  * string a reader sees: every parameter-free message, in every locale, reads
  * exactly as Paraglide renders it.
  */

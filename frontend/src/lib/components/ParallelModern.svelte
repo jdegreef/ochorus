@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { onDestroy } from 'svelte';
-	import { assetHtml } from '$lib/assetUrl';
-	import { markVerse } from '$lib/verse';
-	import { smartQuotesHtml } from '$lib/smartQuotes';
-	import { i18n } from '$lib/i18n.svelte';
-	import { getChapterExact, MODERN_EDITION, type Chapter } from '$lib/library-public';
-	import { blockCount, parallelLayout, rowHeights } from '$lib/parallelReading';
+	import { assetHtml } from '#lib/assetUrl.ts';
+	import { markVerse } from '#lib/verse.ts';
+	import { smartQuotesHtml } from '#lib/smartQuotes.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { getChapterExact, MODERN_EDITION, type Chapter } from '#lib/library-public.ts';
+	import { blockCount, parallelLayout, rowHeights } from '#lib/parallelReading.ts';
 
 	/**
 	 * The right-hand column of "Side by side": the Modern English chapter beside

@@ -1,7 +1,7 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import { sectionDest, type NavSection } from '$lib/contentNav';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import { sectionDest, type NavSection } from '#lib/contentNav.ts';
 	/**
 	 * A section title with an optional "see all" link beside it.
 	 *

@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import type { Quote } from '$lib/library-public';
-	import { getQuoteContext, quoteHref } from '$lib/library-public';
-	import QuoteText from '$lib/components/QuoteText.svelte';
-	import { splitAround } from '$lib/quoteText';
-	import { i18n } from '$lib/i18n.svelte';
+	import type { Quote } from '#lib/library-public.ts';
+	import { getQuoteContext, quoteHref } from '#lib/library-public.ts';
+	import QuoteText from '#lib/components/QuoteText.svelte';
+	import { splitAround } from '#lib/quoteText.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	// The quotation inside the paragraph it was taken from — the strongest proof
 	// a card can give that the line is the author's and is not lifted out of

@@ -66,7 +66,7 @@ _QUOTES = str.maketrans({"‘": "'", "’": "'", "“": '"', "”": '"'})
 
 def fold_quotes(text: str) -> str:
     """Curly quotes as straight, one character for one. The reader curls a
-    body's quotes as it renders it (frontend ``$lib/smartQuotes``), so an
+    body's quotes as it renders it (frontend ``#lib/smartQuotes``), so an
     anchor or snippet taken there can carry “ ” ‘ ’ where the stored body has
     straight ones (and an older one the reverse). Mirrors ``foldQuotes``."""
     return text.translate(_QUOTES)

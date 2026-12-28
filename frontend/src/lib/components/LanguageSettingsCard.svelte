@@ -9,7 +9,7 @@
 	 * revert the next time we ship — the API refuses it, and this says why
 	 * rather than offering a control that lies.
 	 */
-	import { updateAdminLanguageSettings, type LanguageSettings } from '$lib/library-admin';
+	import { updateAdminLanguageSettings, type LanguageSettings } from '#lib/library-admin.ts';
 
 	let {
 		settings,

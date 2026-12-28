@@ -1,6 +1,6 @@
-import { eraById, eraOf } from '$lib/eras';
-import { queryChip, type FilterChip } from '$lib/filterChips';
-import type { AuthorBio, Hub } from '$lib/library-public';
+import { eraById, eraOf } from '#lib/eras.ts';
+import { queryChip, type FilterChip } from '#lib/filterChips.ts';
+import type { AuthorBio, Hub } from '#lib/library-public.ts';
 
 /**
  * The biographies index's three browse facets — tradition, place, era — as

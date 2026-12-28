@@ -8,7 +8,7 @@
    not. So only faces a page can need BEFORE THE APP RUNS live here: the house
    pair, the cover faces (any shelf), and the two site styles' faces, which
    app.html applies before first paint. The rest load as their own sheets
-   ($lib/fontSheets.ts has the map):
+   (#lib/fontSheets.ts has the map):
 
    * Each non-Latin script's faces — fonts-ar / -hi / -uk / -ru / -am / -ko / -ja.css —
      linked by the root layout on that locale's documents (the locale is fixed
@@ -26,7 +26,7 @@
    the app's own imports, so the coverage and weight gates hold across the
    split. */
 
-/* The book-cover faces (see $lib/coverStyles.ts). Upright weights only: a
+/* The book-cover faces (see #lib/coverStyles.ts). Upright weights only: a
    cover's title takes the style, its byline and subtitle stay in the house
    serif, so no italic of these is ever asked for.
 
@@ -626,7 +626,7 @@
 	   edge, never under text, so one deep red holds in every theme. */
 	--ribbon: #9c2a2a;
 	--ribbon-bow: #b8362f;
-	/* The sky over the hero by the hour of prayer ($lib/prayerHours): washed
+	/* The sky over the hero by the hour of prayer (#lib/prayerHours): washed
 	   in along the band's top, under the scrim, so the text's contrast never
 	   rests on it (palettes.test.ts measures the scrim over a WHITE painting,
 	   which no sky is lighter than). */
@@ -1295,7 +1295,7 @@
 	animation-timing-function: ease-in-out;
 }
 
-/* The cover a reader taps flies into the book page it opens ($lib/coverFlight):
+/* The cover a reader taps flies into the book page it opens (#lib/coverFlight):
    the shelf's cover and the book page's hero share `book-cover` for that
    navigation, and the browser carries the one into the other's place and size
    while the rest of the page crossfades round it. Both are 3:4, so it scales
@@ -1305,7 +1305,7 @@
 	animation-timing-function: cubic-bezier(0.3, 0.7, 0.2, 1);
 }
 
-/* A turn to the next or previous chapter ($lib/chapterTurn): the chapter
+/* A turn to the next or previous chapter (#lib/chapterTurn): the chapter
    alone slides a short way and fades, toward the reading start for Next and
    from it for Previous, while the bar and the page around it hold still. In
    RTL "toward the start" is rightward, so the distance flips. */
@@ -1553,10 +1553,10 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 	}
 }
 
-/* CANDLELIGHT (a reader pref, Lamplight only; $lib/readerPrefs sets
+/* CANDLELIGHT (a reader pref, Lamplight only; #lib/readerPrefs sets
    `data-candle`): a warm pool of light at the top of any
    page with reading text — chapters, sermons, a life, which hold
-   `data-reading` ($lib/presenceFlag) — as from a candle just above it. A plain see-through gradient, not a blend mode, and still once it
+   `data-reading` (#lib/presenceFlag) — as from a candle just above it. A plain see-through gradient, not a blend mode, and still once it
    has faded in, so it costs nothing as the page scrolls. Its heart sits
    6.5rem down — clear of a reading page's top bar (3.5rem), which would hide
    it — and --z-glow places it; it never takes a tap. */
@@ -1640,13 +1640,13 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 	orphans: 2;
 	widows: 2;
 }
-/* A chapter body's opening that repeats its own title ($lib/titleEcho marks
+/* A chapter body's opening that repeats its own title (#lib/titleEcho marks
    it): the reader's <h1> already says it. */
 .reading .title-echo {
 	display: none;
 }
 /* Verse quoted in prose — a stanza the body sets one `<p>` per line, marked by
-   $lib/verse at render time. Set as a stanza: no paragraph gap between its
+   #lib/verse at render time. Set as a stanza: no paragraph gap between its
    lines (only after the last), a little tighter than the prose, ragged rather
    than justified, and indented off the reading edge with a hanging indent, so a
    line too long for the measure wraps visibly as one line. A source-indented
@@ -1934,7 +1934,7 @@ nav.appnav {
 .fold-main {
 	min-height: calc(100svh - var(--appnav-h));
 }
-/* The phone app (<html data-app>, set by $lib/platform's startAppShell).
+/* The phone app (<html data-app>, set by #lib/platform's startAppShell).
    Unlayered, so it outranks the scoped and utility `top: 0` it adjusts.
    Capacitor 8 runs the web view edge to edge on iOS and Android, so the
    status bar is drawn OVER the page: nothing in the page may start under
@@ -2405,7 +2405,7 @@ nav.appnav .navmore-menu {
    so the top bar is brand + search (+ a signed-in reader's avatar, whose menu
    keeps the admin and feedback entries). Keep the query list in step with
    TabBar's. Keyed on the [data-tabbar] flag TabBar holds on <html>
-   ($lib/presenceFlag), not `:root:has(.tabbar)`: a root-anchored :has()
+   (#lib/presenceFlag), not `:root:has(.tabbar)`: a root-anchored :has()
    restyles the whole document whenever the bar comes or goes (INP). */
 @media (max-width: 639.98px), (max-height: 499.98px) and (pointer: coarse) {
 	:root[data-tabbar] nav.appnav :is(.prefs, .navtoggle, .navmenu, .account-signin) {
@@ -3026,7 +3026,7 @@ nav.appnav .navsearch.navsearch-away {
 	pointer-events: none;
 }
 /* ── Emblem chips ──────────────────────────────────────────────────────────
-   The round tinted chip carrying an illustrated emblem ($lib/emblems.ts) —
+   The round tinted chip carrying an illustrated emblem (#lib/emblems.ts) —
    one recipe for every surface (shelf cards, sermon rows and cards, the
    Ochorus-for pages). A call site decides only how big and which hue, via --chip-size
    and --chip-hue; the art scales with the chip, so "give the emblems more
@@ -3431,7 +3431,7 @@ nav.appnav .navsearch.navsearch-away {
 
 /* An item past the first page of a long list, on a phone only: in the HTML
    everywhere, hidden here until "Show more" takes the class off
-   ($lib/phonePager). Without JavaScript nothing could, so nothing is hidden. */
+   (#lib/phonePager). Without JavaScript nothing could, so nothing is hidden. */
 @media (max-width: 639.98px) and (scripting: enabled) {
 	.phone-later {
 		display: none !important;
@@ -3596,7 +3596,7 @@ nav.appnav .navsearch.navsearch-away {
 	background: var(--gold);
 }
 
-/* A hero title beside a cover on a phone ($lib/titleFit): the host is the
+/* A hero title beside a cover on a phone (#lib/titleFit): the host is the
    title's column, and the title keeps h1 size unless its longest word
    (--title-word, its estimated width in em) would not fit the column; then
    it steps down to fit, never below 1.15rem. Past the floor (a 15-letter
@@ -4263,7 +4263,7 @@ input[type='search'].filter-field::-webkit-search-cancel-button:hover {
    italic: Noto Serif/Sans KR ship none, so `em` would come out in a synthesised
    slant, which reads as a rendering fault (the cover cards already set Korean
    upright for the same reason). Emphasis keeps its weight instead.
-   The Korean faces themselves load from $lib/fonts-ko.css — see there. */
+   The Korean faces themselves load from #lib/fonts-ko.css — see there. */
 :lang(ko) {
 	word-break: keep-all;
 	overflow-wrap: break-word;
@@ -4280,10 +4280,10 @@ input[type='search'].filter-field::-webkit-search-cancel-button:hover {
    italic (Noto Serif/Sans JP ship none), so emphasis keeps its weight rather
    than taking a synthesised slant — the rules below, for both — and Japanese
    takes no dropped initial.
-   The faces load from $lib/fonts-ja.css, on Japanese pages only.
+   The faces load from #lib/fonts-ja.css, on Japanese pages only.
    Simplified Chinese is the same: no spaces, a break between any two
    characters, strict keeping 。，、 and closing marks off a line's start,
-   upright emphasis, no dropped initial; its faces are $lib/fonts-zh.css. */
+   upright emphasis, no dropped initial; its faces are #lib/fonts-zh.css. */
 :lang(ja),
 :lang(zh) {
 	line-break: strict;

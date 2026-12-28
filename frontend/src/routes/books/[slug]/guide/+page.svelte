@@ -1,19 +1,19 @@
 <script lang="ts">
-	import { bookChapterPath } from '$lib/reading-schema';
-	import type { BookGuide } from '$lib/library-public';
-	import { SITE_URL } from '$lib/config';
-	import { breadcrumbLd, hreflangExact } from '$lib/seo';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { contentLang } from '$lib/reading';
-	import { authorPath } from '$lib/originals';
-	import { guideWeekHeading } from '$lib/leaderGuide';
-	import ForPromo from '$lib/components/ForPromo.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
+	import type { BookGuide } from '#lib/library-public.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { breadcrumbLd, hreflangExact } from '#lib/seo.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { contentLang } from '#lib/reading.ts';
+	import { authorPath } from '#lib/originals.ts';
+	import { guideWeekHeading } from '#lib/leaderGuide.ts';
+	import ForPromo from '#lib/components/ForPromo.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
 
 	/**
 	 * A young-reader edition's leader's guide: one printable session per

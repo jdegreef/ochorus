@@ -1,5 +1,5 @@
 import { flushSync, tick } from 'svelte';
-import { pager } from '$lib/paging.svelte';
+import { pager } from '#lib/paging.svelte.ts';
 
 /** The id a `#fragment` names; a malformed one ("#50%") as it stands. */
 function fragmentId(hash: string): string {

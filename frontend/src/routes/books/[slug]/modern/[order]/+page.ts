@@ -1,12 +1,12 @@
 import { redirect } from '@sveltejs/kit';
-import { building } from '$app/environment';
-import { ApiError } from '$lib/api';
-import { getChapterExact, listBooks, MODERN_EDITION } from '$lib/library-public';
-import { localizeHref } from '$lib/href';
-import { bookChapterPath } from '$lib/reading-schema';
-import { retiredChapterHref } from '$lib/retiredBooks';
-import { chapterEntries } from '$lib/loadHelpers';
-import { chapterFetch, takeChapterSeed } from '$lib/chapterSeed';
+import { building } from '$app/env';
+import { ApiError } from '#lib/api.ts';
+import { getChapterExact, listBooks, MODERN_EDITION } from '#lib/library-public.ts';
+import { localizeHref } from '#lib/href.ts';
+import { bookChapterPath } from '#lib/reading-schema.ts';
+import { retiredChapterHref } from '#lib/retiredBooks.ts';
+import { chapterEntries } from '#lib/loadHelpers.ts';
+import { chapterFetch, takeChapterSeed } from '#lib/chapterSeed.ts';
 import type { EntryGenerator, PageLoad } from './$types';
 
 // The Modern English edition at its own address. It used to exist only as
@@ -23,14 +23,14 @@ export const trailingSlash = 'always';
 export const entries: EntryGenerator = async () => chapterEntries(await listBooks(MODERN_EDITION));
 
 export const load: PageLoad = async ({ params, url, fetch }) => {
-	// A retired duplicate ($lib/retiredBooks): the same lesson in its successor's
+	// A retired duplicate (#lib/retiredBooks): the same lesson in its successor's
 	// ORIGINAL edition, in one hop (the successor has no Modern edition),
 	// keeping plan context but not ?p=.
 	const moved = retiredChapterHref(params.slug, Number(params.order), building ? '' : url.search);
 	if (moved) redirect(308, localizeHref(moved));
 	const order = Number(params.order);
 	// Hydrating, from the page's own seed and prose, as the original route does
-	// ($lib/chapterSeed) — the build reads the chapter without inlining it.
+	// (#lib/chapterSeed) — the build reads the chapter without inlining it.
 	const seeded = takeChapterSeed(url.pathname);
 	if (seeded) return { chapter: seeded.data, slug: params.slug, language: MODERN_EDITION, edition: 'modern' as const, tableQ: null };
 	try {

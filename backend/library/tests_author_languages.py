@@ -5,7 +5,7 @@ nothing of the writer's own (frontend `hasOwnContent`), and the sitemap lists
 only the rest. The hreflang set has to match, or every indexed author page
 points crawlers at noindexed siblings. So a language counts when it has a bio,
 or at least two published books and sermons (2026-12-18: one work alone is a
-thin page, `$lib/thinPages`) — and nothing else.
+thin page, `#lib/thinPages`) — and nothing else.
 """
 
 from __future__ import annotations

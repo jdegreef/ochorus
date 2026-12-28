@@ -1,33 +1,34 @@
 <script lang="ts" module>
-	import { scrollEdges } from '$lib/actions/scrollEdges';
-	import { ARTICLE_KINDS } from '$lib/articleIndex';
-	import { urlFilters } from '$lib/urlFilters.svelte';
+	import type { ReadonlyURL } from '$app/state';
+	import { scrollEdges } from '#lib/actions/scrollEdges.ts';
+	import { ARTICLE_KINDS } from '#lib/articleIndex.ts';
+	import { urlFilters } from '#lib/urlFilters.svelte.ts';
 
 	/**
 	 * The article shelf's URL-backed filters — the text query and the kind. One
 	 * setup for the index and the topic shelves, called in the PAGE (not here)
 	 * so the page can step its secondary sections aside while the reader
 	 * filters. Like `urlFilters`, call it during component setup; `url` is read
-	 * lazily (`() => $page.url`) for the reason `urlFilters` gives.
+	 * lazily (`() => page.url`) for the reason `urlFilters` gives.
 	 */
-	export function articleFilters(url: () => URL) {
+	export function articleFilters(url: () => ReadonlyURL) {
 		return urlFilters({ defaults: { q: '', kind: '' }, allowed: { kind: ARTICLE_KINDS }, url });
 	}
 	export type ArticleFilters = ReturnType<typeof articleFilters>;
 </script>
 
 <script lang="ts">
-	import { localizeHref } from '$lib/href';
+	import { localizeHref } from '#lib/href.ts';
 	import { onMount } from 'svelte';
-	import type { ArticleSummary } from '$lib/library-public';
-	import ArticleCard from '$lib/components/ArticleCard.svelte';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import EmptyState from '$lib/components/EmptyState.svelte';
-	import FilterSheet from '$lib/components/FilterSheet.svelte';
-	import SheetChoices from '$lib/components/SheetChoices.svelte';
-	import FilterSummary from '$lib/components/FilterSummary.svelte';
-	import ShowMore from '$lib/components/ShowMore.svelte';
-	import { pager } from '$lib/paging.svelte';
+	import type { ArticleSummary } from '#lib/library-public.ts';
+	import ArticleCard from '#lib/components/ArticleCard.svelte';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import EmptyState from '#lib/components/EmptyState.svelte';
+	import FilterSheet from '#lib/components/FilterSheet.svelte';
+	import SheetChoices from '#lib/components/SheetChoices.svelte';
+	import FilterSummary from '#lib/components/FilterSummary.svelte';
+	import ShowMore from '#lib/components/ShowMore.svelte';
+	import { pager } from '#lib/paging.svelte.ts';
 	import {
 		ARTICLE_SORTS,
 		isGuide,
@@ -37,12 +38,12 @@
 		topicCounts,
 		type ArticleKind,
 		type ArticleSort
-	} from '$lib/articleIndex';
-	import { articleHasTopic } from '$lib/articleTopics';
-	import { queryChip, type FilterChip } from '$lib/filterChips';
-	import { readJSON, writeJSON } from '$lib/persisted';
-	import { readingTime } from '$lib/reading';
-	import { i18n } from '$lib/i18n.svelte';
+	} from '#lib/articleIndex.ts';
+	import { articleHasTopic } from '#lib/articleTopics.ts';
+	import { queryChip, type FilterChip } from '#lib/filterChips.ts';
+	import { readJSON, writeJSON } from '#lib/persisted.ts';
+	import { readingTime } from '#lib/reading.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	const t = i18n.t;
 
@@ -158,7 +159,7 @@
 		() => `${activeTopic}|${filters.values.kind}|${filters.values.q}|${sort}`,
 		() => pageSize
 	);
-	export const pages = paged; // for the route's snapshot ($lib/paging)
+	export const pages = paged; // for the route's snapshot (#lib/paging)
 </script>
 
 <!-- The Questions / Book guides switch — inline from sm, and in the phone

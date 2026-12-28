@@ -1,14 +1,14 @@
 <script lang="ts">
-	import QuillLoader from '$lib/components/QuillLoader.svelte';
-	import { assetSrcset, assetUrl } from '$lib/assetUrl';
-	import ForPromo from '$lib/components/ForPromo.svelte';
-	import { searchFor } from '$lib/forPromos';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import Icon from '$lib/components/Icon.svelte';
-	import { coverThumbSrcset } from '$lib/coverArt';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import SermonMonogram from '$lib/components/SermonMonogram.svelte';
+	import QuillLoader from '#lib/components/QuillLoader.svelte';
+	import { assetSrcset, assetUrl } from '#lib/assetUrl.ts';
+	import ForPromo from '#lib/components/ForPromo.svelte';
+	import { searchFor } from '#lib/forPromos.ts';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import Icon from '#lib/components/Icon.svelte';
+	import { coverThumbSrcset } from '#lib/coverArt.ts';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import SermonMonogram from '#lib/components/SermonMonogram.svelte';
 	import { onMount } from 'svelte';
 	import {
 		search,
@@ -24,14 +24,14 @@
 		type SearchType,
 		type TopicSummary,
 		SEARCH_MAX_CHARS
-	} from '$lib/library-public';
-	import { getLang, lang } from '$lib/lang.svelte';
-	import { hrefInLocale } from '$lib/editionHref';
-	import { minQueryLength } from '$lib/searchHits';
-	import { i18n, tIn } from '$lib/i18n.svelte';
-	import { apiFetch } from '$lib/api';
-	import { readJSON, writeJSON } from '$lib/persisted';
-	import { readSearchState, searchStateKey, writeSearchState } from '$lib/searchState';
+	} from '#lib/library-public.ts';
+	import { getLang, lang } from '#lib/lang.svelte.ts';
+	import { hrefInLocale } from '#lib/editionHref.ts';
+	import { minQueryLength } from '#lib/searchHits.ts';
+	import { i18n, tIn } from '#lib/i18n.svelte.ts';
+	import { apiFetch } from '#lib/api.ts';
+	import { readJSON, writeJSON } from '#lib/persisted.ts';
+	import { readSearchState, searchStateKey, writeSearchState } from '#lib/searchState.ts';
 	import {
 		GROUP_ORDER,
 		facetGroups,
@@ -44,22 +44,22 @@
 		totalFor as totalForOf,
 		type ResultGroup,
 		type ResultRow
-	} from '$lib/searchResults';
-	import type { ScriptureResult } from '$lib/scripture.svelte';
-	import { hasServerMarks, snippetParts } from '$lib/highlight';
-	import { tabStrip } from '$lib/actions/tabStrip';
-	import { jumpToSection } from '$lib/scrollSpy.svelte';
-	import { localizeHref } from '$lib/href';
-	import { SITE_URL } from '$lib/config';
-	import { hreflangAll } from '$lib/seo';
-	import Seo from '$lib/components/Seo.svelte';
+	} from '#lib/searchResults.ts';
+	import type { ScriptureResult } from '#lib/scripture.svelte.ts';
+	import { hasServerMarks, snippetParts } from '#lib/highlight.ts';
+	import { tabStrip } from '#lib/actions/tabStrip.ts';
+	import { jumpToSection } from '#lib/scrollSpy.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { hreflangAll } from '#lib/seo.ts';
+	import Seo from '#lib/components/Seo.svelte';
 	import { beforeNavigate, goto } from '$app/navigation';
-	import { page } from '$app/stores';
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import GroupHeading from '$lib/components/GroupHeading.svelte';
-	import { churchCalendar } from '$lib/churchCalendar.svelte';
-	import { seasonSearchKey, seasonTerms } from '$lib/seasonSearch';
-	import { takeSearchFocus } from '$lib/searchKeyboard';
+	import { page } from '$app/state';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import GroupHeading from '#lib/components/GroupHeading.svelte';
+	import { churchCalendar } from '#lib/churchCalendar.svelte.ts';
+	import { seasonSearchKey, seasonTerms } from '#lib/seasonSearch.ts';
+	import { takeSearchFocus } from '#lib/searchKeyboard.ts';
 
 	const t = i18n.t;
 
@@ -131,7 +131,7 @@
 
 
 	// The type chip's wording and the query ride in, so the shaping itself stays
-	// a pure function of the hit — see $lib/searchResults.
+	// a pure function of the hit — see #lib/searchResults.
 	// Spelled out rather than derived from the type name: a key built by string
 	// surgery type-checks against nothing and would fail silently the first time
 	// a type's chip doesn't follow the pattern.
@@ -530,7 +530,7 @@
 	/**
 	 * Mirror the query into ?q= so a search is linkable, survives a reload, and
 	 * comes back intact when the reader returns with Back after opening a result.
-	 * replaceState (not push) so typing doesn't bury their history; keepFocus so
+	 * replace (not push) so typing doesn't bury their history; keepFocus so
 	 * the caret stays in the box mid-word.
 	 */
 	function syncUrl(term: string, type = typeFilter, sort: SearchSort = sortMode) {
@@ -538,10 +538,9 @@
 		const next = searchStateKey(state);
 		if (next === urlState) return;
 		urlState = next;
-		goto(writeSearchState(new URL($page.url), state), {
-			replaceState: true,
-			keepFocus: true,
-			noScroll: true
+		goto(writeSearchState(page.url, state), {
+			replace: true,
+			reset: false
 		});
 	}
 
@@ -610,7 +609,7 @@
 	// a destroy-time cleanup is too late, since the timer fires first.
 	// Our own ?q= writes keep the same path, so they must not cancel the search.
 	beforeNavigate(({ to }) => {
-		if (to && to.url.pathname !== $page.url.pathname) {
+		if (to && to.url.pathname !== page.url.pathname) {
 			clearTimeout(timer);
 			// Opening a result (or any departure to a real page) means this search
 			// was useful — remember it for the empty-state shortcuts.
@@ -623,7 +622,7 @@
 	// The urlState guard is what stops a loop — syncUrl sets it before writing the
 	// URL, so the effect our own write triggers falls straight through.
 	$effect(() => {
-		const state = readSearchState($page.url.searchParams);
+		const state = readSearchState(page.url.searchParams);
 		const next = searchStateKey(state);
 		if (next === urlState) return;
 		urlState = next;
@@ -662,7 +661,7 @@
 	// What other readers search most (aggregate, server-side). Empty when the
 	// log is too sparse — the section simply doesn't render.
 	let popular = $state<string[]>([]);
-	// What the church year puts first ($lib/seasonSearch): read on mount, as
+	// What the church year puts first (#lib/seasonSearch): read on mount, as
 	// the page is prerendered on the build's own day.
 	let season = $state<string[]>([]);
 
@@ -688,7 +687,7 @@
 		// After a frame, not during mount: SvelteKit moves focus itself once
 		// navigation settles, and a focus() call in the same tick is simply undone.
 		// The exception is a phone reader who tapped the header's search button to
-		// type: the tap opened the keyboard ($lib/searchKeyboard), and the box
+		// type: the tap opened the keyboard (#lib/searchKeyboard), and the box
 		// takes it over, with anything typed on the way.
 		const typed = input && takeSearchFocus(input);
 		if (typed && !q.trim()) {

@@ -12,10 +12,10 @@
 	 * site style, language, sign-in).
 	 */
 	import Icon from './Icon.svelte';
-	import { primaryNav } from '$lib/contentNav';
-	import { lang } from '$lib/lang.svelte';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
+	import { primaryNav } from '#lib/contentNav.ts';
+	import { lang } from '#lib/lang.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	/** Called as a link is followed, so the group can close itself. */
 	let { onpick }: { onpick: () => void } = $props();

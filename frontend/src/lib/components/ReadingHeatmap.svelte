@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { i18n } from '$lib/i18n.svelte';
-	import { buildHeatmap } from '$lib/heatmap';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { buildHeatmap } from '#lib/heatmap.ts';
 
 	// Pure/prop-driven: `days` is the activity log, `today` the reader's local
 	// date, `locale` for month/weekday names. A read day's shade is the streak

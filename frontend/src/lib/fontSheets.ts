@@ -1,4 +1,4 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import type { ReaderFont } from './readerPrefs.svelte';
 import amFonts from './fonts-am.css?url';
 import cjkSheets from './cjkFontSheets';
@@ -26,7 +26,7 @@ export const SCRIPT_FONTS: Readonly<Record<string, string>> = {
 	am: amFonts,
 	ru: ruFonts,
 	// Korean, Japanese, Chinese — absent from the app's build, which downloads
-	// those faces on demand ($lib/cjkFontSheets, $lib/cjkFonts).
+	// those faces on demand (#lib/cjkFontSheets, #lib/cjkFonts).
 	...cjkSheets
 };
 
@@ -69,7 +69,7 @@ export function linkSheet(href: string): void {
  *  is Chinese, Japanese or Korean: a pack is ~12 MB, too much to fetch for a
  *  cover or a name in a script the reader does not read, so that text draws
  *  in the phone's own CJK font, unless the pack is already on the phone for
- *  the reader's own use ($lib/cjkFonts). */
+ *  the reader's own use (#lib/cjkFonts). */
 export function linkScriptFonts(language: string): void {
 	const href = SCRIPT_FONTS[language];
 	if (href) linkSheet(href);

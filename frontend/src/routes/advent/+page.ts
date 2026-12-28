@@ -1,9 +1,9 @@
-import { ADVENT_BOOKS, ADVENT_PLAN, ADVENT_SCRIPTURE_PLAN, ADVENT_SERMONS } from '$lib/advent';
-import { getPlan, listBooks, listPlans, listSermons } from '$lib/library-public';
-import { loadShelf } from '$lib/loadShelf';
+import { ADVENT_BOOKS, ADVENT_PLAN, ADVENT_SCRIPTURE_PLAN, ADVENT_SERMONS } from '#lib/advent.ts';
+import { getPlan, listBooks, listPlans, listSermons } from '#lib/library-public.ts';
+import { loadShelf } from '#lib/loadShelf.ts';
 import type { PageLoad } from './$types';
 
-// The Advent hub ($lib/advent): the season's plan, then books and sermons for
+// The Advent hub (#lib/advent): the season's plan, then books and sermons for
 // it. English-only, like /quotes — the plan reads books that exist only in
 // English. Prerenders to /advent/index.html, so its links carry the slash.
 export const prerender = true;

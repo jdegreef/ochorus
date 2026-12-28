@@ -185,7 +185,7 @@ const SLICED = {
 	}
 };
 // The other non-Latin scripts' faces, and the reader's, moved out of app.css too
-// (each sheet is linked only where it is drawn; see $lib/fontSheets.ts) — but
+// (each sheet is linked only where it is drawn; see #lib/fontSheets.ts) — but
 // they are a few KB, not Korean's 124 slices a weight, so their imports join
 // app.css's below rather than taking Korean's separate path. fonts-reader.css
 // counts because Libre Baskerville's 700 (a cover family's bold) lives there.

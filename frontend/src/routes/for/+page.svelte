@@ -1,12 +1,12 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
-	import CoverStrip from '$lib/components/CoverStrip.svelte';
-	import Emblem from '$lib/components/Emblem.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import { assetSrcset, assetUrl } from '$lib/assetUrl';
-	import { SITE_URL } from '$lib/config';
-	import { FOR_CHROME } from '$lib/forChrome';
-	import { FOR_BANDS } from '$lib/forIndex';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import CoverStrip from '#lib/components/CoverStrip.svelte';
+	import Emblem from '#lib/components/Emblem.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import { assetSrcset, assetUrl } from '#lib/assetUrl.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { FOR_CHROME } from '#lib/forChrome.ts';
+	import { FOR_BANDS } from '#lib/forIndex.ts';
 	import {
 		FOR_EYEBROW,
 		FOR_FOOTER,
@@ -17,24 +17,24 @@
 		forLabel,
 		forLocale,
 		forPath
-	} from '$lib/forLinks';
-	import { FOR_META, forIndexCard, forPhrase, forTagline } from '$lib/forMeta';
-	import { localizeHref } from '$lib/href';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import { i18n } from '$lib/i18n.svelte';
-	import { lang } from '$lib/lang.svelte';
-	import { toBookTile } from '$lib/library-public';
-	import { LIVE_LOCALES } from '$lib/live-locales.generated';
-	import { track } from '$lib/analytics';
-	import { GOAL_SECTION, PICKER_GOALS, pickerHref, type ForGoal } from '$lib/forPicker';
-	import { FOR_EVENT } from '$lib/forSections';
-	import { collectionPage, hreflangFor } from '$lib/seo';
+	} from '#lib/forLinks.ts';
+	import { FOR_META, forIndexCard, forPhrase, forTagline } from '#lib/forMeta.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { lang } from '#lib/lang.svelte.ts';
+	import { toBookTile } from '#lib/library-public.ts';
+	import { LIVE_LOCALES } from '#lib/live-locales.generated.ts';
+	import { track } from '#lib/analytics.ts';
+	import { GOAL_SECTION, PICKER_GOALS, pickerHref, type ForGoal } from '#lib/forPicker.ts';
+	import { FOR_EVENT } from '#lib/forSections.ts';
+	import { collectionPage, hreflangFor } from '#lib/seo.ts';
 	import type { PageData } from './$types';
 
 	/**
 	 * Who Ochorus is for: one card per "Ochorus for …" page, each in its
 	 * group's accent and emblem (FOR_META), sorted into three bands
-	 * ($lib/forIndex) so a pastor and a teacher each find their row without
+	 * (#lib/forIndex.ts) so a pastor and a teacher each find their row without
 	 * reading all eighteen. In English and French, like the pages it lists.
 	 *
 	 * The hero is a photograph of readers in Uganda (the About page's) beside
@@ -42,7 +42,7 @@
 	 * shelf and says what its page holds; the page closes on the printed books
 	 * given away in East Africa. Above the cards, two lists do the sorting for
 	 * a visitor who would rather not read at all: who they read with, then what
-	 * they want to do — one link to that page's section ($lib/forPicker).
+	 * they want to do — one link to that page's section (#lib/forPicker.ts).
 	 */
 	let { data }: { data: PageData } = $props();
 	const t = i18n.t;

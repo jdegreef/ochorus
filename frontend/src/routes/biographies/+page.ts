@@ -1,7 +1,7 @@
-import { listAuthors, listHubs, type BookSummary, type Hub } from '$lib/library-public';
-import { loadShelf } from '$lib/loadShelf';
-import { listShelfBooks } from '$lib/shelfPack';
-import { getLang } from '$lib/lang.svelte';
+import { listAuthors, listHubs, type BookSummary, type Hub } from '#lib/library-public.ts';
+import { loadShelf } from '#lib/loadShelf.ts';
+import { listShelfBooks } from '#lib/shelfPack.ts';
+import { getLang } from '#lib/lang.svelte.ts';
 import type { PageLoad } from './$types';
 
 // This page is prerendered per locale, baking whatever bios the API returns for

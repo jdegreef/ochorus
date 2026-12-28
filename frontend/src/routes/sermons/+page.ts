@@ -174,11 +174,11 @@
 // #1213). Rebuilds the localized /sw/sermons and /lg/sermons shelves.
 // prerender refresh 2026-08-21: the-joy-of-the-lord.pt (job #775, PR #1008)
 // prerender refresh 2026-08-20: himself.hi (job #700, PR #1004)
-import { listSermonQuotes, type SavedQuote } from '$lib/library-public';
-import { listShelfSermons } from '$lib/shelfPack';
-import { shelfVerse } from '$lib/shelfVerse';
-import { loadShelf } from '$lib/loadShelf';
-import { getLang } from '$lib/lang.svelte';
+import { listSermonQuotes, type SavedQuote } from '#lib/library-public.ts';
+import { listShelfSermons } from '#lib/shelfPack.ts';
+import { shelfVerse } from '#lib/shelfVerse.ts';
+import { loadShelf } from '#lib/loadShelf.ts';
+import { getLang } from '#lib/lang.svelte.ts';
 import type { PageLoad } from './$types';
 
 /**

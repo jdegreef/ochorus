@@ -4,15 +4,15 @@
 	// Rendered once at the top of the root layout.
 	// Hidden but present in the DOM so same-document <use href="#…"> resolves.
 	import { onMount } from 'svelte';
-	import { BOOK_CLIP_ID, LOCKUP_SYMBOL, MARK_SYMBOL_ID, QUILL_CLIP_ID } from '$lib/brand/lockup';
-	import { MARK_H, MARK_W } from '$lib/brand/boldCut.js';
+	import { BOOK_CLIP_ID, LOCKUP_SYMBOL, MARK_SYMBOL_ID, QUILL_CLIP_ID } from '#lib/brand/lockup.ts';
+	import { MARK_H, MARK_W } from '#lib/brand/boldCut.js';
 
-	// The bare mark's paths arrive after mount (see $lib/brand/markSymbol). Its
+	// The bare mark's paths arrive after mount (see #lib/brand/markSymbol). Its
 	// <symbol> is always in the markup, empty until then: the prerender checks
 	// every href="#id" (BrandGlyph's <use>) against the page's ids.
 	let markPaths = $state('');
 	onMount(() => {
-		import('$lib/brand/markSymbol').then((m) => (markPaths = m.MARK_PATHS));
+		import('#lib/brand/markSymbol.ts').then((m) => (markPaths = m.MARK_PATHS));
 	});
 </script>
 

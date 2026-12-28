@@ -88,7 +88,7 @@ describe('withTrailingSlash', () => {
  *
  * Skipped when there is no build/ — `npm run test` is run without one locally.
  */
-import { locales } from '$lib/paraglide/runtime';
+import { locales } from '#lib/paraglide/runtime.js';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 
@@ -114,7 +114,7 @@ const LOCALE_PREFIX = locales.filter((l) => l !== 'en').join('|');
 // Every slashed route shape, not just the five detail sections: series, eras,
 // articles, quotes and scripture pages (and the slashed index pages) link to a
 // 404 now that the host has no 200 catch-all, so a bare link to one is as much
-// a bug as a bare book link. Mirrors isSlashedPath ($lib/canonicalRedirect).
+// a bug as a bare book link. Mirrors isSlashedPath (#lib/canonicalRedirect).
 const BARE_DETAIL = new RegExp(
 	`href="(?:/(?:${LOCALE_PREFIX}))?/(?:` +
 		`(?:books|authors|topics|sermons|plans|series|articles|quotes|scripture|biographies/era)/[^"/.?#]+(?:/[^"/.?#]+){0,2}` +

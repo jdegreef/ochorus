@@ -10,12 +10,12 @@
  *
  * Nothing caught that, because each half is individually correct: the sitemap
  * enumerates content from the API, and prerendering discovers localized pages
- * by CRAWLING links (only 8 paths per locale are seeded; see svelte.config.js).
+ * by CRAWLING links (only 8 paths per locale are seeded; see kit.config.js).
  * The gap between them is invisible until Search Console reports it weeks later.
  * It has bitten twice:
  *
  *   * /pt and /ar shipped with no prerendered pages at all — navigable, in the
- *     sitemap, serving the shell to crawlers (the note in svelte.config.js).
+ *     sitemap, serving the shell to crawlers (the note in kit.config.js).
  *   * 49 URLs — every localized `biographies/era/<id>`, and the localized pages
  *     of 8 writers with no published works — because /biographies paginates
  *     client-side at 24 and its era links sit behind a client-side sort state.

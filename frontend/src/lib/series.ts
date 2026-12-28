@@ -1,6 +1,6 @@
-import * as m from '$lib/paraglide/messages.js';
-import { UNNUMBERED_SERIES, volumeNumeral } from '$lib/coverStyles';
-import { resumeOrderOf } from '$lib/reading-schema';
+import * as m from '#lib/paraglide/messages.js';
+import { UNNUMBERED_SERIES, volumeNumeral } from '#lib/coverStyles.ts';
+import { resumeOrderOf } from '#lib/reading-schema.ts';
 import type {
 	BookSeriesLine,
 	BookSummary,
@@ -9,10 +9,10 @@ import type {
 	SeriesAudience,
 	SeriesFor,
 	SeriesSummary
-} from '$lib/library-public';
-import { toBookTile } from '$lib/library-public';
-import { contentLang } from '$lib/reading';
-import { i18n } from '$lib/i18n.svelte';
+} from '#lib/library-public.ts';
+import { toBookTile } from '#lib/library-public.ts';
+import { contentLang } from '#lib/reading.ts';
+import { i18n } from '#lib/i18n.svelte.ts';
 
 /**
  * The book page's one-line series label: "Book 2 of 6 in Rooted" for an
@@ -106,7 +106,7 @@ export function cardSeriesLine(book: Pick<CoverBook, 'series' | 'language'>): st
 	return book.series ? seriesLabel(book.series, contentLang(book.language)) : '';
 }
 
-/** What a reader already has of a book, as `$lib/progress` records it. */
+/** What a reader already has of a book, as `#lib/progress` records it. */
 export interface BookProgress {
 	started: boolean;
 	finished: boolean;

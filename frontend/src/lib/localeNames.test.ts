@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { locales } from '$lib/paraglide/runtime';
-import { LIVE_LOCALES, LIVE_LOCALE_NAMES } from '$lib/live-locales.generated';
+import { locales } from '#lib/paraglide/runtime.js';
+import { LIVE_LOCALES, LIVE_LOCALE_NAMES } from '#lib/live-locales.generated.ts';
 import { LOCALE_NAMES, languageNameIn, localeName } from './lang.svelte';
 
 /**

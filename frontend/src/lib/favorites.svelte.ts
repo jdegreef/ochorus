@@ -1,4 +1,4 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { writeJSON } from './persisted';
 import { FAVORITES_KEY as KEY } from './reading-schema';
 import { readingSync } from './readingSync';

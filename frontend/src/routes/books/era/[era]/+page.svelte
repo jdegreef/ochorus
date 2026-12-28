@@ -1,8 +1,8 @@
 <script lang="ts">
-	import BookHubPage from '$lib/components/BookHubPage.svelte';
-	import { bookEraPath, bookTraditionPath } from '$lib/bookHubs';
-	import { eraById } from '$lib/eras';
-	import { i18n } from '$lib/i18n.svelte';
+	import BookHubPage from '#lib/components/BookHubPage.svelte';
+	import { bookEraPath, bookTraditionPath } from '#lib/bookHubs.ts';
+	import { eraById } from '#lib/eras.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	let { data } = $props();
 	const t = i18n.t;

@@ -1,7 +1,7 @@
-import { getArticle, listArticles } from '$lib/library-public';
-import { getLang } from '$lib/lang.svelte';
-import { articleExtras } from '$lib/articleExtras';
-import { ApiError } from '$lib/api';
+import { getArticle, listArticles } from '#lib/library-public.ts';
+import { getLang } from '#lib/lang.svelte.ts';
+import { articleExtras } from '#lib/articleExtras.ts';
+import { ApiError } from '#lib/api.ts';
 import { error } from '@sveltejs/kit';
 import type { EntryGenerator, PageLoad } from './$types';
 

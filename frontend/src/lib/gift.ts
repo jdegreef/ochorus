@@ -6,7 +6,7 @@
  * name and their note — rides in the URL's FRAGMENT (`/gift#g=<payload>`):
  *
  *   * a fragment is never sent to a server, so a note never lands in Render's
- *     access logs or the API; Sentry drops the hash ($lib/sentryScrub); and the
+ *     access logs or the API; Sentry drops the hash (#lib/sentryScrub); and the
  *     landing page takes it off the address bar as soon as it is read, before
  *     Plausible's script (which reports `location.href`, fragment and all)
  *     sends anything. The gift's share menu is WhatsApp + email only — never

@@ -12,7 +12,7 @@
  * overlay (CommandPalette, ScripturePopover, the reader note editor) consistent
  * instead of each re-solving keyboard access — or, as several did, not at all.
  */
-import { onBack } from '$lib/platform';
+import { onBack } from '#lib/platform/index.ts';
 
 const FOCUSABLE =
 	'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
@@ -69,7 +69,7 @@ export function focusTrap(node: HTMLElement, options: FocusTrapOptions = {}) {
 
 	node.addEventListener('keydown', onKeydown);
 	// In the phone app, Android's Back closes the overlay the way Escape does
-	// ($lib/platform `onBack`) — wherever focus happens to be.
+	// (#lib/platform `onBack`) — wherever focus happens to be.
 	const offBack = onBack(() => opts.onEscape?.());
 
 	return {

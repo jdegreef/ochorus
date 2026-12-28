@@ -23,24 +23,24 @@
  * prose in the app was running the slow version.
  */
 import { onMount, untrack } from 'svelte';
-import { marks, type Segment } from '$lib/marks.svelte';
-import { removeMarkUndoable, clearNoteUndoable } from '$lib/undoable';
-import { renderMarks } from '$lib/rangeMarks';
-import { findQueryHits } from '$lib/searchHits';
-import { listen } from '$lib/listen.svelte';
-import { define } from '$lib/define.svelte';
-import { scripture } from '$lib/scripture.svelte';
-import { isUnmodifiedPrimaryClick } from '$lib/plainClick';
-import { spokenText, blankFootnoteMarkers } from '$lib/listenText';
-import { shouldFollow } from '$lib/listenFollow';
-import { saveScrollAnchor } from '$lib/progress';
-import { contentLang, HEADER_OFFSET, prefersReducedMotion, scrollBehavior } from '$lib/reading';
-import { DEFAULT_HIGHLIGHT, workKey, type WorkKind } from '$lib/reading-schema';
-import { auth } from '$lib/auth.svelte';
-import { accountHref } from '$lib/accountNav';
-import { withSource } from '$lib/signupSource';
-import { signupNudge } from '$lib/signupNudge.svelte';
-import { lastMilestone, milestoneFor, milestonesDone, recordMilestone } from '$lib/highlightMilestone';
+import { marks, type Segment } from '#lib/marks.svelte.ts';
+import { removeMarkUndoable, clearNoteUndoable } from '#lib/undoable.ts';
+import { renderMarks } from '#lib/rangeMarks.ts';
+import { findQueryHits } from '#lib/searchHits.ts';
+import { listen } from '#lib/listen.svelte.ts';
+import { define } from '#lib/define.svelte.ts';
+import { scripture } from '#lib/scripture.svelte.ts';
+import { isUnmodifiedPrimaryClick } from '#lib/plainClick.ts';
+import { spokenText, blankFootnoteMarkers } from '#lib/listenText.ts';
+import { shouldFollow } from '#lib/listenFollow.ts';
+import { saveScrollAnchor } from '#lib/progress.ts';
+import { contentLang, HEADER_OFFSET, prefersReducedMotion, scrollBehavior } from '#lib/reading.ts';
+import { DEFAULT_HIGHLIGHT, workKey, type WorkKind } from '#lib/reading-schema.ts';
+import { auth } from '#lib/auth.svelte.ts';
+import { accountHref } from '#lib/accountNav.ts';
+import { withSource } from '#lib/signupSource.ts';
+import { signupNudge } from '#lib/signupNudge.svelte.ts';
+import { lastMilestone, milestoneFor, milestonesDone, recordMilestone } from '#lib/highlightMilestone.ts';
 
 /** How long read-along leaves the page alone after a hand-scroll. */
 const FOLLOW_YIELD_MS = 3000;
@@ -96,7 +96,7 @@ export interface ReaderTextOptions {
 	cite: () => Cite;
 	/**
 	 * What the reader searched for to get here, so their match can be marked.
-	 * Passed in rather than read off the URL: store auto-subscription (`$page`)
+	 * Passed in rather than read off the URL: store auto-subscription (`page`)
 	 * is a .svelte-file compiler feature and this is a rune module, and keeping
 	 * the URL out of here leaves the decisions testable without a router.
 	 */
@@ -451,7 +451,7 @@ export function createReaderText(options: ReaderTextOptions): ReaderText {
 /**
  * Signed out, at the 3rd, 10th and 25th highlight on this device: say how many
  * there are now, and that the Notebook (an account) keeps them. Each milestone
- * once per device ($lib/highlightMilestone); nothing is counted once all three
+ * once per device (#lib/highlightMilestone); nothing is counted once all three
  * have been shown.
  */
 function nudgeHighlightMilestone(): void {

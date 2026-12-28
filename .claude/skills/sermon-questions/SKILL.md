@@ -226,7 +226,7 @@ Books had NO Q&A field. The plumbing PR (mirrors sermon #2330) added:
   (hand-rolled JSON-LD). Made editorial `book.qa` the preferred tier with the
   derived set as fallback (`editorialQa.length >= 2 ? editorialQa : derivedFaq`),
   routed JSON-LD through the shared `faqPage()`, and extracted a shared
-  **`$lib/components/QandA.svelte`** (visible `<dl>`; page owns the JSON-LD).
+  **`#lib/components/QandA.svelte`** (visible `<dl>`; page owns the JSON-LD).
   Map stored `{question,answer}` → `{q,a}` for `faqPage()`, as the sermon page
   does. TS type: add `qa?` to `BookDetail` in `library-public.ts`.
 - **Shape test:** `BookQaShapeTests` in `tests_fixture.py` mirrors
@@ -247,7 +247,7 @@ Verify additive (`git diff --numstat` → N insertions, **0** deletions).
 **Browser verification needs a BUILT preview, not `npm run dev`.** The dev CSP
 `connect-src` has no localhost, so a book page that fetches
 `http://localhost:8000` fails with "Something went wrong" in dev. The localhost
-allowance is added only for a build, by `svelte.config.js` `directivesForThisBuild()`
+allowance is added only for a build, by `kit.config.js` `directivesForThisBuild()`
 reading **`process.env.PUBLIC_API_BASE_URL`** (from the shell env, NOT `.env`).
 So: `PUBLIC_API_BASE_URL=http://localhost:8000 npm run build && … preview`.
 **Never add localhost to `csp.config.js`** — `csp.test.ts` forbids `http://` and

@@ -1,6 +1,6 @@
 import { describe, it, expect, vi, afterEach } from 'vitest';
 
-// Listen is switched off site-wide (`$lib/listenFlag`); these tests keep the
+// Listen is switched off site-wide (`#lib/listenFlag`); these tests keep the
 // engine itself working so turning it back on is one line.
 vi.mock('./listenFlag', () => ({ LISTEN_ENABLED: true }));
 

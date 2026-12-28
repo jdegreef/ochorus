@@ -3,7 +3,7 @@
  * Regenerates src/lib/feast-verses/<locale>.json (and src/lib/shelf-verses/,
  * the shelves' epigraphs: SHELF_PASSAGES below): the verse the home hero
  * shows on each holy day (Christmas Eve, Christmas, the New Year, Epiphany,
- * Good Friday, Easter, Pentecost; $lib/holyDays), VERBATIM from each locale's
+ * Good Friday, Easter, Pentecost; #lib/holyDays), VERBATIM from each locale's
  * own Bible — the same Bibles, and the same small clean-ups, as the footer
  * blessings (scripts/fetch-benedictions.mjs, whose notes apply here too).
  * One file per locale, loaded only on a holy day, so no page carries them.
@@ -18,7 +18,7 @@ import { gunzipSync } from 'node:zlib';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const OUT_DIR = join(HERE, '..', 'src', 'lib', 'feast-verses');
-/** The shelves' epigraphs ($lib/shelfVerse): same Bibles, a file of their own,
+/** The shelves' epigraphs (#lib/shelfVerse): same Bibles, a file of their own,
  *  so a shelf page never loads the holy days' verses or the reverse. */
 const SHELF_DIR = join(HERE, '..', 'src', 'lib', 'shelf-verses');
 const owbFile = (code) =>

@@ -12,7 +12,7 @@
  * 2. Motion the CSS cannot reach. A `behavior` passed to scrollTo /
  *    scrollBy / scrollIntoView overrides `scroll-behavior`, and the Web
  *    Animations API (`el.animate(...)`) ignores the kill switch. Those must ask
- *    `scrollBehavior()` / `prefersReducedMotion()` (`$lib/reading`) first.
+ *    `scrollBehavior()` / `prefersReducedMotion()` (`#lib/reading`) first.
  *
  * Admin is exempt: it is a tool, not a reading surface.
  */
@@ -55,7 +55,7 @@ describe('reduced motion', () => {
 		const offenders = files
 			.filter((f) => /behavior:\s*['"]smooth['"]/.test(f.text))
 			.map((f) => f.path);
-		// Use `behavior: scrollBehavior()` from $lib/reading instead.
+		// Use `behavior: scrollBehavior()` from #lib/reading instead.
 		expect(offenders).toEqual([]);
 	});
 

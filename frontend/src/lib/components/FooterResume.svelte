@@ -6,9 +6,9 @@
 	 * cover stack, which no page should pay for until a signed-in reader
 	 * scrolls near the footer with a book open.
 	 */
-	import WorkCard from '$lib/components/WorkCard.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import type { ResumeBook } from '$lib/resumeItems';
+	import WorkCard from '#lib/components/WorkCard.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import type { ResumeBook } from '#lib/resumeItems.ts';
 
 	let { item }: { item: ResumeBook } = $props();
 </script>

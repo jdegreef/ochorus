@@ -1,15 +1,15 @@
 <script lang="ts">
-	import type { HomeSermons, SermonTile } from '$lib/homeShelves';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import { lang } from '$lib/lang.svelte';
-	import { listen } from '$lib/listen.svelte';
-	import { contentLang, readingTime } from '$lib/reading';
-	import { LISTEN_PARAM } from '$lib/listenOnArrival';
-	import Icon from '$lib/components/Icon.svelte';
-	import Portrait from '$lib/components/Portrait.svelte';
-	import QuoteText from '$lib/components/QuoteText.svelte';
-	import SectionHeader from '$lib/components/SectionHeader.svelte';
+	import type { HomeSermons, SermonTile } from '#lib/homeShelves.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { lang } from '#lib/lang.svelte.ts';
+	import { listen } from '#lib/listen.svelte.ts';
+	import { contentLang, readingTime } from '#lib/reading.ts';
+	import { LISTEN_PARAM } from '#lib/listenOnArrival.ts';
+	import Icon from '#lib/components/Icon.svelte';
+	import Portrait from '#lib/components/Portrait.svelte';
+	import QuoteText from '#lib/components/QuoteText.svelte';
+	import SectionHeader from '#lib/components/SectionHeader.svelte';
 
 	/**
 	 * Sermons on the logged-out home (design review 2026-11, #24): the library's
@@ -17,10 +17,10 @@
 	 * rows under three tabs — the sermons page's "Start with these", "Under 10
 	 * min" and "Recent" — each with the preacher, the passage, the length, one
 	 * line of the "In brief", and Listen, which opens the sermon reading aloud
-	 * in the device's own voice (`?listen`, $lib/listenOnArrival).
+	 * in the device's own voice (`?listen`, #lib/listenOnArrival).
 	 *
 	 * Every label is the sermons page's own, already in every catalogue. The
-	 * picks come from the build's snapshot ($lib/homeShelves); none, and the
+	 * picks come from the build's snapshot (#lib/homeShelves); none, and the
 	 * section is not drawn.
 	 */
 	let { sermons }: { sermons: HomeSermons | undefined } = $props();

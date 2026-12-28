@@ -655,7 +655,7 @@ CURATED_PLANS = [
         ],
     ),
     (
-        # The /advent/ hub's plan (frontend $lib/advent.ts names its four weeks,
+        # The /advent/ hub's plan (frontend #lib/advent.ts names its four weeks,
         # so keep the days in sevens: waiting, the prophets, the incarnation,
         # the story). Four weeks, the longest Advent can be: begun on Advent
         # Sunday, the last days fall in Christmastide, where the Presentation
@@ -1004,7 +1004,7 @@ CURATED_PLANS = [
     # The seasons in Scripture (Open Word Bible, chapter order N+1 is chapter
     # N). Advent: 25 days, 1 December to Christmas Day — the promises, then the
     # birth on day 24 (Christmas Eve). The /advent/ hub offers it beside
-    # advent-with-the-classics ($lib/advent ADVENT_SCRIPTURE_PLAN).
+    # advent-with-the-classics (#lib/advent ADVENT_SCRIPTURE_PLAN).
     (
         "advent-in-scripture",
         "Advent in Scripture",

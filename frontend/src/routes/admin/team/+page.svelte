@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { adminResource } from '$lib/adminResource.svelte';
-	import type { AdminScope } from '$lib/adminAccess';
-	import { languageNames } from '$lib/adminHelp';
-	import { emailProblem, historyLanguages, memberLanguages, sharedLanguages, signInStatus } from '$lib/adminTeam';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import { localeName } from '$lib/lang.svelte';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import type { AdminScope } from '#lib/adminAccess.ts';
+	import { languageNames } from '#lib/adminHelp.ts';
+	import { emailProblem, historyLanguages, memberLanguages, sharedLanguages, signInStatus } from '#lib/adminTeam.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import { localeName } from '#lib/lang.svelte.ts';
 	import {
 		getAdminTeam,
 		grantAdminAccess,
@@ -12,7 +12,7 @@
 		type AdminTeam,
 		type TeamHistoryItem,
 		type TeamMember
-	} from '$lib/library-admin';
+	} from '#lib/library-admin.ts';
 
 	const res = adminResource(getAdminTeam, 'Something went wrong loading the team.');
 

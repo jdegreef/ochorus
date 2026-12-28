@@ -1,11 +1,11 @@
 /**
- * Each "Ochorus for …" group's identity beyond its footer link ($lib/forLinks):
+ * Each "Ochorus for …" group's identity beyond its footer link (#lib/forLinks):
  * the accent and emblem its page, its /for/ index card and its share card wear,
  * the label as it reads mid-sentence, and the one line under it on the index
  * and the share card.
  *
  * A module of its own for two readers that cannot afford more: the root layout
- * imports `$lib/forLinks` for the footer, so none of this rides there; and
+ * imports `#lib/forLinks` for the footer, so none of this rides there; and
  * `scripts/generate-for-og.mjs` reads it under plain Node, so it imports
  * nothing but a type (stripped). One key per FOR_LINKS slug (forCards.test.ts).
  *

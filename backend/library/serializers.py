@@ -337,7 +337,7 @@ def _published_rows(model, **filters):
 
 #: Works an author needs in a language with no biography of them there before
 #: that language's page is indexed and named in hreflang. The frontend twin is
-#: ``AUTHOR_MIN_WORKS`` in ``$lib/thinPages``: keep the two equal.
+#: ``AUTHOR_MIN_WORKS`` in ``#lib/thinPages``: keep the two equal.
 AUTHOR_MIN_WORKS = 2
 
 
@@ -873,7 +873,7 @@ class BookIndexSerializer(BookListSerializer):
     cover, chip or count. It used to fetch the whole shelf, and the prerender
     inlines every fetched response into the page, so /authors/ carried the
     389 KB books list to show titles (bug review 2026-11-22, #19). ``series``
-    stays because the Bible's books are told apart by it (``$lib/bible``).
+    stays because the Bible's books are told apart by it (``#lib/bible``).
     """
 
     chapter_count = None
@@ -891,7 +891,7 @@ class SermonPickSerializer(LocalizedMixin, serializers.ModelSerializer):
     """The slim sermon row behind "Sermon of the day" (``?fields=pick``).
 
     The daily pick is chosen in the browser, by the reader's local date, from
-    every sermon in the language (``$lib/dailySermon``), so the home page used
+    every sermon in the language (``#lib/dailySermon``), so the home page used
     to fetch the whole shelf, summaries and topics included: 430 KB of JSON
     for one card (bug review 2026-11-22, #18). The card draws only these.
     """
@@ -1856,7 +1856,7 @@ class AuthorDetailSerializer(LocalizedNameMixin, serializers.ModelSerializer):
                 langs.add(obj.original_language)
         # Without a bio there, a language counts once it has AUTHOR_MIN_WORKS
         # works: one work makes the page a name and a single card, which the
-        # frontend noindexes ($lib/thinPages authorIndexable), so hreflang must
+        # frontend noindexes (#lib/thinPages authorIndexable), so hreflang must
         # not name it either. ONE query for both kinds (UNION ALL, counted
         # here): the page is walked once per author per locale on every
         # prerender.

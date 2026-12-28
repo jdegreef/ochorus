@@ -1,4 +1,4 @@
-import type { IconName } from '$lib/components/Icon.svelte';
+import type { IconName } from '#lib/components/Icon.svelte';
 import { editionKind } from './edition';
 import { FOR_CHROME, languageName, listOf } from './forChrome';
 import type { ForLocale } from './forLinks';
@@ -33,7 +33,7 @@ import { LIVE_LOCALES } from './live-locales.generated';
  * catalogues: this is pitch copy the founder is still shaping, and putting it
  * into every catalogue before it settles would mean every edit lands many
  * times. So the copy lives here as content — English here, French in
- * $lib/forPagesFr, each written for what that language's library holds — the
+ * #lib/forPagesFr, each written for what that language's library holds — the
  * footer link to the /for/ hub renders for those readers only, and each page advertises the URLs
  * of the languages it is written in (sitemap, hreflang).
  *
@@ -67,7 +67,7 @@ export interface ForShelfSpec {
 }
 
 export interface ForPage {
-	/** The URL segment: /for/<slug>/ — one of `FOR_LINKS` ($lib/forLinks). */
+	/** The URL segment: /for/<slug>/ — one of `FOR_LINKS` (#lib/forLinks). */
 	slug: string;
 	title: string;
 	lead: string;
@@ -748,7 +748,7 @@ export const FOR_PAGES: ForPage[] = [
 		],
 		invite: {
 			text: 'New to the faith? Ochorus has free first books and a short daily reading plan for your first weeks, on any phone. No account needed.',
-			// The page written to the new believer themself ($lib/newFaith).
+			// The page written to the new believer themself (#lib/newFaith).
 			href: '/new'
 		},
 		questions: [

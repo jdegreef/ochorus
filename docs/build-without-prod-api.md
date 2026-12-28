@@ -43,8 +43,8 @@ URL SvelteKit stores each inlined response under all use it. A page whose
 inlined `fetch` was keyed `http://127.0.0.1:…` would miss its inlined data on
 hydration and fetch everything again from the live API. So only the network
 request moves: `handleFetch` passes the build's fetch chain
-(`$lib/buildFetch`, chapter batches included) a `fetch` that retargets
-API-origin URLs to the local origin (`$lib/buildApi.retarget`). `request.url`
+(`#lib/buildFetch`, chapter batches included) a `fetch` that retargets
+API-origin URLs to the local origin (`#lib/buildApi.retarget`). `request.url`
 keeps its production value.
 
 The backend runs with a **clean environment**: PATH, HOME, locale and temp

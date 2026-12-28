@@ -14,16 +14,16 @@
 
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { currentBook } from '$lib/currentBook.svelte';
-	import { planProgress } from '$lib/planProgress.svelte';
-	import { todaysPlan, type PlanToday } from '$lib/todaysPlan';
-	import { getLang } from '$lib/lang.svelte';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import * as m from '$lib/paraglide/messages.js';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import ProgressBar from '$lib/components/ProgressBar.svelte';
-	import ReadingNudge, { cardHold as nudgeHold } from '$lib/components/ReadingNudge.svelte';
+	import { currentBook } from '#lib/currentBook.svelte.ts';
+	import { planProgress } from '#lib/planProgress.svelte.ts';
+	import { todaysPlan, type PlanToday } from '#lib/todaysPlan.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import * as m from '#lib/paraglide/messages.js';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import ProgressBar from '#lib/components/ProgressBar.svelte';
+	import ReadingNudge, { cardHold as nudgeHold } from '#lib/components/ReadingNudge.svelte';
 
 	/**
 	 * "Continue reading" for a returning reader who is not signed in (design
@@ -34,11 +34,11 @@
 	 * way, its day beside it; with no plan, the reading streak takes that place
 	 * (`nudged`, so HomeMarketing does not draw it again below).
 	 *
-	 * The book is `$lib/currentBook.svelte`, the one the signed-in hero wears,
+	 * The book is `#lib/currentBook.svelte`, the one the signed-in hero wears,
 	 * so the strip under this block (ContinueReading, told to leave it out)
 	 * and the block can never show it twice. HomeMarketing mounts this only
 	 * once that store has a key, so the block exists only with a book.
-	 * The plan is `$lib/todaysPlan`, as the dashboard's "Today's reading"
+	 * The plan is `#lib/todaysPlan`, as the dashboard's "Today's reading"
 	 * picks it — only a STARTED one, never an invitation.
 	 */
 	const t = i18n.t;

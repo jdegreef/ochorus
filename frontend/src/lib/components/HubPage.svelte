@@ -1,29 +1,29 @@
 <script lang="ts">
-	import { authorPath } from '$lib/originals';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import AuthorBioCard from '$lib/components/AuthorBioCard.svelte';
-	import BookCard from '$lib/components/BookCard.svelte';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
-	import EmptyState from '$lib/components/EmptyState.svelte';
-	import QandA from '$lib/components/QandA.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import { SITE_URL } from '$lib/config';
-	import { localizeHref } from '$lib/href';
-	import { hubPath, hubShelf, hubWriters, relatedPlaces } from '$lib/hubs';
-	import { bookTraditionPath, hasPage, traditionBooks } from '$lib/bookHubs';
-	import { i18n } from '$lib/i18n.svelte';
+	import { authorPath } from '#lib/originals.ts';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import AuthorBioCard from '#lib/components/AuthorBioCard.svelte';
+	import BookCard from '#lib/components/BookCard.svelte';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
+	import EmptyState from '#lib/components/EmptyState.svelte';
+	import QandA from '#lib/components/QandA.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import { SITE_URL } from '#lib/config.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { hubPath, hubShelf, hubWriters, relatedPlaces } from '#lib/hubs.ts';
+	import { bookTraditionPath, hasPage, traditionBooks } from '#lib/bookHubs.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 	import {
 		fullLifeDiscriminates,
 		type AuthorBio,
 		type BookSummary,
 		type Hub
-	} from '$lib/library-public';
-	import { absUrl, breadcrumbLd, hreflangFor, jsonLd, pickQa } from '$lib/seo';
+	} from '#lib/library-public.ts';
+	import { absUrl, breadcrumbLd, hreflangFor, jsonLd, pickQa } from '#lib/seo.ts';
 
 	const t = i18n.t;
 
 	/**
-	 * A biography hub — the writers of one tradition or place (`$lib/hubs`).
+	 * A biography hub — the writers of one tradition or place (`#lib/hubs`).
 	 * The era page's anatomy (breadcrumb, composite head, AuthorBioCard grid)
 	 * plus the hub's own intro, a starter shelf, Q&A and links to its
 	 * neighbours. Both hub routes render this; they differ only in which kinds

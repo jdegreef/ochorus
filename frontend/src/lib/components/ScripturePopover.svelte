@@ -1,14 +1,14 @@
 <script lang="ts">
-	import Icon from '$lib/components/Icon.svelte';
-	import { scripture } from '$lib/scripture.svelte';
-	import { focusTrap } from '$lib/actions/focusTrap';
-	import { fitPopover } from '$lib/actions/fitPopover';
-	import { portal } from '$lib/actions/portal';
-	import { i18n } from '$lib/i18n.svelte';
-	import { bibleIn } from '$lib/bible';
-	import { localizeHref } from '$lib/href';
-	import { getLocale } from '$lib/paraglide/runtime';
-	import { bookChapterPath } from '$lib/reading-schema';
+	import Icon from '#lib/components/Icon.svelte';
+	import { scripture } from '#lib/scripture.svelte.ts';
+	import { focusTrap } from '#lib/actions/focusTrap.ts';
+	import { fitPopover } from '#lib/actions/fitPopover.ts';
+	import { portal } from '#lib/actions/portal.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { bibleIn } from '#lib/bible.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { getLocale } from '#lib/paraglide/runtime.js';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
 
 	const t = i18n.t;
 	// The whole chapter in the library's own Bible, where this locale has one

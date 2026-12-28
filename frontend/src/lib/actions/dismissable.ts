@@ -16,9 +16,9 @@
  * full overlay that traps focus, use `focusTrap` instead.
  *
  * In the phone app an open menu also answers Android's Back
- * ($lib/platform `onBack`), which closes it before any navigation.
+ * (#lib/platform `onBack`), which closes it before any navigation.
  */
-import { onBack } from '$lib/platform';
+import { onBack } from '#lib/platform/index.ts';
 
 export interface DismissableOptions {
 	open: boolean;

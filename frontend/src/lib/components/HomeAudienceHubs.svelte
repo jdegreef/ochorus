@@ -1,17 +1,17 @@
 <script lang="ts">
-	import { toBookTile, type CoverFace, type HubAudience } from '$lib/library-public';
-	import CoverStrip from '$lib/components/CoverStrip.svelte';
-	import { AUDIENCE_HUBS } from '$lib/audienceHub';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import HomeForGroups from '$lib/components/HomeForGroups.svelte';
-	import SectionHeader from '$lib/components/SectionHeader.svelte';
-	import { FOR_LINKS, forIndexPath } from '$lib/forLinks';
-	import { forIndexCard } from '$lib/forMeta';
-	import { HOME_FOR_LINE, PROMO_WORDS, promoLocale } from '$lib/forPromos';
-	import { lang } from '$lib/lang.svelte';
+	import { toBookTile, type CoverFace, type HubAudience } from '#lib/library-public.ts';
+	import CoverStrip from '#lib/components/CoverStrip.svelte';
+	import { AUDIENCE_HUBS } from '#lib/audienceHub.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import Icon from '#lib/components/Icon.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import HomeForGroups from '#lib/components/HomeForGroups.svelte';
+	import SectionHeader from '#lib/components/SectionHeader.svelte';
+	import { FOR_LINKS, forIndexPath } from '#lib/forLinks.ts';
+	import { forIndexCard } from '#lib/forMeta.ts';
+	import { HOME_FOR_LINE, PROMO_WORDS, promoLocale } from '#lib/forPromos.ts';
+	import { lang } from '#lib/lang.svelte.ts';
 
 	/**
 	 * The home page's way in to the young-reader hubs — one row card each,

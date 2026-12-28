@@ -1,10 +1,10 @@
 <script lang="ts">
-	import type { PlanGroup } from '$lib/planGroups';
+	import type { PlanGroup } from '#lib/planGroups.ts';
 
 	/**
 	 * A many-book plan drawn as one ribbon: a band per book, as wide as its
 	 * days, so the plan's shape is seen before it is read. The lead books of a
-	 * plan with movements ($lib/planMovements) are drawn in the plan's own hue
+	 * plan with movements (#lib/planMovements) are drawn in the plan's own hue
 	 * and named beneath, with the date each begins once the reader has dates —
 	 * the New Testament year shows its four Gospels as four gold threads
 	 * through the letters. Each band fills as far as it is read.

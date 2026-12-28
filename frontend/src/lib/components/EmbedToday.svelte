@@ -1,29 +1,29 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import BrandMark from '$lib/components/BrandMark.svelte';
-	import { SITE_URL } from '$lib/config';
-	import { dateKey } from '$lib/dailyDate';
-	import { EMBED_HEIGHT_MESSAGE } from '$lib/embed';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { longDate } from '$lib/longDate';
-	import { contentLang, readingTime } from '$lib/reading';
-	import { watchToday } from '$lib/today';
-	import { loadTodayPicks, type TodayPicks } from '$lib/todayPicks';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import BrandMark from '#lib/components/BrandMark.svelte';
+	import { SITE_URL } from '#lib/config.ts';
+	import { dateKey } from '#lib/dailyDate.ts';
+	import { EMBED_HEIGHT_MESSAGE } from '#lib/embed.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { longDate } from '#lib/longDate.ts';
+	import { contentLang, readingTime } from '#lib/reading.ts';
+	import { watchToday } from '#lib/today.ts';
+	import { loadTodayPicks, type TodayPicks } from '#lib/todayPicks.ts';
 
 	/**
-	 * "Today from Ochorus" — the church-website widget's card ($lib/embed): the
+	 * "Today from Ochorus" — the church-website widget's card (#lib/embed): the
 	 * day's verse, reading and sermon (the home page's Today card's picks,
-	 * $lib/todayPicks), made to sit in a church site's sidebar or page. Drawn
+	 * #lib/todayPicks), made to sit in a church site's sidebar or page. Drawn
 	 * by /embed/today inside embed.js's iframe, and inline as the live preview
 	 * on the /for/ pages (ForEmbed). Every link is a plain ochorus.com URL
 	 * opening in a new tab, so a visitor who follows one keeps the church's
 	 * page. Stacked in a narrow frame, three columns in a wide one. A language
 	 * with no devotional or no sermon drops that part.
 	 *
-	 * Under the verse, the chapter of the day ($lib/dailyChapter, in its
+	 * Under the verse, the chapter of the day (#lib/dailyChapter, in its
 	 * column, as the home Today card sets it): one chapter of the Bible every
 	 * reader is given today, where the language has the Bible. It holds the
 	 * column on its own on a day with no verse.

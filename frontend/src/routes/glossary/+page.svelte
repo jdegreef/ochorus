@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { SITE_URL } from '$lib/config';
-	import { jsonLd, breadcrumbLd, hreflangFor, absUrl } from '$lib/seo';
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import Seo from '$lib/components/Seo.svelte';
+	import { SITE_URL } from '#lib/config.ts';
+	import { jsonLd, breadcrumbLd, hreflangFor, absUrl } from '#lib/seo.ts';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import Seo from '#lib/components/Seo.svelte';
 	import {
 		FAITH_WORDS,
 		GLOSSARY_TERMS,
@@ -14,11 +14,11 @@
 		glossaryHref,
 		headOf,
 		wordOfTheDay
-	} from '$lib/glossary';
-	import { dayIndex } from '$lib/quoteText';
-	import { i18n } from '$lib/i18n.svelte';
+	} from '#lib/glossary.ts';
+	import { dayIndex } from '#lib/quoteText.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 	import { onMount } from 'svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
 
 	// The word of the day: the build day's in the prerendered page, re-taken
 	// for the reader's own day after mount (the featured quote's rule).

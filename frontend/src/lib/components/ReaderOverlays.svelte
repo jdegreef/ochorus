@@ -3,28 +3,28 @@
 	and dictionary popovers, the listen bar, the note editor, and the Notebook
 	dialog a passage can be written about or prayed from.
 
-	Each one portals itself to <body> (`$lib/actions/portal`), so a surface may
+	Each one portals itself to <body> (`#lib/actions/portal`), so a surface may
 	render this anywhere — even inside the page-turn pager's `translateX` — and
 	none of them is laid out against a transformed ancestor.
 -->
 <script lang="ts">
-	import DefinePopover from '$lib/components/DefinePopover.svelte';
-	import FeedbackDialog from '$lib/components/FeedbackDialog.svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import ListenBar from '$lib/components/ListenBar.svelte';
-	import NoteDialog from '$lib/components/NoteDialog.svelte';
-	import ScripturePopover from '$lib/components/ScripturePopover.svelte';
-	import SelectionBar from '$lib/components/SelectionBar.svelte';
-	import { baseEdition } from '$lib/reading-schema';
-	import { auth } from '$lib/auth.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { portal } from '$lib/actions/portal';
-	import { listen } from '$lib/listen.svelte';
-	import { localizeHref } from '$lib/href';
-	import type { EntrySource, JournalKind } from '$lib/journal';
-	import type { EntryDraft } from '$lib/journal.svelte';
-	import type { Segment } from '$lib/marks.svelte';
-	import type { ReaderText } from '$lib/readerText.svelte';
+	import DefinePopover from '#lib/components/DefinePopover.svelte';
+	import FeedbackDialog from '#lib/components/FeedbackDialog.svelte';
+	import Icon from '#lib/components/Icon.svelte';
+	import ListenBar from '#lib/components/ListenBar.svelte';
+	import NoteDialog from '#lib/components/NoteDialog.svelte';
+	import ScripturePopover from '#lib/components/ScripturePopover.svelte';
+	import SelectionBar from '#lib/components/SelectionBar.svelte';
+	import { baseEdition } from '#lib/reading-schema.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { portal } from '#lib/actions/portal.ts';
+	import { listen } from '#lib/listen.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import type { EntrySource, JournalKind } from '#lib/journal.ts';
+	import type { EntryDraft } from '#lib/journal.svelte.ts';
+	import type { Segment } from '#lib/marks.svelte.ts';
+	import type { ReaderText } from '#lib/readerText.svelte.ts';
 
 	const t = i18n.t;
 
@@ -33,7 +33,7 @@
 		container,
 		language
 	}: {
-		/** The shared machinery — see `$lib/readerText.svelte.ts`. */
+		/** The shared machinery — see `#lib/readerText.svelte.ts`. */
 		reader: ReaderText;
 		/** The prose element the selection bar watches for selections. */
 		container: HTMLElement | undefined;
@@ -55,7 +55,7 @@
 
 	// The Notebook's dialog and store load on first use, not with every chapter:
 	// most readings never open them, and the store reads the whole journal on load.
-	type Dialog = typeof import('$lib/components/notebook/JournalDialog.svelte').default;
+	type Dialog = typeof import('#lib/components/notebook/JournalDialog.svelte').default;
 	let JournalDialog = $state<Dialog | null>(null);
 
 	async function startJournal(kind: JournalKind, quote: string, segments: Segment[]) {
@@ -67,13 +67,13 @@
 			title: cite.chapter ? `${cite.book} · ${cite.chapter}` : cite.book,
 			quote: quote.slice(0, 600)
 		};
-		JournalDialog ??= (await import('$lib/components/notebook/JournalDialog.svelte')).default;
+		JournalDialog ??= (await import('#lib/components/notebook/JournalDialog.svelte')).default;
 		writing = { kind, source };
 	}
 
 	async function saveJournal(draft: EntryDraft) {
 		const source = writing?.source ?? null;
-		const { journal } = await import('$lib/journal.svelte');
+		const { journal } = await import('#lib/journal.svelte.ts');
 		journal.add(draft, source);
 		writing = null;
 		saved = true;

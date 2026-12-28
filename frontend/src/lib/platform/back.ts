@@ -6,7 +6,7 @@
  * reaches an overlay only if focus happens to be inside it, and Back must
  * never navigate out from under an open dialog (a note being written).
  *
- * Pure (no Capacitor), so it is unit-tested directly; $lib/platform's
+ * Pure (no Capacitor), so it is unit-tested directly; #lib/platform's
  * `onBack` feeds it in the app and is a no-op on the website.
  */
 export function createBackStack() {

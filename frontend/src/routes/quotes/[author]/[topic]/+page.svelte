@@ -1,20 +1,20 @@
 <script lang="ts">
-	import { assetUrl } from '$lib/assetUrl';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import type { QuoteAuthorTopicPage } from '$lib/library-public';
-	import { groupQuotes, onPhrase, citeChapter, quoteCollectionLd } from '$lib/library-public';
-	import { SITE_URL } from '$lib/config';
-	import { hueForBirthYear } from '$lib/eras';
-	import { jsonLd, breadcrumbLd, hreflangFor, absUrl } from '$lib/seo';
-	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH } from '$lib/coverArt';
-	import { quoteCardUrl } from '$lib/quoteShareCard';
-	import Seo from '$lib/components/Seo.svelte';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
-	import QuoteCard from '$lib/components/QuoteCard.svelte';
-	import ScriptureEpigraph from '$lib/components/ScriptureEpigraph.svelte';
-	import AccountCta from '$lib/components/AccountCta.svelte';
-	import { initials, portraitPosition } from '$lib/portraits';
-	import { i18n } from '$lib/i18n.svelte';
+	import { assetUrl } from '#lib/assetUrl.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import type { QuoteAuthorTopicPage } from '#lib/library-public.ts';
+	import { groupQuotes, onPhrase, citeChapter, quoteCollectionLd } from '#lib/library-public.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { hueForBirthYear } from '#lib/eras.ts';
+	import { jsonLd, breadcrumbLd, hreflangFor, absUrl } from '#lib/seo.ts';
+	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH } from '#lib/coverArt.ts';
+	import { quoteCardUrl } from '#lib/quoteShareCard.ts';
+	import Seo from '#lib/components/Seo.svelte';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
+	import QuoteCard from '#lib/components/QuoteCard.svelte';
+	import ScriptureEpigraph from '#lib/components/ScriptureEpigraph.svelte';
+	import AccountCta from '#lib/components/AccountCta.svelte';
+	import { initials, portraitPosition } from '#lib/portraits.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	const t = i18n.t;
 

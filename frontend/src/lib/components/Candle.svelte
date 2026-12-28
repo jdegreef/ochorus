@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { FLAME_PATH } from '$lib/flamePath';
+	import { FLAME_PATH } from '#lib/flamePath.ts';
 
 	/**
 	 * A small lit taper — the birthday candle that burns by a writer's name on

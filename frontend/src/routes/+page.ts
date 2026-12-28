@@ -1,7 +1,7 @@
-import { building } from '$app/environment';
-import type { HomeShelves } from '$lib/homeShelves';
-import { readHomeSnapshot } from '$lib/homeSnapshot';
-import { getLang } from '$lib/lang.svelte';
+import { building } from '$app/env';
+import type { HomeShelves } from '#lib/homeShelves.ts';
+import { readHomeSnapshot } from '#lib/homeSnapshot.ts';
+import { getLang } from '#lib/lang.svelte.ts';
 import type { PageLoad } from './$types';
 
 /** What the page shows when the snapshot cannot be read at runtime: the shelf
@@ -23,7 +23,7 @@ const EMPTY: HomeShelves = {
 // the baked HTML is the same for everyone and hydration waits on nothing live.
 export const load: PageLoad = async ({ fetch }) => {
 	// The public shelves come from the build's snapshot (`readHomeSnapshot`), so
-	// the browser renders exactly the items the HTML holds. See `$lib/homeShelves`
+	// the browser renders exactly the items the HTML holds. See `#lib/homeShelves`
 	// for what went wrong without it, and for why a client-side navigation home
 	// shows the build's shelves too.
 	//

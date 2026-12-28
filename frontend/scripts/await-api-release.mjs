@@ -7,7 +7,7 @@
  * still serving the PREVIOUS release — and bake the old content into exactly
  * the pages the rebuild existed to freshen. It fails silently: the build goes
  * green, the content looks unchanged, and the next unrelated deploy quietly
- * fixes it. (svelte.config.js already carries a comment excusing routes that
+ * fixes it. (kit.config.js already carries a comment excusing routes that
  * "lag a simultaneous deploy" — this is that lag.)
  *
  * So: poll /api/health/ until its `content_version` matches the content in

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { BIBLE_CREDIT, bibleCredit, creditParts } from './bibleCredit';
-import { locales } from '$lib/paraglide/runtime';
+import { locales } from '#lib/paraglide/runtime.js';
 
 describe('bibleCredit', () => {
 	it('credits Hindi, whose Bible is the one licensed text in the library', () => {

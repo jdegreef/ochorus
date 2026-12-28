@@ -1,10 +1,10 @@
 /**
  * The holy days the home hero greets (seasonal ideas #3, #9, #10, #11, #13,
  * #14, #15, #27): on each, the greeting gives way to the day's own words and
- * a verse from the reader's Bible ($lib/feast-verses, one small file per
+ * a verse from the reader's Bible (#lib/feast-verses, one small file per
  * locale, loaded only on such a day).
  *
- * Every day follows the reader's church calendar ($lib/liturgical): a
+ * Every day follows the reader's church calendar (#lib/liturgical): a
  * Russian reader's Christmas Eve is 6 January, their Easter week the Orthodox
  * one. Pure date arithmetic on the reader's local day and hour.
  */

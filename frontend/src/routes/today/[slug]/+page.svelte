@@ -1,23 +1,23 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
 	import { onMount } from 'svelte';
-	import type { DailyReading, PlanDetail } from '$lib/library-public';
-	import { planDayPath } from '$lib/editionHref';
-	import { completePlanDay } from '$lib/planProgress.svelte';
-	import { readingActivity } from '$lib/readingActivity.svelte';
-	import { inputValue, isDateKey } from '$lib/dailyDate';
-	import { assetHtml } from '$lib/assetUrl';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { contentLang } from '$lib/reading';
-	import { authorPath } from '$lib/originals';
-	import { bookChapterPath } from '$lib/reading-schema';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import PlanDayDone from '$lib/components/PlanDayDone.svelte';
-	import PlanDayRemind from '$lib/components/PlanDayRemind.svelte';
-	import PlanDayStrip from '$lib/components/PlanDayStrip.svelte';
+	import type { DailyReading, PlanDetail } from '#lib/library-public.ts';
+	import { planDayPath } from '#lib/editionHref.ts';
+	import { completePlanDay } from '#lib/planProgress.svelte.ts';
+	import { readingActivity } from '#lib/readingActivity.svelte.ts';
+	import { inputValue, isDateKey } from '#lib/dailyDate.ts';
+	import { assetHtml } from '#lib/assetUrl.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { contentLang } from '#lib/reading.ts';
+	import { authorPath } from '#lib/originals.ts';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import PlanDayDone from '#lib/components/PlanDayDone.svelte';
+	import PlanDayRemind from '#lib/components/PlanDayRemind.svelte';
+	import PlanDayStrip from '#lib/components/PlanDayStrip.svelte';
 
 	/**
 	 * One day of a year-long devotional: just that entry, not its whole month —

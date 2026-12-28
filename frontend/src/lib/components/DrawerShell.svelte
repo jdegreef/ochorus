@@ -1,9 +1,9 @@
 <script lang="ts">
-	import Icon from '$lib/components/Icon.svelte';
+	import Icon from '#lib/components/Icon.svelte';
 	import type { Snippet } from 'svelte';
-	import { focusTrap } from '$lib/actions/focusTrap';
-	import { portal } from '$lib/actions/portal';
-	import { i18n } from '$lib/i18n.svelte';
+	import { focusTrap } from '#lib/actions/focusTrap.ts';
+	import { portal } from '#lib/actions/portal.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	/**
 	 * The shared shell for the reader's slide-over drawers (contents, search,
@@ -21,7 +21,7 @@
 	 * Scrim and panel are portalled to <body>, so a caller may render the drawer
 	 * anywhere — inside the transformed page-turn pager or a bar with a
 	 * backdrop-filter — and it still covers the viewport. Both sit inside ONE
-	 * wrapper, which is the node that moves: see `$lib/actions/portal` for why
+	 * wrapper, which is the node that moves: see `#lib/actions/portal` for why
 	 * it has to be one.
 	 */
 	let {

@@ -1,13 +1,13 @@
 import { flushSync, mount, unmount } from 'svelte';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import type { CoverBook } from '$lib/library-public';
+import type { CoverBook } from '#lib/library-public.ts';
 
 /**
  * "Continue reading" sits above the hero, so it must be its final height AND
  * order from mount: cached books draw at once, a work not drawable yet holds
  * its own slot with a placeholder, and a book the language lacks gets none.
  */
-vi.mock('$lib/lang.svelte', () => ({ getLang: () => 'en' }));
+vi.mock('#lib/lang.svelte.ts', () => ({ getLang: () => 'en' }));
 const resume = vi.hoisted(() => ({
 	cachedResumeBooks: vi.fn(),
 	knownAbsent: vi.fn(() => new Set<string>()),
@@ -15,16 +15,16 @@ const resume = vi.hoisted(() => ({
 	libraryBooks: vi.fn(),
 	unfinishedBookSlugs: vi.fn(() => ['newer', 'grace'])
 }));
-vi.mock('$lib/resumeBooks', () => resume);
+vi.mock('#lib/resumeBooks.ts', () => resume);
 const listSermons = vi.hoisted(() => vi.fn());
-vi.mock('$lib/library-public', async (importOriginal) => ({
-	...(await importOriginal<typeof import('$lib/library-public')>()),
+vi.mock('#lib/library-public.ts', async (importOriginal) => ({
+	...(await importOriginal<typeof import('#lib/library-public.ts')>()),
 	listSermons
 }));
 // Newest first, as allProgress returns them: `newer` was opened after `grace`.
 // A `sermon:` prefix makes a sermon, as progress keys them.
 const progress = vi.hoisted(() => ({ slugs: ['newer', 'grace'] }));
-vi.mock('$lib/progress', () => {
+vi.mock('#lib/progress.ts', () => {
 	const all = () =>
 		progress.slugs.map((key, i) => ({
 			slug: key.replace(/^sermon:/, ''),

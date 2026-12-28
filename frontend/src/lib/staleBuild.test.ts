@@ -82,7 +82,7 @@ describe('armStaleBuildCheck', () => {
 	});
 
 	it('reports nothing for a failure the code caught on purpose', async () => {
-		// `import('$lib/authorDays').catch(() => null)`: no reporter ever asks.
+		// `import('#lib/authorDays.ts').catch(() => null)`: no reporter ever asks.
 		const { target, report } = arm({ check: async () => false });
 		const { error } = preloadError(target);
 		await settle();

@@ -9,11 +9,11 @@
 	 * and what saving means, so this is the shape of the dialog and nothing else.
 	 * (The colour swatches, .hl-swatch, are styled globally in app.css.)
 	 */
-	import { i18n } from '$lib/i18n.svelte';
-	import ModalShell from '$lib/components/ModalShell.svelte';
-	import DiscardConfirm from '$lib/components/DiscardConfirm.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import ModalShell from '#lib/components/ModalShell.svelte';
+	import DiscardConfirm from '#lib/components/DiscardConfirm.svelte';
 	import { untrack } from 'svelte';
-	import { HIGHLIGHT_COLORS } from '$lib/reading-schema';
+	import { HIGHLIGHT_COLORS } from '#lib/reading-schema.ts';
 
 	interface Props {
 		/** The note text, edited in place. */

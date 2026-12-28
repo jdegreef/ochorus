@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import { getAdminUnpublished } from '$lib/library-admin';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import { getAdminUnpublished } from '#lib/library-admin.ts';
 
 	const res = adminResource(
 		getAdminUnpublished,

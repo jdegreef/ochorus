@@ -1,19 +1,19 @@
 import { error, redirect } from '@sveltejs/kit';
-import { tableQuestion } from '$lib/tableQuestions';
-import { building } from '$app/environment';
-import { getChapterWithLang, listBooks } from '$lib/library-public';
-import { getLang } from '$lib/lang.svelte';
-import { localizeHref } from '$lib/href';
+import { tableQuestion } from '#lib/tableQuestions.ts';
+import { building } from '$app/env';
+import { getChapterWithLang, listBooks } from '#lib/library-public.ts';
+import { getLang } from '#lib/lang.svelte.ts';
+import { localizeHref } from '#lib/href.ts';
 import {
 	BIBLE_CHAPTER_COUNTS,
 	chapterOrder,
 	chapterSegment,
 	isBibleBookSlug,
 	modernChapterPath
-} from '$lib/reading-schema';
-import { retiredChapterHref } from '$lib/retiredBooks';
-import { chapterEntries, orNotFound } from '$lib/loadHelpers';
-import { chapterFetch, takeChapterSeed } from '$lib/chapterSeed';
+} from '#lib/reading-schema.ts';
+import { retiredChapterHref } from '#lib/retiredBooks.ts';
+import { chapterEntries, orNotFound } from '#lib/loadHelpers.ts';
+import { chapterFetch, takeChapterSeed } from '#lib/chapterSeed.ts';
 import type { EntryGenerator, PageLoad } from './$types';
 
 // Prerendered like the book pages: the chapter text is the site's core
@@ -65,7 +65,7 @@ export const entries: EntryGenerator = async () =>
 export const load: PageLoad = async ({ params, url, fetch }) => {
 	// The URL segment is not always the stored order: a Bible book's follow the
 	// Bible's numbering, with `introduction` and `conclusion` around them
-	// (chapterSegment in $lib/reading-schema).
+	// (chapterSegment in #lib/reading-schema).
 	const order = chapterOrder(params.slug, params.order);
 	if (order === null) {
 		// Before the Bible's numbering, a Bible book's last chapter and its
@@ -79,7 +79,7 @@ export const load: PageLoad = async ({ params, url, fetch }) => {
 		error(404, 'Not found');
 	}
 	// A retired duplicate's chapter: the same lesson in the work that replaced
-	// it ($lib/retiredBooks), keeping plan context but not ?p=. No query at
+	// it (#lib/retiredBooks), keeping plan context but not ?p=. No query at
 	// build time (touching url.search would fail the prerender).
 	const moved = retiredChapterHref(params.slug, order, building ? '' : url.search);
 	if (moved) redirect(308, localizeHref(moved));
@@ -106,7 +106,7 @@ export const load: PageLoad = async ({ params, url, fetch }) => {
 	//
 	// Hydrating a prerendered page, both come from the page itself — its seed
 	// and the prose it already shows — and the build reads the chapter without
-	// inlining it, so the body ships once ($lib/chapterSeed).
+	// inlining it, so the body ships once (#lib/chapterSeed).
 	const { data: chapter, language } =
 		takeChapterSeed(url.pathname) ??
 		(await orNotFound(() =>

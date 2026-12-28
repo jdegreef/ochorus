@@ -9,13 +9,13 @@ import { cjkFontsPlugin } from './cjk-fonts.js';
  *
  * We use the plain Svelte plugin (not the full SvelteKit plugin) so `.svelte.ts`
  * rune modules compile, and alias the SvelteKit imports the stores use:
- * `$app/environment` → a tiny browser=true mock, `$app/navigation` → a stub
- * that records what was preloaded, `$app/stores` → a root-URL `page`, and
- * `$lib` → `src/lib`. The jsdom
+ * `$app/env` → a tiny browser=true mock, `$app/navigation` → a stub
+ * that records what was preloaded, `$app/state` → a root-URL `page`.
+ * `#lib` is package.json's own `imports`. The jsdom
  * environment supplies `localStorage`, which the stores persist to.
  */
 export default defineConfig({
-	// cjkFontsPlugin: `virtual:cjk-fonts/<lang>` ($lib/cjkFonts) from the real packs.
+	// cjkFontsPlugin: `virtual:cjk-fonts/<lang>` (#lib/cjkFonts) from the real packs.
 	plugins: [svelte({ compilerOptions: { runes: true } }), cjkFontsPlugin({ app: false })],
 	resolve: {
 		// The plugin compiles components for the CLIENT, so `svelte` itself has to
@@ -30,26 +30,25 @@ export default defineConfig({
 		conditions: [...defaultClientConditions],
 		alias: [
 			{
-				find: '$app/environment',
+				find: /^\$app\/env$/,
 				replacement: fileURLToPath(new URL('./src/test/app-environment.ts', import.meta.url))
 			},
 			{
-				find: '$app/stores',
-				replacement: fileURLToPath(new URL('./src/test/app-stores.ts', import.meta.url))
+				find: '$app/state',
+				replacement: fileURLToPath(new URL('./src/test/app-state.ts', import.meta.url))
 			},
 			{
 				find: '$app/navigation',
 				replacement: fileURLToPath(new URL('./src/test/app-navigation.ts', import.meta.url))
 			},
 			{
-				find: /^\$env\/(static|dynamic)\/public$/,
+				find: '$app/env/public',
 				replacement: fileURLToPath(new URL('./src/test/env-public.ts', import.meta.url))
 			},
 			{
-				find: /^\$lib\/(.*)$/,
-				replacement: fileURLToPath(new URL('./src/lib/', import.meta.url)) + '$1'
-			},
-			{ find: '$lib', replacement: fileURLToPath(new URL('./src/lib', import.meta.url)) }
+				find: '<sveltekit:generated>/server.js',
+				replacement: fileURLToPath(new URL('./src/test/kit-generated-server.ts', import.meta.url))
+			}
 		]
 	},
 	// Tests run the website's code paths (see `__APP__` in vite.config.ts).
@@ -58,6 +57,8 @@ export default defineConfig({
 		environment: 'jsdom',
 		include: ['src/**/*.test.ts'],
 		globals: true,
+		// Through Vite, so the aliases above reach the imports inside SvelteKit.
+		server: { deps: { inline: [/@sveltejs\/kit/] } },
 		// Runs before the assertions in every file, and stops the run with one
 		// message when the environment cannot do what these tests need. A broken
 		// jsdom localStorage otherwise surfaces as ~99 unrelated-looking failures

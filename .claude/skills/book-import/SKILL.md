@@ -2000,7 +2000,7 @@ alphabetically, so a re-sort explodes the diff. Verify `git diff --numstat` is
 **Verifying a new book in the LOCAL browser 500s on EVERY book, not just yours —
 it's the dev CSP, not your content.** The built/dev pages carry a hash-mode CSP
 `<meta>` whose `connect-src` lists only the prod API hosts + `'self'`;
-`svelte.config.js:directivesForThisBuild()` adds the local API origin from
+`kit.config.js:directivesForThisBuild()` adds the local API origin from
 `process.env.PUBLIC_API_BASE_URL`, but a plain `npm run dev` (preview_start /
 launch.json) doesn't reliably get that into `process.env`, so client-side
 `apiFetch` to `localhost:80xx` is CSP-blocked and the page throws to the 500

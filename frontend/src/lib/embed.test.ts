@@ -105,7 +105,7 @@ describe('the church widget page', () => {
 			expect(isEmbedPath(p), p).toBe(true);
 		for (const p of ['/today', '/embedded', '/fr/today', '/books/embed/x', '/'])
 			expect(isEmbedPath(p), p).toBe(false);
-		expect(LAYOUT).toContain('isEmbedRoute($page.route.id) || isEmbedPath($page.url.pathname)');
+		expect(LAYOUT).toContain('isEmbedRoute(page.route.id) || isEmbedPath(page.url.pathname)');
 	});
 
 	it('never lets the framed page become the full site in place', () => {

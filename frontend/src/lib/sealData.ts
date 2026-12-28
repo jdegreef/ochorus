@@ -1,4 +1,4 @@
-import { authorPath } from '$lib/originals';
+import { authorPath } from '#lib/originals.ts';
 import { allProgress } from './progress';
 import { libraryBooks } from './resumeBooks';
 import { listPlans } from './library-public';

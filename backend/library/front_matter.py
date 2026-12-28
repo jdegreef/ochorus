@@ -1,6 +1,6 @@
 """Where a book's own text starts: past a leading run of front matter.
 
-The Python twin of the frontend's `$lib/frontMatter` (the book page's "Begin
+The Python twin of the frontend's `#lib/frontMatter` (the book page's "Begin
 reading" button). The sitemap asks for it here because its book list carries
 no chapter titles: it advertises one chapter per edition, and for ~70 English
 classics chapter 1 is a preface, a dedication or Bunyan's apology for his

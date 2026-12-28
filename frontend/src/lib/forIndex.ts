@@ -3,7 +3,7 @@ import type { ForSection } from './forSections';
 
 /**
  * The /for/ index's own pieces, kept apart from the group pages' copy
- * ($lib/forPages) so the index ships none of it: the three bands that sort the
+ * (#lib/forPages.ts) so the index ships none of it: the three bands that sort the
  * groups, and the shape of the build's snapshot (routes/for-shelves/index.json)
  * — the library's book count for the hero and each group's first covers.
  */

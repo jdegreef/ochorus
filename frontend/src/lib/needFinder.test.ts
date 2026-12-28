@@ -3,8 +3,8 @@ import { join } from 'node:path';
 import { describe, expect, it, vi } from 'vitest';
 
 const api = vi.hoisted(() => ({ getTopic: vi.fn(), listPlans: vi.fn() }));
-vi.mock('$lib/library-public', async (importOriginal) => ({
-	...(await importOriginal<typeof import('$lib/library-public')>()),
+vi.mock('#lib/library-public.ts', async (importOriginal) => ({
+	...(await importOriginal<typeof import('#lib/library-public.ts')>()),
 	getTopic: (...a: unknown[]) => api.getTopic(...a),
 	listPlans: (...a: unknown[]) => api.listPlans(...a)
 }));

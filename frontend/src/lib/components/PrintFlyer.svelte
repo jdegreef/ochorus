@@ -15,10 +15,10 @@
 
 <script lang="ts">
 	import { tick } from 'svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import QrCode from '$lib/components/QrCode.svelte';
-	import { portal } from '$lib/actions/portal';
-	import { IS_APP } from '$lib/platform';
+	import Icon from '#lib/components/Icon.svelte';
+	import QrCode from '#lib/components/QrCode.svelte';
+	import { portal } from '#lib/actions/portal.ts';
+	import { IS_APP } from '#lib/platform/index.ts';
 
 	/**
 	 * A bulletin insert, printed: the button prints a sheet holding two copies
@@ -40,7 +40,7 @@
 		printing = true;
 		await tick();
 		// The code draws once its encoder has loaded (QrCode); let it land.
-		await import('$lib/qr');
+		await import('#lib/qr.ts');
 		await tick();
 		const html = document.documentElement;
 		html.classList.add('print-flyer');

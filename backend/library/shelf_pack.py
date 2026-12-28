@@ -10,7 +10,7 @@ far longer than the two lines a shelf row shows.
 
 So the hubs ask for this shape instead: each author and topic ONCE, rows that
 name them by slug, and the per-row fields no shelf reads dropped. The frontend
-unpacks it back into ordinary cards (``$lib/library-public`` ``unpackShelf``),
+unpacks it back into ordinary cards (``#lib/library-public`` ``unpackShelf``),
 so nothing downstream of the load sees a different shape. Every other caller
 keeps the plain list.
 """

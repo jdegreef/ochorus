@@ -1,9 +1,9 @@
 <script lang="ts">
-	import Emblem from '$lib/components/Emblem.svelte';
-	import { track } from '$lib/analytics';
-	import { FOR_LINKS, forLabel, forPath, type ForLocale } from '$lib/forLinks';
-	import { FOR_META } from '$lib/forMeta';
-	import { FOR_EVENT } from '$lib/forSections';
+	import Emblem from '#lib/components/Emblem.svelte';
+	import { track } from '#lib/analytics.ts';
+	import { FOR_LINKS, forLabel, forPath, type ForLocale } from '#lib/forLinks.ts';
+	import { FOR_META } from '#lib/forMeta.ts';
+	import { FOR_EVENT } from '#lib/forSections.ts';
 
 	/**
 	 * Every "Ochorus for …" page as a small tile — its emblem in its accent and

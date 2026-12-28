@@ -1,15 +1,15 @@
 import { flushSync, mount, unmount } from 'svelte';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import type { BookDetail, BookSummary } from '$lib/library-public';
+import type { BookDetail, BookSummary } from '#lib/library-public.ts';
 
 /**
  * The end-of-book panel: shown only while the book is stamped finished (so it
  * arrives with the finish and leaves with its Undo), and offering the ways on
  * — the author's other books, a plan that reads this one.
  */
-vi.mock('$lib/lang.svelte', () => ({ getLang: () => 'en' }));
+vi.mock('#lib/lang.svelte.ts', () => ({ getLang: () => 'en' }));
 const state = vi.hoisted(() => ({ finished: new Set<string>() }));
-vi.mock('$lib/progress', () => ({
+vi.mock('#lib/progress.ts', () => ({
 	isFinished: (slug: string) => state.finished.has(slug),
 	allProgress: () =>
 		[...state.finished].map((slug) => ({ slug, kind: 'book', finished_at: Date.now(), at: Date.now() })),
@@ -26,19 +26,19 @@ class InViewObserver {
 }
 vi.stubGlobal('IntersectionObserver', InViewObserver);
 const resume = vi.hoisted(() => ({ libraryBooks: vi.fn() }));
-vi.mock('$lib/resumeBooks', () => resume);
+vi.mock('#lib/resumeBooks.ts', () => resume);
 const listPlans = vi.hoisted(() => vi.fn());
-vi.mock('$lib/library-public', async (importOriginal) => ({
-	...(await importOriginal<typeof import('$lib/library-public')>()),
+vi.mock('#lib/library-public.ts', async (importOriginal) => ({
+	...(await importOriginal<typeof import('#lib/library-public.ts')>()),
 	listPlans
 }));
-vi.mock('$lib/marks.svelte', () => ({ marks: { allByEdition: () => [] } }));
+vi.mock('#lib/marks.svelte.ts', () => ({ marks: { allByEdition: () => [] } }));
 // Stand-ins for the parts with their own stores and tests: the reflection box
 // (the journal), the download menu (offline/PWA) and the share button.
 const stub = vi.hoisted(() => async () => ({ default: (await import('./Arrow.svelte')).default }));
-vi.mock('$lib/components/notebook/ReflectBox.svelte', stub);
-vi.mock('$lib/components/BookDownloadMenu.svelte', stub);
-vi.mock('$lib/components/ShareButton.svelte', stub);
+vi.mock('#lib/components/notebook/ReflectBox.svelte', stub);
+vi.mock('#lib/components/BookDownloadMenu.svelte', stub);
+vi.mock('#lib/components/ShareButton.svelte', stub);
 
 const { default: BookFinished } = await import('./BookFinished.svelte');
 

@@ -4,7 +4,7 @@
  * both halves of that promise so they cannot disagree:
  *
  *   * scripts/build-app.mjs deletes these folders from build-app/;
- *   * `assetUrl` ($lib/assetUrl) points every path under them at the site's
+ *   * `assetUrl` (#lib/assetUrl) points every path under them at the site's
  *     origin in the app, so nothing asks the phone for a file that isn't there.
  *
  * A folder dropped here but not rewritten would be a broken image; one

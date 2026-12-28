@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { locales } from '$lib/paraglide/runtime';
+import { locales } from '#lib/paraglide/runtime.js';
 import {
 	AI_SEARCH_AGENTS,
 	AI_TRAINING_AGENTS,

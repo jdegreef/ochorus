@@ -710,7 +710,7 @@ export const EMBLEM_ART = {
 		<path d="M19 40a7 7 0 0 1 14 0" stroke="${B}" stroke-width="2.6" fill="none"/>
 		<path d="M5 19.5a4.5 4.5 0 0 1 4.4-4.6 6.6 6.6 0 0 1 12.6-1.6 4.8 4.8 0 0 1 5.4 4.6 3.6 3.6 0 0 1-.6 7.1H9.2A4.4 4.4 0 0 1 5 19.5z" fill="${SL}"/>
 		<path d="M9.5 28.5l-1.4 4M14.5 28.5l-1.4 4M19.5 28.5l-1.4 4M24 28.5l-1.4 4" stroke="${SK}" stroke-width="1.6" stroke-linecap="round"/>`,
-	// ── The "Ochorus for …" groups ($lib/forLinks) ──
+	// ── The "Ochorus for …" groups (#lib/forLinks) ──
 	'village-church': `
 		<circle cx="37" cy="11" r="5" fill="${G}" fill-opacity=".9"/>
 		<path d="M11 27h26v15H11z" fill="${CR}"/>

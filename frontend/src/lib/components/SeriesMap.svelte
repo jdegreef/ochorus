@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { assetUrl } from '$lib/assetUrl';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import { numeral, volumeLabel, volumeName } from '$lib/series';
-	import type { SeriesBook, SeriesMapMarker } from '$lib/library-public';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { assetUrl } from '#lib/assetUrl.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import { numeral, volumeLabel, volumeName } from '#lib/series.ts';
+	import type { SeriesBook, SeriesMapMarker } from '#lib/library-public.ts';
 
 	/**
 	 * A series' world as the journey: its map, a light on each volume's place,

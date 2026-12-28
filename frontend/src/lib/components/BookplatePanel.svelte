@@ -1,18 +1,18 @@
 <script lang="ts">
-	import type { BookDetail } from '$lib/library-public';
-	import { plateDate, plateName, plateStyle } from '$lib/bookplate';
-	import { getProgressRecord } from '$lib/progress';
-	import { auth } from '$lib/auth.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { withSignup } from '$lib/loginHref';
-	import { seenOnView, withSource } from '$lib/signupSource';
-	import { openFrom } from '$lib/signInSheet.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import Bookplate from '$lib/components/Bookplate.svelte';
-	import BookplateNameField from '$lib/components/BookplateNameField.svelte';
-	import BookplateSave from '$lib/components/BookplateSave.svelte';
+	import type { BookDetail } from '#lib/library-public.ts';
+	import { plateDate, plateName, plateStyle } from '#lib/bookplate.ts';
+	import { getProgressRecord } from '#lib/progress.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { withSignup } from '#lib/loginHref.ts';
+	import { seenOnView, withSource } from '#lib/signupSource.ts';
+	import { openFrom } from '#lib/signInSheet.svelte.ts';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import Bookplate from '#lib/components/Bookplate.svelte';
+	import BookplateNameField from '#lib/components/BookplateNameField.svelte';
+	import BookplateSave from '#lib/components/BookplateSave.svelte';
 
 	/**
 	 * The finish panel's bookplate (BookFinished): this book, made out to the

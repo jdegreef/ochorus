@@ -1,13 +1,13 @@
 <script lang="ts">
-	import type { PlatePortrait } from '$lib/portraits';
-	import * as m from '$lib/paraglide/messages.js';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { type CoverBook } from '$lib/library-public';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { readingMinutes, readingTime } from '$lib/reading';
-	import { splitEdition } from '$lib/edition';
-	import { cardSeriesLine } from '$lib/series';
+	import type { PlatePortrait } from '#lib/portraits.ts';
+	import * as m from '#lib/paraglide/messages.js';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { type CoverBook } from '#lib/library-public.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { readingMinutes, readingTime } from '#lib/reading.ts';
+	import { splitEdition } from '#lib/edition.ts';
+	import { cardSeriesLine } from '#lib/series.ts';
 	import BookCover from './BookCover.svelte';
 
 	let {

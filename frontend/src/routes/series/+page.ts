@@ -1,6 +1,6 @@
-import { listSeries } from '$lib/library-public';
-import { loadShelf } from '$lib/loadShelf';
-import { getLang } from '$lib/lang.svelte';
+import { listSeries } from '#lib/library-public.ts';
+import { loadShelf } from '#lib/loadShelf.ts';
+import { getLang } from '#lib/lang.svelte.ts';
 import type { PageLoad } from './$types';
 
 // The Book Series index — a browse shelf on the Topics model. Prerenders to

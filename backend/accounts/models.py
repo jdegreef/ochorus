@@ -29,7 +29,7 @@ SIGNUP_VARIANTS = (
     "library",
     "covers",
     "progress",
-    # Every other prompt that asks for an account (frontend $lib/signupSource,
+    # Every other prompt that asks for an account (frontend #lib/signupSource,
     # PROMPT_SOURCES — signupSource.test.ts fails if the two drift).
     "bookshelf",
     "notebook",
@@ -41,7 +41,7 @@ SIGNUP_VARIANTS = (
     "article",
     "quote",
     "footer",
-    # The footer card's other messages ($lib/footerSignup): a book in
+    # The footer card's other messages (#lib/footerSignup): a book in
     # progress, the page's own work, and the season. The plain footer source
     # above is its general band.
     "footer_progress",

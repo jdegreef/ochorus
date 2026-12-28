@@ -1,10 +1,10 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { page } from '$app/stores';
-	import { getLang } from '$lib/lang.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import * as m from '$lib/paraglide/messages.js';
-	import { localizeHref } from '$lib/href';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { page } from '$app/state';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import * as m from '#lib/paraglide/messages.js';
+	import { localizeHref } from '#lib/href.ts';
 	import {
 		daysWaited,
 		inCollection,
@@ -12,9 +12,9 @@
 		periodStart,
 		type JournalEntry,
 		type PrintPeriod
-	} from '$lib/journal';
-	import { journal } from '$lib/journal.svelte';
-	import RichText from '$lib/components/notebook/RichText.svelte';
+	} from '#lib/journal.ts';
+	import { journal } from '#lib/journal.svelte.ts';
+	import RichText from '#lib/components/notebook/RichText.svelte';
 
 	/**
 	 * The printable prayer journal: the Notebook set as a small book — a title
@@ -28,7 +28,7 @@
 
 	// One collection ("Notes on Humility") printed as its own book: all of it,
 	// whenever written, under its own name.
-	const collection = $page.url.searchParams.get('collection')?.trim() || null;
+	const collection = page.url.searchParams.get('collection')?.trim() || null;
 	let period = $state<PrintPeriod>(collection ? 'all' : 'year');
 	let showAnswered = $state(true);
 	let showPraying = $state(true);

@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { i18n } from '$lib/i18n.svelte';
-	import * as m from '$lib/paraglide/messages.js';
-	import type { Ago, Memory } from '$lib/journal';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import * as m from '#lib/paraglide/messages.js';
+	import type { Ago, Memory } from '#lib/journal.ts';
 
 	/**
 	 * "On this day" — what the reader wrote, and what God answered, on this

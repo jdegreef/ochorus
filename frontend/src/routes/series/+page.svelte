@@ -1,34 +1,34 @@
 <script lang="ts">
-	import type { SeriesSummary } from '$lib/library-public';
-	import { SITE_URL } from '$lib/config';
-	import { breadcrumbLd, hreflangFor, itemList } from '$lib/seo';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import Seo from '$lib/components/Seo.svelte';
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import EmptyState from '$lib/components/EmptyState.svelte';
-	import SeriesCard from '$lib/components/SeriesCard.svelte';
-	import SeriesContinue from '$lib/components/SeriesContinue.svelte';
-	import GroupHeading from '$lib/components/GroupHeading.svelte';
-	import LibraryTabs from '$lib/components/LibraryTabs.svelte';
-	import FilterSummary from '$lib/components/FilterSummary.svelte';
+	import type { SeriesSummary } from '#lib/library-public.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { breadcrumbLd, hreflangFor, itemList } from '#lib/seo.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import Seo from '#lib/components/Seo.svelte';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import EmptyState from '#lib/components/EmptyState.svelte';
+	import SeriesCard from '#lib/components/SeriesCard.svelte';
+	import SeriesContinue from '#lib/components/SeriesContinue.svelte';
+	import GroupHeading from '#lib/components/GroupHeading.svelte';
+	import LibraryTabs from '#lib/components/LibraryTabs.svelte';
+	import FilterSummary from '#lib/components/FilterSummary.svelte';
 	import {
 		audienceBlurb,
 		audienceName,
 		groupByAudience,
 		seriesCompanion,
 		splitSeriesTitle
-	} from '$lib/series';
-	import { hubFor } from '$lib/audienceHub';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import ParentsNote from '$lib/components/ParentsNote.svelte';
-	import { queryChip } from '$lib/filterChips';
-	import { SHELF_SEARCH_MIN, matchesQuery } from '$lib/shelfSearch';
-	import { urlFilters } from '$lib/urlFilters.svelte';
-	import { page } from '$app/stores';
-	import * as m from '$lib/paraglide/messages.js';
-	import CoverStrip from '$lib/components/CoverStrip.svelte';
-	import { readingLadder } from '$lib/seriesLadder';
+	} from '#lib/series.ts';
+	import { hubFor } from '#lib/audienceHub.ts';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import ParentsNote from '#lib/components/ParentsNote.svelte';
+	import { queryChip } from '#lib/filterChips.ts';
+	import { SHELF_SEARCH_MIN, matchesQuery } from '#lib/shelfSearch.ts';
+	import { urlFilters } from '#lib/urlFilters.svelte.ts';
+	import { page } from '$app/state';
+	import * as m from '#lib/paraglide/messages.js';
+	import CoverStrip from '#lib/components/CoverStrip.svelte';
+	import { readingLadder } from '#lib/seriesLadder.ts';
 
 	/**
 	 * Every book series in this language — the Topics shelf's anatomy and card,
@@ -44,7 +44,7 @@
 
 	// A filter field once the shelf is long enough to want one — the Topics
 	// shelf's row. The query is in the URL like every shelf's.
-	const filters = urlFilters({ defaults: { q: '' }, url: () => $page.url });
+	const filters = urlFilters({ defaults: { q: '' }, url: () => page.url });
 	const showSearch = $derived(series.length >= SHELF_SEARCH_MIN);
 	const filtering = $derived(filters.active);
 	const clearFilters = () => filters.reset();
@@ -210,7 +210,7 @@
 					{/if}
 					{#if hub}
 						<!-- The hub gathers this group's series with the retold classics and
-						     plans for the same readers ($lib/audienceHub). -->
+						     plans for the same readers (#lib/audienceHub). -->
 						<p class="-mt-2 mb-5 text-small">
 							<a href={localizeHref(hub.href)} class="text-accent hover:underline"
 								>{t(hub.seeKey)} <Arrow /></a

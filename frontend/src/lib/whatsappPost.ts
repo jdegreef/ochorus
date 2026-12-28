@@ -1,11 +1,11 @@
-import type { TodayPicks } from '$lib/todayPicks';
+import type { TodayPicks } from '#lib/todayPicks.ts';
 
 /**
  * The day's post for an Ochorus WhatsApp channel, composed in the admin
  * (/crm/whatsapp) so running a channel is a copy and a paste each morning:
  * the date, the verse, the chapter of the day, today's devotional reading and
  * the sermon of the day
- * (the home Today card's picks, $lib/todayPicks), each with a plain link.
+ * (the home Today card's picks, #lib/todayPicks), each with a plain link.
  *
  * WhatsApp's own markup: *bold*, _italic_, and URLs bare on their own line so
  * the app links them (and previews the first). There is no escaping in that

@@ -1,12 +1,12 @@
 <script lang="ts">
-	import type { CoverStyleId } from '$lib/coverStyles';
-	import { plateWords } from '$lib/bookplate';
-	import { getLang } from '$lib/lang.svelte';
-	import { i18n } from '$lib/i18n.svelte';
+	import type { CoverStyleId } from '#lib/coverStyles.ts';
+	import { plateWords } from '#lib/bookplate.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	/**
 	 * "Save as image": the plate drawn as a PNG (`bookplateCard.ts`) and handed
-	 * to the share sheet — in the app, through `$lib/platform` — or downloaded
+	 * to the share sheet — in the app, through `#lib/platform` — or downloaded
 	 * on the website, by the same path the quote card takes. The renderer is
 	 * imported on the first tap: it has no place in the finish panel's bundle.
 	 */
@@ -39,7 +39,7 @@
 		if (busy) return;
 		busy = true;
 		try {
-			const { saveBookplate } = await import('$lib/bookplateCard');
+			const { saveBookplate } = await import('#lib/bookplateCard.ts');
 			const result = await saveBookplate({
 				slug,
 				name,

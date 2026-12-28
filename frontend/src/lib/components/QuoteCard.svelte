@@ -1,14 +1,14 @@
 <script lang="ts">
-	import type { Quote } from '$lib/library-public';
-	import { quoteHref } from '$lib/library-public';
-	import { SITE_URL } from '$lib/config';
-	import FavoriteButton from '$lib/components/FavoriteButton.svelte';
-	import QuoteText from '$lib/components/QuoteText.svelte';
-	import QuoteContext from '$lib/components/QuoteContext.svelte';
-	import { sourceProse } from '$lib/quoteSource';
-	import { i18n } from '$lib/i18n.svelte';
-	import { dismissable } from '$lib/actions/dismissable';
-	import { menuShift } from '$lib/menuShift';
+	import type { Quote } from '#lib/library-public.ts';
+	import { quoteHref } from '#lib/library-public.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import FavoriteButton from '#lib/components/FavoriteButton.svelte';
+	import QuoteText from '#lib/components/QuoteText.svelte';
+	import QuoteContext from '#lib/components/QuoteContext.svelte';
+	import { sourceProse } from '#lib/quoteSource.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { dismissable } from '#lib/actions/dismissable.ts';
+	import { menuShift } from '#lib/menuShift.ts';
 
 	const t = i18n.t;
 
@@ -18,7 +18,7 @@
 	// `cite` is passed in because it differs by context: on the author page the
 	// work is the group heading, so the card need not repeat it; on a theme page
 	// the works are mixed, so the citation names the work (see citeLine).
-	// `later`: past the first page of a long list on a phone ($lib/phonePager).
+	// `later`: past the first page of a long list on a phone (#lib/phonePager).
 	// `featured` sets the quotation larger — the /quotes index's lead line.
 	let {
 		quote,
@@ -59,7 +59,7 @@
 	// gap while it loads and rasterizes. Quotes are English-only, so `language`
 	// is left to its Latin default.
 	let cardBusy = $state(false);
-	// `postcard` is the second style (`$lib/postcardCard`): the stamp wears the
+	// `postcard` is the second style (`#lib/postcardCard`): the stamp wears the
 	// book's cover colour. No postmark year here — a quote's source carries none,
 	// and the postmark prints only what the data says.
 	async function quoteCard(style: 'quote' | 'postcard' = 'quote') {
@@ -73,10 +73,10 @@
 				site: 'ochorus.com'
 			};
 			if (style === 'postcard') {
-				const { sharePostcard } = await import('$lib/postcardCard');
+				const { sharePostcard } = await import('#lib/postcardCard.ts');
 				await sharePostcard({ ...card, color: quote.source.cover_color });
 			} else {
-				const { shareQuoteCard } = await import('$lib/quoteCard');
+				const { shareQuoteCard } = await import('#lib/quoteCard.ts');
 				await shareQuoteCard(card);
 			}
 		} catch {

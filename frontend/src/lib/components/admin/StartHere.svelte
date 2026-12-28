@@ -5,7 +5,7 @@
 	admin gets no steps, so sees nothing.
 -->
 <script lang="ts">
-	import { getOnboarding, type OnboardingStep } from '$lib/library-admin';
+	import { getOnboarding, type OnboardingStep } from '#lib/library-admin.ts';
 	import { onMount } from 'svelte';
 
 	const HIDE_KEY = 'ochorus:admin:start-here-hidden';

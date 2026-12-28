@@ -4,7 +4,7 @@
 	// printed books.
 	//
 	// Rendered as a <use> of the shared <symbol> that BrandSprite defines once
-	// per document (see $lib/brand/lockup). It used to inline the whole ~4.3 KB
+	// per document (see #lib/brand/lockup). It used to inline the whole ~4.3 KB
 	// SVG on every instance via {@html}; the book shelf renders one per cover, so
 	// /books carried 85 copies (~365 KB). <use> keeps the mark inline — so
 	// `fill="currentColor"` still resolves against the surrounding text colour,
@@ -15,9 +15,9 @@
 	// `<span class="brandmark">…<svg>…</svg>`, and coverMarkupParity holds the two
 	// trees against each other (it abstracts the mark to "one svg inside", so a
 	// <use> here and inline paths there stay pixel-equal and in parity). The
-	// canonical artwork lives in the backend and is mirrored to $lib/brand;
+	// canonical artwork lives in the backend and is mirrored to #lib/brand;
 	// `brandAssets.test.ts` fails if the two drift apart.
-	import { LOCKUP_SYMBOL_ID, LOCKUP_VIEWBOX } from '$lib/brand/lockup';
+	import { LOCKUP_SYMBOL_ID, LOCKUP_VIEWBOX } from '#lib/brand/lockup.ts';
 
 	// Height; the lockup is ~1.66:1 so width follows. A bare number means px, and
 	// 36 is the header default — at the old 24px mark size the built-in wordmark

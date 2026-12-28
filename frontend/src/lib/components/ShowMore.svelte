@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { Pager } from '$lib/paging.svelte';
-	import { i18n } from '$lib/i18n.svelte';
+	import type { Pager } from '#lib/paging.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	/** The "Show N more" button under a paged shelf; nothing once all are shown. */
 	let { pager }: { pager: Pager } = $props();

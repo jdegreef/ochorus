@@ -1,4 +1,4 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 
 /**
  * Run `fn` when the page stops being seen: hidden (a locked phone, a switched

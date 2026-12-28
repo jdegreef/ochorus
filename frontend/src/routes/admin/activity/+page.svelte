@@ -1,19 +1,19 @@
 <script lang="ts">
-	import { page } from '$app/stores';
+	import { page } from '$app/state';
 	import { SvelteSet } from 'svelte/reactivity';
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import { downloadFile } from '$lib/dataExport';
-	import { localeName } from '$lib/lang.svelte';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import { downloadFile } from '#lib/dataExport.ts';
+	import { localeName } from '#lib/lang.svelte.ts';
 	import {
 		exportAdminActivity,
 		getAdminActivity,
 		type AdminActionRow,
 		type AdminActivityFilters,
 		type JobStatus
-	} from '$lib/library-admin';
-	import { relativeTime } from '$lib/relativeTime';
-	import { unslug } from '$lib/strings';
+	} from '#lib/library-admin.ts';
+	import { relativeTime } from '#lib/relativeTime.ts';
+	import { unslug } from '#lib/strings.ts';
 	import {
 		actionMeta,
 		actorName,
@@ -33,20 +33,20 @@
 		toCsv,
 		type Category,
 		type IconName
-	} from '$lib/adminActivity';
+	} from '#lib/adminActivity.ts';
 
 	// One object's history when ?target= is present; the whole log otherwise.
-	const target = $derived($page.url.searchParams.get('target') ?? '');
+	const target = $derived(page.url.searchParams.get('target') ?? '');
 
 	// ---- filter state ----
 	// Every filter runs on the server, over the whole log: filtering the loaded
 	// page answered "nothing matches" for anything older than its newest 100.
 	// Seeded from ?q= so another page can link a pre-filtered log (a work's page
 	// links `?q=book:<slug>:`, every language's rows of that work).
-	let query = $state($page.url.searchParams.get('q') ?? '');
+	let query = $state(page.url.searchParams.get('q') ?? '');
 	// The search as sent — trails the input by a beat, so typing a word is one
 	// request rather than one per keystroke.
-	let sentQuery = $state($page.url.searchParams.get('q') ?? '');
+	let sentQuery = $state(page.url.searchParams.get('q') ?? '');
 	let activeCat = $state<Category | 'all'>('all');
 	let activeActor = $state('');
 	// A translation job's stage, or 'needs_me' (PR open, closed, or awaiting approval).

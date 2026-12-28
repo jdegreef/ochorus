@@ -1,20 +1,20 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { assetSrcset, assetUrl } from '$lib/assetUrl';
-	import { hydrateSrc } from '$lib/hydrateSrc';
-	import { coverSrcset } from '$lib/coverArt';
-	import { listPlans, tileFace, type PlanSummary } from '$lib/library-public';
-	import { buildPlanRows, type PlanRow } from '$lib/planRows';
-	import { todaysPlanFrom, type PlanToday } from '$lib/todaysPlan';
-	import { planMeta } from '$lib/emblemNames';
-	import { getLang } from '$lib/lang.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import SectionHeader from '$lib/components/SectionHeader.svelte';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import Emblem from '$lib/components/Emblem.svelte';
-	import ProgressBar from '$lib/components/ProgressBar.svelte';
-	import PlanCard from '$lib/components/PlanCard.svelte';
+	import { assetSrcset, assetUrl } from '#lib/assetUrl.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
+	import { coverSrcset } from '#lib/coverArt.ts';
+	import { listPlans, tileFace, type PlanSummary } from '#lib/library-public.ts';
+	import { buildPlanRows, type PlanRow } from '#lib/planRows.ts';
+	import { todaysPlanFrom, type PlanToday } from '#lib/todaysPlan.ts';
+	import { planMeta } from '#lib/emblemNames.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import SectionHeader from '#lib/components/SectionHeader.svelte';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import Emblem from '#lib/components/Emblem.svelte';
+	import ProgressBar from '#lib/components/ProgressBar.svelte';
+	import PlanCard from '#lib/components/PlanCard.svelte';
 
 	/**
 	 * The signed-in home's plans band, as ONE section (it was two side by side:

@@ -1,6 +1,6 @@
 /**
  * A writer's anniversary in the reader's language (AuthorCandle, OnThisDay):
- * kept apart from `$lib/authorDays` so the pages that show one need not load
+ * kept apart from `#lib/authorDays` so the pages that show one need not load
  * the whole table of days to format it.
  */
 

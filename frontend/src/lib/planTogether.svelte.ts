@@ -1,4 +1,4 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { readJSON, writeJSON } from './persisted';
 import { PLAN_TOGETHER_KEY as KEY } from './reading-schema';
 import { parseIsoDay, READING_DAYS } from './planSchedule';
@@ -11,7 +11,7 @@ import { isGroupCode, type Together } from './planTogether';
  * group's dates. Device-only on purpose: the group is its link, and nothing
  * about who reads with whom is sent anywhere — not even to the reader's own
  * account, so joining leaves their synced schedule choices untouched. (Being
- * COUNTED in a group's totals is a separate, explicit choice: $lib/readingGroups.)
+ * COUNTED in a group's totals is a separate, explicit choice: #lib/readingGroups.)
  */
 
 type Store = Record<string, Together>;

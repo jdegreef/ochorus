@@ -1,13 +1,13 @@
 <script lang="ts">
-	import EmptyArt from '$lib/components/EmptyArt.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { scrollBehavior } from '$lib/reading';
-	import { page } from '$app/stores';
+	import EmptyArt from '#lib/components/EmptyArt.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { scrollBehavior } from '#lib/reading.ts';
+	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
-	import { getLang } from '$lib/lang.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import * as m from '$lib/paraglide/messages.js';
-	import { HIGHLIGHT_COLORS } from '$lib/reading-schema';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import * as m from '#lib/paraglide/messages.js';
+	import { HIGHLIGHT_COLORS } from '#lib/reading-schema.ts';
 	import {
 		dailyStreak,
 		collectionsOf,
@@ -26,21 +26,21 @@
 		type PrayerGroup,
 		type JournalFilter,
 		type JournalKind
-	} from '$lib/journal';
-	import { journal } from '$lib/journal.svelte';
-	import { localToday, shiftDay } from '$lib/streak';
-	import { localizeHref } from '$lib/href';
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import EntryComposer from '$lib/components/notebook/EntryComposer.svelte';
-	import JournalEntryCard from '$lib/components/notebook/JournalEntryCard.svelte';
-	import ReadingClippings from '$lib/components/notebook/ReadingClippings.svelte';
-	import PrayerList from '$lib/components/notebook/PrayerList.svelte';
-	import PrayerGroups from '$lib/components/notebook/PrayerGroups.svelte';
-	import FaithfulnessTimeline from '$lib/components/notebook/FaithfulnessTimeline.svelte';
-	import OnThisDay from '$lib/components/notebook/OnThisDay.svelte';
-	import SyncStatus from '$lib/components/notebook/SyncStatus.svelte';
-	import CollectionHead from '$lib/components/notebook/CollectionHead.svelte';
-	import { readJSON, writeJSON } from '$lib/persisted';
+	} from '#lib/journal.ts';
+	import { journal } from '#lib/journal.svelte.ts';
+	import { localToday, shiftDay } from '#lib/streak.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import EntryComposer from '#lib/components/notebook/EntryComposer.svelte';
+	import JournalEntryCard from '#lib/components/notebook/JournalEntryCard.svelte';
+	import ReadingClippings from '#lib/components/notebook/ReadingClippings.svelte';
+	import PrayerList from '#lib/components/notebook/PrayerList.svelte';
+	import PrayerGroups from '#lib/components/notebook/PrayerGroups.svelte';
+	import FaithfulnessTimeline from '#lib/components/notebook/FaithfulnessTimeline.svelte';
+	import OnThisDay from '#lib/components/notebook/OnThisDay.svelte';
+	import SyncStatus from '#lib/components/notebook/SyncStatus.svelte';
+	import CollectionHead from '#lib/components/notebook/CollectionHead.svelte';
+	import { readJSON, writeJSON } from '#lib/persisted.ts';
 
 	const t = i18n.t;
 	const locale = getLang();
@@ -74,7 +74,7 @@
 	>;
 	type NotebookView = keyof typeof VIEWS;
 	const isView = (v: string | null): v is NotebookView => v !== null && Object.hasOwn(VIEWS, v);
-	const initialView = $page.url.searchParams.get('view');
+	const initialView = page.url.searchParams.get('view');
 	let view = $state<NotebookView>(isView(initialView) ? initialView : 'all');
 
 	let query = $state('');
@@ -103,17 +103,17 @@
 
 	// An open collection: every entry filed under one name, whatever its kind —
 	// from its chip, an entry's 📁, or a link (?collection=…).
-	let collectionFilter = $state<string | null>($page.url.searchParams.get('collection'));
+	let collectionFilter = $state<string | null>(page.url.searchParams.get('collection'));
 	const collections = $derived(collectionsOf(journal.store));
 	const openCollection = $derived(
 		collectionFilter === null ? null : (collections.find((c) => sameCollection(c.name, collectionFilter!)) ?? null)
 	);
 	function showCollection(name: string | null) {
 		collectionFilter = name;
-		const url = new URL($page.url);
+		const url = new URL(page.url.href);
 		if (name) url.searchParams.set('collection', name);
 		else url.searchParams.delete('collection');
-		goto(url, { replaceState: true, keepFocus: true, noScroll: true });
+		goto(url, { replace: true, reset: false });
 		if (name) window.scrollTo({ top: 0, behavior: scrollBehavior() });
 	}
 
@@ -130,7 +130,7 @@
 	// The Prayers tab reads as a prayer list, by person, until the reader opens
 	// one person's prayers (or asks for them by date).
 	// A list reminder's calendar event links to ?group=<group>: open that list.
-	const linkedGroup = $page.url.searchParams.get('group');
+	const linkedGroup = page.url.searchParams.get('group');
 	const groupFromLink = PRAYER_GROUPS.includes(linkedGroup as PrayerGroup)
 		? (linkedGroup as PrayerGroup)
 		: linkedGroup === 'other'
@@ -185,10 +185,10 @@
 		if (v === 'bookmarks') colorFilter = '';
 		// Keep the view in the URL so it's shareable and survives the reload a
 		// language change triggers (mirrors Settings' ?section=).
-		const url = new URL($page.url);
+		const url = new URL(page.url.href);
 		if (v === 'all') url.searchParams.delete('view');
 		else url.searchParams.set('view', v);
-		goto(url, { replaceState: true, keepFocus: true, noScroll: true });
+		goto(url, { replace: true, reset: false });
 	}
 
 	const today = new Date();

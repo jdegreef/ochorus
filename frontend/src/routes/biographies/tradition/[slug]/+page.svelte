@@ -1,5 +1,5 @@
 <script lang="ts">
-	import HubPage from '$lib/components/HubPage.svelte';
+	import HubPage from '#lib/components/HubPage.svelte';
 
 	let { data } = $props();
 </script>

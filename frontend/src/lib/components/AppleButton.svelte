@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { i18n } from '$lib/i18n.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	/**
 	 * "Continue with Apple" — the iPhone app's Sign in with Apple button, beside

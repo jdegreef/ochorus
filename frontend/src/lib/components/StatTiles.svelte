@@ -1,9 +1,9 @@
 <script lang="ts">
-	import Icon from '$lib/components/Icon.svelte';
-	import type { IconName } from '$lib/components/Icon.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import type { ReadingStats } from '$lib/readingStats';
+	import Icon from '#lib/components/Icon.svelte';
+	import type { IconName } from '#lib/components/Icon.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import type { ReadingStats } from '#lib/readingStats.ts';
 
 	/**
 	 * The six reading totals as a tile row — in progress, finished, highlights,

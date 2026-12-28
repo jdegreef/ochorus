@@ -130,9 +130,9 @@
 // publishes the plan for hi and this shelf has a new card to bake. The two
 // other books in the same PR (all-of-grace.hi, the-way-to-god.hi) feed no
 // plan at all and owe only the books/ touch.
-import { listPlans } from '$lib/library-public';
-import { loadShelf } from '$lib/loadShelf';
-import { getLang } from '$lib/lang.svelte';
+import { listPlans } from '#lib/library-public.ts';
+import { loadShelf } from '#lib/loadShelf.ts';
+import { getLang } from '#lib/lang.svelte.ts';
 import type { PageLoad } from './$types';
 
 /**

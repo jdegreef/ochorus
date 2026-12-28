@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Feast } from '$lib/liturgical';
+	import type { Feast } from '#lib/liturgical.ts';
 
 	/**
 	 * The home hero on a great feast (HomeHero passes `feastDay(now)`): on

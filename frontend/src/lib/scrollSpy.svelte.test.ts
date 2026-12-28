@@ -32,12 +32,12 @@ describe('spy.jump — the sticky sub-nav click handler', () => {
 
 	it("keeps SvelteKit's history state, lights the tab and writes the hash", () => {
 		// A null state here erased the router's index and broke Back (#4900).
-		history.replaceState({ 'sveltekit:history': 3 }, '', '/scripture/');
+		history.replaceState({ 'sveltekit:metadata': { historyIndex: 3 } }, '', '/scripture/');
 		withSpy((spy) => {
 			const e = click();
 			spy.jump(e, 'section-paul');
 			expect(e.preventDefault).toHaveBeenCalled();
-			expect(history.state).toEqual({ 'sveltekit:history': 3 });
+			expect(history.state).toEqual({ 'sveltekit:metadata': { historyIndex: 3 } });
 			expect(location.hash).toBe('#section-paul');
 			expect(spy.active).toBe('section-paul');
 		});

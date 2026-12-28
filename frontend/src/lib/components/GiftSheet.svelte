@@ -1,11 +1,11 @@
 <script lang="ts">
-	import ModalShell from '$lib/components/ModalShell.svelte';
-	import ShareButton from '$lib/components/ShareButton.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { SITE_URL } from '$lib/config';
-	import { track } from '$lib/analytics';
-	import { messageShareLinks } from '$lib/share';
+	import ModalShell from '#lib/components/ModalShell.svelte';
+	import ShareButton from '#lib/components/ShareButton.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { track } from '#lib/analytics.ts';
+	import { messageShareLinks } from '#lib/share.ts';
 	import {
 		GIFT_CREATED_EVENT,
 		GIFT_NAME_MAX,
@@ -15,10 +15,10 @@
 		giftCap,
 		giftHash,
 		giftLength
-	} from '$lib/gift';
+	} from '#lib/gift.ts';
 
 	/**
-	 * The "give a book" sheet ($lib/gift): the giver's first name and a short
+	 * The "give a book" sheet (#lib/gift): the giver's first name and a short
 	 * note, turned into a gift link and sent through the share control (the OS
 	 * share sheet in the app and on phones, else copy / WhatsApp / email).
 	 * Nothing is stored anywhere: the link carries the gift in its fragment.

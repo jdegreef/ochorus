@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { assetUrl } from '$lib/assetUrl';
-	import { hydrateSrc } from '$lib/hydrateSrc';
+	import { assetUrl } from '#lib/assetUrl.ts';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
 	import type { Snippet } from 'svelte';
-	import { sermonArt } from '$lib/sermonArt';
-	import SermonMonogram from '$lib/components/SermonMonogram.svelte';
+	import { sermonArt } from '#lib/sermonArt.ts';
+	import SermonMonogram from '#lib/components/SermonMonogram.svelte';
 
 	/**
 	 * A sermon's plate: the hue-washed band it wears in the Sermon of the day
@@ -53,7 +53,7 @@
 		 * An author portrait to stand in the chip in place of the monogram,
 		 * so the preacher has a face — used by the Sermon of the day panel. Left
 		 * null keeps the monogram. `pos` is the `object-position`
-		 * from `$lib/portraits`, which lands the crop on the face; the face is
+		 * from `#lib/portraits`, which lands the crop on the face; the face is
 		 * printed as a duotone in the band's hue (`.duotone`, app.css).
 		 */
 		portrait?: { src: string; pos?: string } | null;

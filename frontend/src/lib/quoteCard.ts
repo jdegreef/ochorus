@@ -8,10 +8,10 @@
 // leaves the site — it has no theme to follow, and a card shared from lamplight
 // must look identical to one shared from paper.
 
-import markSvg from '$lib/brand/ochorus-mark.svg?raw';
+import markSvg from '#lib/brand/ochorus-mark.svg?raw';
 
-import { scriptOf } from '$lib/coverStyles';
-import { IS_APP, share, shareFile } from '$lib/platform';
+import { scriptOf } from '#lib/coverStyles.ts';
+import { IS_APP, share, shareFile } from '#lib/platform/index.ts';
 
 export interface QuoteCardOptions {
 	quote: string;

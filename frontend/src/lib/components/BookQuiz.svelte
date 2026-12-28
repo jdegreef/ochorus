@@ -1,12 +1,12 @@
 <script lang="ts">
-	import { bookChapterPath } from '$lib/reading-schema';
-	import type { QuizQuestion } from '$lib/library-public';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import ProgressBar from '$lib/components/ProgressBar.svelte';
-	import ShareButton from '$lib/components/ShareButton.svelte';
-	import { quizScore } from '$lib/bookQuiz';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
+	import type { QuizQuestion } from '#lib/library-public.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import ProgressBar from '#lib/components/ProgressBar.svelte';
+	import ShareButton from '#lib/components/ShareButton.svelte';
+	import { quizScore } from '#lib/bookQuiz.ts';
 
 	/**
 	 * The end-of-book quiz (`Book.quiz`): one question at a time, the answer

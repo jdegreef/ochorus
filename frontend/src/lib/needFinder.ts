@@ -9,13 +9,13 @@ import {
 	type SermonSummary,
 	type TopicAuthor,
 	type TopicDetail
-} from '$lib/library-public';
-import { editionKind } from '$lib/edition';
-import { authorPath, isImprint } from '$lib/originals';
-import { sermonCoverFace } from '$lib/sermonArt';
-import { DEFAULT_WPM } from '$lib/readingPace.svelte';
-import { TONIGHT_MAX_MINUTES } from '$lib/tonightShelf';
-import { bookChapterPath } from '$lib/reading-schema';
+} from '#lib/library-public.ts';
+import { editionKind } from '#lib/edition.ts';
+import { authorPath, isImprint } from '#lib/originals.ts';
+import { sermonCoverFace } from '#lib/sermonArt.ts';
+import { DEFAULT_WPM } from '#lib/readingPace.svelte.ts';
+import { TONIGHT_MAX_MINUTES } from '#lib/tonightShelf.ts';
+import { bookChapterPath } from '#lib/reading-schema.ts';
 
 /**
  * "What do you need today?" — a situation-first way into the topic shelves.

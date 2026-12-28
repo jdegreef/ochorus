@@ -42,7 +42,7 @@ export function quoteOf(text: string, s: number, e: number): string {
 /**
  * The occurrence of `q` in `text` nearest offset `near`, or -1. Straight and
  * curly quotes compare equal: the reader curls a body's quotes as it renders
- * it ($lib/smartQuotes), so an anchor taken before that (or by the server,
+ * it (#lib/smartQuotes), so an anchor taken before that (or by the server,
  * from the stored body) must still find its words, and one taken after it
  * must still find them in the stored text. One character for one, so offsets
  * are unchanged.

@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { watchToday } from '$lib/today';
-	import { chapterEndDevice, type SeasonDevice } from '$lib/seasonDevice';
-	import { churchCalendar } from '$lib/churchCalendar.svelte';
+	import { watchToday } from '#lib/today.ts';
+	import { chapterEndDevice, type SeasonDevice } from '#lib/seasonDevice.ts';
+	import { churchCalendar } from '#lib/churchCalendar.svelte.ts';
 	import SeasonGlyph from './SeasonGlyph.svelte';
 
 	/**

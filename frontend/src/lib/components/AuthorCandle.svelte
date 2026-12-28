@@ -1,10 +1,10 @@
 <script lang="ts">
-	import type { Anniversary } from '$lib/authorDays';
-	import { anniversaryDate } from '$lib/anniversaryFormat';
-	import { getLang } from '$lib/lang.svelte';
-	import { watchToday } from '$lib/today';
-	import * as m from '$lib/paraglide/messages.js';
-	import Candle from '$lib/components/Candle.svelte';
+	import type { Anniversary } from '#lib/authorDays.ts';
+	import { anniversaryDate } from '#lib/anniversaryFormat.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { watchToday } from '#lib/today.ts';
+	import * as m from '#lib/paraglide/messages.js';
+	import Candle from '#lib/components/Candle.svelte';
 
 	/**
 	 * On the writer's birthday (or the day they died), a candle and the day by
@@ -12,12 +12,12 @@
 	 *
 	 * Decided in the browser, never at render: the author pages are
 	 * prerendered on the build's day and must not carry it into every other.
-	 * Re-checked as the day turns ($lib/today). The table of days loads after
+	 * Re-checked as the day turns (#lib/today). The table of days loads after
 	 * the page's first paint, not in its bundle — and a page whose chunk a
 	 * deploy has since removed simply shows no candle.
 	 */
 	let { slug }: { slug: string } = $props();
-	const table = import('$lib/authorDays').catch(() => null);
+	const table = import('#lib/authorDays.ts').catch(() => null);
 	let day = $state<Anniversary | null>(null);
 	$effect(() => {
 		const writer = slug;

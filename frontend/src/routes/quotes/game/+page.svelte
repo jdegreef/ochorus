@@ -1,11 +1,11 @@
 <script lang="ts">
-	import { SITE_URL } from '$lib/config';
-	import { jsonLd, breadcrumbLd, hreflangFor, absUrl } from '$lib/seo';
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import WhoseWords from '$lib/components/WhoseWords.svelte';
-	import { i18n } from '$lib/i18n.svelte';
+	import { SITE_URL } from '#lib/config.ts';
+	import { jsonLd, breadcrumbLd, hreflangFor, absUrl } from '#lib/seo.ts';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import WhoseWords from '#lib/components/WhoseWords.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	const t = i18n.t;
 	const path = '/quotes/game/';

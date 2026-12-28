@@ -1,5 +1,5 @@
-import { browser } from '$app/environment';
-import { env } from '$env/dynamic/public';
+import { browser } from '$app/env';
+import * as env from '$app/env/public';
 import type { SupabaseClient } from '@supabase/supabase-js';
 import { IS_APP, authStorage } from './platform';
 
@@ -44,7 +44,7 @@ export function supabase(): Promise<SupabaseClient | null> {
 				// website, so no dedicated /auth/callback route is needed. The app is
 				// never landed back on (its emails' links open the website; it signs
 				// in with a code instead), so it has no URL to read a session from.
-				// `storage`: the phone's own store in the app ($lib/platform
+				// `storage`: the phone's own store in the app (#lib/platform
 				// authStorage); undefined on the website = supabase-js's localStorage.
 				auth: {
 					persistSession: true,

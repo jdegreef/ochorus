@@ -1,4 +1,4 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 
 /**
  * Speak instead of type — the browser's own speech recognition (Chrome,

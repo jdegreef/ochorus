@@ -4,9 +4,9 @@
  * the English one is from English's ([group].json).
  */
 import { error, json } from '@sveltejs/kit';
-import { FOR_LOCALES, forLocale } from '$lib/forLinks';
-import { FOR_PAGES_BY_LOCALE, forPage } from '$lib/forPages';
-import { buildForShelf } from '$lib/forShelves';
+import { FOR_LOCALES, forLocale } from '#lib/forLinks.ts';
+import { FOR_PAGES_BY_LOCALE, forPage } from '#lib/forPages.ts';
+import { buildForShelf } from '#lib/forShelves.ts';
 import type { EntryGenerator } from './$types';
 
 export const prerender = true;

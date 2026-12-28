@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { assetUrl } from '$lib/assetUrl';
+	import { assetUrl } from '#lib/assetUrl.ts';
 	/**
 	 * "Insert from the library": one search across books, sermons, plans,
 	 * articles, authors, topics and sourced quotes. Each result arrives with the
@@ -7,13 +7,13 @@
 	 * whether they reach the language being edited — one that doesn't is left
 	 * out of that language's email (there is no English fallback).
 	 */
-	import { hydrateSrc } from '$lib/hydrateSrc';
+	import { hydrateSrc } from '#lib/hydrateSrc.ts';
 	import {
 		searchLibraryForEmail,
 		type EmailBlock,
 		type LibrarySearchKind,
 		type LibrarySearchResult
-	} from '$lib/library-admin';
+	} from '#lib/library-admin.ts';
 
 	let {
 		locale,

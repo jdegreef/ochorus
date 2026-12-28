@@ -6,11 +6,11 @@
 	(backend `detail._untranslated`).
 -->
 <script lang="ts">
-	import { JOB_TONE_CLASS, jobStatusMeta } from '$lib/adminActivity';
-	import { auth } from '$lib/auth.svelte';
-	import JobBatchControls from '$lib/components/admin/JobBatchControls.svelte';
-	import { batchId, jobOptions, type BatchSettings } from '$lib/jobBatch';
-	import { createAdminTranslationJob, type AdminUntranslated } from '$lib/library-admin';
+	import { JOB_TONE_CLASS, jobStatusMeta } from '#lib/adminActivity.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import JobBatchControls from '#lib/components/admin/JobBatchControls.svelte';
+	import { batchId, jobOptions, type BatchSettings } from '#lib/jobBatch.ts';
+	import { createAdminTranslationJob, type AdminUntranslated } from '#lib/library-admin.ts';
 
 	let {
 		kind,

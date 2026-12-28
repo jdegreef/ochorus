@@ -1,5 +1,5 @@
-import { building } from '$app/environment';
-import { IS_APP } from '$lib/platform';
+import { building } from '$app/env';
+import { IS_APP } from '#lib/platform/index.ts';
 import {
 	listBooks,
 	listAuthors,
@@ -23,20 +23,20 @@ import {
 	type SermonSummary,
 	type TopicCount,
 	type TopicSummary
-} from '$lib/library-public';
-import { pickByDay, dayNumber } from '$lib/dailyPicks';
-import { isPlateCover } from '$lib/coverArt';
-import { editionKind } from '$lib/edition';
-import { isImprint } from '$lib/originals';
-import { OWB_SLUG } from '$lib/openWordBible';
-import { AUDIENCE_HUBS } from '$lib/audienceHub';
-import { hubLanguages } from '$lib/audienceHubData';
-import { tonightPool, type TonightItem } from '$lib/tonightShelf';
-import { availableNeeds } from '$lib/needFinder';
-import { startWith } from '$lib/sermonPicks';
-import { lengthBucket } from '$lib/sermonLength';
-import { DEFAULT_WPM } from '$lib/readingPace.svelte';
-import { seasonShelves, type ShelfSeason } from '$lib/seasonShelf';
+} from '#lib/library-public.ts';
+import { pickByDay, dayNumber } from '#lib/dailyPicks.ts';
+import { isPlateCover } from '#lib/coverArt.ts';
+import { editionKind } from '#lib/edition.ts';
+import { isImprint } from '#lib/originals.ts';
+import { OWB_SLUG } from '#lib/openWordBible.ts';
+import { AUDIENCE_HUBS } from '#lib/audienceHub.ts';
+import { hubLanguages } from '#lib/audienceHubData.ts';
+import { tonightPool, type TonightItem } from '#lib/tonightShelf.ts';
+import { availableNeeds } from '#lib/needFinder.ts';
+import { startWith } from '#lib/sermonPicks.ts';
+import { lengthBucket } from '#lib/sermonLength.ts';
+import { DEFAULT_WPM } from '#lib/readingPace.svelte.ts';
+import { seasonShelves, type ShelfSeason } from '#lib/seasonShelf.ts';
 
 /**
  * The home page's public shelves — the hero's covers, Discover, the authors grid, the topic chips
@@ -83,7 +83,7 @@ export interface HomeShelves {
 	 *  home page links only those (`HomeAudienceHubs`). */
 	audiences: HubAudience[];
 	/** "Tonight, under 20 minutes" — short whole works in this language; the
-	 *  browser shows them in the evening only (`$lib/tonightShelf`). */
+	 *  browser shows them in the evening only (`#lib/tonightShelf`). */
 	tonight: TonightItem[];
 	/** "What do you need today?": the situations this language's topic shelves
 	 *  can answer (`availableNeeds`, from the FULL topic list — the chips above
@@ -107,7 +107,7 @@ export interface HomeShelves {
 	 *  Optional: an older snapshot has none, and the section hides. */
 	sermons?: HomeSermons;
 	/** "For this season": each season's row this language can fill
-	 *  ($lib/seasonShelf); the browser shows today's. Optional: an older
+	 *  (#lib/seasonShelf); the browser shows today's. Optional: an older
 	 *  snapshot has none, and the row hides. */
 	seasons?: Partial<Record<ShelfSeason, CoverBook[]>>;
 	/** Three covers for each young-reader hub's door on the home page

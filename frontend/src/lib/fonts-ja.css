@@ -19,7 +19,7 @@
    The native app does not bundle this sheet's woff2 (~12 MB): its build
    resolves the sheet to nothing and the app downloads the same slices from
    /fonts/cjk/ the first time a reader needs them — cjk-fonts.js,
-   $lib/cjkFonts, MOBILE.md "CJK fonts in the app". */
+   #lib/cjkFonts, MOBILE.md "CJK fonts in the app". */
 @import '@fontsource/noto-serif-jp/400.css';
 @import '@fontsource/noto-serif-jp/700.css';
 @import '@fontsource/noto-sans-jp/400.css';

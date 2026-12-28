@@ -16,9 +16,9 @@ const auth = vi.hoisted(() => ({
 	resendSignup: vi.fn(),
 	signInWithGoogle: vi.fn()
 }));
-vi.mock('$lib/auth.svelte', () => ({ auth }));
+vi.mock('#lib/auth.svelte.ts', () => ({ auth }));
 const signupStarted = vi.hoisted(() => vi.fn());
-vi.mock('$lib/signupSource', () => ({ signupStarted }));
+vi.mock('#lib/signupSource.ts', () => ({ signupStarted }));
 
 const { default: SignUpForm } = await import('./SignUpForm.svelte');
 

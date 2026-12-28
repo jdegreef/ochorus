@@ -1,4 +1,4 @@
-import { OWB_SLUG } from '$lib/openWordBible';
+import { OWB_SLUG } from '#lib/openWordBible.ts';
 
 /**
  * The free download formats an edition offers, named the way people search for

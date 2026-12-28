@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { authorPath } from '$lib/originals';
-	import type { AuthorTileData } from '$lib/library-public';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import Portrait from '$lib/components/Portrait.svelte';
+	import { authorPath } from '#lib/originals.ts';
+	import type { AuthorTileData } from '#lib/library-public.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import Portrait from '#lib/components/Portrait.svelte';
 
 	/**
 	 * A compact author card — grayscale portrait (or initials fallback) beside

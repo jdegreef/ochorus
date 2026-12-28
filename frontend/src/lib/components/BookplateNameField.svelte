@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { auth } from '$lib/auth.svelte';
-	import { i18n } from '$lib/i18n.svelte';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	/**
 	 * A signed-in reader with no display name writes one here, on the plate's

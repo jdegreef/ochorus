@@ -1,16 +1,16 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { localizeHref } from '$lib/href';
-	import { auth } from '$lib/auth.svelte';
-	import { accountHref } from '$lib/accountNav';
-	import { welcome } from '$lib/welcome.svelte';
-	import { readerActivity } from '$lib/readerActivity';
-	import { readingGoal, GOAL_MIN, GOAL_MAX } from '$lib/readingGoal.svelte';
-	import { readingMinutes } from '$lib/reading';
-	import { bookChapterPath } from '$lib/reading-schema';
-	import { authorPath } from '$lib/originals';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { accountHref } from '#lib/accountNav.ts';
+	import { welcome } from '#lib/welcome.svelte.ts';
+	import { readerActivity } from '#lib/readerActivity.ts';
+	import { readingGoal, GOAL_MIN, GOAL_MAX } from '#lib/readingGoal.svelte.ts';
+	import { readingMinutes } from '#lib/reading.ts';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
+	import { authorPath } from '#lib/originals.ts';
 	import {
 		STEP_COPY,
 		WELCOME_EVENT,
@@ -18,12 +18,12 @@
 		welcomeSteps,
 		type WelcomeAction,
 		type WelcomeStepKey
-	} from '$lib/welcomeSteps';
-	import { track } from '$lib/analytics';
-	import { getBook, getPlan, type BookDetail, type PlanDetail } from '$lib/library-public';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import Icon, { type IconName } from '$lib/components/Icon.svelte';
-	import PageHeader from '$lib/components/PageHeader.svelte';
+	} from '#lib/welcomeSteps.ts';
+	import { track } from '#lib/analytics.ts';
+	import { getBook, getPlan, type BookDetail, type PlanDetail } from '#lib/library-public.ts';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import Icon, { type IconName } from '#lib/components/Icon.svelte';
+	import PageHeader from '#lib/components/PageHeader.svelte';
 
 	/**
 	 * Where a new account lands (HomeDashboard sends it here once; see

@@ -1,14 +1,14 @@
 <script lang="ts">
-	import { ApiError } from '$lib/api';
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import PublishToggle from '$lib/components/PublishToggle.svelte';
-	import UntranslatedPanel from '$lib/components/admin/UntranslatedPanel.svelte';
-	import { SOURCE_LABELS } from '$lib/adminCatalog';
-	import { hrefInLocale } from '$lib/editionHref';
-	import { lang } from '$lib/lang.svelte';
-	import { getAdminSermon, setSermonPublished } from '$lib/library-admin';
-	import FieldEditButtons from '$lib/components/admin/FieldEditButtons.svelte';
+	import { ApiError } from '#lib/api.ts';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import PublishToggle from '#lib/components/PublishToggle.svelte';
+	import UntranslatedPanel from '#lib/components/admin/UntranslatedPanel.svelte';
+	import { SOURCE_LABELS } from '#lib/adminCatalog.ts';
+	import { hrefInLocale } from '#lib/editionHref.ts';
+	import { lang } from '#lib/lang.svelte.ts';
+	import { getAdminSermon, setSermonPublished } from '#lib/library-admin.ts';
+	import FieldEditButtons from '#lib/components/admin/FieldEditButtons.svelte';
 
 	let { data } = $props();
 

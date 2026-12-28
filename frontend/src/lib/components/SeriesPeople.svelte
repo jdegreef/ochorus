@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { bookChapterPath } from '$lib/reading-schema';
-	import { localizeHref } from '$lib/href';
-	import { readingTime } from '$lib/reading';
-	import { volumeLabel, volumeName } from '$lib/series';
-	import type { HubPerson, SeriesBook } from '$lib/library-public';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { readingTime } from '#lib/reading.ts';
+	import { volumeLabel, volumeName } from '#lib/series.ts';
+	import type { HubPerson, SeriesBook } from '#lib/library-public.ts';
 	import Portrait from './Portrait.svelte';
 
 	/**

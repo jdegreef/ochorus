@@ -4,7 +4,7 @@ import UIKit
 import WidgetKit
 
 /// The web view's way to the home-screen widgets: `setSnapshot({ json })` from
-/// $lib/platform (setWidgetSnapshot) stores what the widgets draw in the App
+/// #lib/platform (setWidgetSnapshot) stores what the widgets draw in the App
 /// Group both the app and the widget extension can read, downloads the current
 /// book's cover beside it, and asks WidgetKit to redraw.
 ///

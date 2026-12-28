@@ -1,11 +1,11 @@
 import { error } from '@sveltejs/kit';
-import { getSeries, type SeriesDetail } from '$lib/library-public';
-import { BIBLE_SERIES, bibleIn } from '$lib/bible';
-import { getLang } from '$lib/lang.svelte';
+import { getSeries, type SeriesDetail } from '#lib/library-public.ts';
+import { BIBLE_SERIES, bibleIn } from '#lib/bible.ts';
+import { getLang } from '#lib/lang.svelte.ts';
 import type { PageLoad } from './$types';
 
 // The page about the translation the library's Bible is printed in, in place
-// of an author page (see $lib/openWordBible). Prerenders to
+// of an author page (see #lib/openWordBible). Prerenders to
 // open-word-bible/index.html (isSlashedPath). Its prose is in each hub
 // locale: a language with no Bible hub has no page (BIBLE_LOCALES), as it has
 // no hub.

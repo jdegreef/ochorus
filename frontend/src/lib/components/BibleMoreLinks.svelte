@@ -1,10 +1,10 @@
 <script lang="ts">
-	import type { BibleBookLinks } from '$lib/library-public';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { bibleText } from '$lib/bibleLocales';
-	import { sermonsOnHref } from '$lib/sermonsOn';
+	import type { BibleBookLinks } from '#lib/library-public.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { bibleText } from '#lib/bibleLocales.ts';
+	import { sermonsOnHref } from '#lib/sermonsOn.ts';
 
 	/**
 	 * Where a book of the Bible leads in the rest of the library, as one line:

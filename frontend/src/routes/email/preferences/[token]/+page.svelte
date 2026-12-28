@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { i18n } from '$lib/i18n.svelte';
-	import { getEmailPreferences, saveEmailPreferences } from '$lib/library-public';
-	import EmailPreferencesPanel from '$lib/components/EmailPreferencesPanel.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { getEmailPreferences, saveEmailPreferences } from '#lib/library-public.ts';
+	import EmailPreferencesPanel from '#lib/components/EmailPreferencesPanel.svelte';
 
 	const t = i18n.t;
 

@@ -1,4 +1,4 @@
-import { getLocale } from '$lib/paraglide/runtime';
+import { getLocale } from '#lib/paraglide/runtime.js';
 
 /**
  * UI-string access: `t('nav.books')` resolves the `nav_books` message in the

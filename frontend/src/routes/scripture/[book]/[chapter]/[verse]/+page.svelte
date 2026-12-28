@@ -1,16 +1,16 @@
 <script lang="ts">
-	import { bibleTextPath, bookChapterPath } from '$lib/reading-schema';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { scriptureBookHref, type ScripturePage } from '$lib/library-public';
-	import { SITE_URL } from '$lib/config';
-	import { jsonLd, breadcrumbLd, hreflangFor } from '$lib/seo';
-	import Seo from '$lib/components/Seo.svelte';
-	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
-	import CitingPassages from '$lib/components/CitingPassages.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { citedAuthors, scriptureHead } from '$lib/scriptureIndex';
-	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH } from '$lib/coverArt';
-	import { verseCardUrl } from '$lib/verseCard';
+	import { bibleTextPath, bookChapterPath } from '#lib/reading-schema.ts';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { scriptureBookHref, type ScripturePage } from '#lib/library-public.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { jsonLd, breadcrumbLd, hreflangFor } from '#lib/seo.ts';
+	import Seo from '#lib/components/Seo.svelte';
+	import Breadcrumb from '#lib/components/Breadcrumb.svelte';
+	import CitingPassages from '#lib/components/CitingPassages.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { citedAuthors, scriptureHead } from '#lib/scriptureIndex.ts';
+	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH } from '#lib/coverArt.ts';
+	import { verseCardUrl } from '#lib/verseCard.ts';
 
 	const t = i18n.t;
 
@@ -65,7 +65,7 @@
 	);
 </script>
 
-<!-- noindex: a verse page is a thin page ($lib/thinPages scriptureIndexable). -->
+<!-- noindex: a verse page is a thin page (#lib/thinPages scriptureIndexable). -->
 <Seo
 	{title}
 	{description}

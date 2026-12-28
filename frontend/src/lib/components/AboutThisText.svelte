@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { isTranslated, type BookDetail } from '$lib/library-public';
-	import { contentLang } from '$lib/reading';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { getLang } from '$lib/lang.svelte';
+	import { isTranslated, type BookDetail } from '#lib/library-public.ts';
+	import { contentLang } from '#lib/reading.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
 
 	/**
 	 * "About this text" — where this edition came from, at the book page's foot,

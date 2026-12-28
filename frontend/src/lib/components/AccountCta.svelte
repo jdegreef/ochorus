@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { auth } from '$lib/auth.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { seenOnView, withSource } from '$lib/signupSource';
-	import { withSignup } from '$lib/loginHref';
-	import { openFrom } from '$lib/signInSheet.svelte';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { seenOnView, withSource } from '#lib/signupSource.ts';
+	import { withSignup } from '#lib/loginHref.ts';
+	import { openFrom } from '#lib/signInSheet.svelte.ts';
 
 	/** Which kind of page it sits on, for sign-up attribution. Required, so a
 	 *  new placement can't silently count as an article. */

@@ -7,10 +7,10 @@
 	 * every other feedback entry point. Renders its own footer slot, so the
 	 * row's spacing is the same whether or not it shows.
 	 */
-	import { auth } from '$lib/auth.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import FeedbackDialog from '$lib/components/FeedbackDialog.svelte';
-	import { holdFlag } from '$lib/presenceFlag';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import FeedbackDialog from '#lib/components/FeedbackDialog.svelte';
+	import { holdFlag } from '#lib/presenceFlag.ts';
 
 	const t = i18n.t;
 	let open = $state(false);

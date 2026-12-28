@@ -1,19 +1,19 @@
 <script lang="ts">
-	import { scrollEdges } from '$lib/actions/scrollEdges';
-	import FilterSheet from '$lib/components/FilterSheet.svelte';
-	import SheetChoices from '$lib/components/SheetChoices.svelte';
-	import { resumeOrderOf } from '$lib/reading-schema';
-	import { chapterPath } from '$lib/editionHref';
+	import { scrollEdges } from '#lib/actions/scrollEdges.ts';
+	import FilterSheet from '#lib/components/FilterSheet.svelte';
+	import SheetChoices from '#lib/components/SheetChoices.svelte';
+	import { resumeOrderOf } from '#lib/reading-schema.ts';
+	import { chapterPath } from '#lib/editionHref.ts';
 	import { onMount } from 'svelte';
-	import { type BookSummary, type SeriesSummary } from '$lib/library-public';
-	import { SITE_URL } from '$lib/config';
-	import { getLang } from '$lib/lang.svelte';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import { readJSON, writeJSON } from '$lib/persisted';
-	import { allProgress } from '$lib/progress';
-	import { page } from '$app/stores';
-	import { urlFilters } from '$lib/urlFilters.svelte';
+	import { type BookSummary, type SeriesSummary } from '#lib/library-public.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { readJSON, writeJSON } from '#lib/persisted.ts';
+	import { allProgress } from '#lib/progress.ts';
+	import { page } from '$app/state';
+	import { urlFilters } from '#lib/urlFilters.svelte.ts';
 	import BookCard from './BookCard.svelte';
 	import BookListRow from './BookListRow.svelte';
 	import BookCover from './BookCover.svelte';
@@ -29,7 +29,7 @@
 	import ContinueShelf from './ContinueShelf.svelte';
 	import ContinueRow from './ContinueRow.svelte';
 	import ProgressBar from './ProgressBar.svelte';
-	import { queryChip, topicChip, type FilterChip } from '$lib/filterChips';
+	import { queryChip, topicChip, type FilterChip } from '#lib/filterChips.ts';
 	import {
 		BOOK_LENGTHS,
 		BOOK_LENGTH_LABEL,
@@ -40,14 +40,14 @@
 		sortBooks,
 		type BookLength,
 		type BookSort
-	} from '$lib/bookSort';
-	import { readingMinutes } from '$lib/reading';
-	import { pager } from '$lib/paging.svelte';
-	import ShowMore from '$lib/components/ShowMore.svelte';
-	import { groupBySeries } from '$lib/series';
-	import { browseRows } from '$lib/browseRows';
-	import { collapseEditions, editionFamilies } from '$lib/edition';
-	import { BIBLE_PATH, bibleBrowseRow, shelfSplit } from '$lib/bible';
+	} from '#lib/bookSort.ts';
+	import { readingMinutes } from '#lib/reading.ts';
+	import { pager } from '#lib/paging.svelte.ts';
+	import ShowMore from '#lib/components/ShowMore.svelte';
+	import { groupBySeries } from '#lib/series.ts';
+	import { browseRows } from '#lib/browseRows.ts';
+	import { collapseEditions, editionFamilies } from '#lib/edition.ts';
+	import { BIBLE_PATH, bibleBrowseRow, shelfSplit } from '#lib/bible.ts';
 
 	let {
 		books,
@@ -82,12 +82,12 @@
 	// opens on (design review #11), 'all' the full grid with these filters. It
 	// rides with them so a "See all" link can land on a pre-filtered grid, and
 	// clearing the filters keeps the reader on the grid they were using.
-	// `len` is a reading-time bucket ($lib/bookSort); off the list it reads as
+	// `len` is a reading-time bucket (#lib/bookSort); off the list it reads as
 	// "any length".
 	const filters = urlFilters({
 		defaults: { q: '', topic: '', len: '', shelf: '' },
 		allowed: { shelf: ['all'], len: BOOK_LENGTHS },
-		url: () => $page.url
+		url: () => page.url
 	});
 	const clearFilters = () => filters.reset({ shelf: 'all' });
 
@@ -127,7 +127,7 @@
 	const activeGroup = $derived<Group>(group === 'series' && !hasSeries ? 'all' : group);
 
 	// One slot per work (design review #26). A work's full text and its
-	// young-reader editions (`<base>-teens` / `<base>-children`, $lib/edition)
+	// young-reader editions (`<base>-teens` / `<base>-children`, #lib/edition)
 	// take ONE card: the full edition's, with a stacked edge and an "N
 	// editions" marker (N = its editions on this shelf); its book page is where
 	// the reader picks one. The fold runs on whatever the filters left, so a
@@ -140,7 +140,7 @@
 	const fold = (list: readonly BookSummary[]): readonly BookSummary[] =>
 		folding ? collapseEditions(list) : list;
 	const editionsOf = (b: BookSummary) => (folding ? (family.get(b.slug) ?? 1) : 1);
-	// The Bible's books stay off the unfiltered roster ($lib/bible splitBible):
+	// The Bible's books stay off the unfiltered roster (#lib/bible splitBible):
 	// one pinned row stands for them and opens the hub, and they count as ONE
 	// slot — the row a reader sees. Only where the hub exists (`bibleIn`); any
 	// filter or query searches the whole shelf again, so "Psalms" or the Prayer
@@ -263,7 +263,7 @@
 		MORE_PAGE,
 		FIRST_PAGE
 	);
-	export const pages = flat; // for the route's snapshot ($lib/paging)
+	export const pages = flat; // for the route's snapshot (#lib/paging)
 
 	const groups = $derived.by(() => {
 		if (activeGroup !== 'author') return null;

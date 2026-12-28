@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
-	import Portrait from '$lib/components/Portrait.svelte';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import Portrait from '#lib/components/Portrait.svelte';
 
 	/**
 	 * The top of the A–Z: the library's people as a wall of faces, earliest-born

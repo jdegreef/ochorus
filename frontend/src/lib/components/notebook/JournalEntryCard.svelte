@@ -1,25 +1,25 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import * as m from '$lib/paraglide/messages.js';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import * as m from '#lib/paraglide/messages.js';
 	import {
 		ANSWER_MAX,
 		DAILY_STEPS,
 		UPDATE_MAX,
 		daysWaited,
 		type JournalEntry
-	} from '$lib/journal';
-	import { journal } from '$lib/journal.svelte';
-	import { auth } from '$lib/auth.svelte';
-	import { journalSync } from '$lib/journalSyncState.svelte';
-	import { sourceHref } from '$lib/editionHref';
-	import { downloadRemindCalendar, remindLabel } from '$lib/prayerRemind';
+	} from '#lib/journal.ts';
+	import { journal } from '#lib/journal.svelte.ts';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { journalSync } from '#lib/journalSyncState.svelte.ts';
+	import { sourceHref } from '#lib/editionHref.ts';
+	import { downloadRemindCalendar, remindLabel } from '#lib/prayerRemind.ts';
 	import EntryComposer from './EntryComposer.svelte';
 	import DictateButton from './DictateButton.svelte';
 	import ReminderPicker from './ReminderPicker.svelte';
 	import TestimonyDialog from './TestimonyDialog.svelte';
 	import RichText from './RichText.svelte';
-	import { appendPhrase } from '$lib/dictation.svelte';
+	import { appendPhrase } from '#lib/dictation.svelte.ts';
 
 	/**
 	 * One entry on the Notebook's page. A prayer carries its own "answered"

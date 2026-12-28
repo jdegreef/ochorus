@@ -54,7 +54,7 @@ describe('armSentryOnError', () => {
 	});
 
 	it('skips an error someone else reports, without loading the SDK', async () => {
-		// $lib/staleBuild holds a failed lazy import while it checks for a new
+		// #lib/staleBuild holds a failed lazy import while it checks for a new
 		// build, and reports it itself if the build was current.
 		const t = fakeTarget();
 		const load = vi.fn();

@@ -9,7 +9,7 @@ import { coverLayoutFor } from './coverLayouts';
 import { coverStyleFor } from './coverStyles';
 import { eraOf } from './eras';
 import { scrimStrength } from './coverScrim';
-import type { BookSummary } from '$lib/library-public';
+import type { BookSummary } from '#lib/library-public.ts';
 
 /**
  * The two renderers, held against each other.

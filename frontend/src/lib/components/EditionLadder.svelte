@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { tileFace, type EditionRung } from '$lib/library-public';
-	import { RUNG_LABEL } from '$lib/audienceHub';
-	import { coverGradient } from '$lib/coverArt';
-	import { localizeHref } from '$lib/href';
-	import { i18n } from '$lib/i18n.svelte';
+	import { tileFace, type EditionRung } from '#lib/library-public.ts';
+	import { RUNG_LABEL } from '#lib/audienceHub.ts';
+	import { coverGradient } from '#lib/coverArt.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 	import BookCover from './BookCover.svelte';
 	import Icon from './Icon.svelte';
 

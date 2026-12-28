@@ -14,10 +14,10 @@ import ReadBar from './ReadBar.svelte';
 import ScripturePopover from './ScripturePopover.svelte';
 import UnsyncedSignOutDialog from './UnsyncedSignOutDialog.svelte';
 import JournalDialog from './notebook/JournalDialog.svelte';
-import { define } from '$lib/define.svelte';
-import { listen } from '$lib/listen.svelte';
-import { paletteUi } from '$lib/paletteUi.svelte';
-import { scripture } from '$lib/scripture.svelte';
+import { define } from '#lib/define.svelte.ts';
+import { listen } from '#lib/listen.svelte.ts';
+import { paletteUi } from '#lib/paletteUi.svelte.ts';
+import { scripture } from '#lib/scripture.svelte.ts';
 
 /**
  * The fixed overlays portal themselves to <body>, as DrawerShell does, so an

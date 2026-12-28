@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { adminResource } from '$lib/adminResource.svelte';
-	import AdminGate from '$lib/components/AdminGate.svelte';
-	import QueueFixButton from '$lib/components/QueueFixButton.svelte';
-	import { getAdminAuthorsWithoutBio, fileBioJob } from '$lib/library-admin';
+	import { adminResource } from '#lib/adminResource.svelte.ts';
+	import AdminGate from '#lib/components/AdminGate.svelte';
+	import QueueFixButton from '#lib/components/QueueFixButton.svelte';
+	import { getAdminAuthorsWithoutBio, fileBioJob } from '#lib/library-admin.ts';
 
 	const res = adminResource(
 		getAdminAuthorsWithoutBio,

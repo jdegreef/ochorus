@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import EmptyState from '$lib/components/EmptyState.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { hasStarted, readerActivity } from '$lib/readerActivity';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import EmptyState from '#lib/components/EmptyState.svelte';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { hasStarted, readerActivity } from '#lib/readerActivity.ts';
 
 	/**
 	 * The signed-in dashboard's welcome for a reader with nothing yet — no reading,

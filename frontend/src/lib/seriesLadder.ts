@@ -1,4 +1,4 @@
-import type { SeriesSummary } from '$lib/library-public';
+import type { SeriesSummary } from '#lib/library-public.ts';
 
 /**
  * The /series reading ladder: the series as rungs from the youngest reader to

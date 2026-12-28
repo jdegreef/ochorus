@@ -1,21 +1,21 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { getSermonOutline, listSermonPicks, type SermonPick } from '$lib/library-public';
-	import Portrait from '$lib/components/Portrait.svelte';
-	import { getLang } from '$lib/lang.svelte';
-	import { readingTime } from '$lib/reading';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { portraitPosition } from '$lib/portraits';
-	import { pickDailySermon } from '$lib/dailySermon';
-	import SermonPlate from '$lib/components/SermonPlate.svelte';
-	import { LISTEN_ENABLED } from '$lib/listenFlag';
+	import { getSermonOutline, listSermonPicks, type SermonPick } from '#lib/library-public.ts';
+	import Portrait from '#lib/components/Portrait.svelte';
+	import { getLang } from '#lib/lang.svelte.ts';
+	import { readingTime } from '#lib/reading.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { portraitPosition } from '#lib/portraits.ts';
+	import { pickDailySermon } from '#lib/dailySermon.ts';
+	import SermonPlate from '#lib/components/SermonPlate.svelte';
+	import { LISTEN_ENABLED } from '#lib/listenFlag.ts';
 
 	const t = i18n.t;
 
 	/**
 	 * "Sermon of the day" — a daily pick from the sermon shelf, a different
-	 * preacher each day (see $lib/dailySermon). Every visitor sees the same
+	 * preacher each day (see #lib/dailySermon). Every visitor sees the same
 	 * sermon all day and it advances at midnight with no manual step. Fetched
 	 * CLIENT-SIDE: the homepage is prerendered, and baking the pick at build
 	 * time would freeze it on whatever day the site last deployed.

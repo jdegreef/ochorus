@@ -1,5 +1,5 @@
 <script lang="ts">
-	import Arrow from '$lib/components/Arrow.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
 	/**
 	 * Add a language to the registry — the admin's starting point for a new one.
 	 *
@@ -19,8 +19,8 @@
 		getAdminLanguageForm,
 		type CreateLanguageResult,
 		type LanguageSuggestion
-	} from '$lib/library-admin';
-	import { buildGlossaryPrompt, parseGlossaryReply } from '$lib/glossaryDraft';
+	} from '#lib/library-admin.ts';
+	import { buildGlossaryPrompt, parseGlossaryReply } from '#lib/glossaryDraft.ts';
 
 	let { oncreated }: { oncreated?: (result: CreateLanguageResult) => void } = $props();
 

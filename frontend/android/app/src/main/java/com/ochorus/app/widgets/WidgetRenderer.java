@@ -146,7 +146,7 @@ final class WidgetRenderer {
 
     /**
      * Open the app — on {@code url}'s page when it is one of ochorus.com's
-     * (https; the web view routes it, see $lib/platform's startAppShell). The
+     * (https; the web view routes it, see #lib/platform's startAppShell). The
      * intent names MainActivity, so no browser can answer it.
      */
     private static PendingIntent open(Context context, String url, int requestCode) {

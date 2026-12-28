@@ -5,16 +5,21 @@
 // rather than paying for a jsdom that has none of them anyway.
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 
-vi.mock('$service-worker', () => ({
-	version: 'v2',
-	build: [
-		'/_app/immutable/entry/start.A1.js',
-		'/_app/immutable/chunks/shared.B2.js',
-		'/_app/immutable/assets/app.C3.css',
-		'/_app/immutable/assets/logo.D4.svg'
+vi.mock('$app/env', () => ({ version: 'v2' }));
+vi.mock('$app/service-worker', () => ({ self: globalThis.self }));
+// Paths as SvelteKit lists them: relative to the site root, no leading slash.
+vi.mock('$app/manifest', () => ({
+	immutable: [
+		{ path: '_app/immutable/entry/start.A1.js' },
+		{ path: '_app/immutable/chunks/shared.B2.js' },
+		{ path: '_app/immutable/assets/app.C3.css' },
+		{ path: '_app/immutable/assets/logo.D4.svg' }
 	]
 }));
 
+// A variable, so the type-check doesn't follow it: the worker has a tsconfig of
+// its own, with a worker's globals instead of a page's.
+const WORKER: string = './service-worker/index.ts';
 const ORIGIN = 'https://ochorus.test';
 const abs = (u: string | Request) => new URL(typeof u === 'string' ? u : u.url, ORIGIN).href;
 
@@ -94,7 +99,7 @@ beforeAll(async () => {
 		}
 	});
 	vi.stubGlobal('fetch', fetchMock);
-	await import('./service-worker');
+	await import(WORKER);
 });
 
 beforeEach(() => {

@@ -1,8 +1,8 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { EMPTY_INDEX_DATA, INDEX_COVERS, type ForIndexData } from '$lib/forIndex';
-import { FOR_LINKS, FOR_LOCALES } from '$lib/forLinks';
-import { FOR_PAGES_BY_LOCALE } from '$lib/forPages';
-import type { BookSummary } from '$lib/library-public';
+import { EMPTY_INDEX_DATA, INDEX_COVERS, type ForIndexData } from '#lib/forIndex.ts';
+import { FOR_LINKS, FOR_LOCALES } from '#lib/forLinks.ts';
+import { FOR_PAGES_BY_LOCALE } from '#lib/forPages.ts';
+import type { BookSummary } from '#lib/library-public.ts';
 
 /**
  * The /for/ index's two halves of one contract, as the group pages'
@@ -11,7 +11,7 @@ import type { BookSummary } from '$lib/library-public';
  * building, quietly at runtime.
  */
 const env = vi.hoisted(() => ({ building: false }));
-vi.mock('$app/environment', () => ({
+vi.mock('$app/env', () => ({
 	browser: true,
 	dev: false,
 	version: 'test',
@@ -29,8 +29,8 @@ const api = vi.hoisted(() => ({
 	listAuthors: vi.fn(),
 	getQuotePage: vi.fn()
 }));
-vi.mock('$lib/library-public', async (orig) => ({
-	...(await orig<typeof import('$lib/library-public')>()),
+vi.mock('#lib/library-public.ts', async (orig) => ({
+	...(await orig<typeof import('#lib/library-public.ts')>()),
 	...api
 }));
 

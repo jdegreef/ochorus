@@ -1,7 +1,7 @@
 <script lang="ts">
 	import Icon from './Icon.svelte';
-	import { readerUi } from '$lib/readerUi.svelte';
-	import { i18n } from '$lib/i18n.svelte';
+	import { readerUi } from '#lib/readerUi.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	// The "Exit focus" pill, pinned top-end over a reading surface — one copy of
 	// what the reader, a sermon and an author bio each pasted by hand. The CALLER

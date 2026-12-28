@@ -1,17 +1,17 @@
 <script lang="ts">
-	import type { BookSummary } from '$lib/library-public';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { chapterPath } from '$lib/editionHref';
-	import { listen } from '$lib/listen.svelte';
-	import { requestBookListen } from '$lib/listenBook';
-	import Icon from '$lib/components/Icon.svelte';
+	import type { BookSummary } from '#lib/library-public.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { chapterPath } from '#lib/editionHref.ts';
+	import { listen } from '#lib/listen.svelte.ts';
+	import { requestBookListen } from '#lib/listenBook.ts';
+	import Icon from '#lib/components/Icon.svelte';
 
 	/**
 	 * "Listen to the whole book" for one book of the Bible, as a headphones
 	 * button on the /bible hub (its list rows and its covers), the book page's
 	 * own action a tap sooner: its first chapter opens already reading aloud and
-	 * the reader carries it on ($lib/listenBook). A plain link to that chapter
+	 * the reader carries it on (#lib/listenBook). A plain link to that chapter
 	 * without script, or opened in a new tab. Only where this browser can read
 	 * aloud at all.
 	 */

@@ -1,8 +1,8 @@
 import { error, isHttpError } from '@sveltejs/kit';
-import { BIBLE_SERIES, bibleIn } from '$lib/bible';
-import { BIBLE_PATHS } from '$lib/bibleHub';
-import { getSeries } from '$lib/library-public';
-import { getLang } from '$lib/lang.svelte';
+import { BIBLE_SERIES, bibleIn } from '#lib/bible.ts';
+import { BIBLE_PATHS } from '#lib/bibleHub.ts';
+import { getSeries } from '#lib/library-public.ts';
+import { getLang } from '#lib/lang.svelte.ts';
 import type { EntryGenerator, PageLoad } from './$types';
 
 export const prerender = true;

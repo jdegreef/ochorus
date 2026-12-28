@@ -1,5 +1,5 @@
-import { homeShelves, type HomeShelves } from '$lib/homeShelves';
-import { IS_APP } from '$lib/platform';
+import { homeShelves, type HomeShelves } from '#lib/homeShelves.ts';
+import { IS_APP } from '#lib/platform/index.ts';
 
 /** The app's derivations, one per language per session: home and About share
  *  one round of list requests instead of five each. A failed one is forgotten. */

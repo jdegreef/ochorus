@@ -8,7 +8,7 @@ import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from 'vitest
  * And whatever it did to the Original's blocks, it takes back on unmount.
  */
 const getChapterExact = vi.hoisted(() => vi.fn());
-vi.mock('$lib/library-public', () => ({ getChapterExact, MODERN_EDITION: 'en-modern' }));
+vi.mock('#lib/library-public.ts', () => ({ getChapterExact, MODERN_EDITION: 'en-modern' }));
 
 const { default: ParallelModern } = await import('./ParallelModern.svelte');
 

@@ -29,7 +29,7 @@ export interface ArmOptions {
 	 *  extension's or an injected script's, does not load the SDK, since Sentry
 	 *  would drop it anyway. Omitted in dev, where modules come from /src/. */
 	allowUrls?: RegExp[];
-	/** Errors someone else will report, or decide not to ($lib/staleBuild
+	/** Errors someone else will report, or decide not to (#lib/staleBuild
 	 *  holds a failed lazy import while it checks for a new build). */
 	ignore?: (error: unknown) => boolean;
 	/** The window to listen on (a test passes its own). */

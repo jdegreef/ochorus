@@ -1,11 +1,11 @@
 <script lang="ts">
-	import QuillLoader from '$lib/components/QuillLoader.svelte';
-	import { auth } from '$lib/auth.svelte';
-	import { i18n } from '$lib/i18n.svelte';
-	import { authErrorKey } from '$lib/authErrors';
-	import { signupStarted } from '$lib/signupSource';
-	import SocialButtons from '$lib/components/SocialButtons.svelte';
-	import EmailCodeForm from '$lib/components/EmailCodeForm.svelte';
+	import QuillLoader from '#lib/components/QuillLoader.svelte';
+	import { auth } from '#lib/auth.svelte.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { authErrorKey } from '#lib/authErrors.ts';
+	import { signupStarted } from '#lib/signupSource.ts';
+	import SocialButtons from '#lib/components/SocialButtons.svelte';
+	import EmailCodeForm from '#lib/components/EmailCodeForm.svelte';
 
 	/**
 	 * Create an account in the sign-up panel (SignInSheet): Google, or an email

@@ -6,6 +6,7 @@ import tailwindcss from '@tailwindcss/vite';
 import { defineConfig, type Plugin } from 'vite';
 import { APP, appAssetOrigin } from './app-target.js';
 import { cjkFontsPlugin } from './cjk-fonts.js';
+import kitConfig from './kit.config.js';
 
 /**
  * Force absolute `/_app/immutable/…` URLs in client JS chunks.
@@ -74,8 +75,8 @@ const appSkipsEntries = (): Plugin => ({
 
 /**
  * One `boot` chunk for every module the first paint of ANY page loads: the
- * static closure of SvelteKit's two client entries (`app.js`, `start`) and the
- * root layout (`nodes/0.js`). Left to automatic splitting, rolldown cut that closure into
+ * static closure of SvelteKit's `app.js`, its client runtime and the root layout
+ * (`nodes/0.js`). Left to automatic splitting, rolldown cut that closure into
  * ~68 files (~53 under 4 KB), because the route nodes are all entries and each
  * module lands in a chunk per distinct set of entries using it — and every page
  * then modulepreloads all of them. On a phone on a slow network that queue of
@@ -83,46 +84,64 @@ const appSkipsEntries = (): Plugin => ({
  * lab, 2026-12-20). It takes only modules ALREADY in that closure, so no page
  * loads code it didn't before: ~68 requests become 4, and the closure shrinks
  * (app build 144.3 -> 126.6 KB gz, fewer chunk seams to keep apart).
+ *
+ * The `start` entry's own modules go to a chunk apart, `prelude`: the page's boot
+ * script runs it first, to hand over the payload, and only then imports the
+ * runtime, which reads that payload as it loads. In `boot` (where rolldown puts
+ * them, as dependencies, unless a group of higher priority claims them) they would load the
+ * runtime too early.
  */
-function bootChunkGroup() {
+type ModuleGraph = { getModuleInfo(id: string): { importedIds: readonly string[] } | null };
+
+/** Every module `roots` load statically, themselves included. */
+function staticClosure(roots: string[], graph: ModuleGraph): Set<string> {
+	const seen = new Set<string>();
+	const stack = [...roots];
+	while (stack.length) {
+		const m = stack.pop()!;
+		if (seen.has(m)) continue;
+		seen.add(m);
+		stack.push(...(graph.getModuleInfo(m)?.importedIds ?? []));
+	}
+	return seen;
+}
+
+/** A chunk of everything `roots` load statically; the roots stay entries. */
+function closureGroup(name: string, priority: number, roots: () => string[]) {
 	let closure: Set<string> | null = null;
 	return {
-		name(
-			id: string,
-			ctx: { getModuleInfo(id: string): { importedIds: readonly string[] } | null }
-		) {
+		priority,
+		name(id: string, graph: ModuleGraph): string | null {
 			if (!closure) {
-				closure = new Set();
-				const roots = [
-					...['app.js', 'nodes/0.js'].map((f) =>
-						path.resolve(import.meta.dirname, '.svelte-kit/generated/client-optimized', f)
-					),
-					// SvelteKit's `start` entry, which the page's boot script imports too.
-					fs.realpathSync(
-						path.resolve(
-							import.meta.dirname,
-							'node_modules/@sveltejs/kit/src/runtime/client/entry.js'
-						)
-					)
-				];
-				const stack = [...roots];
-				while (stack.length) {
-					const m = stack.pop()!;
-					if (closure.has(m)) continue;
-					closure.add(m);
-					stack.push(...(ctx.getModuleInfo(m)?.importedIds ?? []));
-				}
-				for (const r of roots) closure.delete(r);
+				closure = staticClosure(roots(), graph);
+				for (const r of roots()) closure.delete(r);
 			}
-			return closure.has(id) ? 'boot' : null;
+			return closure.has(id) ? name : null;
 		}
 	};
 }
 
-export default defineConfig(({ isSsrBuild }) => ({
+const kitRuntime = (file: string) =>
+	fs.realpathSync(
+		path.resolve(import.meta.dirname, 'node_modules/@sveltejs/kit/src/runtime/client', file)
+	);
+const kitGenerated = (file: string) =>
+	path.resolve(import.meta.dirname, '.svelte-kit/generated/build/client-optimized', file);
+
+const bootChunkGroups = () => [
+	closureGroup('prelude', 1, () => [kitRuntime('entry.js')]),
+	closureGroup('boot', 0, () => [
+		kitGenerated('app.js'),
+		kitGenerated('nodes/0.js'),
+		// What the `start` entry imports once it has the payload.
+		kitRuntime('client-entry.js')
+	])
+];
+
+export default defineConfig({
 	plugins: [
 		tailwindcss(),
-		// Compiles messages/*.json into $lib/paraglide and provides the URL-locale
+		// Compiles messages/*.json into #lib/paraglide and provides the URL-locale
 		// runtime (localizeHref/deLocalizeUrl). URL prefix wins, then cookie, then
 		// the English base locale. Must run before sveltekit().
 		paraglideVitePlugin({
@@ -132,24 +151,28 @@ export default defineConfig(({ isSsrBuild }) => ({
 		}),
 		...(APP ? [appSkipsEntries()] : []),
 		cjkFontsPlugin({ app: APP }),
-		sveltekit(),
+		sveltekit(kitConfig),
 		absoluteAssetUrls()
 	],
-	build: {
-		// Source maps only for a build that will upload them to Sentry, and
-		// 'hidden' (no `//# sourceMappingURL`), so a browser never asks for one.
-		// scripts/sentry-sourcemaps.mjs uploads them and deletes them from build/.
+	environments: {
 		// Client build only: the server/prerender build never ships, and its maps
 		// would only add time to a deploy.
-		sourcemap: process.env.SENTRY_AUTH_TOKEN && !isSsrBuild ? 'hidden' : false,
-		rolldownOptions: isSsrBuild ? {} : { output: { codeSplitting: { groups: [bootChunkGroup()] } } }
+		client: {
+			build: {
+				// Source maps only for a build that will upload them to Sentry, and
+				// 'hidden' (no `//# sourceMappingURL`), so a browser never asks for one.
+				// scripts/sentry-sourcemaps.mjs uploads them and deletes them from build/.
+				sourcemap: process.env.SENTRY_AUTH_TOKEN ? 'hidden' : false,
+				rolldownOptions: { output: { codeSplitting: { groups: bootChunkGroups() } } }
+			}
+		}
 	},
 	define: {
 		/**
 		 * The commit this bundle was built from, baked in so a browser error can
 		 * name its release.
 		 *
-		 * Injected here rather than read through `$env` because it is not a public
+		 * Injected here rather than read through `$app/env/public` because it is not a public
 		 * runtime setting: the static site is built once per deploy and served
 		 * from a CDN, so the value is fixed at build time and there is no server
 		 * left to read an env var at request time.
@@ -162,17 +185,17 @@ export default defineConfig(({ isSsrBuild }) => ({
 		/**
 		 * Whether this bundle is the native app's (Capacitor, iOS + Android)
 		 * rather than the website's. Set by scripts/build-app.mjs; read through
-		 * `IS_APP` in $lib/platform, never directly. A build-time constant so the
+		 * `IS_APP` in #lib/platform, never directly. A build-time constant so the
 		 * web bundle drops the app-only branches entirely.
 		 */
 		__APP__: JSON.stringify(APP),
 		/**
 		 * The website origin the app loads its unbundled images from (read as
-		 * `APP_ASSET_ORIGIN` from $lib/platform). Baked in from the same
+		 * `APP_ASSET_ORIGIN` from #lib/platform). Baked in from the same
 		 * `appAssetOrigin()` that admits it in the app's CSP img-src
-		 * (svelte.config.js), so the two cannot disagree; '' on the website,
+		 * (kit.config.js), so the two cannot disagree; '' on the website,
 		 * which needs none.
 		 */
 		__APP_ASSET_ORIGIN__: JSON.stringify(APP ? appAssetOrigin() : '')
 	}
-}));
+});

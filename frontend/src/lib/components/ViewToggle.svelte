@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Icon from './Icon.svelte';
-	import { i18n } from '$lib/i18n.svelte';
+	import { i18n } from '#lib/i18n.svelte.ts';
 
 	/**
 	 * Grid or list — the last control in a shelf's filter row (search · filters ·

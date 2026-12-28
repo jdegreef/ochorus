@@ -1,6 +1,6 @@
 import { flushSync, mount, tick, unmount } from 'svelte';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import type { EmailPreferences } from '$lib/library-public';
+import type { EmailPreferences } from '#lib/library-public.ts';
 
 /**
  * The shared email-preference controls (token page and Settings → Email):

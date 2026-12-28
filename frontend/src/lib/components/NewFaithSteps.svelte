@@ -1,21 +1,21 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import Icon from '$lib/components/Icon.svelte';
-	import PrintSheet from '$lib/components/PrintSheet.svelte';
-	import ProgressBar from '$lib/components/ProgressBar.svelte';
-	import { planProgress } from '$lib/planProgress.svelte';
-	import { getProgressRecord } from '$lib/progress';
+	import Icon from '#lib/components/Icon.svelte';
+	import PrintSheet from '#lib/components/PrintSheet.svelte';
+	import ProgressBar from '#lib/components/ProgressBar.svelte';
+	import { planProgress } from '#lib/planProgress.svelte.ts';
+	import { getProgressRecord } from '#lib/progress.ts';
 	import {
 		BIBLE_STEP,
 		knownWords,
 		newFaithSteps,
 		stepTicks,
 		type StepKey
-	} from '$lib/newFaithSteps';
-	import type { NewFaithCopy } from '$lib/newFaithCopy/types';
+	} from '#lib/newFaithSteps.ts';
+	import type { NewFaithCopy } from '#lib/newFaithCopy/types.ts';
 
 	/**
-	 * New to the Faith's "Your first seven days" ($lib/newFaithSteps): what the
+	 * New to the Faith's "Your first seven days" (#lib/newFaithSteps): what the
 	 * reader has done this first week, on this device. Steps done on Ochorus
 	 * tick themselves; the others are a tap. Progress is a count and a quiet
 	 * bar, never a streak or a date.

@@ -1,13 +1,13 @@
 <script lang="ts">
-	import { bookChapterPath } from '$lib/reading-schema';
-	import { scrollEdges } from '$lib/actions/scrollEdges';
-	import { citeLine, guideCardLink, type AudienceShelf } from '$lib/library-public';
-	import { SITE_URL } from '$lib/config';
-	import { breadcrumbLd, collectionPage, hreflangExact } from '$lib/seo';
-	import { i18n } from '$lib/i18n.svelte';
-	import { localizeHref } from '$lib/href';
-	import { contentLang, readingTime } from '$lib/reading';
-	import { seriesCompanion } from '$lib/series';
+	import { bookChapterPath } from '#lib/reading-schema.ts';
+	import { scrollEdges } from '#lib/actions/scrollEdges.ts';
+	import { citeLine, guideCardLink, type AudienceShelf } from '#lib/library-public.ts';
+	import { SITE_URL } from '#lib/config.ts';
+	import { breadcrumbLd, collectionPage, hreflangExact } from '#lib/seo.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { localizeHref } from '#lib/href.ts';
+	import { contentLang, readingTime } from '#lib/reading.ts';
+	import { seriesCompanion } from '#lib/series.ts';
 	import {
 		heroCovers,
 		nextRung,
@@ -20,29 +20,29 @@
 		startPick,
 		HUB_EVENT,
 		type AudienceHubConfig
-	} from '$lib/audienceHub';
-	import ForPromo from '$lib/components/ForPromo.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import PageHeader from '$lib/components/PageHeader.svelte';
-	import EmptyState from '$lib/components/EmptyState.svelte';
-	import GroupHeading from '$lib/components/GroupHeading.svelte';
-	import SeriesCard from '$lib/components/SeriesCard.svelte';
-	import BookCard from '$lib/components/BookCard.svelte';
-	import BookCover from '$lib/components/BookCover.svelte';
-	import CoverStrip from '$lib/components/CoverStrip.svelte';
-	import Portrait from '$lib/components/Portrait.svelte';
-	import PlanShelfCard from '$lib/components/PlanShelfCard.svelte';
-	import ArticleCard from '$lib/components/ArticleCard.svelte';
-	import Arrow from '$lib/components/Arrow.svelte';
-	import ParentsNote from '$lib/components/ParentsNote.svelte';
-	import ShareButton from '$lib/components/ShareButton.svelte';
-	import QuoteCard from '$lib/components/QuoteCard.svelte';
-	import HubContinue from '$lib/components/HubContinue.svelte';
-	import HubChallenge from '$lib/components/HubChallenge.svelte';
-	import HubSpotlight from '$lib/components/HubSpotlight.svelte';
-	import TonightStory from '$lib/components/TonightStory.svelte';
+	} from '#lib/audienceHub.ts';
+	import ForPromo from '#lib/components/ForPromo.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import PageHeader from '#lib/components/PageHeader.svelte';
+	import EmptyState from '#lib/components/EmptyState.svelte';
+	import GroupHeading from '#lib/components/GroupHeading.svelte';
+	import SeriesCard from '#lib/components/SeriesCard.svelte';
+	import BookCard from '#lib/components/BookCard.svelte';
+	import BookCover from '#lib/components/BookCover.svelte';
+	import CoverStrip from '#lib/components/CoverStrip.svelte';
+	import Portrait from '#lib/components/Portrait.svelte';
+	import PlanShelfCard from '#lib/components/PlanShelfCard.svelte';
+	import ArticleCard from '#lib/components/ArticleCard.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import ParentsNote from '#lib/components/ParentsNote.svelte';
+	import ShareButton from '#lib/components/ShareButton.svelte';
+	import QuoteCard from '#lib/components/QuoteCard.svelte';
+	import HubContinue from '#lib/components/HubContinue.svelte';
+	import HubChallenge from '#lib/components/HubChallenge.svelte';
+	import HubSpotlight from '#lib/components/HubSpotlight.svelte';
+	import TonightStory from '#lib/components/TonightStory.svelte';
 	import { tick } from 'svelte';
-	import { track } from '$lib/analytics';
+	import { track } from '#lib/analytics.ts';
 
 	/**
 	 * A young-reader hub — /young-readers/ or /teens/ — on the /series index's
@@ -54,7 +54,7 @@
 	 * place — a wall of covers is where a newcomer gives up), and the lives its
 	 * anthologies tell as a strip of faces, each opening its own chapter.
 	 * Everything is from `getAudienceShelf`; `hub` only says which audience and
-	 * which voice (`$lib/audienceHub`).
+	 * which voice (`#lib/audienceHub`).
 	 */
 	let {
 		hub,

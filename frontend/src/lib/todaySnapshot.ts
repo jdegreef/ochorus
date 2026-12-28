@@ -12,8 +12,8 @@
 // it. A reader with no snapshot (the phone app prerenders nothing, a file that
 // is missing or fails) gets null, and each caller falls back to the live API.
 
-import { IS_APP } from '$lib/platform';
-import type { SermonPick } from '$lib/library-public';
+import { IS_APP } from '#lib/platform/index.ts';
+import type { SermonPick } from '#lib/library-public.ts';
 
 /** A season shelf as stored: what `seasonCalendar.resolveDoors` reads. */
 export interface SnapshotShelf {

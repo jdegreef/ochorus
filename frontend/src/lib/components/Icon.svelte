@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { FLAME_PATH } from '$lib/flamePath';
+	import { FLAME_PATH } from '#lib/flamePath.ts';
 	// Lightweight inline-SVG line icons, matching Take Root's icon set: 24-unit
 	// viewBox, no fill, currentColor stroke, round caps/joins. Decorative by
 	// default (aria-hidden); pass `label` for an accessible name when the icon

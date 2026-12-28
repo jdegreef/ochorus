@@ -1,6 +1,6 @@
 <script lang="ts">
-	import ColumnChart, { type Column } from '$lib/components/ColumnChart.svelte';
-	import { chapterFlagLabel, formatRate, type AdminBookChapter, type AdminReachPoint, type AdminSteepestDrop } from '$lib/library-admin';
+	import ColumnChart, { type Column } from '#lib/components/ColumnChart.svelte';
+	import { chapterFlagLabel, formatRate, type AdminBookChapter, type AdminReachPoint, type AdminSteepestDrop } from '#lib/library-admin.ts';
 
 	// Where readers stop, for one book edition: a bar per chapter for the readers
 	// who reached it, its dark foot those still reading there, and under it the

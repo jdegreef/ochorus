@@ -1,11 +1,11 @@
 /**
  * Content-Security-Policy directives — the SINGLE source of the app's CSP.
  *
- * Consumed by `svelte.config.js` (`kit.csp`, hash mode), which injects the
+ * Consumed by `kit.config.js` (`kit.csp`, hash mode), which injects the
  * policy as a <meta http-equiv> on every prerendered page and the 200.html
  * fallback. `src/lib/csp.test.ts` imports this same object to assert it against
  * the code. Kept as its own plain-data module (no side effects) so the test can
- * import it without executing svelte.config.js.
+ * import it without executing kit.config.js.
  *
  * The CSP used to be a static header in render.yaml. It moved here because a
  * static header cannot carry the hash of SvelteKit's per-build inline bootstrap
@@ -28,13 +28,13 @@
  * injected script exfiltrate the token to an attacker's project. Update the ref
  * if PUBLIC_SUPABASE_URL changes, or login breaks with a CSP violation.
  * ⚠️ Sentry is NOT listed here: its ingest host is added at build time from
- * PUBLIC_SENTRY_DSN (svelte.config.js). A `*.ingest.sentry.io` wildcard had the
+ * PUBLIC_SENTRY_DSN (kit.config.js). A `*.ingest.sentry.io` wildcard had the
  * same hole as `*.supabase.co` — anyone can open a free Sentry org and get an
  * ingest host of their own to receive the token. No DSN → no Sentry host.
  * ⚠️ Plausible is in both script-src (loads /js/script.js) and connect-src (the
  * script POSTs to /api/event); it stays even when analytics is unset (the script
  * simply never loads). Self-hosting = swap the host in both.
- * ⚠️ Google One Tap ($lib/oneTap) needs its four entries, each scoped to the
+ * ⚠️ Google One Tap (#lib/oneTap) needs its four entries, each scoped to the
  * /gsi/ paths Google documents (script, its stylesheet, the prompt's frame and
  * its status calls), never all of accounts.google.com. Like Plausible they stay
  * when PUBLIC_GOOGLE_CLIENT_ID is unset; nothing loads then.
@@ -46,7 +46,7 @@ export const cspDirectives = {
 		'https://plausible.io',
 		'https://accounts.google.com/gsi/client',
 		// The static app.html boot script (theme, and holding Chrome's install
-		// offer for $lib/install.svelte.ts). SvelteKit hashes the inline
+		// offer for #lib/install.svelte.ts). SvelteKit hashes the inline
 		// scripts IT emits (the per-build bootstrap) but NOT a template script, so
 		// its hash is pinned here by hand. Stable (the boot script text is
 		// build-invariant) and guarded by csp.test.ts, which fails the build if
@@ -76,8 +76,8 @@ export const cspDirectives = {
 	// needs it. The one path that used to lean on it (an admin pasting an
 	// external cover URL at import) was removed: covers are repo assets, so
 	// import no longer stores a cover_url at all. The native app's build adds
-	// exactly one origin, the website's (svelte.config.js `withAppImages`): it
-	// bundles no covers and loads them from there ($lib/assetUrl).
+	// exactly one origin, the website's (kit.config.js `withAppImages`): it
+	// bundles no covers and loads them from there (#lib/assetUrl).
 	'img-src': ['self', 'data:', 'blob:'],
 	// `data:` because Vite inlines small font subsets as data:font/woff2 URIs
 	// under its assetsInlineLimit; without it the face is blocked at runtime.

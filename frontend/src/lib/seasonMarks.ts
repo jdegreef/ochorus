@@ -2,7 +2,7 @@
  * The Today card's marks of the season (seasonal ideas #1 and #16): the
  * Advent wreath, one more candle each Sunday, and the forty-day ring of Lent.
  * Pure date arithmetic on the reader's local day, like the rest of the
- * Church year ($lib/liturgical), so the boundaries are tested.
+ * Church year (#lib/liturgical), so the boundaries are tested.
  */
 import { localDayNumber } from './dailyArticles';
 import { adventStart, liturgicalSeason, type Tradition } from './liturgical';
@@ -18,7 +18,7 @@ export type Candle = (typeof CANDLES)[number];
  * one more each Sunday after, and the white Christ candle from Christmas Day
  * through the twelve days. 0 outside Advent and Christmastide, and outside
  * the Western calendar, whose custom the wreath is (an Orthodox reader is in
- * the Nativity Fast; $lib/liturgical).
+ * the Nativity Fast; #lib/liturgical).
  */
 export function wreathCandles(date: Date, t: Tradition = 'western'): number {
 	if (t !== 'western') return 0;

@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { palette } from '$lib/palette.svelte';
-	import { PALETTES, swatchOf } from '$lib/palettes';
-	import { i18n } from '$lib/i18n.svelte';
-	import { theme } from '$lib/theme.svelte';
-	import { radioKeys } from '$lib/radioKeys';
+	import { palette } from '#lib/palette.svelte.ts';
+	import { PALETTES, swatchOf } from '#lib/palettes.ts';
+	import { i18n } from '#lib/i18n.svelte.ts';
+	import { theme } from '#lib/theme.svelte.ts';
+	import { radioKeys } from '#lib/radioKeys.ts';
 
 	/**
 	 * The library-palette choice as swatch cards: each one draws its palette's

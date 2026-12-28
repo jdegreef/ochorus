@@ -2,7 +2,7 @@
 	// The launch steps that happen outside the app (backend `golive_steps`):
 	// each says where to do it, carries any text to copy, and is ticked by hand.
 	// They don't gate Go live — some can only happen after it.
-	import { getGoLiveSteps, markGoLiveStep, type GoLiveStep } from '$lib/library-admin';
+	import { getGoLiveSteps, markGoLiveStep, type GoLiveStep } from '#lib/library-admin.ts';
 
 	let { code, canEdit }: { code: string; canEdit: boolean } = $props();
 
