@@ -68,7 +68,12 @@
 {/if}
 
 <style>
+	/* Text on the card's foot: beside the sermon band the card can stand
+	   taller than its quote, and the extra height goes to the painting. */
 	.home-quote {
+		display: flex;
+		flex-direction: column;
+		justify-content: flex-end;
 		position: relative;
 		overflow: hidden;
 		border-radius: var(--radius-card);

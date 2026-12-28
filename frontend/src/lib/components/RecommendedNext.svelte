@@ -20,7 +20,9 @@
 	 */
 	const t = i18n.t;
 
-	const LIMIT = 4;
+	// Twelve small covers (2 / 3 / 4 / 6 across all divide it) rather than four
+	// large ones: a recommendation row is for scanning (James, 2026-12-27).
+	const LIMIT = 12;
 
 	// The shared request (`$lib/resumeBooks`): on the dashboard this block and
 	// Continue reading mount together and want the same list.
@@ -92,11 +94,12 @@
 			href={localizeHref('/books')}
 			linkText={t('home.allBooks')}
 		/>
-		<!-- Its own ramp rather than .book-grid, same reason as the home strip:
-		     this is exactly four picks, and 2 / 4 both divide four. -->
-		<div class="grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-4">
-			{#each picks as book (book.slug)}
-				<BookCard {book} showAuthor />
+		<!-- Its own ramp rather than .book-grid: up to twelve picks, and 2 / 4 / 6
+		     across all divide twelve, so no row is left ragged. A phone shows the
+		     first six (three rows), not a six-row wall. -->
+		<div class="grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-4 lg:grid-cols-6">
+			{#each picks as book, i (book.slug)}
+				<div class={i >= 6 ? 'max-sm:hidden' : 'contents'}><BookCard {book} showAuthor /></div>
 			{/each}
 		</div>
 	</section>
