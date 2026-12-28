@@ -11,6 +11,7 @@
 	import CoverStrip from '$lib/components/CoverStrip.svelte';
 	import Icon from '$lib/components/Icon.svelte';
 	import Arrow from '$lib/components/Arrow.svelte';
+	import HomeHeroFor from '$lib/components/HomeHeroFor.svelte';
 	import { lang } from '$lib/lang.svelte';
 	import { footerLocales } from '$lib/footerLocales';
 	import { isUnmodifiedPrimaryClick } from '$lib/plainClick';
@@ -234,6 +235,7 @@
 			<p class="{ledger ? 'mt-3' : countsLine ? 'mt-1' : 'mt-5'} text-small text-muted">
 				{#each trust as label, i (label)}{#if i}<span class="sep trust-sep" aria-hidden="true">·</span>{/if}{label}{/each}
 			</p>
+			<HomeHeroFor />
 		</div>
 	</div>
 	</div>
