@@ -244,7 +244,25 @@ def derived_ground(source: Path, cut: Ground):
         ).filter(ImageFilter.GaussianBlur(radius=46))
         # Feathered in rather than pasted: the join has to read as depth of field.
         ground.paste(band, (0, seam), _feathered(bh, min(120, bh // 2), at_top=True))
-    if cut.zoom:
+    if cut.zoom and cut.zoom[0] < 1:
+        # Below 1 the picture is drawn SMALLER, over itself out of focus — the
+        # sky extension's move, on every edge at once. For a subject too big
+        # for the gap the layout leaves it (the key between "Opening Heaven"
+        # and the Ochorus mark), at the cost of a soft rim the matte mostly
+        # covers. `x`/`y` place it the same way: 0 the left or top edge.
+        scale, x, y = cut.zoom
+        sw, sh = round(W * scale), round(H * scale)
+        bed = ground.filter(ImageFilter.GaussianBlur(radius=30))
+        rim = min(W - sw, H - sh) // 2 or 1
+        mask = Image.new("L", (sw, sh), 0)
+        mask.paste(255, (rim, rim, sw - rim, sh - rim))
+        bed.paste(
+            ground.resize((sw, sh), Image.LANCZOS),
+            (round((W - sw) * x), round((H - sh) * y)),
+            mask.filter(ImageFilter.GaussianBlur(rim / 2)),
+        )
+        ground = bed
+    elif cut.zoom:
         scale, x, y = cut.zoom
         cw, ch = round(W / scale), round(H / scale)
         left, top = round((W - cw) * x), round((H - ch) * y)

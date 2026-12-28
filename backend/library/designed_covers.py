@@ -486,15 +486,22 @@ DERIVED_GROUND: dict[str, Ground] = {
         erase=(Erase(0.36, 0.82, 0.64, 0.935, "any", thin=False),),
         source="d2917c2f827ac26b0570ef7995dfe2c7bc0560ad81e4ccf1937dbc265b1a9dcd",
     ),
-    # A key held out in two hands, from under the title (~0.21) to above the
-    # URL (~0.93), with "Opening Heaven" painted out of the sleeve. The old band
-    # was a third of that height and came out a pink wash with the key under
-    # the Ochorus mark; the foot lifts the key's bow into the space above the
-    # translated title. A pale photograph, so its top end comes down (`peak`).
-    "the-key-in-my-hand": Ground(0.22, 0.915, 0.02, 1.05, foot=0.11, peak=240,
-        erase=(Erase(0.25, 0.72, 0.80, 0.80),),
-        zoom=(1.25, 0.5, 0.0),
-        grade=(0.93, 1.28, 1.14),
+    # A key held out in two hands. The whole photograph down to above "Opening
+    # Heaven" (~0.69), with the byline and the title painted out of the
+    # wrists, so the band is cut from the TOP of the cover and the out-of-focus
+    # extension above it is where the live title sits. That drops the key into
+    # the gap between the subtitle and the Ochorus mark: the old band started
+    # under the title (0.22), so the key's bow sat behind "Hand" and the cover
+    # was a pink wash of fingers. A zoom below 1 draws it at 0.88 about the
+    # key's centre so the bow clears the subtitle and the blade the mark, and
+    # it enlarges the 500px source 1.06x rather than the 1.56x before.
+    "the-key-in-my-hand": Ground(0.0, 0.69, 0.0, 1.0,
+        erase=(
+            Erase(0.28, 0.035, 0.72, 0.095, "dark"),
+            Erase(0.12, 0.125, 0.88, 0.225, "dark"),
+        ),
+        zoom=(0.88, 0.48, 0.75),
+        grade=(1.0, 1.10, 1.10),
         source="3e1a5e8c26072334f96a3a1039808ab24d0e749aad148613c23948c987fb1b62",
     ),
     # A wooded river at dusk, from under "of Trust" to above the wordmark, the

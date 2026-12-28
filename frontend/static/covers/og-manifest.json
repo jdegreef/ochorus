@@ -5490,11 +5490,11 @@
 			"sitemark": null
 		},
 		"am/the-key-in-my-hand": {
-			"ground": "4c80f8f2bb94e0689e1bd18593ef7463394bae23dc7d5b97e8c40a7452e465ff",
+			"ground": "68075bad33bca35c3d8ac6810ba82da68fcab658d6d4c6feead82f7b3206b87d",
 			"style": "lettered",
 			"volume": null,
 			"script": "ethiopic",
-			"fonts": "96779dc24011d53744f840c3e23a34c74b5d1261e153d2f338dd1ea9a29f2aa9",
+			"fonts": "4d39e4bd89a0fc7d93931312d805ac189ba318231e89294ca8ade0d7c916b299",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -5502,9 +5502,9 @@
 			"layout": "framed-top",
 			"bar": 0,
 			"caps": false,
-			"tint": "128 52 50",
+			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.74,
+			"fade": 0.7,
 			"sitemark": null,
 			"rows": {
 				"byline": [
@@ -9686,11 +9686,11 @@
 			"sitemark": null
 		},
 		"ar/the-key-in-my-hand": {
-			"ground": "36cbf075cd4c220a44825f497cf883f34bc4d492ba7ddc585e1baca58b0a7148",
+			"ground": "f0efc6bbdc398108dec964e5acfbbd79acd3ee25990ba90ae2f17b1cabd32248",
 			"style": "lettered",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "fb24f1dc2c2c15f46890f9ca7f3718bb45b3523829a74a26f3b9ba92ae354969",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -9698,9 +9698,9 @@
 			"layout": "framed-top",
 			"bar": 0,
 			"caps": false,
-			"tint": "128 52 50",
+			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.74,
+			"fade": 0.7,
 			"sitemark": null,
 			"rows": {
 				"byline": [
@@ -16548,11 +16548,11 @@
 			"sitemark": null
 		},
 		"es/the-key-in-my-hand": {
-			"ground": "5657fc2f6bde03f03d02f0e00ef8f022e98e2faf47d6d0936e4fbba90bf67f95",
+			"ground": "e6c6ceea5fe0d20614ae5eedc09f4c4599cac7a19287b07c55a55b2d5904a3f4",
 			"style": "lettered",
 			"volume": null,
 			"script": "latin",
-			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -16560,9 +16560,9 @@
 			"layout": "framed-top",
 			"bar": 0,
 			"caps": false,
-			"tint": "128 52 50",
+			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.74,
+			"fade": 0.7,
 			"sitemark": null,
 			"rows": {
 				"byline": [
@@ -25516,11 +25516,11 @@
 			"sitemark": null
 		},
 		"fr/the-key-in-my-hand": {
-			"ground": "04d0b0e265b440f965260c7ec140e4a24bc96bdb34088c92361ae7260b0cdaa6",
+			"ground": "40af27df4a43aec65979928640ce86524bcfd5a98e7ac86ead387f6aa9410652",
 			"style": "lettered",
 			"volume": null,
 			"script": "latin",
-			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -25528,9 +25528,9 @@
 			"layout": "framed-top",
 			"bar": 0,
 			"caps": false,
-			"tint": "128 52 50",
+			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.74,
+			"fade": 0.7,
 			"sitemark": null,
 			"rows": {
 				"byline": [
@@ -29942,11 +29942,11 @@
 			"sitemark": null
 		},
 		"hi/the-key-in-my-hand": {
-			"ground": "e77449a1f71cef17fe30666e25b20881e0ae2dfe615eaef78d80782a7d2d6948",
+			"ground": "600a0cc6c9c11df6d1bc50c3aa8b5dc8eb9954767eab5a78e9fb6d4caab737e7",
 			"style": "lettered",
 			"volume": null,
 			"script": "devanagari",
-			"fonts": "8e37c1f5d6ffd02796d2e3bbf541e217746169445ab4c2468fa263a04b92a19a",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -29954,9 +29954,9 @@
 			"layout": "framed-top",
 			"bar": 0,
 			"caps": false,
-			"tint": "128 52 50",
+			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.74,
+			"fade": 0.7,
 			"sitemark": null,
 			"rows": {
 				"byline": [
@@ -33925,11 +33925,11 @@
 			"sitemark": null
 		},
 		"id/the-key-in-my-hand": {
-			"ground": "7f1b4a0584002249cbc21793d40f1c78b3d9bad05817538de3a08456aa2858b1",
+			"ground": "8f7ca91b984810d61cb9d7ccab510d36f819b277797f6297bd1a887c9009627c",
 			"style": "lettered",
 			"volume": null,
 			"script": "latin",
-			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -33937,9 +33937,9 @@
 			"layout": "framed-top",
 			"bar": 0,
 			"caps": false,
-			"tint": "128 52 50",
+			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.74,
+			"fade": 0.7,
 			"sitemark": null,
 			"rows": {
 				"byline": [
@@ -37841,11 +37841,11 @@
 			"sitemark": null
 		},
 		"ja/the-key-in-my-hand": {
-			"ground": "80b4fa56a174282165fbb3b557663aee1577eb0b02dcd6a5f8115f2ff7115728",
+			"ground": "4247310372390daeef03c93dc30031bd644a125498062597b1901c768e4d1810",
 			"style": "lettered",
 			"volume": null,
 			"script": "japanese",
-			"fonts": "16936894b5b5dfebb72ec8d7b0855cab247bd345b1e2092daff8b10295cd327b",
+			"fonts": "eebef80a71ccc10266dd036db60d0c295d5e7ec37006dc65c6ed2cf0ecc6fc24",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -37853,9 +37853,9 @@
 			"layout": "framed-top",
 			"bar": 0,
 			"caps": false,
-			"tint": "128 52 50",
+			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.74,
+			"fade": 0.7,
 			"sitemark": null,
 			"rows": {
 				"byline": [
@@ -43860,11 +43860,11 @@
 			"sitemark": null
 		},
 		"ko/the-key-in-my-hand": {
-			"ground": "404a38c42929d3f00759e945c552b89999ffb3ef1b55752351f4b58e83ce979b",
+			"ground": "267cb98a75f2fb55a9495c090e51abef8acc81fe81d9e848d3338c4ddba79cc1",
 			"style": "lettered",
 			"volume": null,
 			"script": "korean",
-			"fonts": "bf8c57adbb7879d051bbe906727ea62ae10d95fa508b8a444c325bad41483848",
+			"fonts": "c7c0692cc357df97376d7116249441d2d2bc0a16d5cb92696ed6dac3c893a6df",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -43872,9 +43872,9 @@
 			"layout": "framed-top",
 			"bar": 0,
 			"caps": false,
-			"tint": "128 52 50",
+			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.74,
+			"fade": 0.7,
 			"sitemark": null,
 			"rows": {
 				"byline": [
@@ -47196,11 +47196,11 @@
 			"sitemark": null
 		},
 		"lg/the-key-in-my-hand": {
-			"ground": "16b5e51962a66fa1fa0b0fa6de6fe9283aa6a40ca78d6e2fc281312b617821b1",
+			"ground": "f9b7cc715d4260ee1f4333bb5c37772d10dc3f7b4a08df794fc9f9d28388d303",
 			"style": "lettered",
 			"volume": null,
 			"script": "latin",
-			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -47208,9 +47208,9 @@
 			"layout": "framed-top",
 			"bar": 0,
 			"caps": false,
-			"tint": "128 52 50",
+			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.74,
+			"fade": 0.7,
 			"sitemark": null,
 			"rows": {
 				"byline": [
@@ -53540,11 +53540,11 @@
 			"sitemark": null
 		},
 		"pt/the-key-in-my-hand": {
-			"ground": "d26126a3e61d4f76c519525888ab141680885437007bb91b59304b5539441b52",
+			"ground": "0af063fa4a803d5af5b7583bccf225927accc3552550852b940c7211833f396a",
 			"style": "lettered",
 			"volume": null,
 			"script": "latin",
-			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -53552,9 +53552,9 @@
 			"layout": "framed-top",
 			"bar": 0,
 			"caps": false,
-			"tint": "128 52 50",
+			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.74,
+			"fade": 0.7,
 			"sitemark": null,
 			"rows": {
 				"byline": [
@@ -57574,11 +57574,11 @@
 			"sitemark": null
 		},
 		"ru/the-key-in-my-hand": {
-			"ground": "01732fc5a63845548287af83e59b2e6c66e8d037efbc03f2ef344f5c5bccf087",
+			"ground": "70e2019750e5cf08bb620bd7a8647309129a36889f5c89e0a368c2566fb69168",
 			"style": "lettered",
 			"volume": null,
 			"script": "cyrillic",
-			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -57586,9 +57586,9 @@
 			"layout": "framed-top",
 			"bar": 0,
 			"caps": false,
-			"tint": "128 52 50",
+			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.74,
+			"fade": 0.7,
 			"sitemark": null,
 			"rows": {
 				"byline": [
@@ -62546,11 +62546,11 @@
 			"sitemark": null
 		},
 		"sw/the-key-in-my-hand": {
-			"ground": "9e86252b232c29517333c8514f64f436f6d0113b698c5f1eb320a3845f8083ab",
+			"ground": "a6defc11453417a81fe7216a4fe673de04af7d4bf5e7b41cabe018cbbf8ef600",
 			"style": "lettered",
 			"volume": null,
 			"script": "latin",
-			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -62558,9 +62558,9 @@
 			"layout": "framed-top",
 			"bar": 0,
 			"caps": false,
-			"tint": "128 52 50",
+			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.74,
+			"fade": 0.7,
 			"sitemark": null,
 			"rows": {
 				"byline": [
@@ -64705,11 +64705,11 @@
 			"sitemark": null
 		},
 		"the-key-in-my-hand": {
-			"ground": "87e249487a52d78f4c1093de560f34512c35303a5222dbe5a678a806bcc4b75a",
+			"ground": "d29a7b9f5b07bfbe8f1f4625e6b8f082d52a8215f30f395617ccd2a287ed47cd",
 			"style": "lettered",
 			"volume": null,
 			"script": "latin",
-			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -64717,9 +64717,9 @@
 			"layout": "framed-top",
 			"bar": 0,
 			"caps": false,
-			"tint": "128 52 50",
+			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.74,
+			"fade": 0.7,
 			"sitemark": null,
 			"rows": {
 				"byline": [
@@ -71513,11 +71513,11 @@
 			"sitemark": null
 		},
 		"uk/the-key-in-my-hand": {
-			"ground": "0ef07f336d4d7769966efdb098e2abe19d43f15067bcc24081f73a4a3921c876",
+			"ground": "baeb70d746385689df51ab81654b8e8530fdbd5caada201902c8b12c243a58be",
 			"style": "lettered",
 			"volume": null,
 			"script": "cyrillic",
-			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -71525,9 +71525,9 @@
 			"layout": "framed-top",
 			"bar": 0,
 			"caps": false,
-			"tint": "128 52 50",
+			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.74,
+			"fade": 0.7,
 			"sitemark": null,
 			"rows": {
 				"byline": [
@@ -75534,11 +75534,11 @@
 			"sitemark": null
 		},
 		"vi/the-key-in-my-hand": {
-			"ground": "0bc0cb025a191a0643dbc4d828a7f022b7b4af7c718565d90be832b028783d17",
+			"ground": "a374f59b70435a29d82850aa21d741f477669d6eaefcd6459794ec7dd08773a7",
 			"style": "lettered",
 			"volume": null,
 			"script": "latin",
-			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -75546,9 +75546,9 @@
 			"layout": "framed-top",
 			"bar": 0,
 			"caps": false,
-			"tint": "128 52 50",
+			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.74,
+			"fade": 0.7,
 			"sitemark": null,
 			"rows": {
 				"byline": [
@@ -79137,11 +79137,11 @@
 			"sitemark": null
 		},
 		"zh/the-key-in-my-hand": {
-			"ground": "7f31686b4746e81b33d53949e76495b4ff6af44f01b63ba6d3896b3ced89e989",
+			"ground": "5dd589517cf5283f70781b6878ab79e07f95dab4e88018cd3d2352b7769b12be",
 			"style": "lettered",
 			"volume": null,
 			"script": "chinese",
-			"fonts": "095dc38fb2e5e0a8684822cf00d6b182091b3dff6f56dd421212eced8a32ba8a",
+			"fonts": "08b2723e7d00040529866607e11ea99fc49a694e9d91990d8144b1e0f9979fa7",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -79149,9 +79149,9 @@
 			"layout": "framed-top",
 			"bar": 0,
 			"caps": false,
-			"tint": "128 52 50",
+			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.74,
+			"fade": 0.7,
 			"sitemark": null,
 			"rows": {
 				"byline": [
