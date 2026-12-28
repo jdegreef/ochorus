@@ -57,7 +57,9 @@
   "cover_url": "/covers/art/catena-on-romans.jpg",
   "pdf_url": "",
   "cover_color": "#5c2f2c",
-  "series": null,
+  "series": [
+   "catena-commentaries"
+  ],
   "series_position": null,
   "sort_order": 352,
   "is_published": true,

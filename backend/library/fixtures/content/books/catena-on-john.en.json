@@ -57,7 +57,9 @@
   "cover_url": "/covers/art/catena-on-john.jpg",
   "pdf_url": "",
   "cover_color": "#2f4a5c",
-  "series": null,
+  "series": [
+   "catena-commentaries"
+  ],
   "series_position": null,
   "sort_order": 351,
   "is_published": true,

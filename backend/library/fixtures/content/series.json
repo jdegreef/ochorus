@@ -312,6 +312,23 @@
 {
  "model": "library.series",
  "fields": {
+  "slug": "catena-commentaries",
+  "title": "The Catena Commentaries",
+  "description": "One book of the Bible at a time, read the way the Church has read it for sixteen centuries: under each verse, the great commentators speak one after another, oldest first, from Augustine and Chrysostom to Calvin, Matthew Henry, Spurgeon and Westcott. Each voice is quoted word for word from a public-domain edition, and the Scripture is the Open Word Bible. Volumes on the Psalms, Matthew, John and Romans.",
+  "sort_order": 155,
+  "audience": "adults",
+  "min_age": null,
+  "max_age": null,
+  "tagline": "Every verse, with the Church’s great commentators.",
+  "verse_text": "Since we too have so vast a cloud of witnesses all around us",
+  "verse_ref": "Hebrews 12:1",
+  "created_at": "2026-12-28T00:00:00Z",
+  "updated_at": "2026-12-28T00:00:00Z"
+ }
+},
+{
+ "model": "library.series",
+ "fields": {
   "slug": "learning-to-pray-with",
   "title": "Learning to Pray With",
   "description": "Learn to pray by walking with one great man or woman of prayer at a time. Each book follows one life from beginning to end and lets them speak in their own words, and every chapter ends with a practice for the week, a written prayer and questions for reflection or discussion.",
