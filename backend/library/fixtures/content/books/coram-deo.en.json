@@ -82,7 +82,9 @@
   "cover_url": "/covers/art/coram-deo.jpg",
   "pdf_url": "",
   "cover_color": "",
-  "series": null,
+  "series": [
+   "meat-for-the-believer"
+  ],
   "series_position": null,
   "sort_order": 353,
   "is_published": true,
