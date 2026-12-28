@@ -576,8 +576,7 @@ export const SCRIM_TINT: Record<string, string> = {
 	'feasting-at-the-table': '92 52 22',
 	'he-holds-my-tomorrows': '16 70 118',
 	'soar-like-the-eagle-3': '150 62 8',
-	'stepping-stones-2': '22 74 88',
-	'the-key-in-my-hand': '92 30 40'
+	'stepping-stones-2': '22 74 88'
 };
 
 /** The colour of a painting's scrim, or null for the shared black. */
@@ -622,8 +621,7 @@ export const PHOTO_FADE: Record<string, number> = {
 	'feasting-at-the-table': 0.55,
 	'he-holds-my-tomorrows': 0.55,
 	'soar-like-the-eagle-3': 0.8,
-	'stepping-stones-2': 0.55,
-	'the-key-in-my-hand': 0.7
+	'stepping-stones-2': 0.55
 };
 
 /** How deep a bright photograph's top fade is, or null for the scrim. */

@@ -277,7 +277,28 @@ def derived_ground(source: Path, cut: Ground):
         ground = ImageEnhance.Color(ground).enhance(saturation)
         ground = ImageEnhance.Contrast(ground).enhance(contrast)
         ground = ground.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
+    if cut.mist:
+        ground = _misted(ground, cut.mist)
     return ground
+
+
+def _misted(ground, colour):
+    """`ground` under a mist of `colour`: solid to 27% of the height, eased
+    out by 57%, clear to 80%, then up to 38% at the foot (``Ground.mist``)."""
+    stops = (
+        (0.0, 1.0), (0.27, 1.0), (0.33, 0.85), (0.42, 0.5), (0.50, 0.18),
+        (0.57, 0.0), (0.80, 0.0), (1.0, 0.38),
+    )
+
+    def alpha(f):
+        for (f0, a0), (f1, a1) in zip(stops, stops[1:]):
+            if f <= f1:
+                return a0 + (a1 - a0) * (f - f0) / (f1 - f0)
+        return stops[-1][1]
+
+    mask = Image.new("L", (1, H))
+    mask.putdata([round(255 * alpha(y / (H - 1))) for y in range(H)])
+    return Image.composite(Image.new("RGB", (W, H), colour), ground, mask.resize((W, H)))
 
 
 # `scrimmed` moved to `library.covers`: the fixture gate that measures every

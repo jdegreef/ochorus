@@ -5490,7 +5490,7 @@
 			"sitemark": null
 		},
 		"am/the-key-in-my-hand": {
-			"ground": "68075bad33bca35c3d8ac6810ba82da68fcab658d6d4c6feead82f7b3206b87d",
+			"ground": "ecd55564c5bb9e8e0151f9e9d5df0f83ff7a06d25b2cbfdf32c6388e23a1a6cc",
 			"style": "lettered",
 			"volume": null,
 			"script": "ethiopic",
@@ -5499,29 +5499,11 @@
 			"scrim": 1,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-top",
+			"layout": "framed-light",
 			"bar": 0,
 			"caps": false,
-			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.7,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[219, 104, 381, 133]
-				],
-				"title": [
-					[116, 179, 484, 277],
-					[170, 284, 430, 382]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				176,
-				387
-			]
+			"sitemark": null
 		},
 		"am/the-life-of-trust": {
 			"ground": "b4e8bea6b9a8b6d097cebd52522e1e56561217b9a284938ca01758396677d81e",
@@ -9686,7 +9668,7 @@
 			"sitemark": null
 		},
 		"ar/the-key-in-my-hand": {
-			"ground": "f0efc6bbdc398108dec964e5acfbbd79acd3ee25990ba90ae2f17b1cabd32248",
+			"ground": "391190e091a1c0b532824f77f5543c41411867e20400566f1ce0aa2e420df43d",
 			"style": "lettered",
 			"volume": null,
 			"script": "arabic",
@@ -9695,31 +9677,11 @@
 			"scrim": 1,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-top",
+			"layout": "framed-light",
 			"bar": 0,
 			"caps": false,
-			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.7,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[250, 105, 350, 134]
-				],
-				"title": [
-					[101, 192, 499, 270]
-				],
-				"subtitle": [
-					[216, 297, 384, 335]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				185,
-				339
-			]
+			"sitemark": null
 		},
 		"ar/the-life-of-trust-children": {
 			"ground": "5efe59b20ffd07712581f5dbe3bd1b08c86574634339b0fe933ed22f8c78e212",
@@ -16548,7 +16510,7 @@
 			"sitemark": null
 		},
 		"es/the-key-in-my-hand": {
-			"ground": "e6c6ceea5fe0d20614ae5eedc09f4c4599cac7a19287b07c55a55b2d5904a3f4",
+			"ground": "1a5b218394daccaa276926da4222acefa1bed023030c750081e4a6bf14a782d8",
 			"style": "lettered",
 			"volume": null,
 			"script": "latin",
@@ -16557,32 +16519,11 @@
 			"scrim": 1,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-top",
+			"layout": "framed-light",
 			"bar": 0,
 			"caps": false,
-			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.7,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[168, 102, 432, 131]
-				],
-				"title": [
-					[113, 157, 487, 297],
-					[144, 266, 456, 406]
-				],
-				"subtitle": [
-					[218, 404, 382, 442]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				173,
-				441
-			]
+			"sitemark": null
 		},
 		"es/the-life-of-trust": {
 			"ground": "6e2cf628c45a04422c16b151d29f0cfa8e4e3398fcffa7f529a9c3803cb906a8",
@@ -25516,7 +25457,7 @@
 			"sitemark": null
 		},
 		"fr/the-key-in-my-hand": {
-			"ground": "40af27df4a43aec65979928640ce86524bcfd5a98e7ac86ead387f6aa9410652",
+			"ground": "aaae938e87335b1db5ad7571d9c7a143302033c7434b316a41f07434c7353a3e",
 			"style": "lettered",
 			"volume": null,
 			"script": "latin",
@@ -25525,32 +25466,11 @@
 			"scrim": 1,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-top",
+			"layout": "framed-light",
 			"bar": 0,
 			"caps": false,
-			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.7,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[168, 102, 432, 131]
-				],
-				"title": [
-					[115, 157, 485, 297],
-					[147, 266, 453, 406]
-				],
-				"subtitle": [
-					[238, 404, 362, 442]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				173,
-				441
-			]
+			"sitemark": null
 		},
 		"fr/the-life-of-trust": {
 			"ground": "487dbde88d4011bbe8deb7361c5744d74628035b15b662ce5988f33691293c99",
@@ -29942,7 +29862,7 @@
 			"sitemark": null
 		},
 		"hi/the-key-in-my-hand": {
-			"ground": "600a0cc6c9c11df6d1bc50c3aa8b5dc8eb9954767eab5a78e9fb6d4caab737e7",
+			"ground": "8868a1cca621a437f2d7e1ac535ec4d148c8004e339e856f8a56246f2bcabddd",
 			"style": "lettered",
 			"volume": null,
 			"script": "devanagari",
@@ -29951,31 +29871,11 @@
 			"scrim": 1,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-top",
+			"layout": "framed-light",
 			"bar": 0,
 			"caps": false,
-			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.7,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[231, 102, 369, 131]
-				],
-				"title": [
-					[158, 184, 442, 251]
-				],
-				"subtitle": [
-					[197, 277, 403, 315]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				177,
-				319
-			]
+			"sitemark": null
 		},
 		"hi/the-life-of-trust-children": {
 			"ground": "fceefc918695abb8a3aee8de026ac700fcdb779267819d442cc60c8f97df8d54",
@@ -33925,7 +33825,7 @@
 			"sitemark": null
 		},
 		"id/the-key-in-my-hand": {
-			"ground": "8f7ca91b984810d61cb9d7ccab510d36f819b277797f6297bd1a887c9009627c",
+			"ground": "ad5c59b9c680e99dfab432602af240bcb1a157730de5112a8fe26c922a1795e8",
 			"style": "lettered",
 			"volume": null,
 			"script": "latin",
@@ -33934,32 +33834,11 @@
 			"scrim": 1,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-top",
+			"layout": "framed-light",
 			"bar": 0,
 			"caps": false,
-			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.7,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[168, 102, 432, 131]
-				],
-				"title": [
-					[155, 157, 445, 297],
-					[133, 266, 467, 406]
-				],
-				"subtitle": [
-					[187, 404, 413, 442]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				173,
-				441
-			]
+			"sitemark": null
 		},
 		"id/the-life-of-trust": {
 			"ground": "0f6ff8a74f8cc5414ff6a0d7d087e893a7306875222d393ee5752f0ae01be886",
@@ -37841,7 +37720,7 @@
 			"sitemark": null
 		},
 		"ja/the-key-in-my-hand": {
-			"ground": "4247310372390daeef03c93dc30031bd644a125498062597b1901c768e4d1810",
+			"ground": "c9b7484caad5c8e41e8e340d98a990a5509224dbde9647bcc4fb416652604b32",
 			"style": "lettered",
 			"volume": null,
 			"script": "japanese",
@@ -37850,31 +37729,11 @@
 			"scrim": 1,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-top",
+			"layout": "framed-light",
 			"bar": 0,
 			"caps": false,
-			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.7,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[151, 106, 449, 135]
-				],
-				"title": [
-					[144, 181, 456, 279],
-					[105, 286, 261, 384],
-					[261, 286, 417, 384],
-					[417, 286, 495, 384]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				178,
-				389
-			]
+			"sitemark": null
 		},
 		"ja/the-life-of-trust-children": {
 			"ground": "d972902626a7fabf00cf87e24665ab0dbf5c5974937e19d44c591cf5da503ead",
@@ -43860,7 +43719,7 @@
 			"sitemark": null
 		},
 		"ko/the-key-in-my-hand": {
-			"ground": "267cb98a75f2fb55a9495c090e51abef8acc81fe81d9e848d3338c4ddba79cc1",
+			"ground": "00b30962df25fb26ba435bf0193223ca7e0a9b8ee92eb7de4bb58b86be811994",
 			"style": "lettered",
 			"volume": null,
 			"script": "korean",
@@ -43869,28 +43728,11 @@
 			"scrim": 1,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-top",
+			"layout": "framed-light",
 			"bar": 0,
 			"caps": false,
-			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.7,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[207, 106, 393, 135]
-				],
-				"title": [
-					[53, 181, 547, 279]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				178,
-				283
-			]
+			"sitemark": null
 		},
 		"ko/the-life-of-trust": {
 			"ground": "e1680c88dec8764d5dab2e82683ce5b94b01266c28c0d3189b0308bc41a41c64",
@@ -47196,7 +47038,7 @@
 			"sitemark": null
 		},
 		"lg/the-key-in-my-hand": {
-			"ground": "f9b7cc715d4260ee1f4333bb5c37772d10dc3f7b4a08df794fc9f9d28388d303",
+			"ground": "d26931797de6542ae9ef087defd189db91aba5264dcba58eb60d12b5b07cab75",
 			"style": "lettered",
 			"volume": null,
 			"script": "latin",
@@ -47205,31 +47047,11 @@
 			"scrim": 1,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-top",
+			"layout": "framed-light",
 			"bar": 0,
 			"caps": false,
-			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.7,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[168, 102, 432, 131]
-				],
-				"title": [
-					[84, 157, 516, 297],
-					[153, 266, 447, 406],
-					[162, 375, 438, 515],
-					[171, 483, 429, 623]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				173,
-				608
-			]
+			"sitemark": null
 		},
 		"lg/the-life-of-trust-children": {
 			"ground": "6d65c57071cf9ea2adf8744854173047452ed1017bc684afc9972e2f87024a59",
@@ -53540,7 +53362,7 @@
 			"sitemark": null
 		},
 		"pt/the-key-in-my-hand": {
-			"ground": "0af063fa4a803d5af5b7583bccf225927accc3552550852b940c7211833f396a",
+			"ground": "7e59d5aba91f8d4996e02dd55eb12df49aa1f1d0e2092b75e58430b0f7a7555f",
 			"style": "lettered",
 			"volume": null,
 			"script": "latin",
@@ -53549,32 +53371,11 @@
 			"scrim": 1,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-top",
+			"layout": "framed-light",
 			"bar": 0,
 			"caps": false,
-			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.7,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[168, 102, 432, 131]
-				],
-				"title": [
-					[117, 157, 483, 297],
-					[119, 266, 481, 406]
-				],
-				"subtitle": [
-					[229, 404, 371, 442]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				173,
-				441
-			]
+			"sitemark": null
 		},
 		"pt/the-life-of-trust": {
 			"ground": "d63f7e346155f39e6ea127964eb73edf3f15ad95fe5a06c09b53d1a6650f049d",
@@ -57574,7 +57375,7 @@
 			"sitemark": null
 		},
 		"ru/the-key-in-my-hand": {
-			"ground": "70e2019750e5cf08bb620bd7a8647309129a36889f5c89e0a368c2566fb69168",
+			"ground": "fd72ee9ddf02bc9fa93f3aef2300bf46c71a91b888a57ad510d3255d54d5590f",
 			"style": "lettered",
 			"volume": null,
 			"script": "cyrillic",
@@ -57583,32 +57384,11 @@
 			"scrim": 1,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-top",
+			"layout": "framed-light",
 			"bar": 0,
 			"caps": false,
-			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.7,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[189, 103, 411, 132]
-				],
-				"title": [
-					[182, 159, 418, 299],
-					[123, 268, 477, 408]
-				],
-				"subtitle": [
-					[210, 406, 390, 444]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				175,
-				443
-			]
+			"sitemark": null
 		},
 		"ru/the-life-of-trust-children": {
 			"ground": "654bbc6e6b24bc2fa29b07f555b72e6ac93fb99b882d86a3d75f86c4c96847d0",
@@ -62546,7 +62326,7 @@
 			"sitemark": null
 		},
 		"sw/the-key-in-my-hand": {
-			"ground": "a6defc11453417a81fe7216a4fe673de04af7d4bf5e7b41cabe018cbbf8ef600",
+			"ground": "d0e5c4d305d1fe4806afac8891c03e55ff731da62160e1ed875ea00798b3f4b0",
 			"style": "lettered",
 			"volume": null,
 			"script": "latin",
@@ -62555,33 +62335,11 @@
 			"scrim": 1,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-top",
+			"layout": "framed-light",
 			"bar": 0,
 			"caps": false,
-			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.7,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[168, 102, 432, 131]
-				],
-				"title": [
-					[65, 157, 535, 297],
-					[142, 266, 458, 406],
-					[162, 375, 438, 515]
-				],
-				"subtitle": [
-					[211, 513, 389, 551]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				173,
-				549
-			]
+			"sitemark": null
 		},
 		"sw/the-life-of-trust": {
 			"ground": "241881e37eadc95bae908d63a9fddf27bac4bb058b60cca192b79e03997c334b",
@@ -64705,7 +64463,7 @@
 			"sitemark": null
 		},
 		"the-key-in-my-hand": {
-			"ground": "d29a7b9f5b07bfbe8f1f4625e6b8f082d52a8215f30f395617ccd2a287ed47cd",
+			"ground": "d29972eac52945a61e61fba7a576168843eec14c4b97a4a4fa0b1fc46d791316",
 			"style": "lettered",
 			"volume": null,
 			"script": "latin",
@@ -64714,32 +64472,11 @@
 			"scrim": 1,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-top",
+			"layout": "framed-light",
 			"bar": 0,
 			"caps": false,
-			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.7,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[168, 102, 432, 131]
-				],
-				"title": [
-					[130, 157, 470, 297],
-					[161, 266, 439, 406]
-				],
-				"subtitle": [
-					[219, 404, 381, 442]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				173,
-				441
-			]
+			"sitemark": null
 		},
 		"the-life-of-god-in-the-soul-of-man": {
 			"ground": "8efcdcfa9a1fa59ec472dab0dbc6a9ee78a0392074dd9815d8e28b8b49cfa996",
@@ -71513,7 +71250,7 @@
 			"sitemark": null
 		},
 		"uk/the-key-in-my-hand": {
-			"ground": "baeb70d746385689df51ab81654b8e8530fdbd5caada201902c8b12c243a58be",
+			"ground": "26200842bdedcc524a669d356f56db8b3ad283f1b0d2d75a6294c21f3a8f4d81",
 			"style": "lettered",
 			"volume": null,
 			"script": "cyrillic",
@@ -71522,32 +71259,11 @@
 			"scrim": 1,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-top",
+			"layout": "framed-light",
 			"bar": 0,
 			"caps": false,
-			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.7,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[188, 103, 412, 132]
-				],
-				"title": [
-					[183, 159, 417, 299],
-					[129, 268, 471, 408]
-				],
-				"subtitle": [
-					[216, 406, 384, 444]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				175,
-				443
-			]
+			"sitemark": null
 		},
 		"uk/the-life-of-trust-children": {
 			"ground": "5cde26e5a7bc97413f8061e8cd9ddb68f722cafdf04ac7418618e33dd802a494",
@@ -75534,7 +75250,7 @@
 			"sitemark": null
 		},
 		"vi/the-key-in-my-hand": {
-			"ground": "a374f59b70435a29d82850aa21d741f477669d6eaefcd6459794ec7dd08773a7",
+			"ground": "17ca61efecd07b15ceca3bb7410d56ae7e42a5a6548b9642ee2ac948456de71d",
 			"style": "lettered",
 			"volume": null,
 			"script": "latin",
@@ -75543,29 +75259,11 @@
 			"scrim": 1,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-top",
+			"layout": "framed-light",
 			"bar": 0,
 			"caps": false,
-			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.7,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[168, 102, 432, 131]
-				],
-				"title": [
-					[139, 175, 461, 315],
-					[76, 319, 524, 459]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				173,
-				462
-			]
+			"sitemark": null
 		},
 		"vi/the-life-of-trust": {
 			"ground": "39202ce9dcb0c630cfd8532e01c7fd5b477d6d84812065faa4d2d60540902132",
@@ -79137,7 +78835,7 @@
 			"sitemark": null
 		},
 		"zh/the-key-in-my-hand": {
-			"ground": "5dd589517cf5283f70781b6878ab79e07f95dab4e88018cd3d2352b7769b12be",
+			"ground": "533710d25d9e807f53413d45ae450d6e17d46af7e6a45eabd4f524344e20f207",
 			"style": "lettered",
 			"volume": null,
 			"script": "chinese",
@@ -79146,31 +78844,11 @@
 			"scrim": 1,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-top",
+			"layout": "framed-light",
 			"bar": 0,
 			"caps": false,
-			"tint": "92 30 40",
 			"matte": true,
-			"fade": 0.7,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[204, 106, 396, 135]
-				],
-				"title": [
-					[66, 181, 534, 279]
-				],
-				"subtitle": [
-					[240, 302, 360, 340]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				178,
-				344
-			]
+			"sitemark": null
 		},
 		"zh/the-life-of-trust-children": {
 			"ground": "4c7df5ae6df0d716a12ff70269591b560054ed6b1f123cc8bcc9e78050d55cfc",
