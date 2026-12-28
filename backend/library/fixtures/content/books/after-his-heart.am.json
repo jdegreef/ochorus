@@ -106,7 +106,9 @@
   "cover_url": "/covers/art/after-his-heart.jpg",
   "pdf_url": "",
   "cover_color": "",
-  "series": null,
+  "series": [
+   "meat-for-the-believer"
+  ],
   "series_position": null,
   "sort_order": 355,
   "is_published": true,
