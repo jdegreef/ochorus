@@ -5379,11 +5379,6 @@ BODY_CORRECTIONS: dict[str, dict] = {
         # verb, not the adverb.
         "replacements": [("maybe styled an Antinomian", "may be styled an Antinomian")],
     },
-    "jesus-himself-2": {
-        # ch01: a verse RANGE whose hyphen the extractor dropped, welding the
-        # two numbers together. The passage quoted is Luke 22:28-29.
-        "replacements": [("Luke 22: 2829", "Luke 22:28-29")],
-    },
     "the-unselfishness-of-god": {
         "replacements": [
             ("blesse d!", "blessed!"),
