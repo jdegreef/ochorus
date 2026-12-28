@@ -57,7 +57,9 @@
   "cover_url": "/covers/art/catena-on-matthew.jpg",
   "pdf_url": "",
   "cover_color": "#2c4a3c",
-  "series": null,
+  "series": [
+   "catena-commentaries"
+  ],
   "series_position": null,
   "sort_order": 352,
   "is_published": true,

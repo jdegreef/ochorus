@@ -57,7 +57,9 @@
   "cover_url": "/covers/art/catena-on-the-psalms.jpg",
   "pdf_url": "",
   "cover_color": "#3b3a5c",
-  "series": null,
+  "series": [
+   "catena-commentaries"
+  ],
   "series_position": null,
   "sort_order": 352,
   "is_published": true,
