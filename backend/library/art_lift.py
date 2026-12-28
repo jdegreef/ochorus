@@ -12,7 +12,6 @@ every entry; `coverLift.test.ts` holds `frontend/src/lib/coverLift.ts` to it.
 ART_LIFT: dict[str, float] = {
     "a-brand-plucked-from-the-fire": 1.05,
     "a-hidden-fire": 1.10,
-    "a-lamp-for-the-road": 1.45,
     "a-short-and-easy-method-of-prayer": 1.30,
     "against-marcion": 1.25,
     "amanda-smith-autobiography": 1.15,

@@ -37,7 +37,8 @@ from PIL import Image
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
-import papercut  # noqa: E402  (the series modules sit beside this script)
+import lamproad  # noqa: E402  (the series modules sit beside this script)
+import papercut  # noqa: E402
 import spine  # noqa: E402
 import straight  # noqa: E402
 
@@ -76,6 +77,8 @@ SERIES = {
     "spine": spine.SLUGS,
     # 2026-12-06: Learning to Pray With, a two-tone paper cut.
     "papercut": papercut.SLUGS,
+    # 2026-12-28: A Lamp For The Road, a travel poster like Brave for God.
+    "lamproad": lamproad.SLUGS,
 }
 
 SHOOT = """

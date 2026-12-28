@@ -9,7 +9,6 @@
 // matches the files: run `npm run covers:bars`.
 
 export const GROUND_BARS: Record<string, number> = {
-	'a-lamp-for-the-road': 0.060,
 	'abide-in-christ': 0.040,
 	'against-the-arians': 0.025,
 	'amy-carmichael-a-life-children': 0.110,
