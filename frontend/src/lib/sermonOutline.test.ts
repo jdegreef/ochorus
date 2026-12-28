@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { pointLabel } from './sermonOutline';
+import { pointLabel, pointLabels } from './sermonOutline';
 
 describe('sermon outline — pointLabel', () => {
 	it('lifts the ALL-CAPS thesis of a homiletic point', () => {
@@ -114,5 +114,40 @@ describe('sermon outline — pointLabel', () => {
 		);
 		expect(label!.endsWith('…')).toBe(true);
 		expect(label!.split(' ').length).toBeLessThanOrEqual(11);
+	});
+});
+
+describe('sermon outline — pointLabels', () => {
+	it('fills a gap between labelled points', () => {
+		// A Castaway listed I and IV only.
+		expect(
+			pointLabels([
+				'I. Wicked men shall be cast away from God.—Depart from Me.',
+				'Prose between.',
+				'II. Wicked men shall be cast away by the Holy Spirit.—It is not often thought of.',
+				'III. Wicked men shall be cast away by all the creatures. The state of…',
+				'IV. Wicked men shall be cast away by themselves.—It is said.'
+			])
+		).toEqual([
+			'I. Wicked Men Shall Be Cast Away From God',
+			null,
+			'II. Wicked Men Shall Be Cast Away By The Holy Spirit',
+			'III. Wicked Men Shall Be Cast Away By All The Creatures',
+			'IV. Wicked Men Shall Be Cast Away By Themselves'
+		]);
+	});
+
+	it('gives the numeral alone where the opening sentence is long', () => {
+		const long = 'II. ' + Array.from({ length: 30 }, () => 'word').join(' ') + '.';
+		expect(pointLabels(['I. The secret of this joy. Now…', long])).toEqual(['I. The Secret Of This Joy', 'II.']);
+	});
+
+	it('leaves a sermon with no labelled point without an outline', () => {
+		const long = Array.from({ length: 30 }, () => 'word').join(' ');
+		expect(pointLabels([`I. ${long}.`, `II. ${long}.`])).toEqual([null, null]);
+	});
+
+	it('does not pull in a numeral out of the count', () => {
+		expect(pointLabels(['I. The secret of this joy. Now…', 'V. But again we say so.'])[1]).toBeNull();
 	});
 });

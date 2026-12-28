@@ -9,7 +9,9 @@
  *    ("A GOSPEL REJECTED", "PRAYER COMMANDED"); we lift that as the label.
  *
  * Precision over recall: only unambiguous markers become entries, so a sermon
- * with no real structure simply gets no outline rather than a noisy one.
+ * with no real structure simply gets no outline rather than a noisy one. But
+ * once some points have earned a label, the ones between them are listed too
+ * (`gapLabel`): an outline reading "I, IV" looks broken.
  */
 export interface OutlineEntry {
 	id: string;
@@ -94,6 +96,47 @@ export function pointLabel(text: string): string | null {
 	return label ? `${m[1]}. ${label}` : null;
 }
 
+/** Words a whole opening sentence may run to when it fills a gap. */
+const MAX_GAP_WORDS = 14;
+
+/**
+ * The entry for a point `pointLabel` turned down, in a sermon whose other
+ * points have labels: its whole opening sentence when that is short, else the
+ * numeral alone. Still never a truncated sentence. Null for a non-point.
+ */
+export function gapLabel(text: string): string | null {
+	const m = text.trim().replace(/\s+/g, ' ').match(POINT_RE);
+	if (!m) return null;
+	const first = (m[2].match(SENTENCE_END) ?? [''])[0].replace(/[.,;:!—–-]+$/, '').trim();
+	const whole = first && first.split(' ').length <= MAX_GAP_WORDS;
+	return whole ? `${m[1]}. ${titleCase(first)}` : `${m[1]}.`;
+}
+
+const NUMERALS = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
+const numeralOf = (text: string): number =>
+	NUMERALS.indexOf(text.trim().match(/^([IVX]+)\./)?.[1] ?? '') + 1;
+
+/**
+ * Labels for a run of paragraphs, null where one is not an entry. A point
+ * without a label of its own is filled only next to a neighbour in the count
+ * that has an entry (II beside I or III), so a stray "V." in the prose of a
+ * sermon with no such run stays out.
+ */
+export function pointLabels(texts: string[]): (string | null)[] {
+	const labels = texts.map(pointLabel);
+	if (!labels.some(Boolean)) return labels;
+	const points = texts.map((t, i) => ({ i, n: POINT_RE.test(t.trim()) ? numeralOf(t) : 0 })).filter((p) => p.n);
+	const fill = (seq: typeof points) =>
+		seq.forEach((p, k) => {
+			const prev = seq[k - 1];
+			if (!labels[p.i] && prev && labels[prev.i] && Math.abs(prev.n - p.n) === 1)
+				labels[p.i] = gapLabel(texts[p.i]);
+		});
+	fill(points);
+	fill([...points].reverse());
+	return labels;
+}
+
 /**
  * Scan a rendered sermon body, assign stable ids to section anchors, and return
  * the outline. Mutates the DOM (adds ids) — call after the body is in the page.
@@ -101,6 +144,9 @@ export function pointLabel(text: string): string | null {
 export function buildOutline(container: HTMLElement): OutlineEntry[] {
 	const entries: OutlineEntry[] = [];
 	let n = 0;
+	const paras = (Array.from(container.children) as HTMLElement[]).filter((el) => el.tagName === 'P');
+	const labels = pointLabels(paras.map((el) => el.textContent || ''));
+	const labelOf = new Map(paras.map((el, i) => [el, labels[i]]));
 	for (const el of Array.from(container.children) as HTMLElement[]) {
 		const tag = el.tagName;
 		// H2 through H6. It was H2/H3, and two sermons set their side-heads as
@@ -115,7 +161,7 @@ export function buildOutline(container: HTMLElement): OutlineEntry[] {
 			el.classList.add('sec-anchor');
 			entries.push({ id: el.id, label, kind: 'heading' });
 		} else if (tag === 'P') {
-			const label = pointLabel(el.textContent || '');
+			const label = labelOf.get(el);
 			if (!label) continue;
 			el.id = el.id || `sec-${n++}`;
 			el.classList.add('sec-anchor');

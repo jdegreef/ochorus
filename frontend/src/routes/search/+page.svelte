@@ -888,7 +888,7 @@
 						>
 							{@render thumb(row)}
 							<div class="min-w-0 flex-1">
-								<div class="truncate text-body font-semibold text-text">
+								<div class="line-clamp-2 text-body font-semibold text-text">
 									{row.title}{#if row.pinned}<span
 											class="ms-2 inline-block rounded-full bg-accent-soft px-2 py-0.5 align-middle text-micro font-semibold text-accent"
 											>{t('search.bestMatch')}</span

@@ -102,7 +102,7 @@
 				class="btn btn-primary mt-5"
 				href={chosenHref}
 				onclick={() => track(FOR_EVENT, { group: chosen.slug, action: `picker-${goal ?? 'page'}` })}
-				>{c.picker.go(forPhrase(chosen.slug, locale))} <Arrow /></a
+				>{c.picker.go(forPhrase(chosen.slug, locale))}&nbsp;<Arrow /></a
 			>
 		{/if}
 	</section>
@@ -122,7 +122,7 @@
 						<span class="block text-h3 font-semibold text-text">{forLabel(l, locale)}</span>
 						<span class="mt-1 block text-small text-muted">{forTagline(l.slug, locale)}</span>
 						<span class="group-ink mt-3 inline-block text-small font-semibold"
-							>{FOR_EYEBROW[locale]} {forPhrase(l.slug, locale)} <Arrow /></span
+							>{FOR_EYEBROW[locale]} {forPhrase(l.slug, locale)}&nbsp;<Arrow /></span
 						>
 					</span>
 				</a>

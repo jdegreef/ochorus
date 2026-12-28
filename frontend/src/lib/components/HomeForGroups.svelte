@@ -54,14 +54,14 @@
 						class="for-pill"
 						href={forPath(l.slug, locale)}
 						onclick={() => track(FOR_EVENT, { group: l.slug, action: 'promo-home' })}
-						>{forLabel(l, locale)} <Arrow /></a
+						>{forLabel(l, locale)}&nbsp;<Arrow /></a
 					>
 				{/each}
 				<a
 					class="btn btn-primary btn-solid sm:ms-auto"
 					href={forIndexPath(locale)}
 					onclick={() => track(FOR_EVENT, { group: 'index', action: 'promo-home' })}
-					>{PROMO_WORDS[locale].all} <Arrow /></a
+					>{PROMO_WORDS[locale].all}&nbsp;<Arrow /></a
 				>
 			</div>
 			</div>

@@ -1891,6 +1891,13 @@ nav.appnav {
 	border-bottom: 1px solid var(--border);
 	background: var(--surface-2);
 }
+/* A phone held sideways: with the tab bar, a pinned header took 29% of a 390px
+   screen. It scrolls away with the page there. */
+@media (max-height: 499.98px) and (pointer: coarse) {
+	nav.appnav {
+		position: static;
+	}
+}
 /* The nav's height until the layout measures it and publishes the real figure
    inline as --appnav-h (on `.app-root`, its own element): what a prerendered
    page's sticky bars and a cold `/page/#id` jump clear before hydration.
@@ -2206,7 +2213,7 @@ nav.appnav .navmore {
    what it can spare rather than growing a second row: the link icons go (the
    section hue still marks the active pill), and Home goes because the logo
    beside it already goes home. Biographies and (in English) the Bible go to
-   the More menu (TABLET_MORE_SECTIONS). What's left — four words — fits a
+   the More menu (TABLET_MORE_SECTIONS; the Bible only below 800px). What's left fits a
    portrait iPad in English; a longer-label locale scrolls the links sideways inside
    their own track (the grid's middle column is minmax(0, 1fr), so it can
    shrink below its content) instead of wrapping or pushing the controls off. */
@@ -2238,12 +2245,28 @@ nav.appnav .navmore {
 	}
 	/* TABLET_MORE_SECTIONS (contentNav.ts): the More menu lists these. */
 	nav.appnav .navlinks a[data-home],
-	nav.appnav .navlinks a[data-section='bible'],
 	nav.appnav .navlinks a[data-section='biographies'] {
 		display: none;
 	}
 	nav.appnav .navmore {
 		display: block;
+	}
+}
+/* The Bible has a tab wherever a portrait iPad's bar has room for it, and
+   leaves the More menu there. */
+@media (min-width: 768px) and (max-width: 799.98px) {
+	nav.appnav .navlinks a[data-section='bible'] {
+		display: none;
+	}
+}
+@media (min-width: 800px) {
+	nav.appnav .navmore-menu a[data-section='bible'] {
+		display: none;
+	}
+	nav.appnav .navmore-btn.active[data-here='bible'] {
+		color: var(--muted);
+		font-weight: inherit;
+		background: none;
 	}
 }
 /* Small desktops (1024–1279px): the full bar — seven links with their icons
@@ -2301,12 +2324,12 @@ nav.appnav .navmore-btn[aria-expanded='true'] {
 	color: var(--text);
 	background: var(--surface);
 }
-/* On one of its destinations, More wears the active pill the hidden link would. */
+/* On one of its destinations, More wears the rule the hidden link would. */
 nav.appnav .navmore-btn.active {
-	color: var(--accent);
-	background: var(--accent-soft);
+	color: var(--text);
 	font-weight: 600;
-	box-shadow: inset 0 0 0 var(--selected-edge) var(--accent);
+	background: linear-gradient(var(--accent), var(--accent)) no-repeat center bottom /
+		calc(100% - 1.3rem) 2px;
 }
 nav.appnav .navmore-menu {
 	inset-inline: 0 auto;
@@ -3384,6 +3407,21 @@ nav.appnav .navsearch.navsearch-away {
 	}
 }
 
+/* One line at every width: a row that stays pinned (a reading plan's 66 books
+   wrapped into a block over half a laptop screen). */
+.chip-scroller--line {
+	flex-wrap: nowrap;
+	overflow-x: auto;
+	overscroll-behavior-x: contain;
+	scrollbar-width: none;
+}
+.chip-scroller--line::-webkit-scrollbar {
+	display: none;
+}
+.chip-scroller--line > * {
+	flex-shrink: 0;
+}
+
 /* An item past the first page of a long list, on a phone only: in the HTML
    everywhere, hidden here until "Show more" takes the class off
    ($lib/phonePager). Without JavaScript nothing could, so nothing is hidden. */
@@ -3529,9 +3567,10 @@ nav.appnav .navsearch.navsearch-away {
 }
 /* From sm up a chip row wraps instead of scrolling, and a cover rail keeps its
    native scrollbar — no fade on either (same specificity as the rule above,
-   so source order decides). */
-@media (min-width: 640px) {
-	.edge-fade:is(.chip-scroller, .cover-rail) {
+   so source order decides). Not on touch: a tablet draws no scrollbar, so the
+   fade is the only sign that a rail goes on. */
+@media (min-width: 640px) and (pointer: fine) {
+	.edge-fade:is(.chip-scroller:not(.chip-scroller--line), .cover-rail) {
 		-webkit-mask-image: none;
 		mask-image: none;
 	}

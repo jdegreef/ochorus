@@ -5,6 +5,8 @@
 -->
 <script lang="ts">
 	import { auth } from '$lib/auth.svelte';
+	import { localizeHref } from '$lib/paraglide/runtime';
+	import { loginHref } from '$lib/loginHref';
 	import {
 		ADMIN_SECTIONS,
 		ADMIN_SYSTEMS,
@@ -35,6 +37,17 @@
 
 	{#if !auth.initialized}
 		<p class="mt-6 text-body text-muted">Loading…</p>
+	{:else if !auth.user}
+		<!-- A reader after another language can land on /languages/ by guessing. -->
+		<p class="mt-6 text-body text-muted">This page is for Ochorus editors.</p>
+		<div class="mt-4 flex flex-wrap items-center gap-4">
+			<a class="btn btn-primary" href={localizeHref(loginHref(`/${system}/`))}>Sign in</a>
+			{#if system === 'languages'}
+				<a class="text-body text-accent hover:underline" href="/#footer-lang-heading">
+					Read Ochorus in another language
+				</a>
+			{/if}
+		</div>
 	{:else if !groups.length}
 		<p class="mt-6 text-body text-muted">
 			Your access doesn't open anything in {sys.label}.

@@ -188,7 +188,7 @@
 					env(safe-area-inset-bottom) + var(--listenbar-h, 0px),
 					var(--tabbar-h, 0px),
 					var(--foot-h, 0px)
-				) + var(--dockbar-h, 0px) + var(--selbar-clear, 0px)
+				) + var(--dockbar-h, 0px) + var(--selbar-clear, 0px) + var(--midbook-clear, 0px)
 		);
 		z-index: var(--z-toast);
 		display: flex;
@@ -228,11 +228,22 @@
 		border-radius: var(--radius-pill);
 		background: var(--muted);
 	}
+	/* From sm one slim bar along the foot of the window: as a card in the
+	   corner it lay over the last lines of the page being read. */
 	.midbook {
-		flex-direction: column;
-		align-items: stretch;
-		gap: 0.5rem;
-		max-width: min(24rem, calc(100vw - 2rem));
+		position: fixed;
+		inset-inline: 0;
+		bottom: calc(max(env(safe-area-inset-bottom) + var(--listenbar-h, 0px), var(--foot-h, 0px)));
+		justify-content: center;
+		gap: 1rem;
+		padding-block: 0.3rem;
+		border-width: 1px 0 0;
+		border-radius: 0;
+		box-shadow: none;
+	}
+	/* Any other message stands on top of it. */
+	.pwa-stack:has(.midbook) {
+		--midbook-clear: 2.5rem;
 	}
 	.midbook-actions {
 		display: flex;
@@ -244,9 +255,19 @@
 		display: none;
 	}
 	@media (max-width: 639.98px) {
+		.pwa-stack:has(.midbook) {
+			--midbook-clear: 0px;
+		}
 		.midbook {
+			position: static;
+			flex-direction: column;
+			align-items: stretch;
 			gap: 0.25rem;
+			max-width: min(24rem, calc(100vw - 2rem));
 			padding-block: 0.4rem;
+			border-width: 1px;
+			border-radius: var(--radius-card);
+			box-shadow: var(--shadow-popover);
 		}
 		.midbook-extra {
 			display: none;

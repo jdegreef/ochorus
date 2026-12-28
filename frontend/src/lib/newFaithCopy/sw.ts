@@ -86,7 +86,7 @@ const copy: NewFaithCopy = {
 	},
 	newLife: {
 		ask: 'Uliamini lini?',
-		askNote: 'Ukiijua siku, iongeze, nasi tutahesabu siku pamoja nawe. Inabaki kwenye simu hii.',
+		askNote: 'Ukiijua siku, iongeze, nasi tutahesabu siku pamoja nawe. Inabaki kwenye kifaa hiki.',
 		dateLabel: 'Siku uliyoamini',
 		set: 'Hifadhi siku',
 		change: 'Badilisha tarehe',

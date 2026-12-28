@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { mediaFlag } from '$lib/mediaFlag.svelte';
+	import { SHORT_TOUCH } from '$lib/breakpoints';
 	import '../app.css';
 	import { onMount, untrack } from 'svelte';
 	import { page } from '$app/stores';
@@ -385,7 +387,7 @@
 		[
 			...primaryNav(lang.current)
 				.filter((d) => TABLET_MORE_SECTIONS.includes(d.section))
-				.map((d) => ({ path: d.href, href: localizeSlashed(d.href), label: t(d.labelKey) })),
+				.map((d) => ({ path: d.href, href: localizeSlashed(d.href), label: t(d.labelKey), section: d.section })),
 			{ path: ORIGINALS_DEST.href, href: localizeHref(ORIGINALS_DEST.href), label: t(ORIGINALS_DEST.labelKey) },
 			// The English-only hubs.
 			...hubDests(lang.current).map((d) => ({
@@ -393,7 +395,7 @@
 				href: localizeSlashed(d.href),
 				label: t(d.labelKey)
 			}))
-		].map((d) => ({ ...d, active: isActive(d.path) }))
+		].map((d) => ({ section: undefined, ...d, active: isActive(d.path) }))
 	);
 	const navMoreActive = $derived(navMore.some((d) => d.active));
 
@@ -477,8 +479,11 @@
 	// (`--safe-top`; unset, so 0, on the website); the measured height once
 	// there is a nav; and nothing before that, so the per-breakpoint estimate on
 	// `.app-root` (app.css) holds for a prerendered browse page.
+	const shortTouch = mediaFlag(SHORT_TOUCH);
 	const appnavH = $derived(
-		!siteChrome ? '--appnav-h: var(--safe-top, 0px); ' : navH ? `--appnav-h: ${navH}px; ` : ''
+		// A phone held sideways: the bar scrolls away with the page (app.css), so
+		// nothing pins beneath it.
+		!siteChrome || shortTouch.matches ? '--appnav-h: var(--safe-top, 0px); ' : navH ? `--appnav-h: ${navH}px; ` : ''
 	);
 	// …and hand it to script (readerUi.navHeight) for pages that must clear it.
 	$effect(() => {
@@ -569,6 +574,7 @@
 					<button
 						class="navmore-btn"
 						class:active={navMoreActive}
+						data-here={navMore.find((d) => d.active)?.section}
 						aria-expanded={navMoreOpen}
 						aria-controls={navMoreOpen ? 'nav-more' : undefined}
 						onclick={() => (navMoreOpen = !navMoreOpen)}
@@ -580,6 +586,7 @@
 								<a
 									href={d.href}
 									class="account-item"
+									data-section={d.section}
 									aria-current={d.active ? 'page' : undefined}
 									onclick={() => (navMoreOpen = false)}>{d.label}</a
 								>

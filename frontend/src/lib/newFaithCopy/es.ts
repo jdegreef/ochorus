@@ -81,7 +81,7 @@ const copy: NewFaithCopy = {
 	},
 	newLife: {
 		ask: '¿Cuándo creíste?',
-		askNote: 'Si sabes el día, añádelo y contaremos los días contigo. Se queda en este teléfono.',
+		askNote: 'Si sabes el día, añádelo y contaremos los días contigo. Se queda en este dispositivo.',
 		dateLabel: 'El día que creíste',
 		set: 'Guardar el día',
 		change: 'Cambiar la fecha',

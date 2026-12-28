@@ -48,7 +48,7 @@
 						</span>
 					{/if}
 					<span class="min-w-0 self-center">
-						<h3 class="text-h3 mb-1 text-text">{t(h.labelKey)} <Arrow /></h3>
+						<h3 class="text-h3 mb-1 text-text">{t(h.labelKey)}&nbsp;<Arrow /></h3>
 						<span class="block text-small text-muted">{t(h.taglineKey)}</span>
 					</span>
 					{#if fan.length}

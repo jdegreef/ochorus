@@ -81,7 +81,7 @@ const copy: NewFaithCopy = {
 	},
 	newLife: {
 		ask: '언제 믿게 되었나요?',
-		askNote: '그날을 안다면 적어 주세요. 함께 날을 세어 드릴게요. 이 휴대폰에만 저장됩니다.',
+		askNote: '그날을 안다면 적어 주세요. 함께 날을 세어 드릴게요. 이 기기에만 저장됩니다.',
 		dateLabel: '믿게 된 날',
 		set: '날짜 저장',
 		change: '날짜 바꾸기',

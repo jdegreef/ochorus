@@ -25,5 +25,5 @@
 	{#if article.description}
 		<span class="mt-1 block text-body text-muted">{article.description}</span>
 	{/if}
-	<span class="mt-2 block text-body text-accent">{cta} <Arrow /></span>
+	<span class="mt-2 block text-body text-accent">{cta}&nbsp;<Arrow /></span>
 </a>

@@ -89,7 +89,7 @@ const copy: NewFaithCopy = {
 	newLife: {
 		ask: 'Bạn tin Chúa khi nào?',
 		askNote:
-			'Nếu bạn biết ngày đó, hãy thêm vào, chúng tôi sẽ cùng bạn đếm ngày. Nó chỉ lưu trên điện thoại này.',
+			'Nếu bạn biết ngày đó, hãy thêm vào, chúng tôi sẽ cùng bạn đếm ngày. Nó chỉ lưu trên thiết bị này.',
 		dateLabel: 'Ngày bạn tin Chúa',
 		set: 'Lưu ngày',
 		change: 'Đổi ngày',
