@@ -59,13 +59,17 @@
 		links: b.slugs.map((s) => bySlug.get(s)!).filter(Boolean)
 	}));
 
-	/** What a group's page holds, by the goals the picker offers for it —
-	 *  most likely first, named as the page's own jump bar names them. Every
-	 *  page has books, so "Books" says nothing here. */
-	const inside = (slug: string): string[] =>
-		(PICKER_GOALS[slug]?.[locale] ?? [])
-			.filter((g) => g !== 'books')
-			.map((g) => c.nav[GOAL_SECTION[g] as keyof typeof c.nav]);
+	/** What a group's page holds: the sections the build found it will
+	 *  show, in the order the picker offers them for that group (most likely
+	 *  first), named as the page's own jump bar names them. Every page has
+	 *  books, so "Books" says nothing here. */
+	const inside = (slug: string): string[] => {
+		const shown = data.index.sections[slug] ?? [];
+		const lead = (PICKER_GOALS[slug]?.[locale] ?? []).map((g) => GOAL_SECTION[g]);
+		return [...new Set([...lead.filter((sec) => shown.includes(sec)), ...shown])].map(
+			(sec) => c.nav[sec as keyof typeof c.nav]
+		);
+	};
 
 	const figures = $derived(
 		[

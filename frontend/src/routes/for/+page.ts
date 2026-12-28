@@ -10,8 +10,8 @@ import type { PageLoad } from './$types';
 // $lib/forMeta; their covers and the hero's book count are the build's small
 // snapshot (routes/for-shelves/index.json) — loud while building, quiet at
 // runtime, as the group pages' are. The app prerenders nothing, so it builds
-// the same data from the live API, importing the builder (and the pages' copy
-// it reads) only there.
+// the covers from the live book list, importing the builder (and the pages'
+// copy it reads) only there.
 export const prerender = true;
 export const trailingSlash = 'always';
 
@@ -20,7 +20,7 @@ export const load: PageLoad = async ({ fetch }) => {
 	try {
 		if (IS_APP) {
 			const { buildForIndex } = await import('$lib/forShelves');
-			return { index: await buildForIndex(locale, fetch) };
+			return { index: await buildForIndex(locale, fetch, { full: false }) };
 		}
 		const file = locale === 'en' ? '/for-shelves/index.json' : `/for-shelves/${locale}/index.json`;
 		const res = await fetch(file);

@@ -38,6 +38,7 @@ import {
 	toCoverBook
 } from './library-public';
 import { INDEX_COVERS, type ForIndexData } from './forIndex';
+import type { ForSection } from './forSections';
 import { lang } from './lang.svelte';
 import { LIVE_LOCALES } from './live-locales.generated';
 
@@ -172,15 +173,49 @@ export async function buildForShelf(page: ForPage, locale: ForLocale, fetch: Fet
 	return data;
 }
 
-/** The /for/ index's snapshot in one language, from that language's own book
- *  list (no English fallback). */
-export async function buildForIndex(locale: ForLocale, fetch: Fetch): Promise<ForIndexData> {
-	const own = await listBooks(locale, fetch);
+/** The sections an index card can name, each with whether the page's
+ *  snapshot will draw it — the page drops a section whose list is empty. */
+const SHOWN: [ForSection, (d: ForShelfData) => boolean][] = [
+	['plans', (d) => d.plans.length > 0],
+	['series', (d) => d.series.length > 0],
+	['levels', (d) => d.levels.length > 0],
+	['guides', (d) => d.guides.length > 0],
+	['offline', (d) => d.offline.length > 0],
+	['languages', (d) => d.languages.length > 0]
+];
+
+/** The /for/ index's snapshot in one language, from each group page's own
+ *  snapshot: its first covers, and the sections it will really show, so a
+ *  card never names one its page has dropped. The app has no build, so
+ *  `full: false` reads only the book list there — covers, but no sections
+ *  (the card then names none rather than guess). */
+export async function buildForIndex(
+	locale: ForLocale,
+	fetch: Fetch,
+	{ full = true } = {}
+): Promise<ForIndexData> {
+	const pages = FOR_PAGES_BY_LOCALE[locale];
+	if (!full) {
+		const own = await listBooks(locale, fetch);
+		return {
+			books: own.length,
+			covers: Object.fromEntries(
+				pages.map((p) => [p.slug, forShelf(own, p.shelves[0]?.picks ?? []).slice(0, INDEX_COVERS)])
+			),
+			sections: {}
+		};
+	}
+	// One page at a time: each already fans out over the API, and eighteen at
+	// once is a burst the API answers with 503s.
+	const shelves: ForShelfData[] = [];
+	for (const p of pages) shelves.push(await buildForShelf(p, locale, fetch));
 	return {
-		books: own.length,
+		books: shelves[0]?.counts?.books ?? 0,
 		covers: Object.fromEntries(
-			FOR_PAGES_BY_LOCALE[locale].map((p) => [p.slug, forShelf(own, p.shelves[0]?.picks ?? []).slice(0, INDEX_COVERS)])
+			pages.map((p, i) => [p.slug, (shelves[i].shelves[0]?.books ?? []).slice(0, INDEX_COVERS)])
+		),
+		sections: Object.fromEntries(
+			pages.map((p, i) => [p.slug, SHOWN.filter(([, has]) => has(shelves[i])).map(([s]) => s)])
 		)
 	};
 }
-

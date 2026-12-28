@@ -1,4 +1,5 @@
 import type { CoverBook } from './library-public';
+import type { ForSection } from './forSections';
 
 /**
  * The /for/ index's own pieces, kept apart from the group pages' copy
@@ -46,9 +47,12 @@ export interface ForIndexData {
 	books: number;
 	/** Group slug → its first covers. */
 	covers: Record<string, CoverBook[]>;
+	/** Group slug → the sections its page will show (plans, guides, …), so
+	 *  a card names only what is there. */
+	sections: Record<string, ForSection[]>;
 }
 
-export const EMPTY_INDEX_DATA: ForIndexData = { books: 0, covers: {} };
+export const EMPTY_INDEX_DATA: ForIndexData = { books: 0, covers: {}, sections: {} };
 
 /** A snapshot read back: a count and a slug → covers map (a cached HTML
  *  fallback, or anything else, is not one). */
@@ -57,4 +61,6 @@ export const isIndexData = (x: unknown): x is ForIndexData =>
 	typeof x === 'object' &&
 	typeof (x as ForIndexData).books === 'number' &&
 	!!(x as ForIndexData).covers &&
-	typeof (x as ForIndexData).covers === 'object';
+	typeof (x as ForIndexData).covers === 'object' &&
+	!!(x as ForIndexData).sections &&
+	typeof (x as ForIndexData).sections === 'object';

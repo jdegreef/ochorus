@@ -27,7 +27,8 @@ describe('/for/ index bands', () => {
 
 describe('isIndexData', () => {
 	it('accepts a snapshot and rejects anything else', () => {
-		expect(isIndexData({ books: 3, covers: {} })).toBe(true);
+		expect(isIndexData({ books: 3, covers: {}, sections: {} })).toBe(true);
+		expect(isIndexData({ books: 3, covers: {} })).toBe(false);
 		expect(isIndexData([])).toBe(false);
 		expect(isIndexData('<!doctype html>')).toBe(false);
 		expect(isIndexData({ covers: {} })).toBe(false);
