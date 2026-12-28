@@ -1,0 +1,9 @@
+{
+ "why": "Italics set tight against the next word, or starting a letter late: the space or letter restored (screen-size review, December 2026). Each pair occurs once.",
+ "replacements": [
+  [
+   "<i>one</i>obedience",
+   "<i>one</i> obedience"
+  ]
+ ]
+}

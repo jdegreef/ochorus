@@ -1,0 +1,25 @@
+{
+ "why": "Italics set tight against the next word, or starting a letter late: the space or letter restored (screen-size review, December 2026). Each pair occurs once.",
+ "replacements": [
+  [
+   "<i>“and enticed;” caught",
+   "“and enticed;” caught"
+  ],
+  [
+   "when he is thus</i>drawn away and enticed,<i>that",
+   "when he is thus drawn away and enticed, that"
+  ],
+  [
+   "Rather “</i>from the evil one,”;",
+   "Rather “from the evil one,”"
+  ],
+  [
+   "practising it.</i>Hanc",
+   "practising it.</i> Hanc"
+  ],
+  [
+   "(literally,<i>and have",
+   "(literally, <i>and have"
+  ]
+ ]
+}
