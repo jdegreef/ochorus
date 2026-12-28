@@ -82,7 +82,7 @@ const copy: NewFaithCopy = {
 	newLife: {
 		ask: 'Wakkiriza ddi?',
 		askNote:
-			'Bw’oba ng’omanyi olunaku, luteekeko, tujja kubala ennaku naawe. Lusigala ku ssimu eno.',
+			'Bw’oba ng’omanyi olunaku, luteekeko, tujja kubala ennaku naawe. Lusigala ku kyuma kino.',
 		dateLabel: 'Olunaku lwe wakkiririzaako',
 		set: 'Tereka olunaku',
 		change: 'Kyusa olunaku',

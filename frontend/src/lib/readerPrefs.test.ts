@@ -4,7 +4,6 @@ import {
 	MEASURE,
 	MARGIN,
 	FONT_STACK,
-	defaultMeasureFor,
 	load
 } from './readerPrefs.svelte';
 
@@ -205,10 +204,12 @@ describe('load(): a stored measure beats the device default', () => {
 	};
 	afterEach(() => vi.unstubAllGlobals());
 
-	it('picks the tablet default only when nothing is stored', () => {
-		setWidth(800);
-		localStorage.removeItem('ochorus:reader-prefs');
-		expect(load().measure).toBe('wide');
+	it('is the normal column on every device, as the prerendered page draws it', () => {
+		for (const w of [375, 768, 820, 1023, 1024, 1440]) {
+			setWidth(w);
+			localStorage.removeItem('ochorus:reader-prefs');
+			expect(load().measure, `${w}px`).toBe('normal');
+		}
 	});
 
 	it("honours a stored choice on a tablet (a saved 'narrow' is never overridden)", () => {
@@ -217,19 +218,24 @@ describe('load(): a stored measure beats the device default', () => {
 		expect(load().measure).toBe('narrow');
 	});
 
+	it('lets go of the wide column a tablet’s first run used to store', () => {
+		setWidth(800);
+		const store = (v: object) => localStorage.setItem('ochorus:reader-prefs', JSON.stringify(v));
+		store({ measure: 'wide', font: 'lora' });
+		expect(load()).toMatchObject({ measure: 'normal', chosen: ['font'] });
+		store({ measure: 'wide', chosen: ['font'] });
+		expect(load().measure).toBe('normal');
+		// Chosen, or saved on a screen that never had that default: kept.
+		store({ measure: 'wide', chosen: ['measure'] });
+		expect(load().measure).toBe('wide');
+		setWidth(1440);
+		store({ measure: 'wide', font: 'lora' });
+		expect(load().measure).toBe('wide');
+	});
+
 	it('drops a junk margin (prototype key) to the default rather than injecting it', () => {
 		localStorage.setItem('ochorus:reader-prefs', JSON.stringify({ margin: 'constructor' }));
 		expect(load().margin).toBe('normal');
-	});
-});
-
-describe('defaultMeasureFor (first-run column width by device class)', () => {
-	it('gives tablets a wide column, phones and desktops the normal one', () => {
-		expect(defaultMeasureFor(375)).toBe('normal'); // phone
-		expect(defaultMeasureFor(768)).toBe('wide'); // tablet portrait (lower bound)
-		expect(defaultMeasureFor(1023)).toBe('wide'); // just under the two-column threshold
-		expect(defaultMeasureFor(1024)).toBe('normal'); // desktop: gets the paged spread instead
-		expect(defaultMeasureFor(1440)).toBe('normal');
 	});
 });
 
@@ -277,7 +283,7 @@ describe('the young-reader layout', () => {
 		// Saved before `chosen` existed: every field present, only the font changed.
 		localStorage.setItem(
 			KEY,
-			JSON.stringify({ scale: 1, leading: 'normal', measure: defaultMeasureFor(window.innerWidth), font: 'lora', paged: window.innerWidth >= 1024 })
+			JSON.stringify({ scale: 1, leading: 'normal', measure: 'normal', font: 'lora', paged: window.innerWidth >= 1024 })
 		);
 		expect(load().chosen).toEqual(['font']);
 	});
@@ -323,7 +329,7 @@ describe('load(): the device default asks media queries, not innerWidth', () => 
 
 	it.each([
 		[390, 'normal', false],
-		[800, 'wide', false],
+		[800, 'normal', false],
 		[1280, 'normal', true]
 	])('a %ipx viewport gets measure %s, paged %s', (w, measure, paged) => {
 		viewport(w);

@@ -89,7 +89,7 @@ const copy: NewFaithCopy = {
 	newLife: {
 		ask: 'Quand avez-vous cru ?',
 		askNote:
-			'Si vous connaissez le jour, ajoutez-le : nous compterons les jours avec vous. Il reste sur ce téléphone.',
+			'Si vous connaissez le jour, ajoutez-le : nous compterons les jours avec vous. Il reste sur cet appareil.',
 		dateLabel: 'Le jour où vous avez cru',
 		set: 'Enregistrer le jour',
 		change: 'Changer la date',

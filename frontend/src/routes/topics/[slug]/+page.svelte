@@ -12,6 +12,7 @@
 	import { i18n } from '$lib/i18n.svelte';
 	import { localizeHref } from '$lib/href';
 	import { tabStrip } from '$lib/actions/tabStrip';
+	import { scrollEdges } from '$lib/actions/scrollEdges';
 	import { radioKeys } from '$lib/radioKeys';
 	import type { Snapshot } from './$types';
 	import BookCard from '$lib/components/BookCard.svelte';
@@ -65,7 +66,7 @@
 	// When non-null the shelf offers a By-author / All-books toggle; when null
 	// there is nothing to group, so the toggle is hidden and it stays flat.
 	const bookGroups = $derived(groupBooksByAuthor(topic.books));
-	const topicSeries = $derived(topicLeadsWithSeries(topic.books) ? seriesFromBooks(topic.books) : []);
+	const topicSeries = $derived(topicLeadsWithSeries(topic.books) ? seriesFromBooks(topic.books).filter((s) => s.book_count > 1) : []);
 
 	// The Books section's controls. Defaults render one flat cover grid in shelf
 	// order — the same dense grid the /books shelf shows — so a topic reads
@@ -314,16 +315,20 @@
 		<button class="btn btn-ghost" onclick={clearQuery}>{t('common.clearFilters')}</button>
 	{/snippet}
 
-	<!-- The series this topic's books belong to, ahead of the books themselves,
-	     when the topic is mostly series volumes (For Young Readers) — otherwise
-	     it reads as a wall of near-identical covers. -->
+	<!-- The series this topic's books belong to, when the topic is mostly series
+	     volumes (For Young Readers). After the books, which are what the tab
+	     names: ahead of them, the cards held the first book three screens down
+	     a phone. There they are a rail to swipe, from sm a grid. -->
 	{#snippet seriesSection()}
 		{#if topicSeries.length}
 			<section class="mb-10">
 				<h2 class="section-heading">{t('nav.series')}</h2>
-				<div class="grid items-stretch gap-5 sm:grid-cols-2 lg:grid-cols-3">
+				<div
+					class="cover-rail flex items-start gap-4 pt-1 pb-2 sm:grid sm:items-stretch sm:grid-cols-2 sm:gap-5 sm:overflow-visible lg:grid-cols-3"
+					use:scrollEdges
+				>
 					{#each topicSeries as s (s.slug)}
-						<SeriesCard series={s} compact />
+						<div class="grid w-64 shrink-0 sm:w-auto"><SeriesCard series={s} compact /></div>
 					{/each}
 				</div>
 			</section>
@@ -332,10 +337,8 @@
 
 	{#snippet booksSection()}
 		<section class="mb-10">
-			<!-- The tab names the books, so the heading is for screen readers only —
-			     unless a Book Series row comes first, when it marks where the
-			     individual books begin. -->
-			<h2 class="section-heading" class:sr-only={!topicSeries.length}>{t('topics.books')}</h2>
+			<!-- The tab names the books, so the heading is for screen readers only. -->
+			<h2 class="section-heading sr-only">{t('topics.books')}</h2>
 
 			<!-- Shelf controls: the filter / sort / grid-list toolbar appears only on a
 			     shelf big enough to need it (showToolbar); the By-author / All-books
@@ -541,7 +544,7 @@
 			aria-labelledby="topic-tab-{kind}"
 			hidden={kind !== activeTab}
 		>
-			{#if kind === 'books'}{@render startHere()}{@render seriesSection()}{@render booksSection()}
+			{#if kind === 'books'}{@render startHere()}{@render booksSection()}{@render seriesSection()}
 			{:else if kind === 'sermons'}{@render sermonsSection()}
 			{:else}{@render articlesSection()}{/if}
 		</div>

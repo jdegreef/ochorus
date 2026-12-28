@@ -246,7 +246,7 @@
 		<!-- The other index of the same writers: their lives, by era, tradition
 		     and place. -->
 		<p class="mb-6 text-small">
-			<a href={localizeHref('/biographies')}>{t('authors.biosLink')} <Arrow /></a>
+			<a href={localizeHref('/biographies')}>{t('authors.biosLink')}&nbsp;<Arrow /></a>
 		</p>
 
 		{#if meet.length}
@@ -271,7 +271,7 @@
 								>
 								{#if life}<p class="text-small text-muted">{life}</p>{/if}
 								<a class="tap mt-1 block text-small font-semibold" href={localizeHref(`/books/${m.book.slug}`)}
-									>{t('authors.startWith').replace('%title%', m.book.title)} <Arrow /></a
+									>{t('authors.startWith').replace('%title%', m.book.title)}&nbsp;<Arrow /></a
 								>
 							</div>
 						</li>

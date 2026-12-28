@@ -6,7 +6,7 @@
 	 * whether it shows, and which of its two variable rows it will draw: the
 	 * streak figure or the no-streak line, the activity link or the button.
 	 */
-	export { hold };
+	export { hold, cardHold };
 </script>
 
 <script lang="ts">
@@ -32,6 +32,13 @@
 	 * fires), mirroring ContinueReading.
 	 */
 	const t = i18n.t;
+	let {
+		card = false
+	}: {
+		/** As a card in a grid (HomeResume, beside the book) rather than a row
+		 *  of its own across the page. */
+		card?: boolean;
+	} = $props();
 
 	let ticks = $state(0);
 	onMount(() => {
@@ -81,10 +88,16 @@
 	</section>
 {/snippet}
 
+{#snippet cardHold()}
+	<div class="rn-hold h-full min-h-44 rounded-card border border-border bg-surface-2" aria-hidden="true"></div>
+{/snippet}
+
 {#if days.length}
-	<section class="page-col px-5 pt-14">
+	<section class={card ? 'h-full' : 'page-col px-5 pt-14'}>
 		<div
-			class="flex flex-col gap-4 rounded-card border border-border bg-surface-2 px-5 py-4 sm:flex-row sm:items-center sm:gap-6"
+			class="flex flex-col gap-4 rounded-card border border-border bg-surface-2 px-5 py-4 {card
+				? 'h-full justify-center'
+				: 'sm:flex-row sm:items-center sm:gap-6'}"
 		>
 			<!-- Streak -->
 			<div class="flex items-center gap-3">
@@ -101,10 +114,10 @@
 				</div>
 			</div>
 
-			<div class="hidden h-9 w-px bg-border sm:block"></div>
+			{#if !card}<div class="hidden h-9 w-px bg-border sm:block"></div>{/if}
 
 			<!-- Weekly goal -->
-			<div class="min-w-0 flex-1">
+			<div class="min-w-0" class:flex-1={!card}>
 				<div class="mb-1.5 text-small text-muted">
 					{#if goalMet}
 						{t('settings.goalMet')}
@@ -124,7 +137,7 @@
 					{t('home.nudgeViewActivity')} <Arrow />
 				</a>
 			{:else}
-				<a href={localizeHref('/books')} class="btn btn-primary shrink-0">
+				<a href={localizeHref('/books')} class="btn btn-primary shrink-0" class:self-start={card}>
 					{t('home.nudgeReadToday')}
 				</a>
 			{/if}
