@@ -79,22 +79,6 @@ export const MARGIN: Record<Margin, string> = {
 	generous: '2.5rem'
 };
 
-// A tablet in portrait (or a small landscape one): wide enough that the normal
-// 42rem column leaves the page looking like a phone column floating in
-// whitespace, but below the 1024px at which the reader goes two-column paged.
-const TABLET_MIN = 768;
-const TABLET_MAX = 1024;
-
-/**
- * The first-run column width for a viewport. Tablets default to `wide` so the
- * text fills the page; phones and desktops keep `normal` (desktops get the
- * two-column spread instead). Only the DEFAULT — a measure the reader has
- * chosen is stored and honoured everywhere. Pure, so it's unit-testable.
- */
-export function defaultMeasureFor(innerWidth: number): Measure {
-	return innerWidth >= TABLET_MIN && innerWidth < TABLET_MAX ? 'wide' : 'normal';
-}
-
 // NOTE: browse-page width is no longer derived from the reading measure. The
 // page shell is driven by the independent `pageWidth` store (see
 // $lib/pageWidth.svelte) and the shared `.page-col` class; MEASURE below stays
@@ -252,38 +236,49 @@ function chosenFrom(
 }
 
 /**
- * What a first run gives THIS device for the young-layout fields: the column
- * and layout follow the screen (a wide column on a tablet, the page-turn spread
- * on a wide screen); the rest are the constants. The one copy — load()'s
- * fallbacks, reset() and the `chosen` migration all read it.
+ * What a first run gives THIS device for the young-layout fields: the layout
+ * follows the screen (the page-turn spread on a wide one); the rest are the
+ * constants. The column is `normal` everywhere, as the prerendered page draws
+ * it: tablets once got `wide`, which ran ~90 characters a line on an upright
+ * iPad and re-wrapped the text a second after it had been drawn. The one copy —
+ * load()'s fallbacks, reset() and the `chosen` migration all read it.
  */
 function firstRunDefaults(): YoungValues {
-	const width = browser ? viewportClassWidth() : 0;
 	return {
 		scale: DEFAULTS.scale,
 		leading: DEFAULTS.leading,
-		measure: browser ? defaultMeasureFor(width) : DEFAULTS.measure,
+		measure: DEFAULTS.measure,
 		font: DEFAULTS.font,
-		paged: browser && width >= WIDE_SCREEN_MIN
+		paged: browser && onWideScreen()
 	};
 }
 
 /**
- * The viewport width rounded down to the breakpoint it clears (0, TABLET_MIN or
- * WIDE_SCREEN_MIN) — all firstRunDefaults needs. Asked of media queries, not
+ * Whether the viewport clears WIDE_SCREEN_MIN. Asked of a media query, not
  * `window.innerWidth`: init() runs while the first page is being built, and
  * reading innerWidth then forces the browser to lay out the whole half-built
  * page (~400 ms on a mid-range phone, inside the startup task a reader's first
  * tap waits behind — mobile INP). A `min-width` query uses the same width
  * innerWidth reports (scrollbar included) and needs no layout.
  */
-function viewportClassWidth(): number {
+const onWideScreen = () => atLeast(WIDE_SCREEN_MIN);
+
+function atLeast(px: number): boolean {
 	// No matchMedia (jsdom): innerWidth, which there costs nothing.
-	const atLeast = (px: number) =>
-		typeof matchMedia === 'function'
-			? matchMedia(`(min-width: ${px}px)`).matches
-			: window.innerWidth >= px;
-	return atLeast(WIDE_SCREEN_MIN) ? WIDE_SCREEN_MIN : atLeast(TABLET_MIN) ? TABLET_MIN : 0;
+	return typeof matchMedia === 'function'
+		? matchMedia(`(min-width: ${px}px)`).matches
+		: window.innerWidth >= px;
+}
+
+/**
+ * Whether a stored `wide` is only what a tablet's first run used to give
+ * (768-1023px, until December 2026) and not a choice. A `chosen` list says so
+ * outright; prefs from before it can only be judged by the screen.
+ */
+function oldTabletMeasure(raw: Record<string, unknown>): boolean {
+	if (raw.measure !== 'wide') return false;
+	if (Array.isArray(raw.chosen)) return !raw.chosen.includes('measure');
+	return browser && atLeast(768) && !onWideScreen();
 }
 
 const ALIGNS: readonly Align[] = ['left', 'justify'];
@@ -306,8 +301,11 @@ export function load(): Stored & { migrated: boolean } {
 	const s = {
 		scale,
 		leading: (raw.leading as Leading) in LEADING ? (raw.leading as Leading) : DEFAULTS.leading,
-		// A stored measure always wins; only a first run picks by device class.
-		measure: (raw.measure as Measure) in MEASURE ? (raw.measure as Measure) : firstRun.measure,
+		// A stored measure wins, except a tablet's old default (see below).
+		measure:
+			(raw.measure as Measure) in MEASURE && !oldTabletMeasure(raw)
+				? (raw.measure as Measure)
+				: firstRun.measure,
 		// hasOwn for the reason `margin` gives below. A face this build no longer
 		// ships lands on the default rather than on an unset --reading-font.
 		font: Object.hasOwn(FONT_STACK, String(raw.font)) ? (raw.font as ReaderFont) : DEFAULTS.font,

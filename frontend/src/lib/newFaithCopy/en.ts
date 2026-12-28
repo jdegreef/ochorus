@@ -88,7 +88,7 @@ const copy: NewFaithCopy = {
 	newLife: {
 		ask: 'When did you believe?',
 		askNote:
-			'If you know the day, add it, and we’ll count the days with you. It stays on this phone.',
+			'If you know the day, add it, and we’ll count the days with you. It stays on this device.',
 		dateLabel: 'The day you believed',
 		set: 'Save the day',
 		change: 'Change the date',

@@ -141,7 +141,7 @@
 		<span
 			class="pointer-events-none absolute inset-x-0 bottom-0 flex items-center justify-end gap-1 rounded-b-card bg-gradient-to-t from-black/60 to-transparent px-3 pb-2 pt-6 text-small font-semibold text-white opacity-0 transition-opacity group-hover:opacity-100"
 		>
-			{link?.cta ?? t('book.beginReading')} <Arrow />
+			{link?.cta ?? t('book.beginReading')}&nbsp;<Arrow />
 		</span>
 	</div>
 

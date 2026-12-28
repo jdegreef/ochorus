@@ -31,6 +31,7 @@
 		filtered,
 		onClear,
 		everywhere = false,
+		until = 'sm',
 		children
 	}: {
 		open?: boolean;
@@ -48,6 +49,10 @@
 		onClear?: () => void;
 		/** Offer the button at every width, not just below sm (see above). */
 		everywhere?: boolean;
+		/** Where the page's inline controls take over: `lg` for a row that wraps
+		 *  on a tablet (Sermons, Biographies). There the sheet opens at the side
+		 *  from sm, as `everywhere`'s does. */
+		until?: 'sm' | 'lg';
 		children: Snippet;
 	} = $props();
 
@@ -59,18 +64,19 @@
 	// sheet from sm. Its form is fixed when it opens — switching it under an
 	// open panel would remount the controls and drop the focus inside it.
 	const wide = mediaFlag('(min-width: 640px)');
+	const inline = mediaFlag(() => (until === 'lg' ? '(min-width: 1024px)' : '(min-width: 640px)'));
 	$effect(() => {
-		if (open && wide.matches && !everywhere) open = false;
+		if (open && inline.matches && !everywhere) open = false;
 	});
 	let side = $state(false);
 	function show() {
-		side = everywhere && wide.matches;
+		side = wide.matches;
 		open = true;
 	}
 </script>
 
 <button
-	class="chip flex shrink-0 items-center gap-1.5 {everywhere ? '' : 'sm:hidden'}"
+	class="chip flex shrink-0 items-center gap-1.5 {everywhere ? '' : until === 'lg' ? 'lg:hidden' : 'sm:hidden'}"
 	onclick={show}
 	aria-haspopup="dialog"
 	aria-expanded={open}

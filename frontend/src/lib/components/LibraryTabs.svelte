@@ -21,7 +21,7 @@
 	 *
 	 * `browse` is the Books shelf's own pair (design review #11): there the
 	 * Books tab splits into Browse (the curated rows /books opens on) and
-	 * "All N books" (the full grid with its filters, `?shelf=all`), so the
+	 * "All books" (the full grid with its filters, `?shelf=all`), so the
 	 * grid is one tab away and the tab a reader is on says which view it is.
 	 */
 	type Tab = 'books' | 'series' | 'az' | 'bios';
@@ -34,8 +34,8 @@
 		current: Tab;
 		series?: boolean;
 		set?: 'library' | 'writers';
-		/** On /books: the library's size, and whether the full grid is showing. */
-		browse?: { count: number; all: boolean };
+		/** On /books: whether the full grid is showing. */
+		browse?: { all: boolean };
 	} = $props();
 	const t = i18n.t;
 
@@ -53,7 +53,7 @@
 								{
 									id: 'all',
 									href: '/books?shelf=all',
-									label: t('books.allCount').replace('%n%', String(browse.count)),
+									label: t('books.groupAll'),
 									active: browse.all
 								}
 							]

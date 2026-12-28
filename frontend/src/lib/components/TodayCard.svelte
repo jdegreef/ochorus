@@ -120,11 +120,13 @@
 	// ones it left the card lopsided. Under it, a tile each for the chapter,
 	// the reading and the sermon, each with its picture: the Bible, the
 	// reading's cover, the preacher's face.
+	// Three across only from lg: on an upright tablet each had 180px, which cut
+	// the titles short. Two still fit from md.
 	const columns = $derived(
 		picks ? [picks.chapter, picks.reading, picks.sermon].filter(Boolean).length : 3
 	);
 	// Static class names, so Tailwind sees each one.
-	const GRID = ['', '', 'md:grid-cols-2', 'md:grid-cols-3'];
+	const GRID = ['', '', 'md:grid-cols-2', 'lg:grid-cols-3'];
 </script>
 
 {#if !picks || columns || picks.verse}
@@ -331,13 +333,24 @@
 		background: var(--color-accent-soft);
 		color: var(--color-accent);
 	}
-	.col + .col {
+	.tiles > .col + .col {
 		margin-block-start: 1rem;
 		padding-block-start: 1rem;
 		border-block-start: 1px solid var(--border);
 	}
+	@media (min-width: 64rem) {
+		.tiles > .col + .col {
+			margin-block-start: 0;
+			padding-block-start: 0;
+			border-block-start: 0;
+			margin-inline-start: 1.5rem;
+			padding-inline-start: 1.5rem;
+			border-inline-start: 1px solid var(--border);
+		}
+	}
+	/* Two tiles sit side by side from md, three from lg (GRID). */
 	@media (min-width: 48rem) {
-		.col + .col {
+		.tiles > .col:first-child:nth-last-child(2) + .col {
 			margin-block-start: 0;
 			padding-block-start: 0;
 			border-block-start: 0;

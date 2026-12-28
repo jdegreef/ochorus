@@ -223,6 +223,21 @@
 		%sveltekit.head%
 	</head>
 	<body data-sveltekit-preload-data="hover">
+		<!-- A page drawn only in the browser (Settings, Notebook, Bookshelf, sign-in,
+		     a missing page) arrives with an empty body and no stylesheet: one or
+		     two blank seconds. This frame, the header's bar and a few quiet lines,
+		     stands there until the app draws. Never on a prerendered page. -->
+		<style>
+			.boot-frame { display: none; }
+			body:not(:has(.app-root)) > .boot-frame { display: block; position: fixed; inset: 0; background: #faf6ef; color: #6b5f4c; }
+			html[data-theme='dark'] body > .boot-frame { background: #16130f; color: #b8ad9a; }
+			html[data-theme='sepia'] body > .boot-frame { background: #f4ecd8; }
+			.boot-frame i { display: block; height: 1rem; margin: 1.25rem auto 0; width: min(40rem, 100% - 2.5rem); border-radius: 0.375rem; background: currentColor; opacity: 0.12; }
+			.boot-frame i:first-child { width: 100%; height: 4rem; margin: 0 0 3rem; border-radius: 0; opacity: 0.08; }
+			.boot-frame i:nth-child(2) { height: 2.25rem; }
+			@media print { .boot-frame { display: none !important; } }
+		</style>
+		<div class="boot-frame" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
 		<div style="display: contents">%sveltekit.body%</div>
 	</body>
 </html>

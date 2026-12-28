@@ -1,0 +1,13 @@
+{
+ "why": "Italics set tight against the next word, or starting a letter late: the space or letter restored (screen-size review, December 2026). Each pair occurs once.",
+ "replacements": [
+  [
+   "And again,<i>He that believeth on",
+   "And again, <i>He that believeth on"
+  ],
+  [
+   "cried aloud,<i>Hosanna",
+   "cried aloud, <i>Hosanna"
+  ]
+ ]
+}

@@ -97,7 +97,7 @@
 					<span class="week-hook mt-2 block" lang={contentLang(lead.book.language) || undefined} dir="auto"
 						>{lead.hook}</span
 					>
-					<span class="mt-3 inline-block text-small font-semibold text-accent">{t('book.beginReading')} <Arrow /></span>
+					<span class="mt-3 inline-block text-small font-semibold text-accent">{t('book.beginReading')}&nbsp;<Arrow /></span>
 				</span>
 			</a>
 		{/if}

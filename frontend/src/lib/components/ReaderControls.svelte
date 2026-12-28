@@ -101,7 +101,6 @@
 
 	/** Paper / Sepia / Lamplight — the fixed looks; the reader picks what it
 	 *  sees, so no System here. */
-	const THEMES = THEME_OPTIONS.filter((o) => o.v !== 'system');
 	const LEADINGS: { v: Leading; k: string }[] = [
 		{ v: 'compact', k: 'spacing.compact' },
 		{ v: 'normal', k: 'spacing.normal' },
@@ -203,16 +202,16 @@
 	<!-- Theme -->
 	<div class="mb-3">
 		<span class="mb-1.5 block text-small font-semibold text-text">{t('nav.theme')}</span>
-		<div class="grid grid-cols-3 gap-1">
-			{#each THEMES as o (o.v)}
+		<div class="grid grid-cols-2 gap-1">
+			{#each THEME_OPTIONS as o (o.v)}
 				<button
 					class="rc-opt rounded-sm border px-2 py-1.5 text-small"
-					class:border-accent={theme.current === o.v}
-					class:text-accent={theme.current === o.v}
-					class:border-border-strong={theme.current !== o.v}
-					class:text-muted={theme.current !== o.v}
+					class:border-accent={theme.preference === o.v}
+					class:text-accent={theme.preference === o.v}
+					class:border-border-strong={theme.preference !== o.v}
+					class:text-muted={theme.preference !== o.v}
 					onclick={() => theme.set(o.v)}
-					aria-pressed={theme.current === o.v}>{t(o.k)}</button
+					aria-pressed={theme.preference === o.v}>{t(o.k)}</button
 				>
 			{/each}
 		</div>
@@ -294,7 +293,7 @@
 		<div class="grid grid-cols-2 gap-1">
 			{#each READER_FONTS as v (v)}
 				<button
-					class="rc-opt truncate rounded-sm border px-2 py-1.5 text-small"
+					class="rc-opt rounded-sm border px-2 py-1.5 text-small"
 					class:border-accent={readerPrefs.font === v}
 					class:text-accent={readerPrefs.font === v}
 					class:border-border-strong={readerPrefs.font !== v}
@@ -389,7 +388,7 @@
 
 		{#if open.value}
 			<div
-				class="absolute end-0 z-(--z-popover) mt-2 max-h-[70dvh] w-64 overflow-y-auto rounded-card border border-border bg-surface p-4 shadow-lg"
+				class="absolute end-0 z-(--z-popover) mt-2 max-h-[70dvh] w-80 overflow-y-auto rounded-card border border-border bg-surface p-4 shadow-lg"
 				role="dialog"
 				aria-label={t('reader.textSettings')}
 			>
@@ -423,11 +422,12 @@
 	.rc-sheet .btn {
 		min-height: 2.75rem;
 	}
-	/* Wrap, don't truncate: the popover's `truncate` cut "Atkinson Hyperlegible"
-	   — the very face offered for readers who struggle with letterforms. */
+	/* Wrap, don't truncate: a cut name was "Atkinson Hyp…", the very face
+	   offered for readers who struggle with letterforms. */
+	.rc-opt {
+		line-height: 1.2;
+	}
 	.rc-sheet .rc-opt {
 		font-size: var(--fs-body);
-		line-height: 1.2;
-		white-space: normal;
 	}
 </style>

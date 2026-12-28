@@ -50,7 +50,9 @@
 		bottom: calc(
 			1rem + max(env(safe-area-inset-bottom) + var(--listenbar-h, 0px), var(--tabbar-h, 0px))
 		);
-		inset-inline-end: 1rem;
+		/* Beside the text, not in the far corner of a wide window: half the
+		   reader's column (its host sets --reading-measure) past the middle. */
+		inset-inline-end: max(1rem, calc(50% - var(--reading-measure, 42rem) / 2 - 3rem));
 		z-index: var(--z-popover);
 		display: flex;
 		align-items: center;

@@ -65,6 +65,9 @@
 <style>
 	.az-letter {
 		flex-shrink: 0;
+		min-width: 1.5rem;
+		min-height: 1.5rem;
+		text-align: center;
 		padding: 0.125rem 0.375rem;
 		border: 0;
 		border-radius: var(--radius-sm);
