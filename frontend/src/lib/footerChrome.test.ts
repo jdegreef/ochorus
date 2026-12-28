@@ -1,8 +1,10 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { contrastRatio } from './coverArt';
 
 const read = (f: string) => readFileSync(join(process.cwd(), f), 'utf-8');
+const rgb = (hex: string) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
 const FOOTER = read('src/lib/components/SiteFooter.svelte');
 const FAB = read('src/lib/components/FeedbackFab.svelte');
 
@@ -20,14 +22,48 @@ describe('the floating feedback button and the footer', () => {
 });
 
 /*
- * Design #3, "A one-band footer": the footer had grown five bands (~930px on
- * every page). These pin the one band, so a future addition is a decision, not
- * a drift back.
+ * The hills footer (footer ideas 1, 9, 10, 12 and 20, 2026-12-28), which took
+ * over from design #3's one band. These pin its shape, so a future addition is
+ * a decision, not a drift back to the five-band footer before it.
  */
-describe('one band', () => {
-	it('has exactly two link columns, Library and More, both through linkColumn', () => {
-		expect(FOOTER.match(/\{@render linkColumn\(/g)?.length).toBe(2);
+describe('the hills footer', () => {
+	it('has four link groups, all through linkColumn', () => {
+		const groups = [...FOOTER.matchAll(/\{@render linkColumn\('([\w-]+)'/g)].map((m) => m[1]);
+		expect(groups).toEqual([
+			'footer-read-heading',
+			'footer-start-heading',
+			'footer-look-heading',
+			'footer-about-heading'
+		]);
 		expect(FOOTER).not.toMatch(/<nav aria-labelledby="footer-/);
+	});
+
+	it('links the A–Z once in every language, with the hubs or without them', () => {
+		expect(FOOTER).toMatch(/\{#if !hubs\.length\}\s*<li><a href=\{pageHref\(AZ_INDEX_DEST\.href\)\}/);
+		expect(FOOTER).toMatch(/\{#if hubs\.length\}\s*\{#snippet lookList\(\)\}[\s\S]{0,120}AZ_INDEX_DEST\.href/);
+	});
+
+	const token = (name: string) => FOOTER.match(new RegExp(`\\t${name}: (#[0-9a-f]{6});`))?.[1] ?? '';
+
+	it('runs the painted front hill into the ground with no seam', () => {
+		const hills = read('src/lib/components/FooterHills.svelte');
+		expect(token('--bg')).toMatch(/^#/);
+		expect(hills).toMatch(new RegExp(`\\.ground \\{\\s*fill: ${token('--bg')};`));
+	});
+
+	it('keeps every ink at 4.5:1 on its own grounds', () => {
+		// The footer deepens .night-band's grounds, so that band's own
+		// measurement (libraryPalette.test.ts) doesn't cover it.
+		const css = read('src/app.css');
+		const night = css.slice(css.search(/@media screen \{\s*\.night-band \{/));
+		const inherited = (name: string) => night.match(new RegExp(`${name}: (#[0-9a-f]{6});`))?.[1] ?? '';
+		const inks = [inherited('--text'), inherited('--accent'), inherited('--gold'), token('--muted')];
+		for (const ground of ['--bg', '--surface', '--surface-2'].map(token)) {
+			for (const ink of inks) {
+				expect(contrastRatio(rgb(ink), rgb(ground)), `${ink} on ${ground}`).toBeGreaterThanOrEqual(4.5);
+			}
+			expect(contrastRatio(rgb(inherited('--border-strong')), rgb(ground))).toBeGreaterThanOrEqual(3);
+		}
 	});
 
 	it('links the /for/ hub once instead of every audience page', () => {

@@ -824,17 +824,15 @@
    level for anyone navigating by heading. The size never came from the tag
    anyway (the base rule is overridden here), so moving the level costs nothing
    visually.
-   Kept as component classes rather than a repeated utility string so the three
+   Kept as component classes rather than a repeated utility string so the
    columns can't drift apart, per STYLE_GUIDE. */
 .footer-heading {
 	margin-bottom: 0.75rem;
-	font-family: var(--font-sans);
-	font-size: var(--fs-small);
+	font-family: var(--font-display);
+	font-size: var(--fs-body);
 	line-height: 1.5;
 	font-weight: 600;
-	text-transform: uppercase;
-	letter-spacing: 0.05em;
-	color: var(--text);
+	color: var(--gold);
 }
 .footer-links {
 	font-size: var(--fs-small);

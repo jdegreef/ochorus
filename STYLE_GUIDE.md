@@ -634,14 +634,16 @@ sits on **`.chrome-col`** (`--chrome-w`: the page column's width, never under
 64rem), so the wordmark shares the page's start edge.
 
 ### Footer
-One band, identical on every page (design #3): wordmark + one-line mission, a
-**Library** column (the five nav destinations), a **More** column (Series, the
-young-reader hubs, A–Z, in English Articles · Scripture · Quotes, Originals, and
-one "For churches & ministries" link to the `/for/` hub), the language switcher
-with About / Contact / Privacy / Send feedback / RSS under it, then the
-blessing and copyright as one small line. Above it only a personal next step
-(sign-up invite or the reader's current book). Don't add a band — a new
-destination is a link in More (`page-design` skill, "The footer is one band").
+Identical on every page (footer ideas 1, 9, 10, 12 and 20, 2026-12-28): evening
+hills (`FooterHills`, a moonlit scene in the dark theme) running into one indigo
+ground that wears `.night-band`'s tokens. On it, in order: the blessing, large;
+four link groups, **Library** (the nav destinations) · **Start here** (New to the
+Faith, Series, the young-reader hubs, Originals, `/for/`) · **Look something up**
+(A–Z and the English hubs; English only, elsewhere A–Z joins Library) · **About
+Ochorus**; the languages as a table; the family of sites; and a last line with
+the logo, mission, theme choice and ©. Above the hills only a personal next step
+(sign-up invite or the reader's current book). A new destination is a link in one
+of the groups, not a new row (`page-design` skill, "The hills footer").
 Hidden in focus mode. Its rows sit on `.chrome-col`, like the nav bar.
 
 **Every surface that lists content types lists the same ones in the same
