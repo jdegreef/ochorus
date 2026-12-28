@@ -9,12 +9,13 @@ storybook (`tmts.py`), a two-ink risograph poster (`anchored.py`), a linocut
 for The Golden Chain (`chain.py`) and a woodcut sunburst for A Cloud of Praying
 Witnesses (`woodcut.py`, since replaced by `spine.py`, a coloured spine and
 ribbon on a cream page); and a two-tone paper cut for Learning to Pray With
-(`papercut.py`). `kit.py` holds the shapes, filters and textures they share. Each
+(`papercut.py`); and an interlace border for The Catena Commentaries
+(`interlace.py`). `kit.py` holds the shapes, filters and textures they share. Each
 module's `cover(k)` returns the wordless SVG ground and the mockup's type (HTML
 and `CSS`), kept as the reference the site's layouts were set from: the type the
 site draws lives in `frontend/src/lib/components/cover-type.css` (the
 `storybook`, `riso`, `linocut`, `fantasy`, `poster`, `teenposter`, `notebook`,
-`chain`, `spine` and `papercut` layouts).
+`chain`, `spine`, `papercut` and `interlace` layouts).
 
     python3 backend/scripts/original_grounds/series_covers/build.py OUTDIR [slug ...]
 
@@ -37,7 +38,8 @@ from PIL import Image
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
-import papercut  # noqa: E402  (the series modules sit beside this script)
+import interlace  # noqa: E402  (the series modules sit beside this script)
+import papercut  # noqa: E402
 import spine  # noqa: E402
 import straight  # noqa: E402
 
@@ -76,6 +78,8 @@ SERIES = {
     "spine": spine.SLUGS,
     # 2026-12-06: Learning to Pray With, a two-tone paper cut.
     "papercut": papercut.SLUGS,
+    # 2026-12-28: The Catena Commentaries, an interlace border.
+    "interlace": interlace.SLUGS,
 }
 
 SHOOT = """
