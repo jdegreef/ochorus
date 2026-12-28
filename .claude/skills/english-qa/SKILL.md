@@ -631,7 +631,17 @@ Reported, not fixed
   lord-teach-us-to-pray-2, the-masters-indwelling,
   the-christians-secret-of-a-happy-life-4, talks-to-the-farmer,
   the-person-and-work-of-the-holy-spirit, godliness; full catalog is a backlog
-  (see memory `modernized-scripture-in-pd-classics`). The 2026-11-05 Murray
+  (see memory `modernized-scripture-in-pd-classics`). **Restored since:**
+  `jesus-himself-2` (2026-12-28) from Gutenberg #26003 (Revell 1893). The text
+  was 96% word-identical to the print, so the restore kept every block boundary
+  and needed no re-translation: an aligner mapped each fixture block's start
+  into the original (`difflib` over word tokens, a cut in a non-matching run
+  snapped to the nearest sentence end). The one place the translations needed
+  changing was a clause the paraphrase had garbled. Measure before you restore:
+  `godliness` (Gutenberg #6669) is 90-100% identical in 11 chapters but only
+  41-74% in chs 3-7, which were rewritten sentence by sentence and split into
+  2-7 times as many blocks. That book needs re-translation of those chapters,
+  not a block-aligned restore. The 2026-11-05 Murray
   proofreading sweep added the last three. Density alone can mislead:
   `lord-teach-us-to-pray-2` scored 16.4/10k, inside the "genuine" band, yet is
   ESV-swapped. It is lessons 2-5 of `school-of-prayer`, which ran 173.9 over
