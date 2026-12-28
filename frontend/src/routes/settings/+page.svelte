@@ -520,7 +520,7 @@
 						<div class="setting-label">{t('continue.title')}</div>
 						<div class="setting-sub">{t('continue.countSub')}</div>
 					</div>
-					<!-- A stepper, like Text size: any count from 4 to 10. -->
+					<!-- A stepper, like Text size: any count from 4 to 12. -->
 					<div class="flex items-center gap-1">
 						<button
 							class="btn btn-sm btn-ghost"

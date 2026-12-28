@@ -24,8 +24,8 @@ vi.mock('$lib/library-public', async (importOriginal) => ({
 // Newest first, as allProgress returns them: `newer` was opened after `grace`.
 // A `sermon:` prefix makes a sermon, as progress keys them.
 const progress = vi.hoisted(() => ({ slugs: ['newer', 'grace'] }));
-vi.mock('$lib/progress', () => ({
-	allProgress: () =>
+vi.mock('$lib/progress', () => {
+	const all = () =>
 		progress.slugs.map((key, i) => ({
 			slug: key.replace(/^sermon:/, ''),
 			kind: key.startsWith('sermon:') ? 'sermon' : 'book',
@@ -33,10 +33,14 @@ vi.mock('$lib/progress', () => ({
 			paragraph_index: 0,
 			language: 'en',
 			at: 10 - i
-		})),
-	offerFinish: vi.fn(),
-	unmarkFinished: vi.fn()
-}));
+		}));
+	return {
+		allProgress: all,
+		resumableProgress: all,
+		offerRemoveFromContinue: vi.fn(),
+		unmarkFinished: vi.fn()
+	};
+});
 
 const { default: ContinueReading } = await import('./ContinueReading.svelte');
 

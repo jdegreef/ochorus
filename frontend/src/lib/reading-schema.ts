@@ -58,6 +58,14 @@ export const SESSION_KEY = 'ochorus:reading-session';
 // of this one outside the sign-out wipe. It says what someone is reading, so
 // it is wiped on sign-out with the rest.
 export const RESUME_BOOKS_KEY = 'ochorus:resume-books';
+
+/**
+ * Works the reader took out of "Continue reading" without finishing them (the
+ * card's ×): `workSlugKey` -> the record's `at` when it was removed. A work
+ * stays out while its progress is no newer than that — opening it again (here
+ * or on another device) brings it back. Device-local. See `$lib/progress`.
+ */
+export const CONTINUE_REMOVED_KEY = 'ochorus:continue-removed';
 // The reader's "Whose words?" results, by local date (see $lib/quoteGame).
 // Device-local, never synced, like the pace — but it says what someone has
 // played and guessed, so it is wiped on sign-out with the rest.

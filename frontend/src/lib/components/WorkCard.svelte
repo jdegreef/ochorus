@@ -29,7 +29,7 @@
 	import ProgressBar from '$lib/components/ProgressBar.svelte';
 	import { i18n } from '$lib/i18n.svelte';
 	import { localizeHref } from '$lib/href';
-	import { offerFinish, unmarkFinished } from '$lib/progress';
+	import { offerRemoveFromContinue, unmarkFinished } from '$lib/progress';
 	import type { ResumeItem } from '$lib/resumeItems';
 	import { sermonCoverFace } from '$lib/sermonArt';
 
@@ -43,20 +43,22 @@
 	 * (a full bar under a "Finished" heading says nothing) and marks the line with
 	 * a gold check. The strip never passes it, so its cards are unchanged.
 	 *
-	 * A corner button lets the reader finish a work (or, on a finished card,
-	 * un-finish it) without reopening — faint until the card is hovered or the
-	 * button focused, always reachable on touch. `offerFinish` shows a short Undo;
-	 * the lists re-derive off the `ochorus:sync` it dispatches, so the card moves
-	 * on its own.
+	 * A corner button: on an in-progress card an × that takes the work out of
+	 * "Continue reading" WITHOUT marking it finished (its place is kept, and
+	 * reading it again brings it back); on a finished card, un-finish. Faint
+	 * until the card is hovered or the button focused, always reachable on
+	 * touch. Both show a short Undo; the lists re-derive off the `ochorus:sync`
+	 * they dispatch, so the card goes on its own.
 	 */
 	let { item, complete = false }: { item: ResumeItem; complete?: boolean } = $props();
 	const t = i18n.t;
 
-	function toggleFinished(e: Event) {
+	function cornerAction(e: Event) {
 		e.preventDefault();
 		if (complete) unmarkFinished(item.slug, item.kind);
-		else offerFinish(item.slug, item.kind);
+		else offerRemoveFromContinue(item.slug, item.kind);
 	}
+	const cornerLabel = $derived(complete ? t('settings.unfinish') : t('continue.remove'));
 
 	// The caption under the title, composed here (the single render site) from the
 	// item's structured fields: a sermon's reference, a finished tally, or the
@@ -128,17 +130,17 @@
 		</div>
 	</div>
 </a>
-	<!-- Finish (or un-finish, on a completed card) without reopening. Hidden
+	<!-- Remove from Continue reading (or un-finish, on a completed card). Hidden
 	     until the card is hovered or focused on a mouse device only; always
 	     visible on touch (phones AND tablets), where there is no hover. -->
 	<button
 		type="button"
-		onclick={toggleFinished}
-		title={complete ? t('settings.unfinish') : t('continue.markFinished')}
-		aria-label="{complete ? t('settings.unfinish') : t('continue.markFinished')}: {item.title}"
+		onclick={cornerAction}
+		title={cornerLabel}
+		aria-label="{cornerLabel}: {item.title}"
 		class="finish-btn absolute end-2 top-2 flex h-7 w-7 items-center justify-center rounded-full border border-border bg-surface-2 text-muted opacity-70 transition hover:text-accent focus-visible:opacity-100"
 	>
-		<Icon name={complete ? 'skip-back' : 'check'} size={15} />
+		<Icon name={complete ? 'skip-back' : 'close'} size={15} />
 	</button>
 </div>
 
