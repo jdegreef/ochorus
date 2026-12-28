@@ -328,6 +328,9 @@ export const BOOK_LAYOUT: Record<string, CoverLayout | null> = {
 	'brave-for-god-2': { layout: 'poster', hue: 'sage' },
 	'brave-for-god-3': { layout: 'poster', hue: 'indigo' },
 	'brave-for-god-4': { layout: 'poster', hue: 'slate' },
+	// A Lamp For The Road (2026-12-28): a standalone Original drawn as a travel
+	// poster in the Brave for God manner, the founder's pick of thirty mockups.
+	'a-lamp-for-the-road': { layout: 'poster', hue: 'teal' },
 	// The second set (2026-12). Each series' colour is in its ground and its
 	// inks are fixed in cover-type.css, so the hue slot only keeps neighbours
 	// apart for the fallback plate.

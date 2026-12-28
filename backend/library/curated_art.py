@@ -152,6 +152,29 @@ def crop_recipe(art: Artwork) -> str:
 # now refuses an entry that disagrees with the live record, on every run.
 
 CURATED: dict[str, Artwork] = {
+    # Three Ochorus Originals that wore a drawn night scene (a dark blue sky,
+    # one warm light) beside shelf neighbours that are all museum landscapes;
+    # the founder asked for them to look like the others (2026-12-27). The
+    # drawn grounds are retired; every edition wears the painting.
+    "a-hidden-fire": Artwork(
+        "cma", 98442, "Hugh Huntington Howard", "Evening", "before 1919",
+        "Simeon Nsibambi's story: one man's hunger for God, burning quietly "
+        "before the East African Revival spread from it. A low sun glowing "
+        "through dark trees by still water, a fire seen through the woods "
+        "rather than in the open.",
+    ),
+    "tukutendereza": Artwork(
+        "aic", 262794, "Julie Hart Beers", "Looking upon the River", "1880",
+        "Lives from the East African Revival, which spread along the shores "
+        "and hills around Lake Victoria: tall trees opening onto wide, bright "
+        "water, light coming in from beyond them.",
+    ),
+    "growing-in-wisdom": Artwork(
+        "cma", 173640, "Jervis McEntee", "Autumn in the Catskills", "1873",
+        "A guide to study, life and wisdom for young people: tall trees grown "
+        "slowly toward the light, a stream running on beneath them, the woods "
+        "turned gold. Wisdom as a thing that grows over seasons.",
+    ),
     "waiting-on-god": Artwork(
         "met", 437914, "Simon de Vlieger", "Calm Sea", "after 1640",
         "Still water under a wide sky — waiting, held rather than idle.",
@@ -1763,24 +1786,16 @@ class Original(NamedTuple):
 # slug -> the ground we drew. Slugs match Book.slug (shared across languages).
 ORIGINAL_GROUND: dict[str, Original] = {
     # A Lamp For The Road: Forty Passages Every Christian Should Know (Ochorus
-    # Original, 2026-12-22): a traveller's lamp on a road at night.
-    # Generator: scripts/original_grounds/a_lamp_for_the_road.py.
+    # Original, 2026-12-22; redrawn 2026-12-28 as a 1930s travel poster, the
+    # founder's pick of thirty mockups). Wordless; the type is placed for it by
+    # the `poster` layout in cover-type.css.
+    # Generator: scripts/original_grounds/series_covers/lamproad.py.
     "a-lamp-for-the-road": Original(
-        "a70ff3ec878a2e5c1392855e657273c67609be3ee7bab3c2cb3900cf462bc020",
+        "262119a8884ef272adc54ab6c76ebde233da0c66a359270545f5f37fbeb8aad2",
         "Psalm 119:105, 'Your word is a lamp to guide my feet and a light for the "
-        "road I travel': a robed traveller with a staff on a road winding into dark "
-        "hills under the stars, a small oil lamp held low lighting only the next few "
-        "steps. No likeness.",
-    ),
-    # After His Heart: Spiritual Leadership in the Way of Jesus (Ochorus
-    # Original, 2026-11-20): a shepherd leading his flock over a ridge at dusk.
-    # Generator: scripts/original_grounds/after_his_heart.py.
-    "after-his-heart": Original(
-        "fd02d26eb27b2c2bd7b6a436eb9d1b8b8490217f0416dd28c21f44c7d3d430e6",
-        "Jeremiah 3:15, 'shepherds who are after my own heart', and John 10:4, 'he "
-        "walks on ahead, and the sheep follow him': dusk over low hills, the last light behind the far "
-        "ridge, and a robed shepherd with a crook walking ahead of his flock along "
-        "the near ridge. No likeness.",
+        "road I travel', as a 1930s travel poster: a robed traveller with a staff "
+        "and a lit lantern on a road winding over warm hills toward blue mountains "
+        "under a sunburst. No likeness.",
     ),
     # Not One Failed (Ochorus Originals series on the promises of God,
     # 2026-12-14): the children's edition of Book 3, in the Young Readers
@@ -1792,16 +1807,6 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "d90fa0e7346c5063a56c507a2b5752d8de57f0377b1f0f1dec7a64ffc7182deb",
         "Young Readers 'Storybook': a child with a lantern on the path to the "
         "lit house of Book 3's cover, a big moon low behind the hill.",
-    ),
-    # Coram Deo (Ochorus Original): a doorway of light standing alone under a
-    # night sky, one figure on the path toward it. Chosen by the founder
-    # 2026-11-16 from twenty open-door variations, replacing Gifford's Haverstraw
-    # Bay. Generator: scripts/original_grounds/coram_deo.py.
-    "coram-deo": Original(
-        "1f0b79bdf743843ba26e98800d0960866071f9de12d0ae869ebb6a7b329da6f8",
-        "Revelation 3:20 and the book's title, 'before the face of God': a lit "
-        "doorway standing on its own under a starry night, not set in any building, "
-        "and a small figure on the path that bends toward it. No likeness.",
     ),
     # A cracked clay jar lit from inside (2026-12-27).
     # Generator: scripts/original_grounds/christ_in_you.py.
@@ -1911,13 +1916,6 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "A 1930s travel poster: a canoe off a volcanic island in the South "
         "Seas, palms leaning over the sand.",
     ),
-    "growing-in-wisdom": Original(
-        "fe3a7ee388b67085b7aaceab5be296a9a50e20502cb234e5c8f6fc590f34c3b6",
-        "The Teens 'Editorial' system: a lone figure crests a dark ridge toward "
-        "a single dawn breaking over distant mountains, under a starfield — the "
-        "pursuit of wisdom. Deep night-blue with one warm light; the drama is in "
-        "the sky so the figure stays clear of the title.",
-    ),
     # Rooted 1–6 (ages 9–12). Loose watercolour on textured paper with a deckled
     # edge: one tree that visibly grows book by book, each volume in its own
     # landscape and palette under a shared painted frame. The founder chose this
@@ -1946,20 +1944,6 @@ ORIGINAL_GROUND: dict[str, Original] = {
     "rooted-6": Original(
         "0571cd2ba638736649c0165c308d3a13a6b80523aeb8a5110d762222df6599a2",
         "Bearing Fruit: a laden tree over a harvest field, windfalls at its foot.",
-    ),
-    # The two East African Revival Originals share one frame: the hills of
-    # Buganda at night under a faint Milky Way, lit by fire. One fire becomes
-    # many — the revival spreading hill to hill, and the fellowship meetings
-    # gathered around the fire.
-    "a-hidden-fire": Original(
-        "2da88d638edf683963f7b67daa79e986094164d379ab1476f8ee2cdea8bcbdc8",
-        "A single fire on a dark hillside, one figure seated beside it, sparks "
-        "rising: the hidden fire before it spread.",
-    ),
-    "tukutendereza": Original(
-        "7adbe65452786313e86f48c6fd676d8b3ef232882d9ffa9c56070bd97671f6f1",
-        "Fires on hill after hill into the distance, a circle gathered at the "
-        "nearest, the first dawn on the rim — the revival's fellowship spreading.",
     ),
     # Sons of the King 1–3 and Daughters of the King 1–3: sibling series in
     # dark ink (`covers.INK_DARK`). Loose watercolour plants frame a pale cream

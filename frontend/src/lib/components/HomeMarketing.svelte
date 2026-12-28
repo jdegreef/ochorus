@@ -21,7 +21,6 @@
 	import HomePhotoBand from '$lib/components/HomePhotoBand.svelte';
 	import { formatLifespan } from '$lib/library-public';
 	import SectionHeader from '$lib/components/SectionHeader.svelte';
-	import HomeForGroups from '$lib/components/HomeForGroups.svelte';
 	import HomePlans from '$lib/components/HomePlans.svelte';
 	import HomeSermons from '$lib/components/HomeSermons.svelte';
 	import SignupBand from '$lib/components/SignupBand.svelte';
@@ -197,7 +196,8 @@
 
 <div class="home-break" aria-hidden="true"><Fleuron /></div>
 
-<!-- For young readers and teens — the hubs this language has. -->
+<!-- For young readers and teens — the hubs this language has — and, where the
+     "Ochorus for …" pages are written, every group page: "Who Ochorus is for". -->
 <HomeAudienceHubs audiences={data.audiences ?? []} covers={data.hubCovers} />
 
 <!-- Authors: a row of faces with the name and dates under each, on the page's
@@ -258,9 +258,10 @@
      face, and the ministry behind the library. -->
 <HomePhotoBand />
 
-<!-- The leader behind the reader: one closing line for churches and
-     ministries and a link to the /for/ hub (design #27). -->
-<div class="pb-20"><HomeForGroups /></div>
+<!-- The leader behind the reader now has the "Who Ochorus is for" section
+     (HomeAudienceHubs) and the hero's line (HomeHeroFor); the page ends on
+     the photo band. -->
+<div class="pb-20" aria-hidden="true"></div>
 </div>
 
 <style>

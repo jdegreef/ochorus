@@ -93,16 +93,30 @@ DESIGNED: dict[str, str] = {
         "df182354203c95fb652f66605aca61511ebf76b1c2f3a4f1dc4930249cfde4c7",
     "/covers/a-retrospect-teens.jpg":
         "4b6813f19ad8ca22775338f4ed812187306dd7e3b9a9f497a36f27aa6ea0f444",
+    "/covers/after-his-heart.jpg":
+        "0baf2b5d33ec0648750b6ee6c22d514fdf2f67851f3085b478e91de0f8609c24",
+    "/covers/am/after-his-heart.jpg":
+        "cfe56beb8cc9586cca0889c54e80173ba44064e988c8dc91589c3d3e50b76e73",
     "/covers/amanda-smith-autobiography-children.jpg":
         "8a499dcd89376c202a5eaf63356f33b66b350eff6555b59f7992585a94ded811",
     "/covers/amanda-smith-autobiography-teens.jpg":
         "e8edd6cb79044d4d6ee9d5552e641256c0b4f75a35c6e6c7488b43cb475cb5fc",
+    "/covers/ar/after-his-heart.jpg":
+        "822674146a6c7651a0f015c266749c22867758d523ea59107b4a742e79b7d04c",
     "/covers/baptism-with-the-holy-spirit.png":
         "d7a50b3b4aef331a353c928d60f5a0a4db8328429a9e024e80dab6f11a8d9667",
     "/covers/clothed-with-strength-and-dignity.jpg":
         "818722e5ec6ae8ad955eb88481552b54c8822084238e62af8957274f18a54fe4",
+    "/covers/coram-deo.jpg":
+        "2cb6003addec9d315c00064002fe3a22e8161e8706c95fff903980ddf3cd80eb",
+    "/covers/es/after-his-heart.jpg":
+        "52e53b28b864797b0d9b98d049d38a751807b89d6bd04738f73a48fb012a77e1",
     "/covers/feasting-at-the-table.jpg":
         "75428579274b21090f44604464e1608fa54321307892f01791ac7b1f46a28713",
+    "/covers/fr/after-his-heart.jpg":
+        "233c790b4d8f6ab502a09e2727a01cbc2cdea73ce8ebff907c231d714f3e7e42",
+    "/covers/fr/coram-deo.jpg":
+        "03638b4d3a02acdfe901d0f4146fb24609b6a17172d52c50e34ee100e4e1fedc",
     "/covers/from-sinai-to-nebo.jpg":
         "7b70d6c7d59081068bf88baa8fffcf2b616e8ab56c7e5cc64145530d2b01b47d",
     "/covers/from-the-fields-to-the-caves.jpg":
@@ -115,12 +129,20 @@ DESIGNED: dict[str, str] = {
         "cf97b96d611e0a0d3b12b1574d70157f4157f78b44c31c05f8da0de26c5940dd",
     "/covers/he-holds-my-tomorrows.jpg":
         "ecc94170eec003af3df0a6cd7de73321f752a18120abba82b96f6e77c8eaf433",
+    "/covers/hi/after-his-heart.jpg":
+        "8dbfa89aa450438fab3659f556bf33f280a83867bf1c6622476bb02e686ef41f",
     "/covers/hide-it-post-it-say-it.jpg":
         "08f4d112692f1b1eafbffc61562afec383dedc1763b29e8db32842797853f6b6",
     "/covers/humility-2.jpg":
         "d1a0e7653d874c4df65e1a37e4963724028584faa66ce51d69892acdfa6cc997",
+    "/covers/ja/after-his-heart.jpg":
+        "b59038380d749f3edf1f2f4709ecaf0d32b1523e93c628d54f8755340226cc72",
     "/covers/jesus-himself-2.jpg":
         "e40e84e7b60120827a09351a7dc152c7d78a7bab62246cb50382f825ebd29c13",
+    "/covers/ko/after-his-heart.jpg":
+        "7d646e07874e8e1b53308957c60448d1e830850959650dc629914bcf8ffc97f9",
+    "/covers/lg/after-his-heart.jpg":
+        "3d4f12032bfb36e2fa4959b01865364df8846d2f1ccb2ece0dad6db5825edf34",
     "/covers/long-before-daylight.jpg":
         "e6420c921ef58d41f986ea0253c315782331b9780a791ca802bd252367e58601",
     "/covers/lord-teach-us-to-pray-2.jpg":
@@ -143,10 +165,16 @@ DESIGNED: dict[str, str] = {
         "5e38bc71fc780ffdba0c2c3ee3df4276c2f47e5f6f6d9323667005641a3df66a",
     "/covers/prayer-the-pulse-of-life.png":
         "29030df615f17c8cf480f36a1bf738c14a7407cf9cc51c0e178cc480386cc3e1",
+    "/covers/pt/after-his-heart.jpg":
+        "4f61c6cb474cd4090ca63f7ca2d4cf61d0753dc05fa7d739154a153660b66092",
+    "/covers/pt/coram-deo.jpg":
+        "858a46dcca9cdfeb798084f2df50e829c2e417bde4654bbc4964d8bcecf32fea",
     "/covers/purity-of-heart.jpg":
         "f3659ad885cb95c3bf8f0d954d45c078c709674407fd560fcc4cf96d1bd60554",
     "/covers/rise-up-men-of-god-2.jpg":
         "183c80450cd76f8c3522bdae6a8ca1490896ba71656cefbd645b741387237d31",
+    "/covers/ru/after-his-heart.jpg":
+        "0d6470e66fc41d165f2ae30b6899d5039f2632ca8b6523964c1d8e5309270d8c",
     "/covers/singing-at-midnight.jpg":
         "5a2c723cfc42f8ffd11638231c956cad1b395d2ddc94eda331acc99d59e93ea8",
     "/covers/soar-like-the-eagle-3.jpg":
@@ -155,6 +183,10 @@ DESIGNED: dict[str, str] = {
         "025179821007bdf123e30f4a45422ca00847c86a6045c1ad002debf5cfcc375f",
     "/covers/stepping-stones-2.jpg":
         "f3564c524858961bbe55d4a7b900f70b88589a349ca8ad56f9b94ef92bce15da",
+    "/covers/sw/after-his-heart.jpg":
+        "6e03225d7943c09472d11cd60d65916fe9bc75ce586a44fe3dc979b5e259a1af",
+    "/covers/sw/coram-deo.jpg":
+        "91f0361c55a0a40bb5218c762b3732f63381190e452ba026c0c011fb6a809a25",
     "/covers/talks-to-the-farmer-teens.jpg":
         "476d31c3de2cf2a401fe72bc31f1faa26b96128a0834610a7f7a9ea257591d2c",
     "/covers/talks-to-the-farmer.jpg":
@@ -191,6 +223,10 @@ DESIGNED: dict[str, str] = {
         "da76ca7d2a047bac2463d0ab58af54f40d987ce0bf5127001d102d553f8f4078",
     "/covers/torches-in-the-dark.jpg":
         "1814e7946e64210d5866f8992274863933db21f02dd18dc6e1b6dbdace66b312",
+    "/covers/uk/after-his-heart.jpg":
+        "81399fcd692fb69348564b2cd0d8a4ff3e16549be2272fb4ebd6a1656bbbe508",
+    "/covers/vi/after-his-heart.jpg":
+        "b57b6ec5c4fbb0195cbb546a85234a0808ceecd9d721e557e671d14eb7b92f54",
     "/covers/walking-with-god-in-genesis.jpg":
         "f5463b85334f59b261d30b005d9200394b2ea658d5a237e23386adc1c3ce58f0",
     "/covers/windows-toward-jerusalem.jpg":
