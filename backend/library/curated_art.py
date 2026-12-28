@@ -2831,38 +2831,28 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "ddf429001d27be3333c00c772c657733e507e811e39ab5c7bc5ee7ae77ae6539",
         "Malakhi, 'My messenger', the book's Hebrew name, set large on a pale leaf.",
     ),
-    # A Catena on John (Ochorus Original): eleven small clay lamps along a dark
-    # ridge, one for each commentator in the book, joined by a fine gold chain
-    # (a catena) under a night sky going to dawn (John 1:5). Lamps and chain sit
-    # wholly below the title band; the ridge top stays above the subtitle band.
-    "catena-on-john": Original(
-        "3e0d936b45c4dc050bcf1dbd540270a6a8c742659b36336f8878afb9b90eb019",
-        "The book's own image: a chain of voices drawn as a chain of lamps. Drawn "
-        "as SVG and rendered with Chrome; generator scripts/original_grounds/catena.py.",
-    ),
-    # A Catena on Romans and A Catena on Matthew: the same series, each its own
-    # picture. Romans: seven lamps under a wine-dark sky before dawn, the
-    # morning star high (Romans 13:12) and a Roman aqueduct on the far hills.
-    # Matthew: four lamps on a lakeshore, a town on a hill across the water
-    # (Matthew 5:14–15). Same generator, same frame as John's.
-    "catena-on-romans": Original(
-        "abf40fbfd2b3f32cc1aba58c4f810cf77d31f9b81d13c6da365a4acb810f8c8c",
-        "The catena series' chain of lamps, one for each voice, below a road to Rome. Drawn "
-        "as SVG and rendered with Chrome; generator scripts/original_grounds/catena.py.",
+    # The Catena Commentaries (Ochorus Originals, 2026-12-28, the founder's pick
+    # 18 of thirty mockups): a pale page in each book's colour inside a woven
+    # two-strand border, the book's emblem in a gold ring above the type —
+    # David's lyre (Psalm 57:8), a city on a hill with a lamp on its stand
+    # (Matthew 5:14-15), John's eagle, the morning star over Roman arches
+    # (Romans 13:12). Generator: scripts/original_grounds/series_covers/interlace.py.
+    "catena-on-the-psalms": Original(
+        "c041c0c6d6166763be6a77aaef56b7eac2ddab785cce4a7ba4fb9672b6018d9b",
+        "The Catena Commentaries' woven border round David's lyre, on violet vellum.",
     ),
     "catena-on-matthew": Original(
-        "6da8bebd4055f92d8fefc251c35fa243fe8d24f53134be5345da8c16856962a3",
-        "The catena series' chain of lamps, one for each voice, before a town on a hill. Drawn "
-        "as SVG and rendered with Chrome; generator scripts/original_grounds/catena.py.",
+        "7eccfd7f1c9609b8c8d8958d6fb884d9c6e63c1e281954052776eaa5e24f55c5",
+        "The Catena Commentaries' woven border round a city on a hill, on green vellum.",
     ),
-    # A Catena on the Psalms (Ochorus Original): the John ground's family (night
-    # going to dawn, lamps on a gold chain), with seven lamps for its seven
-    # commentators and David's lyre at the middle of the chain (Psalm 57:8).
-    # Lyre and lamps sit below the subtitle band.
-    "catena-on-the-psalms": Original(
-        "f99ab680b9c1eceb5e7dfded18794cbf6e4d04f2755c379f39b176762f5b191f",
-        "The catena family's chain of lamps, here seven, around David's lyre at dawn. "
-        "Drawn as SVG and rendered with Chrome; generator scripts/original_grounds/catena.py.",
+    "catena-on-john": Original(
+        "fca1587f5a17fad86c2add314e541938ca171c6a09d765c547b4c63cbd93db11",
+        "The Catena Commentaries' woven border round John's eagle, on blue vellum.",
+    ),
+    "catena-on-romans": Original(
+        "12ce21b49a4334feeefd70eace66abd4ae5263ae173628b8aec2a082b983cede",
+        "The Catena Commentaries' woven border round the morning star over Roman "
+        "arches, on rose vellum.",
     ),
     "catena-aurea-matthew": Original(
         "3ef345b918d552c73c7cfa7a518dd5975e42fbdc77e7e82470a422f05b235372",
