@@ -19652,6 +19652,41 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"faith-at-work-through-love": {
+			"ground": "30a6e23614c476106cc1cf0f8c92e932ceb88bf5d4586c901d31a7c05622f8ca",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "45cd9e16046f858c71cb76296f9365e1b2f1d4f85e8fb6eec1a3e98c6fb6d0b7",
+			"art": true,
+			"scrim": 0.5,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[96, 267, 504, 343],
+					[100, 333, 500, 409]
+				],
+				"subtitle": [
+					[180, 467, 420, 495],
+					[155, 495, 446, 523]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				272,
+				523
+			]
+		},
 		"faithful-unto-death": {
 			"ground": "f2cbdec5e1316fe1b442ee8a8782e9538501c16ccbb131860ec0bd078ce8c635",
 			"style": "originals",

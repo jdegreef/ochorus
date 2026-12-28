@@ -32,6 +32,7 @@ ART_LIFT: dict[str, float] = {
     "elisabeth-elliot-a-life-children": 1.25,
     "epistles-of-ignatius": 1.20,
     "exhortation-to-the-heathen": 1.15,
+    "faith-at-work-through-love": 1.45,
     "first-principles-of-the-reformation": 1.45,
     "foxes-book-of-martyrs": 1.25,
     "generals-of-the-faith": 1.15,
