@@ -3,11 +3,11 @@
  "replacements": [
   [
    "<i>“and enticed;” caught",
-   "“and enticed;” caught"
+   "“<i>and enticed;</i>” caught"
   ],
   [
    "when he is thus</i>drawn away and enticed,<i>that",
-   "when he is thus drawn away and enticed, that"
+   "when he is thus <i>drawn away and enticed,</i> that"
   ],
   [
    "Rather “</i>from the evil one,”;",
