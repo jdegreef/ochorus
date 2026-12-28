@@ -42,6 +42,13 @@ updates:
       # around it (founder decision, 2026-12-10); v8 minor/patch still flow.
       - dependency-name: "@capacitor/*"
         update-types: ["version-update:semver-major"]
+      # Its v9 peers @capacitor/core ^9, so it moves with Capacitor 9 (#12929).
+      - dependency-name: "@capgo/capacitor-social-login"
+        update-types: ["version-update:semver-major"]
+      # typescript-eslint 8.77 peers typescript <6.1. Lift this once a release of
+      # it accepts TypeScript 7 (#12928).
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
 
   # The CI / prerender-audit workflows' own action versions.
   # The API image's base and the pinned uv binary (backend/Dockerfile).
