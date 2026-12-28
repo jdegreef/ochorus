@@ -3,7 +3,7 @@ import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { FOR_LINKS, FOR_LOCALES } from './forLinks';
 import { forPage, type ForPage } from './forPages';
-import { FOR_PLACES, FOR_PROMOS, HOME_FOR_LINE, PROMO_LEAD, PROMO_WORDS, SEARCH_FOR, TOPIC_FOR, promoLocale, searchFor } from './forPromos';
+import { FOR_PLACES, FOR_PROMOS, HOME_FOR_LINE, HOME_HERO_FOR, HOME_HERO_GROUPS, PROMO_LEAD, PROMO_WORDS, SEARCH_FOR, TOPIC_FOR, promoLocale, searchFor } from './forPromos';
 import type { ForSection } from './forSections';
 
 const SLUGS = new Set(FOR_LINKS.map((l) => l.slug));
@@ -53,8 +53,8 @@ describe('links to the "Ochorus for …" pages from the rest of the site', () =>
 			expect(HOME_FOR_LINE[locale](99), locale).toContain('99');
 		}
 		// …and the home line is handed the list's length, not a typed figure.
-		const home = readFileSync(join(import.meta.dirname, 'components', 'HomeForGroups.svelte'), 'utf8');
-		expect(home).toMatch(/HOME_FOR_LINE\[locale\]\(FOR_LINKS\.length\)/);
+		const home = readFileSync(join(import.meta.dirname, 'components', 'HomeAudienceHubs.svelte'), 'utf8');
+		expect(home).toMatch(/HOME_FOR_LINE\[forLoc\]\(FOR_LINKS\.length\)/);
 	});
 
 	it('finds the group a search names, preferring the longer phrase, and ignores the rest', () => {
@@ -65,6 +65,16 @@ describe('links to the "Ochorus for …" pages from the rest of the site', () =>
 		expect(searchFor('Men of Prayer')).toBeNull();
 		expect(searchFor('books for a women’s group')).toBe('womens-ministry');
 		expect(searchFor('churchill')).toBeNull();
+	});
+
+	it('names real groups in the hero, and words it in every page language', () => {
+		expect(HOME_HERO_GROUPS.length).toBe(4);
+		for (const slug of HOME_HERO_GROUPS) expect(SLUGS.has(slug), slug).toBe(true);
+		for (const locale of FOR_LOCALES) {
+			const w = HOME_HERO_FOR[locale];
+			expect(w.lead && w.line, locale).toBeTruthy();
+			expect(w.all(FOR_LINKS.length), locale).toContain(String(FOR_LINKS.length));
+		}
 	});
 
 	it('shows only where the pages are written', () => {
