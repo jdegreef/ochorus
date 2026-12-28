@@ -1,0 +1,17 @@
+{
+ "why": "Italics set tight against the next word, or starting a letter late: the space or letter restored (screen-size review, December 2026). Each pair occurs once.",
+ "replacements": [
+  [
+   "<i>we are</i>one",
+   "<i>we are</i> one"
+  ],
+  [
+   "his enemies,<i>viz</i>",
+   "his enemies, <i>viz</i>"
+  ],
+  [
+   "made flesh,<i>i.e.</i>",
+   "made flesh, <i>i.e.</i>"
+  ]
+ ]
+}

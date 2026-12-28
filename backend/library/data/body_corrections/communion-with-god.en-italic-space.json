@@ -1,0 +1,29 @@
+{
+ "why": "Italics set tight against the next word, or starting a letter late: the space or letter restored (screen-size review, December 2026). Each pair occurs once.",
+ "replacements": [
+  [
+   "him alone<em>in</em> whom",
+   "him alone <em>in</em> whom"
+  ],
+  [
+   "desirable in his<em>Deity</em>",
+   "desirable in his <em>Deity</em>"
+  ],
+  [
+   "He is the<em>sun</em>",
+   "He is the <em>sun</em>"
+  ],
+  [
+   "made<em>flesh</em>",
+   "made <em>flesh</em>"
+  ],
+  [
+   "that is,<em>believers</em>",
+   "that is, <em>believers</em>"
+  ],
+  [
+   "termed his<em>active",
+   "termed his <em>active"
+  ]
+ ]
+}
