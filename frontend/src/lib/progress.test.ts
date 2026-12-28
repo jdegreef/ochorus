@@ -15,7 +15,9 @@ import {
 	saveProgressPercent,
 	markReached,
 	restartWork,
-	startsAgain
+	startsAgain,
+	offerRemoveFromContinue,
+	resumableProgress
 } from './progress';
 import { PROGRESS_KEY, furthestOf, isFinishedNow, resumeOrderOf } from './reading-schema';
 import { pendingAt } from './removals';
@@ -111,6 +113,27 @@ describe('finishing a work', () => {
 		saveScrollAnchor('humility', 2, 5);
 		expect(getProgressRecord('humility')).toMatchObject({ order: 2, paragraph_index: 5 });
 		expect(isFinished('humility')).toBe(true);
+	});
+
+	it('× takes a work out of Continue reading without finishing it, until it is read again', () => {
+		vi.useFakeTimers();
+		vi.setSystemTime(1_000_000);
+		saveProgress('humility', 3, 'en');
+		saveProgress('grace', 2, 'en');
+		offerRemoveFromContinue('humility');
+		expect(isFinished('humility')).toBe(false);
+		expect(getProgressRecord('humility')).toMatchObject({ order: 3 });
+		expect(resumableProgress().map((p) => p.slug)).toEqual(['grace']);
+		// Undo puts it back.
+		undo.act();
+		const slugs = resumableProgress().map((p) => p.slug);
+		expect(slugs.sort()).toEqual(['grace', 'humility']);
+		// Removed again, then opened again later: back in the list.
+		offerRemoveFromContinue('humility');
+		vi.setSystemTime(Date.now() + 60_000);
+		saveProgress('humility', 4, 'en');
+		expect(resumableProgress().map((p) => p.slug)).toContain('humility');
+		vi.useRealTimers();
 	});
 
 	it('un-finishing clears the stamp', () => {

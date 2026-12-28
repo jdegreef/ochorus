@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
-import { ACTIVITY_KEY, PLANS_KEY, PROGRESS_KEY, RESUME_BOOKS_KEY } from './reading-schema';
+import { ACTIVITY_KEY, CONTINUE_REMOVED_KEY, PLANS_KEY, PROGRESS_KEY, RESUME_BOOKS_KEY } from './reading-schema';
 import { SCHEMA as RESUME_SCHEMA } from './resumeBooks';
 import { localToday, shiftDay } from './streak';
 import { storedSessionUser } from './auth.svelte';
@@ -34,7 +34,7 @@ describe('the home boot flag', () => {
 
 	it('is in app.html, reading the keys (and cache schema) the stores write', () => {
 		expect(block).toBeTruthy();
-		for (const key of [PROGRESS_KEY, ACTIVITY_KEY, RESUME_BOOKS_KEY, PLANS_KEY, CONTINUE_COUNT_KEY])
+		for (const key of [PROGRESS_KEY, ACTIVITY_KEY, RESUME_BOOKS_KEY, PLANS_KEY, CONTINUE_COUNT_KEY, CONTINUE_REMOVED_KEY])
 			expect(block).toContain(`'${key}'`);
 		// The reader's Continue reading count: the same range and default.
 		expect(block).toContain(`'${DEFAULT_CONTINUE_COUNT}'`);
@@ -113,22 +113,37 @@ describe('the home boot flag', () => {
 		flag();
 		// `gone` (the newest book) is now the block's; `a` and `sermon:b` are left.
 		expect(root().getAttribute('data-home-cards')).toBe('2');
-		// At most the strip's count: ten by default, else the reader's choice.
+		// At most the strip's count: twelve by default, else the reader's choice.
 		const many = Object.fromEntries([...'abcdefghijklmn'].map((s, i) => [s, { order: 1, at: i }]));
 		localStorage.setItem(PROGRESS_KEY, JSON.stringify(many));
 		flag();
-		expect(root().getAttribute('data-home-cards')).toBe('10');
+		expect(root().getAttribute('data-home-cards')).toBe('12');
 		localStorage.setItem(CONTINUE_COUNT_KEY, '4');
 		flag();
 		expect(root().getAttribute('data-home-cards')).toBe('4');
 		localStorage.setItem(CONTINUE_COUNT_KEY, '7');
 		flag();
 		expect(root().getAttribute('data-home-cards')).toBe('7');
-		for (const bad of ['3', '11', '6.5', '"8"']) {
+		for (const bad of ['3', '13', '6.5', '"8"']) {
 			localStorage.setItem(CONTINUE_COUNT_KEY, bad);
 			flag();
-			expect(root().getAttribute('data-home-cards')).toBe('10');
+			expect(root().getAttribute('data-home-cards')).toBe('12');
 		}
+	});
+
+	it('gives no slot to a work taken out of Continue reading, until it is read again', () => {
+		localStorage.setItem(
+			PROGRESS_KEY,
+			JSON.stringify({ a: { order: 1, at: 5 }, 'sermon:b': { order: 1, at: 4 }, 'sermon:c': { order: 1, at: 3 } })
+		);
+		localStorage.setItem(CONTINUE_REMOVED_KEY, JSON.stringify({ 'sermon:b': 4 }));
+		flag();
+		// `a` is the hero's; `sermon:b` is removed; `sermon:c` is left.
+		expect(root().getAttribute('data-home-cards')).toBe('1');
+		// Read again since: back.
+		localStorage.setItem(CONTINUE_REMOVED_KEY, JSON.stringify({ 'sermon:b': 2 }));
+		flag();
+		expect(root().getAttribute('data-home-cards')).toBe('2');
 	});
 
 	it('says whether, and how, the reading nudge will show', () => {

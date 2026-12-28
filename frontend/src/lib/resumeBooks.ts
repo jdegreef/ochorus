@@ -1,6 +1,6 @@
 import { browser } from '$app/environment';
 import { listBooks, toCoverBook, type BookSummary, type CoverBook } from '$lib/library-public';
-import { allProgress } from '$lib/progress';
+import { allProgress, resumableProgress } from '$lib/progress';
 import { RESUME_BOOKS_KEY, isFinishedNow, workSlugKey } from '$lib/reading-schema';
 
 /**
@@ -45,7 +45,7 @@ import { RESUME_BOOKS_KEY, isFinishedNow, workSlugKey } from '$lib/reading-schem
  */
 
 /** Slugs of the books the reader has started and not finished. */
-export function unfinishedBookSlugs(progress = allProgress()): string[] {
+export function unfinishedBookSlugs(progress = resumableProgress()): string[] {
 	return progress.filter((p) => p.kind === 'book' && !isFinishedNow(p)).map((p) => p.slug);
 }
 
@@ -54,7 +54,7 @@ export function unfinishedBookSlugs(progress = allProgress()): string[] {
  * language has (`absent` from `knownAbsent`). The home hero wears it, and
  * "Continue reading" leaves it out beside the hero, so both ask here.
  */
-export function currentBookSlug(absent: Set<string>, progress = allProgress()): string | null {
+export function currentBookSlug(absent: Set<string>, progress = resumableProgress()): string | null {
 	return unfinishedBookSlugs(progress).find((s) => !absent.has(workSlugKey('book', s))) ?? null;
 }
 

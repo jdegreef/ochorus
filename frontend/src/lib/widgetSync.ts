@@ -14,7 +14,7 @@ import { getLang } from '$lib/lang.svelte';
 import { i18n } from '$lib/i18n.svelte';
 import { localizeHref } from '$lib/href';
 import { getLocale, getTextDirection } from '$lib/paraglide/runtime';
-import { allProgress } from '$lib/progress';
+import { resumableProgress } from '$lib/progress';
 import { resumeBookOf, type ResumeBook } from '$lib/resumeItems';
 import { cachedResumeBooks, currentBookSlug, knownAbsent, libraryBooks } from '$lib/resumeBooks';
 import { localToday } from '$lib/streak';
@@ -90,7 +90,7 @@ export async function widgetVerses(now: Date, lang: string): Promise<WidgetVerse
  * (`libraryBooks`, which fills the cache for next time).
  */
 export async function widgetBook(lang: string): Promise<ResumeBook | null> {
-	const progress = allProgress();
+	const progress = resumableProgress();
 	const slug = currentBookSlug(knownAbsent(lang), progress);
 	if (!slug) return null;
 	return (
