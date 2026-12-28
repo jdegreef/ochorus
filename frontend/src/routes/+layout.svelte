@@ -487,7 +487,7 @@
 	);
 	// …and hand it to script (readerUi.navHeight) for pages that must clear it.
 	$effect(() => {
-		readerUi.navHeight = navH;
+		readerUi.navHeight = shortTouch.matches ? 0 : navH;
 	});
 
 	// The API is a separate origin in production (api.ochorus.com). Prerendered

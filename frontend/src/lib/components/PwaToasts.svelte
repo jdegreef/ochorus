@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { publishHeight } from '$lib/actions/publishHeight';
 	import { pwa } from '$lib/pwa.svelte';
 	import { storageHealth } from '$lib/storageHealth.svelte';
 	import { undo } from '$lib/undo.svelte';
@@ -98,7 +99,7 @@
 	     beginning, and a Save. -->
 	{#if midBook.current}
 		{@const w = midBook.current}
-		<div class="pwa-toast midbook" role="region" aria-label={w.bookTitle}>
+		<div class="pwa-toast midbook" role="region" aria-label={w.bookTitle} use:publishHeight={'--midbook-h'}>
 			<span class="text-small">
 				{t('midBook.where')
 					.replace('%n%', String(w.order))
@@ -237,13 +238,15 @@
 		justify-content: center;
 		gap: 1rem;
 		padding-block: 0.3rem;
+		/* Clear of a notch, on a phone held sideways. */
+		padding-inline: max(0.9rem, env(safe-area-inset-left)) max(0.9rem, env(safe-area-inset-right));
 		border-width: 1px 0 0;
 		border-radius: 0;
 		box-shadow: none;
 	}
 	/* Any other message stands on top of it. */
 	.pwa-stack:has(.midbook) {
-		--midbook-clear: 2.5rem;
+		--midbook-clear: var(--midbook-h, 0px);
 	}
 	.midbook-actions {
 		display: flex;
@@ -253,6 +256,21 @@
 	}
 	.midbook-close {
 		display: none;
+	}
+	/* Below a laptop's width the bar keeps to one line: one action and a close,
+	   as on a phone. */
+	@media (max-width: 1023.98px) {
+		.midbook-extra {
+			display: none;
+		}
+		.midbook-close {
+			display: inline-grid;
+			place-items: center;
+			width: 2.75rem;
+			height: 2.75rem;
+			margin-inline-end: -0.6rem;
+			color: var(--muted);
+		}
 	}
 	@media (max-width: 639.98px) {
 		.pwa-stack:has(.midbook) {
@@ -265,24 +283,14 @@
 			gap: 0.25rem;
 			max-width: min(24rem, calc(100vw - 2rem));
 			padding-block: 0.4rem;
+			padding-inline: 0.9rem;
 			border-width: 1px;
 			border-radius: var(--radius-card);
 			box-shadow: var(--shadow-popover);
 		}
-		.midbook-extra {
-			display: none;
-		}
 		.midbook-actions {
 			flex-wrap: nowrap;
 			justify-content: space-between;
-		}
-		.midbook-close {
-			display: inline-grid;
-			place-items: center;
-			width: 2.75rem;
-			height: 2.75rem;
-			margin-inline-end: -0.6rem;
-			color: var(--muted);
 		}
 	}
 	/* A drawer or sheet (the reader's Contents, Text settings) owns the screen:

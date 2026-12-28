@@ -11,7 +11,7 @@
  * Precision over recall: only unambiguous markers become entries, so a sermon
  * with no real structure simply gets no outline rather than a noisy one. But
  * once some points have earned a label, the ones between them are listed too
- * (`gapLabel`): an outline reading "I, IV" looks broken.
+ * (`pointLabels`): an outline reading "I, IV" looks broken.
  */
 export interface OutlineEntry {
 	id: string;
@@ -117,23 +117,25 @@ const numeralOf = (text: string): number =>
 	NUMERALS.indexOf(text.trim().match(/^([IVX]+)\./)?.[1] ?? '') + 1;
 
 /**
- * Labels for a run of paragraphs, null where one is not an entry. A point
- * without a label of its own is filled only next to a neighbour in the count
- * that has an entry (II beside I or III), so a stray "V." in the prose of a
- * sermon with no such run stays out.
+ * Labels for a run of paragraphs, null where one is not an entry. Only a true
+ * gap is filled: the points standing between two labelled ones, and only when
+ * they count straight from the first to the second (I, [II, III], IV). So a
+ * stray "V." in the prose, or an opening synopsis whose numerals start again in
+ * the body, adds nothing.
  */
 export function pointLabels(texts: string[]): (string | null)[] {
 	const labels = texts.map(pointLabel);
-	if (!labels.some(Boolean)) return labels;
-	const points = texts.map((t, i) => ({ i, n: POINT_RE.test(t.trim()) ? numeralOf(t) : 0 })).filter((p) => p.n);
-	const fill = (seq: typeof points) =>
-		seq.forEach((p, k) => {
-			const prev = seq[k - 1];
-			if (!labels[p.i] && prev && labels[prev.i] && Math.abs(prev.n - p.n) === 1)
-				labels[p.i] = gapLabel(texts[p.i]);
-		});
-	fill(points);
-	fill([...points].reverse());
+	const points = texts
+		.map((text, i) => ({ i, n: POINT_RE.test(text.trim()) ? numeralOf(text) : 0 }))
+		.filter((p) => p.n);
+	let from = -1;
+	points.forEach((p, k) => {
+		if (!labels[p.i]) return;
+		const run = from < 0 ? [] : points.slice(from, k + 1);
+		if (run.every((q, j) => q.n === run[0].n + j))
+			for (const q of run.slice(1, -1)) labels[q.i] = gapLabel(texts[q.i]);
+		from = k;
+	});
 	return labels;
 }
 

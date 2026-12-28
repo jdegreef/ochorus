@@ -139,12 +139,25 @@ describe('sermon outline — pointLabels', () => {
 
 	it('gives the numeral alone where the opening sentence is long', () => {
 		const long = 'II. ' + Array.from({ length: 30 }, () => 'word').join(' ') + '.';
-		expect(pointLabels(['I. The secret of this joy. Now…', long])).toEqual(['I. The Secret Of This Joy', 'II.']);
+		expect(
+			pointLabels(['I. The secret of this joy. Now…', long, 'III. The end of this joy. Then…'])
+		).toEqual(['I. The Secret Of This Joy', 'II.', 'III. The End Of This Joy']);
 	});
 
 	it('leaves a sermon with no labelled point without an outline', () => {
 		const long = Array.from({ length: 30 }, () => 'word').join(' ');
 		expect(pointLabels([`I. ${long}.`, `II. ${long}.`])).toEqual([null, null]);
+	});
+
+	it('leaves a synopsis alone when its numerals start again in the body', () => {
+		const long = Array.from({ length: 30 }, () => 'word').join(' ');
+		const labels = pointLabels([
+			'I. The secret of this joy. Now…',
+			`II. ${long}.`,
+			`I. ${long}.`,
+			'II. The end of this joy. Then…'
+		]);
+		expect(labels.filter(Boolean)).toHaveLength(2);
 	});
 
 	it('does not pull in a numeral out of the count', () => {

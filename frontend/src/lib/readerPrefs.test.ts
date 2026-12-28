@@ -218,6 +218,21 @@ describe('load(): a stored measure beats the device default', () => {
 		expect(load().measure).toBe('narrow');
 	});
 
+	it('lets go of the wide column a tablet’s first run used to store', () => {
+		setWidth(800);
+		const store = (v: object) => localStorage.setItem('ochorus:reader-prefs', JSON.stringify(v));
+		store({ measure: 'wide', font: 'lora' });
+		expect(load()).toMatchObject({ measure: 'normal', chosen: ['font'] });
+		store({ measure: 'wide', chosen: ['font'] });
+		expect(load().measure).toBe('normal');
+		// Chosen, or saved on a screen that never had that default: kept.
+		store({ measure: 'wide', chosen: ['measure'] });
+		expect(load().measure).toBe('wide');
+		setWidth(1440);
+		store({ measure: 'wide', font: 'lora' });
+		expect(load().measure).toBe('wide');
+	});
+
 	it('drops a junk margin (prototype key) to the default rather than injecting it', () => {
 		localStorage.setItem('ochorus:reader-prefs', JSON.stringify({ margin: 'constructor' }));
 		expect(load().margin).toBe('normal');

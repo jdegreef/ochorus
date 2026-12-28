@@ -158,7 +158,7 @@ describe('a Reader under the sticky app nav clears it', () => {
 		const src = read('routes/authors/[slug]/+page.svelte');
 		expect(src).not.toMatch(/headerOffset=\{0\}/);
 		expect(src).toMatch(/readerUi\.navHeight/);
-		expect(read(LAYOUT)).toMatch(/readerUi\.navHeight = navH/);
+		expect(read(LAYOUT)).toMatch(/readerUi\.navHeight = shortTouch\.matches \? 0 : navH/);
 	});
 });
 
