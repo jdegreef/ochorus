@@ -1772,16 +1772,6 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "hills under the stars, a small oil lamp held low lighting only the next few "
         "steps. No likeness.",
     ),
-    # After His Heart: Spiritual Leadership in the Way of Jesus (Ochorus
-    # Original, 2026-11-20): a shepherd leading his flock over a ridge at dusk.
-    # Generator: scripts/original_grounds/after_his_heart.py.
-    "after-his-heart": Original(
-        "fd02d26eb27b2c2bd7b6a436eb9d1b8b8490217f0416dd28c21f44c7d3d430e6",
-        "Jeremiah 3:15, 'shepherds who are after my own heart', and John 10:4, 'he "
-        "walks on ahead, and the sheep follow him': dusk over low hills, the last light behind the far "
-        "ridge, and a robed shepherd with a crook walking ahead of his flock along "
-        "the near ridge. No likeness.",
-    ),
     # Not One Failed (Ochorus Originals series on the promises of God,
     # 2026-12-14): the children's edition of Book 3, in the Young Readers
     # storybook style. Generator: scripts/original_grounds/not_one_failed.py.
@@ -1792,16 +1782,6 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "d90fa0e7346c5063a56c507a2b5752d8de57f0377b1f0f1dec7a64ffc7182deb",
         "Young Readers 'Storybook': a child with a lantern on the path to the "
         "lit house of Book 3's cover, a big moon low behind the hill.",
-    ),
-    # Coram Deo (Ochorus Original): a doorway of light standing alone under a
-    # night sky, one figure on the path toward it. Chosen by the founder
-    # 2026-11-16 from twenty open-door variations, replacing Gifford's Haverstraw
-    # Bay. Generator: scripts/original_grounds/coram_deo.py.
-    "coram-deo": Original(
-        "1f0b79bdf743843ba26e98800d0960866071f9de12d0ae869ebb6a7b329da6f8",
-        "Revelation 3:20 and the book's title, 'before the face of God': a lit "
-        "doorway standing on its own under a starry night, not set in any building, "
-        "and a small figure on the path that bends toward it. No likeness.",
     ),
     # A cracked clay jar lit from inside (2026-12-27).
     # Generator: scripts/original_grounds/christ_in_you.py.

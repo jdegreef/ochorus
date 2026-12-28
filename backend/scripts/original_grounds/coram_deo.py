@@ -3,6 +3,10 @@ night sky. James chose it from twenty variations on an open-door concept
 ("A door in the open"): God's presence is not tied to a building, and the
 reader is invited to walk toward it every day.
 
+RETIRED 2026-12-28: Coram Deo and After His Heart now wear the worded "title in
+a circle" covers of the Meat for the Believer series, drawn per edition by
+`frontend/scripts/meat-for-the-believer-covers.mjs`. Kept as the receipt for the scene.
+
     python3 backend/scripts/original_grounds/coram_deo.py OUTDIR
 
 `BookCover` sets the type over this ground, so the composition keeps clear of

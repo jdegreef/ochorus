@@ -632,39 +632,6 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
-		"after-his-heart": {
-			"ground": "4b49dd40e6687ad5d87d1c47e4c57950b2ac38580817105496978d9030bf668b",
-			"style": "originals",
-			"volume": null,
-			"script": "latin",
-			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
-			"art": true,
-			"scrim": 0.35,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[160, 102, 440, 131]
-				],
-				"title": [
-					[69, 314, 531, 390]
-				],
-				"subtitle": [
-					[93, 448, 507, 476]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				319,
-				476
-			]
-		},
 		"against-heresies": {
 			"ground": "c88800c83694865ba8e484d2f96c3fa3352fe692cfed46ff4987193cb5af72e2",
 			"style": "inscriptional",
@@ -1307,39 +1274,6 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
-		},
-		"am/after-his-heart": {
-			"ground": "f7e417d6a3d7883d8bfec52484b1db1e3eea816cfcb4b7c5e01f00ff82850259",
-			"style": "originals",
-			"volume": null,
-			"script": "ethiopic",
-			"fonts": "96779dc24011d53744f840c3e23a34c74b5d1261e153d2f338dd1ea9a29f2aa9",
-			"art": true,
-			"scrim": 0.35,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[160, 102, 440, 131]
-				],
-				"title": [
-					[188, 311, 412, 387]
-				],
-				"subtitle": [
-					[156, 456, 444, 484]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				308,
-				487
-			]
 		},
 		"am/all-of-grace": {
 			"ground": "3aa0e90fccc0d9f167f7eef13706e144623b61f62f2a5090fb70c05eea2dc1c3",
@@ -6908,39 +6842,6 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
-		"ar/after-his-heart": {
-			"ground": "5e07b30704ff72c0c5281426d8688e835aad4c1b4d17b460a57824aec643836d",
-			"style": "originals",
-			"volume": null,
-			"script": "arabic",
-			"fonts": "fb24f1dc2c2c15f46890f9ca7f3718bb45b3523829a74a26f3b9ba92ae354969",
-			"art": true,
-			"scrim": 0.35,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[160, 102, 440, 131]
-				],
-				"title": [
-					[193, 310, 407, 387]
-				],
-				"subtitle": [
-					[188, 456, 412, 495]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				302,
-				493
-			]
-		},
 		"ar/all-of-grace": {
 			"ground": "887b6863ca34b71f6d5730725854a89f3a32c44af3b485b2b1bfb7ad7df235c2",
 			"style": "revival",
@@ -11053,39 +10954,6 @@
 			"caps": false,
 			"sitemark": null
 		},
-		"coram-deo": {
-			"ground": "8b198f1868779a0625dcbc0ae86f2fc7e27c6f5d3b7e38f0538e66bf2045ceea",
-			"style": "originals",
-			"volume": null,
-			"script": "latin",
-			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
-			"art": true,
-			"scrim": 0.6,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[160, 102, 440, 131]
-				],
-				"title": [
-					[132, 314, 468, 390]
-				],
-				"subtitle": [
-					[99, 448, 501, 476]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				319,
-				476
-			]
-		},
 		"corrie-ten-boom-a-life": {
 			"ground": "c1e02879863a1488f4e32c44279e90a6c4886a8262d287710515164e391ea4a0",
 			"style": "house",
@@ -12190,40 +12058,6 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
-		},
-		"es/after-his-heart": {
-			"ground": "fc930a00579b23f9f5ad0514a3b7c6ccbf5be9065bab137886153c1f298013e4",
-			"style": "originals",
-			"volume": null,
-			"script": "latin",
-			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
-			"art": true,
-			"scrim": 0.35,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[160, 102, 440, 131]
-				],
-				"title": [
-					[124, 281, 476, 357],
-					[135, 347, 465, 423]
-				],
-				"subtitle": [
-					[99, 481, 501, 509]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				286,
-				509
-			]
 		},
 		"es/all-of-grace": {
 			"ground": "4c27f99f956f15bd728a240afab3cfd7f3848f91e5b7d2a67399ffe15db61411",
@@ -20757,39 +20591,6 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
-		"fr/after-his-heart": {
-			"ground": "cf08a5325e1661d710bc4650e43a6463f3f436ec54956f45004db0a7fd1b2b2c",
-			"style": "originals",
-			"volume": null,
-			"script": "latin",
-			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
-			"art": true,
-			"scrim": 0.35,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[160, 102, 440, 131]
-				],
-				"title": [
-					[69, 314, 531, 390]
-				],
-				"subtitle": [
-					[73, 448, 527, 476]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				319,
-				476
-			]
-		},
 		"fr/all-of-grace": {
 			"ground": "1c9bdb35d02ae3c9fa0d528a870e445629a55f39a200014464be0effca918144",
 			"style": "revival",
@@ -21372,39 +21173,6 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
-		},
-		"fr/coram-deo": {
-			"ground": "d30986ce46aef026b10099068a0b183a48cc5e58ccf15555d4cb8bb97ac1f15c",
-			"style": "originals",
-			"volume": null,
-			"script": "latin",
-			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
-			"art": true,
-			"scrim": 0.6,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[160, 102, 440, 131]
-				],
-				"title": [
-					[132, 314, 468, 390]
-				],
-				"subtitle": [
-					[93, 448, 507, 476]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				319,
-				476
-			]
 		},
 		"fr/corrie-ten-boom-a-life-children": {
 			"ground": "17f04d9f903158380192031bc6f28e5c183caaee49a6002a51d1546265f1687c",
@@ -27197,39 +26965,6 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
-		},
-		"hi/after-his-heart": {
-			"ground": "b0f1b83b39058843474301f3301f86b7868b80a12cc2278e22eb2e250200484f",
-			"style": "originals",
-			"volume": null,
-			"script": "devanagari",
-			"fonts": "8e37c1f5d6ffd02796d2e3bbf541e217746169445ab4c2468fa263a04b92a19a",
-			"art": true,
-			"scrim": 0.35,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[160, 102, 440, 131]
-				],
-				"title": [
-					[104, 316, 496, 381]
-				],
-				"subtitle": [
-					[169, 458, 431, 480]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				308,
-				487
-			]
 		},
 		"hi/all-of-grace": {
 			"ground": "2cf71d768a2def471d8797c8a1a4276f259eee0f7f87f1dc44435bfc859defd2",
@@ -35138,42 +34873,6 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
-		"ja/after-his-heart": {
-			"ground": "fb47785259a4d7622b4d9f0d1a6c27f34b0a8b345f7b5c93979c613e31aaedc7",
-			"style": "originals",
-			"volume": null,
-			"script": "japanese",
-			"fonts": "d60138d55564a616644fa58105d586d7f52e036da761618cddb7a3985839be97",
-			"art": true,
-			"scrim": 0.35,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[160, 102, 440, 131]
-				],
-				"title": [
-					[55, 311, 239, 387],
-					[239, 311, 545, 387]
-				],
-				"subtitle": [
-					[112, 456, 200, 484],
-					[200, 456, 245, 484],
-					[245, 456, 488, 484]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				308,
-				487
-			]
-		},
 		"ja/all-of-grace": {
 			"ground": "447da911c2c81ba71321cd2b0bf880c9a7fbc2c809a621a3b8f6b9ca363c3c2c",
 			"style": "revival",
@@ -40422,40 +40121,6 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
-		"ko/after-his-heart": {
-			"ground": "5c75a12ac821ea5731f6d3e9a33b7e7028398a7f313a44a04d3ef55e057c9f1d",
-			"style": "originals",
-			"volume": null,
-			"script": "korean",
-			"fonts": "9b85999087c1cc6a036869374e17f058d561c71c8c4e7f9b89dee772ea137e83",
-			"art": true,
-			"scrim": 0.35,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[160, 102, 440, 131]
-				],
-				"title": [
-					[116, 269, 484, 345],
-					[175, 352, 425, 428]
-				],
-				"subtitle": [
-					[140, 497, 460, 525]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				266,
-				528
-			]
-		},
 		"ko/all-of-grace": {
 			"ground": "7dc8898819e1be2c66a2073e010d487ff2f21bcc6efdcdc00943c511ad12bfd7",
 			"style": "revival",
@@ -45017,41 +44682,6 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
-		},
-		"lg/after-his-heart": {
-			"ground": "3b0b0bae7db3911dcd39828db03a0cb464d3bccf95b2afe7586f551ddf94c879",
-			"style": "originals",
-			"volume": null,
-			"script": "latin",
-			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
-			"art": true,
-			"scrim": 0.35,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[160, 102, 440, 131]
-				],
-				"title": [
-					[108, 247, 492, 323],
-					[164, 314, 436, 390],
-					[171, 380, 429, 456]
-				],
-				"subtitle": [
-					[47, 514, 553, 542]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				252,
-				542
-			]
 		},
 		"lg/all-of-grace": {
 			"ground": "061ef7fbfa3d53136aa192a81e9613154bf540c22db8a65fc6520ee9d4762d07",
@@ -49797,40 +49427,6 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
-		"pt/after-his-heart": {
-			"ground": "d7824a783a7d17d9a1049cdb535e1c52e80e9e1a7ac060cee944af461fa12168",
-			"style": "originals",
-			"volume": null,
-			"script": "latin",
-			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
-			"art": true,
-			"scrim": 0.35,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[160, 102, 440, 131]
-				],
-				"title": [
-					[123, 281, 477, 357],
-					[120, 347, 480, 423]
-				],
-				"subtitle": [
-					[96, 481, 504, 509]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				286,
-				509
-			]
-		},
 		"pt/all-of-grace": {
 			"ground": "21179941fa311850e8b8cf29e4c28f959cb0b3c05ff869161d44a551d263ea4e",
 			"style": "revival",
@@ -50250,39 +49846,6 @@
 			"bar": 0.015,
 			"caps": false,
 			"sitemark": null
-		},
-		"pt/coram-deo": {
-			"ground": "fe4f3109f59c480e16d039442a8884f0cdfbe12094a1ea09f7faf94aafd5cffc",
-			"style": "originals",
-			"volume": null,
-			"script": "latin",
-			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
-			"art": true,
-			"scrim": 0.6,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[160, 102, 440, 131]
-				],
-				"title": [
-					[132, 314, 468, 390]
-				],
-				"subtitle": [
-					[94, 448, 506, 476]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				319,
-				476
-			]
 		},
 		"pt/corrie-ten-boom-a-life-children": {
 			"ground": "271bc831651b08bd2a2a1a8632b932f3b6719c1462c591ce9e5818da30344972",
@@ -55236,39 +54799,6 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
-		"ru/after-his-heart": {
-			"ground": "45a6b80d09640a0231201209aa153a04e7ed124facc3261c1e8cdd4ad1906cb3",
-			"style": "originals",
-			"volume": null,
-			"script": "cyrillic",
-			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
-			"art": true,
-			"scrim": 0.35,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[160, 102, 440, 131]
-				],
-				"title": [
-					[95, 313, 505, 389]
-				],
-				"subtitle": [
-					[114, 449, 486, 477]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				318,
-				477
-			]
-		},
 		"ru/all-of-grace": {
 			"ground": "5ac460bf41b74d6f8491683e10c710c103a10253b25512cfa2768db14e72bcd5",
 			"style": "revival",
@@ -59001,40 +58531,6 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
-		"sw/after-his-heart": {
-			"ground": "c1b6f8523cb9853375f213aad1b80a1360854b107b1eaf5ee0f45019d5f20179",
-			"style": "originals",
-			"volume": null,
-			"script": "latin",
-			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
-			"art": true,
-			"scrim": 0.35,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[160, 102, 440, 131]
-				],
-				"title": [
-					[52, 281, 548, 357],
-					[127, 347, 473, 423]
-				],
-				"subtitle": [
-					[100, 481, 500, 509]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				286,
-				509
-			]
-		},
 		"sw/all-of-grace": {
 			"ground": "50b3863a8086ecc3146d50d119c78a125f34a52703f79f835154b448d9241c76",
 			"style": "revival",
@@ -59427,39 +58923,6 @@
 			"bar": 0.015,
 			"caps": false,
 			"sitemark": null
-		},
-		"sw/coram-deo": {
-			"ground": "072e196d752161d7e38aa8d29652738050000d9387754318b4a1eb42bfe8ff72",
-			"style": "originals",
-			"volume": null,
-			"script": "latin",
-			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
-			"art": true,
-			"scrim": 0.6,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[160, 102, 440, 131]
-				],
-				"title": [
-					[132, 314, 468, 390]
-				],
-				"subtitle": [
-					[95, 448, 505, 476]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				319,
-				476
-			]
 		},
 		"sw/corrie-ten-boom-a-life-children": {
 			"ground": "5306011c27cf4958f956d186192238229527644d4094baf20f0dbedeb58b6e7d",
@@ -68729,40 +68192,6 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
-		"uk/after-his-heart": {
-			"ground": "3ff5c990eeaf0ef4c60fc2c7a13f64aad5fb98eb1b4df5ed7345f53cd1d603fe",
-			"style": "originals",
-			"volume": null,
-			"script": "cyrillic",
-			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
-			"art": true,
-			"scrim": 0.35,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[160, 102, 440, 131]
-				],
-				"title": [
-					[127, 280, 473, 356],
-					[126, 346, 474, 422]
-				],
-				"subtitle": [
-					[120, 482, 480, 510]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				285,
-				510
-			]
-		},
 		"uk/all-of-grace": {
 			"ground": "3a15ea0b0b57f2bf287fd88cf3ee957c5ab60c2f88e9feebf74d62f4eb645517",
 			"style": "revival",
@@ -72531,40 +71960,6 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
-		},
-		"vi/after-his-heart": {
-			"ground": "0cc73f9fa7e54a8ff7042dff78d65ea18911b3560b87027af29ae033b3f99bd9",
-			"style": "originals",
-			"volume": null,
-			"script": "latin",
-			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
-			"art": true,
-			"scrim": 0.35,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[160, 102, 440, 131]
-				],
-				"title": [
-					[67, 299, 533, 375]
-				],
-				"subtitle": [
-					[172, 441, 428, 469],
-					[166, 469, 434, 497]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				298,
-				497
-			]
 		},
 		"vi/all-of-grace": {
 			"ground": "1bf0833cffe0cbd33cca408baad357186151113c2dc3aec0c882ba94b2dda85b",
