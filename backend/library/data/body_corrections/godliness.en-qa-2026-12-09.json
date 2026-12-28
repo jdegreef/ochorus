@@ -1,5 +1,5 @@
 {
- "why": "English clean-up of Booth's Godliness from the defects the ja translators listed in PR #10310, carried into every edition that rendered them: the modern editor's ESV version tags (en ch3/ch4/ch6, fr ch6); grammar slips from the modernised KJV ('now command' -> 'commands', 'shutters up' -> 'shuts up' for 1 John 3:17's 'shutteth', 'dare trusts', 'hatred of, sin', 'holy. we', 'everywhere— now'); Galatians 2:11-15 cited over a quotation that ends at v.14 (13 editions; ru already reads 2:11-14); Matthew 16:26 split mid-quotation across two paragraphs (ch4, all 15 editions); and seven citations printed at the head of the paragraph after the quotation they belong to (ch5 Rom 9:2-3 x2, ch6 Jer 15:10 and Mal 4:1, ch7 Matt 23:31, Gal 6:7, Eph 2:3; all 15 editions).",
+ "why": "English clean-up of Booth's Godliness from the defects the ja translators listed in PR #10310, carried into every edition that rendered them: the modern editor's ESV version tags (en ch3/ch4/ch6, fr ch6); grammar slips from the modernised KJV ('now command' -> 'commands', 'shutters up' -> 'shuts up' for 1 John 3:17's 'shutteth', 'dare trusts', 'hatred of, sin', 'holy. we', 'everywhere— now'); Galatians 2:11-15 cited over a quotation that ends at v.14 (13 editions; ru already reads 2:11-14); Matthew 16:26 split mid-quotation across two paragraphs (ch4, all 15 editions); and seven citations printed at the head of the paragraph after the quotation they belong to (ch5 Rom 9:2-3 x2, ch6 Jer 15:10 and Mal 4:1, ch7 Matt 23:31, Gal 6:7, Eph 2:3; all 15 editions). 2026-12-28: the four English-only word-slip pairs in chapters restored from Booth's 1883 printing (Gutenberg #6669) were retired; the print reads correctly at each site.",
  "replacements": [
   [
    "(ገላትያ 2:11–15",
@@ -82,28 +82,12 @@
    "Luke 9:59 This"
   ],
   [
-   "God “now command all men",
-   "God “now commands all men"
-  ],
-  [
    "hatred of, sin.",
    "hatred of sin."
   ],
   [
-   "everywhere— now!",
-   "everywhere—now!"
-  ],
-  [
    "and shutters up his bowels",
    "and shuts up his bowels"
-  ],
-  [
-   "the person who dare trusts me",
-   "the person who dare trust me"
-  ],
-  [
-   "when it is holy. we cannot",
-   "when it is holy. We cannot"
   ],
   [
    "Galatians 2:11–15",
