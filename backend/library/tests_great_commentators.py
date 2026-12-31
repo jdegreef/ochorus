@@ -3,13 +3,20 @@ data file (`build_great_commentators`)."""
 
 import json
 import re
+from importlib import import_module
 
-from django.test import SimpleTestCase
+from django.apps import apps
+from django.test import SimpleTestCase, TestCase
 
 from .catena import passages
-from .content_fixtures import BOOKS_DIR, SERMONS_DIR, render_rows
 from .contemporize import MODERN_LANGUAGE
-from .management.commands.build_great_commentators import Command, cut_marks
+from .content_fixtures import BOOKS_DIR, SERMONS_DIR, render_rows
+from .management.commands.build_great_commentators import (
+    Command,
+    cut_marks,
+    verse_key_of,
+)
+from .models import Plan, PlanDay
 from .text import text_of
 
 CODE = "JHN"
@@ -44,7 +51,7 @@ class GreatCommentatorsTests(SimpleTestCase):
     def test_every_verse_is_quoted_once_in_order(self):
         for chapter in self.build.data:
             body = self.original[chapter["chapter"] + 1]["fields"]["body_html"]
-            expected = [v for p in chapter["passages"] for v in self.build.verses_of[tuple(map(int, p["start"].split(":")))]]
+            expected = [v for p in chapter["passages"] for v in self.build.verses_of[verse_key_of(p["start"])]]
             blocks = re.findall(r"<blockquote><p>(.*?)</p><p>— John [^<]*</p></blockquote>", body)
             self.assertEqual(
                 words(text_of(" ".join(blocks))),
@@ -57,7 +64,7 @@ class GreatCommentatorsTests(SimpleTestCase):
         for chapter in self.build.data:
             for p in chapter["passages"]:
                 self.assertTrue(p["summary"] and p["excerpts"], p["title"])
-                first, last = (tuple(map(int, p[k].split(":"))) for k in ("start", "end"))
+                first, last = (verse_key_of(p[k]) for k in ("start", "end"))
                 for e in p["excerpts"]:
                     self.assertTrue(first <= tuple(e["to"]) and tuple(e["from"]) <= last, e["source"])
 
@@ -80,3 +87,15 @@ class GreatCommentatorsTests(SimpleTestCase):
     def test_a_cut_sentence_is_marked(self):
         self.assertEqual(cut_marks("for he is good,"), "… for he is good…")
         self.assertEqual(cut_marks("He is good."), "He is good.")
+
+
+class PlanDaysMoveTests(TestCase):
+    def test_a_live_plan_moves_to_the_new_book_day_for_day(self):
+        migration = import_module("library.migrations.0238_john_commentators_plan_days")
+        plan = Plan.objects.create(slug=migration.PLAN, language="en", title="t", description="d")
+        other = Plan.objects.create(slug="another-plan", language="en", title="t", description="d")
+        for p in (plan, other):
+            PlanDay.objects.create(plan=p, day=1, book_slug=migration.CATENA, chapter_order=2)
+        migration.forwards(apps, None)
+        self.assertEqual(plan.days.values_list("book_slug", "chapter_order").get(), (migration.PLAN, 2))
+        self.assertEqual(other.days.get().book_slug, migration.CATENA)

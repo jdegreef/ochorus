@@ -34,11 +34,21 @@ from html import escape
 from django.conf import settings
 from django.core.management.base import CommandError
 
-from library.content_fixtures import AUTHORS_FILE, BOOKS_DIR, SERMONS_DIR, book_sort_order, render_rows
 from library.contemporize import MODERN_LANGUAGE
+from library.content_fixtures import (
+    AUTHORS_FILE,
+    BOOKS_DIR,
+    SERMONS_DIR,
+    book_sort_order,
+    render_rows,
+)
 from library.corrections import settled_chapter_body
 from library.management.commands import build_catena
-from library.management.commands.build_catena import _ELISION, LOGIA, curl_singles, verse_key
+from library.management.commands.build_catena import (
+    _ELISION,
+    LOGIA,
+    curl_singles,
+)
 from library.models import Book
 from library.quote_marks import convert
 from library.sanitize import clean_fragment
@@ -129,8 +139,8 @@ class Command(build_catena.Command):
             out.append(self.text_block(self.code, verses[position:]))
         for d in p["differ"]:
             text = d.get("modern", d["text"]) if modern else d["text"]
-            lead, title = ("A note", d["title"][5:]) if d["title"].startswith("NOTE ") else ("Where they differ", d["title"])
-            out.append(f"<h4>{lead}: {curl(title)}</h4>\n<p>{curl(text)}</p>")
+            lead = d.get("lead", "Where they differ")
+            out.append(f"<h4>{lead}: {curl(d['title'])}</h4>\n<p>{curl(text)}</p>")
         return "\n".join(out)
 
     def ending(self, c: dict, modern: bool) -> str:
