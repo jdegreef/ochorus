@@ -1581,12 +1581,7 @@ BODY_CORRECTIONS: dict[str, dict] = {
             ("<p> ”‘Who, when they were come down", "<p> “‘Who, when they were come down"),
         ],
         # The keyer's end-of-file marker after Torrey's last words.
-        "back_matter": [
-            ("LET US PRAY</p>", "<p>[End of HOW TO PRAY, by R.A.Torrey]</p>"),
-            ("PRIONS</p>", "<p>[End of HOW TO PRAY, by R.A.Torrey]</p>"),  # fr
-            ("OREMOS</p>", "<p>[End of HOW TO PRAY, by R.A.Torrey]</p>"),  # es, pt
-            ("TUOMBE</p>", "<p>[End of HOW TO PRAY, by R.A.Torrey]</p>"),  # sw
-        ],
+        "back_matter": [("LET US PRAY</p>", "<p>[End of HOW TO PRAY, by R.A.Torrey]</p>")],
     },
     "at-the-masters-feet": {
         # CCEL's transcription checked word-for-word against the 1922 Revell
@@ -21291,9 +21286,6 @@ CORRECTIONS.setdefault("sermons-on-several-occasions", {}).setdefault("chapter_t
 BODY_CORRECTIONS["secret-power"]["back_matter"] = [
     ("but in the power of God.”</p>", "<hr/> <p> WORKS BY D. L. MOODY</p>"),
     ("mais sur la puissance de Dieu. »</p>", "<hr/> <p> WORKS BY D. L. MOODY</p>"),  # fr
-    ("mas en poder de Dios».</p>", "<hr/> <p> WORKS BY D. L. MOODY</p>"),  # es
-    ("mas no poder de Deus.”</p>", "<hr/> <p> WORKS BY D. L. MOODY</p>"),  # pt
-    ("bali juu ya nguvu ya Mungu.”</p>", "<hr/> <p> WORKS BY D. L. MOODY</p>"),  # sw
 ]
 # Watson's A Body of Divinity: CCEL's TOC capitalises the small words ("The Being
 # Of God"); the house title case lowers them.
@@ -25161,6 +25153,13 @@ BODY_CORRECTIONS["separation-and-service"]["back_matter"].append(
 BODY_CORRECTIONS["separation-and-service"]["back_matter"].append(
     ("실제로 보여 줍니다.</p> <p>끝</p>", "<p>필사자 주:<br/>"),
 )
+# The closing words of new editions, so the printer's back matter stays cut.
+BODY_CORRECTIONS["how-to-pray"]["back_matter"] += [
+    ("e venha depressa.</p>  <p> OREMOS</p>", "<p>[End of HOW TO PRAY, by R.A.Torrey]</p>"),  # pt
+]
+BODY_CORRECTIONS["secret-power"]["back_matter"] += [
+    ("mas no poder de Deus.”</p>", "<hr/> <p> WORKS BY D. L. MOODY</p>"),  # pt
+]
 BODY_CORRECTIONS["separation-and-service"]["back_matter"].append(
     ("crucificado por nós.</p> <p>FIM.</p>", "<p>Nota do transcritor:<br/>"),
 )
