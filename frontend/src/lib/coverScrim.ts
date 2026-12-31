@@ -81,6 +81,7 @@ export const COVER_SCRIM: Record<string, number> = {
 	'jesus-himself-2': 0.55,
 	'john-hyde-a-life': 0.80,
 	'john-hyde-a-life-children': 0.10,
+	'john-with-the-great-commentators': 0.65,
 	'journal-of-an-expedition-up-the-niger': 0.65,
 	'key-teachings-of-a-b-simpson': 0.40,
 	'key-teachings-of-a-w-tozer': 0.10,

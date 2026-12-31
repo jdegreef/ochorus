@@ -90,6 +90,7 @@ ART_SOURCES: dict[str, str] = {
     "john-hyde-a-life": "met-788905@0.50~0.08",
     "john-ploughmans-pictures": "aic-49651@0.55",
     "john-ploughmans-talk": "aic-4758@0.12",
+    "john-with-the-great-commentators": "cma-95276@0.40",
     "journal-of-an-expedition-up-the-niger": "aic-57191@0.50",
     "knots-untied": "met-436057@0.50",
     "large-catechism": "met-438417@0.40",
