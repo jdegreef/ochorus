@@ -1,0 +1,33 @@
+{
+ "why": "Print and transcription slips in the English found while translating it (December 2026): letter slips, stray commas and marks, and miscited Scripture references whose quoted words fix the right verse. Each pair occurs once. Doubtful readings were left as they stand.",
+ "replacements": [
+  [
+   "Ps. lxxvii. 7 (marg.)",
+   "Ps. xxxvii. 7 (marg.)"
+  ],
+  [
+   "Eph. i. 19; iv. 30",
+   "Eph. i. 14; iv. 30"
+  ],
+  [
+   "the seven times seven as",
+   "the seventy times seven as"
+  ],
+  [
+   "this grace has been granted",
+   "this grace have been granted"
+  ],
+  [
+   "There is no path to true life",
+   "There is no other path to true life"
+  ],
+  [
+   "as in deed the work",
+   "as indeed the work"
+  ],
+  [
+   "bring forth more fruit.’*</p>",
+   "bring forth more fruit.’</p>"
+  ]
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "why": "Print and transcription slips in the English found while translating it (December 2026): letter slips, stray commas and marks, and miscited Scripture references whose quoted words fix the right verse. Each pair occurs once. Doubtful readings were left as they stand.",
+ "replacements": [
+  [
+   "Job xviii. 13, 14.\" He is",
+   "Job xxiii. 13, 14.\" He is"
+  ],
+  [
+   "their mouth hath come wherein",
+   "their month hath come wherein"
+  ],
+  [
+   "turned so white unlike",
+   "turned so quite unlike"
+  ],
+  [
+   "Luke xvi. 26; yet there",
+   "Luke xiv. 26; yet there"
+  ],
+  [
+   "Psal. cxxxix. 1 — 3",
+   "Psal. cxxix. 1 — 3"
+  ],
+  [
+   "Isa. xliv. 6. The mighty",
+   "Isa. lxiv. 6. The mighty"
+  ],
+  [
+   "Psal. xlvi. 5. \"Thine arrows",
+   "Psal. xlv. 5. \"Thine arrows"
+  ],
+  [
+   "Ans. That it is wrong too:",
+   "Ans. That is wrong too:"
+  ],
+  [
+   "If he can believe a kind",
+   "If ye can believe a kind"
+  ],
+  [
+   "Psal. xxxvii. 25, 36.",
+   "Psal. xxxvii. 35, 36."
+  ],
+  [
+   "Psal. xxxviii. 15, others",
+   "Psal. lxxxviii. 15, others"
+  ]
+ ]
+}

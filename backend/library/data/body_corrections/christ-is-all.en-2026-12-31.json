@@ -1,0 +1,13 @@
+{
+ "why": "Print and transcription slips in the English found while translating it (December 2026): letter slips, stray commas and marks, and miscited Scripture references whose quoted words fix the right verse. Each pair occurs once. Doubtful readings were left as they stand.",
+ "replacements": [
+  [
+   "(Rev. vii. 13.) Blessed",
+   "(Rev. vii. 15.) Blessed"
+  ],
+  [
+   "the mainspringboth ofdoctrinal",
+   "the mainspring both of doctrinal"
+  ]
+ ]
+}
