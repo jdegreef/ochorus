@@ -1,0 +1,79 @@
+{
+ "kind": "sermon",
+ "slug": "the-parable-of-the-prodigal-son",
+ "language": "hi",
+ "job_issue": 13017,
+ "note": [
+  "Scripture: Indian Revised Version (IRV Hindi, irvhin, CC BY-SA 4.0), copied from the text and checked by script; adapted or paraphrased verses are self_rendered."
+ ],
+ "references": [
+  {
+   "reference": "Luke 15:1-2",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 8
+  },
+  {
+   "reference": "Luke 15:1",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 8
+  },
+  {
+   "reference": "Luke 15:17",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 26
+  },
+  {
+   "reference": "Luke 15:16",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 29
+  },
+  {
+   "reference": "Luke 15:16",
+   "status": "self_rendered",
+   "block_index": 31
+  },
+  {
+   "reference": "Luke 15:12",
+   "status": "self_rendered",
+   "block_index": 0
+  },
+  {
+   "reference": "Luke 15:19",
+   "status": "self_rendered",
+   "block_index": 34
+  },
+  {
+   "reference": "John 3:16",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 48
+  },
+  {
+   "reference": "Galatians 3:13",
+   "status": "self_rendered",
+   "block_index": 52
+  },
+  {
+   "reference": "Luke 15:27",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 55
+  },
+  {
+   "reference": "Luke 15:20",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 55
+  },
+  {
+   "reference": "Luke 15:30",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 56
+  }
+ ]
+}
