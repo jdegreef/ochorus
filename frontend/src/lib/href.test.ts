@@ -70,7 +70,9 @@ describe('withTrailingSlash', () => {
 		expect(withTrailingSlash('/series/the-school-of-prayer')).toBe('/series/the-school-of-prayer/');
 		expect(withTrailingSlash('/es/series/x')).toBe('/es/series/x/');
 		expect(withTrailingSlash('/biographies/era/reformation')).toBe('/biographies/era/reformation/');
-		expect(withTrailingSlash('/quotes/charles-spurgeon/prayer')).toBe('/quotes/charles-spurgeon/prayer/');
+		expect(withTrailingSlash('/quotes/charles-spurgeon/prayer')).toBe(
+			'/quotes/charles-spurgeon/prayer/'
+		);
 		expect(withTrailingSlash('/scripture/john/3/16')).toBe('/scripture/john/3/16/');
 		expect(withTrailingSlash('/articles')).toBe('/articles/');
 		expect(withTrailingSlash('/biographies/era')).toBe('/biographies/era');
@@ -89,13 +91,16 @@ describe('withTrailingSlash', () => {
  * Skipped when there is no build/ — `npm run test` is run without one locally.
  */
 import { locales } from '#lib/paraglide/runtime.js';
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync } from 'node:fs';
+import { readFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 
 // Resolve from the working directory (vitest runs with cwd = frontend/, as CI
 // does) rather than import.meta.url, which vitest rewrites during transform —
 // that silently made this guard skip, which is worse than not having it.
-const BUILD = [resolve(process.cwd(), 'build'), resolve(process.cwd(), 'frontend/build')].find(existsSync) ?? '';
+const BUILD =
+	[resolve(process.cwd(), 'build'), resolve(process.cwd(), 'frontend/build')].find(existsSync) ??
+	'';
 // Locales are DERIVED, never hardcoded. This listed es|sw|lg, and when
 // Portuguese was wired in as a fifth locale the guard silently stopped covering
 // /pt/ — a guard that quietly narrows is the very failure this change exists to
@@ -151,14 +156,23 @@ describe.skipIf(!BUILD)('built output', () => {
 	// checkout or a CI runner is the cold case, every time.
 	//
 	// Unlike every other test here this one's cost scales with the LIBRARY (one
-	// page per work per locale), so it also gets slower as the project succeeds,
-	// while competing for disk with 40 other test files in parallel. 30s is well
-	// clear of the cold measurement and still fails loudly on a genuine hang.
-	it('contains no bare (non-slash) detail-route links', { timeout: 30_000 }, () => {
+	// page per work per locale), so it also gets slower as the project succeeds.
+	// By the end of 2026 CI runners took 14 to 30s reading one file at a time,
+	// and the old 30s limit failed two unrelated content PRs in one day. The
+	// files are now read a batch at a time, so a cold disk works in parallel,
+	// and the limit still fails loudly on a genuine hang.
+	it('contains no bare (non-slash) detail-route links', { timeout: 120_000 }, async () => {
 		const offenders: string[] = [];
-		for (const f of htmlFiles(BUILD)) {
-			const hits = readFileSync(f, 'utf8').match(BARE_DETAIL);
-			if (hits) offenders.push(`${f.replace(BUILD, '')}: ${[...new Set(hits)].join(', ')}`);
+		const files = htmlFiles(BUILD);
+		const BATCH = 64;
+		for (let i = 0; i < files.length; i += BATCH) {
+			const batch = files.slice(i, i + BATCH);
+			const pages = await Promise.all(batch.map((f) => readFile(f, 'utf8')));
+			pages.forEach((html, j) => {
+				const hits = html.match(BARE_DETAIL);
+				if (hits)
+					offenders.push(`${batch[j].replace(BUILD, '')}: ${[...new Set(hits)].join(', ')}`);
+			});
 		}
 		expect(offenders).toEqual([]);
 	});
