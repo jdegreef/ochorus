@@ -102,7 +102,7 @@
   "clement-of-alexandria": {"es": ["Clemente de Alejandría"], "fr": ["Clément d'Alexandrie"], "pt": ["Clemente de Alexandria"]},
   "clement-of-rome": {
     "am": ["የሮሙ ቀሌምንጦስ"], "ar": ["إكليمندس الروماني"], "es": ["Clemente de Roma"],
-    "fr": ["Clément de Rome"], "hi": ["रोम के क्लेमेंट"], "ja": ["ローマのクレメンス"], "ko": ["로마의 클레멘스"],
+    "fa": ["کلمنت رومی"], "fr": ["Clément de Rome"], "hi": ["रोम के क्लेमेंट"], "ja": ["ローマのクレメンス"], "ko": ["로마의 클레멘스"],
     "pt": ["Clemente de Roma"], "ru": ["Климент Римский"], "uk": ["Климент Римський"], "zh": ["革利免"]
   },
   "corrie-ten-boom": {
@@ -199,6 +199,7 @@
   },
   "jeanne-guyon": {
     "am": ["ዣን ጉዮን"], "ar": ["جان غويون", "مدام غويون"],
+    "fa": ["ژان گیون", "مادام گیون"],
     "fr": ["Jeanne-Marie Guyon", "Madame Guyon"], "hi": ["जीन गीयों", "मैडम गीयों"],
     "ja": ["ジャンヌ・ギュイヨン"], "ko": ["잔 귀용", "귀용 부인"], "ru": ["Жанна Гийон"],
     "uk": ["Жанна Гюйон", "мадам Гюйон"], "zh": ["盖恩夫人"]
