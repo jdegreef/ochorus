@@ -41,9 +41,11 @@ import { LIVE_LOCALES } from '#lib/live-locales.generated.ts';
  * ~650 machine-translated URLs to the sitemap. Held here they stay fully
  * readable and listed in the footer (#lib/footerLocales), but leave the sitemap and
  * hreflang and prerender with `noindex, follow` (markUnadvertisedNoindex).
+ * Indonesian is listed before it goes live, so that pressing "Go live" opens it
+ * to readers without adding its pages to search (James, 2027-01-01).
  * Empty this list to put them back; review at the end-of-January checkpoint.
  */
-export const SEARCH_HOLD_LOCALES: readonly string[] = ['fa', 'tl'];
+export const SEARCH_HOLD_LOCALES: readonly string[] = ['fa', 'id', 'tl'];
 
 export const ADVERTISED_LOCALES: readonly (typeof LIVE_LOCALES)[number][] = LIVE_LOCALES.filter(
 	(l) => !SEARCH_HOLD_LOCALES.includes(l)
