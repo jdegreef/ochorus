@@ -215,5 +215,12 @@
     "note": [
       "Persian Bible reading plan (Open Word Bible, build_owb_book --language fa, malachi.fa, 2026-12-17). No Scripture quoted. AI-written."
     ]
+  },
+  "deeper-life-in-christ": {
+    "title": "زندگی ژرف‌تر: مسیح در شما",
+    "description": "نه کوشش بیشتر، بلکه یک شخص: راز زندگی ژرف‌تر خود مسیح است که در درون زندگی می‌کند. اندرو موری با شگفتی خود عیسی آغاز می‌کند، سپس زندگی سکونت استاد در درون را می‌گشاید، و هادسون تیلور در آرامی اتحاد و مشارکت با محبوب به پایان می‌رساند.",
+    "note": [
+      "Ships with book:the-masters-indwelling -> fa, which completes this plan's three source books in fa. The card's motifs echo the three fa titles (خود عیسی، سکونت استاد، اتحاد و مشارکت). AI-written."
+    ]
   }
 }
