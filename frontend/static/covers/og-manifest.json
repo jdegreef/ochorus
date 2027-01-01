@@ -17854,6 +17854,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/daughters-of-the-king-1": {
+			"ground": "68698bc0bb0ba5761a49dc0c9cfa0c55265442b3aa6afa3619b7f9ed384b353b",
+			"style": "young",
+			"volume": "۱",
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/deuteronomy": {
 			"ground": "9e25f96a2ba046ed0db2656e0e3083682e5389f4c1919033a08c86c359a98c0b",
 			"style": "devotional",
