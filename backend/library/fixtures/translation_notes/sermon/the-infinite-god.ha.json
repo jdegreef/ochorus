@@ -1,0 +1,48 @@
+{
+ "kind": "sermon",
+ "slug": "the-infinite-god",
+ "language": "ha",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Psalms 147:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Isaiah 40:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "1 Corinthians 2:9-11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "John 17:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Jeremiah 31:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Romans 5:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Matthew 11:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Matthew 6:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  }
+ ]
+}
