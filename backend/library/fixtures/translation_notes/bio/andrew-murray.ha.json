@@ -1,0 +1,13 @@
+{
+ "kind": "bio",
+ "slug": "andrew-murray",
+ "language": "ha",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Luke 11:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  }
+ ]
+}

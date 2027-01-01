@@ -1,0 +1,18 @@
+{
+ "kind": "bio",
+ "slug": "augustine-of-hippo",
+ "language": "ha",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Romans 13:13-14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Romans 14:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  }
+ ]
+}

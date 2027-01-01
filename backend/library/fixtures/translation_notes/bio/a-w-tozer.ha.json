@@ -1,0 +1,13 @@
+{
+ "kind": "bio",
+ "slug": "a-w-tozer",
+ "language": "ha",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Luke 18:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  }
+ ]
+}

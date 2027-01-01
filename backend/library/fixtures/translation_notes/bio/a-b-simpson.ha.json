@@ -1,0 +1,13 @@
+{
+ "kind": "bio",
+ "slug": "a-b-simpson",
+ "language": "ha",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Matthew 28:18-19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  }
+ ]
+}
