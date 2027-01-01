@@ -1,0 +1,17 @@
+{
+ "kind": "bio",
+ "slug": "john-wesley",
+ "language": "ha",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Zechariah 3:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Romans 8:31",
+   "status": "self_rendered"
+  }
+ ]
+}
