@@ -152,6 +152,14 @@ def crop_recipe(art: Artwork) -> str:
 # now refuses an entry that disagrees with the live record, on every run.
 
 CURATED: dict[str, Artwork] = {
+    "john-with-the-great-commentators": Artwork(
+        "cma", 95276, "Charles François Daubigny", "The Hillsides of Méry-sur-Oise, Opposite Auvers", "1873",
+        "The whole Gospel of John with twenty-three of its teachers. A fisherman's "
+        "boat by the bank, dark trees, and a pale, warm light over still water: "
+        "John opens with a light that shines in the darkness, and closes beside "
+        "the lake with a boat, a fire and breakfast.",
+        focus=0.4,
+    ),
     # Three Ochorus Originals that wore a drawn night scene (a dark blue sky,
     # one warm light) beside shelf neighbours that are all museum landscapes;
     # the founder asked for them to look like the others (2026-12-27). The

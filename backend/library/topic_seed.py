@@ -494,6 +494,7 @@ TOPICS = [
             "catena-aurea-john",
             "catena-on-matthew",
             "catena-on-john",
+            "john-with-the-great-commentators",
             "catena-on-romans",
             "catena-on-the-psalms",
         ],

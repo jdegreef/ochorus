@@ -1,0 +1,65 @@
+{
+ "slug": "john-with-the-great-commentators",
+ "title": "John with the Great Commentators",
+ "subtitle": "The whole Gospel, passage by passage, with the best of twenty-three teachers",
+ "cover_color": "#3b4a3a",
+ "cover_url": "/covers/art/john-with-the-great-commentators.jpg",
+ "created": "2026-12-31T00:00:00Z",
+ "description": "Read the whole Gospel of John with some of the finest Bible teachers of the last sixteen centuries sitting beside you. Every passage opens with a few plain words on what is happening. Then comes the Gospel itself, in the Open Word Bible, and after it a handful of short comments: Augustine, Chrysostom, Calvin, Matthew Henry, Wesley, J. C. Ryle, Spurgeon, Maclaren and others, chosen for what they see and for how well they say it. Where they disagree, the book says so fairly. Each chapter ends with one thing to take to heart, a question to think over, and a prayer from the Church’s own store. The commentators can be read in their original words or in today’s English.",
+ "description_modern": "The Modern English edition of John with the Great Commentators. The whole Gospel of John is here in the Open Word Bible, passage by passage, with short comments from twenty-three teachers of the Church, from Augustine and Chrysostom to Spurgeon and Maclaren. In this edition Ochorus has put their comments and prayers into today’s English. The original wording is always one tap away.",
+ "voices": [
+  {"id": "chrysostom", "name": "John Chrysostom", "place": "preaching in Antioch, about 390", "date": "about 390"},
+  {"id": "augustine", "name": "Augustine", "place": "Hippo, North Africa, early 400s", "date": "early 400s"},
+  {"id": "cyril", "name": "Cyril of Alexandria", "place": "Alexandria, Egypt, early 400s", "date": "early 400s"},
+  {"id": "luther", "name": "Martin Luther", "place": "Wittenberg, Germany, 1520s", "date": "1520s"},
+  {"id": "calvin", "name": "John Calvin", "place": "Geneva, 1553", "date": "1553"},
+  {"id": "lapide", "name": "Cornelius a Lapide", "place": "Jesuit scholar, Louvain and Rome, early 1600s", "date": "early 1600s"},
+  {"id": "henry", "name": "Matthew Henry", "place": "minister at Chester, England, early 1700s", "date": "early 1700s"},
+  {"id": "whitefield", "name": "George Whitefield", "place": "travelling preacher, England and America, 1700s", "date": "1700s"},
+  {"id": "wesley", "name": "John Wesley", "place": "England, 1755", "date": "1755"},
+  {"id": "evans", "name": "Christmas Evans", "place": "Wales, early 1800s", "date": "early 1800s"},
+  {"id": "newman", "name": "John Henry Newman", "place": "Oxford, 1830s", "date": "1830s"},
+  {"id": "mcheyne", "name": "Robert Murray M’Cheyne", "place": "Dundee, Scotland, about 1840", "date": "about 1840"},
+  {"id": "robertson", "name": "F. W. Robertson", "place": "Brighton, England, about 1850", "date": "about 1850"},
+  {"id": "bonar", "name": "Horatius Bonar", "place": "Scotland, 1800s", "date": "1800s"},
+  {"id": "ryle", "name": "J. C. Ryle", "place": "Suffolk, England, 1860s and 1870s", "date": "1860s and 1870s"},
+  {"id": "spurgeon", "name": "Charles Spurgeon", "place": "London, 1800s", "date": "1800s"},
+  {"id": "westcott", "name": "B. F. Westcott", "place": "Cambridge, about 1880", "date": "about 1880"},
+  {"id": "moody", "name": "D. L. Moody", "place": "American evangelist, late 1800s", "date": "late 1800s"},
+  {"id": "taylor", "name": "Hudson Taylor", "place": "missionary to China, late 1800s", "date": "late 1800s"},
+  {"id": "drummond", "name": "Henry Drummond", "place": "Scotland, late 1800s", "date": "late 1800s"},
+  {"id": "maclaren", "name": "Alexander Maclaren", "place": "Manchester, late 1800s", "date": "late 1800s"},
+  {"id": "meyer", "name": "F. B. Meyer", "place": "London, about 1900", "date": "about 1900"},
+  {"id": "morgan", "name": "G. Campbell Morgan", "place": "London, about 1900", "date": "about 1900"}
+ ],
+ "qa": [
+  {
+   "question": "What is John with the Great Commentators?",
+   "answer": "It is the whole Gospel of John with short comments from twenty-three Christian teachers, from Augustine and John Chrysostom around the year 400 to F. B. Meyer around 1900. Each passage opens with a plain summary, then gives the Gospel text, then lets the commentators speak. The comments were chosen and arranged, and the summaries written, for this book."
+  },
+  {
+   "question": "Which commentators are in this book?",
+   "answer": "The voices you will meet most are Matthew Henry, J. C. Ryle, John Calvin, Augustine, John Wesley, John Chrysostom, Alexander Maclaren and F. B. Meyer. Cornelius a Lapide, B. F. Westcott and Cyril of Alexandria speak where they see something others miss, and preachers such as Charles Spurgeon, D. L. Moody, Hudson Taylor and Christmas Evans join in from their sermons."
+  },
+  {
+   "question": "Can I read the commentators in modern English?",
+   "answer": "Yes. The book comes in two editions. The original edition gives every comment in the words of its published English edition. The Modern English edition puts the same comments into today’s English, paragraph for paragraph. A button at the top of the page switches between them."
+  },
+  {
+   "question": "Which Bible translation does the book use?",
+   "answer": "The Gospel text is the Open Word Bible, English, Balanced level, a new translation dedicated to the public domain. When the older writers quote Scripture themselves, they use the wording of their own day."
+  },
+  {
+   "question": "How is this different from A Catena on John?",
+   "answer": "A Catena on John gives fuller extracts from eleven commentators, in their original words, and suits slow study. John with the Great Commentators is shorter and simpler. The comments are only a few sentences long, there is a summary for every passage, and each chapter ends with a question and a prayer."
+  },
+  {
+   "question": "Do the commentators always agree?",
+   "answer": "No. They include Church Fathers, a Catholic scholar, Reformed, Lutheran, Anglican, Methodist, Baptist and Presbyterian teachers. Where they differ on something that matters, such as baptism, the Lord’s Supper or God’s choosing, a short note sets out each view fairly and leaves you to think it through."
+  },
+  {
+   "question": "How long does it take to read?",
+   "answer": "A chapter a day takes three weeks, and there is a free reading plan that follows the book. You can also take one passage at a time. There are eighty-six of them, which makes about three months of daily reading."
+  }
+ ]
+}

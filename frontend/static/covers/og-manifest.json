@@ -38484,6 +38484,42 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"john-with-the-great-commentators": {
+			"ground": "177ee41ab21c336ffa4c8e3026021f715b3322d3796d4681ec6fc949bf5cc82b",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[150, 233, 450, 309],
+					[160, 300, 440, 376],
+					[72, 366, 528, 442]
+				],
+				"subtitle": [
+					[99, 500, 501, 528],
+					[102, 528, 498, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
+		},
 		"jonah": {
 			"ground": "ff6e91b42ccdbec21aabee5e763aa781f01bd12f0ed9c206174b3fe5e2e59add",
 			"style": "devotional",
