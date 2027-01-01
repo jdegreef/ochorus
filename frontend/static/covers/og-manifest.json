@@ -18601,6 +18601,41 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/key-teachings-of-gareth-evans": {
+			"ground": "ccb43a9a237efb62448c99c0938a3c7126f0b407d8acbf9f62842ae5a6c8c1b7",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[59, 180, 541, 243]
+				],
+				"subtitle": [
+					[116, 311, 333, 350],
+					[333, 311, 408, 350],
+					[408, 311, 484, 350]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				347
+			]
+		},
 		"fa/lamentations": {
 			"ground": "5cbc5147ec278ebdd2633ee009a4100f36dbf8bdf2877ed85a5c3e344f315fa9",
 			"style": "devotional",
@@ -19500,6 +19535,21 @@
 				484
 			]
 		},
+		"fa/the-fourfold-gospel": {
+			"ground": "569993d23d146e4ef88dfa3c53e4ccb934e8e4bdb14ce2c21245f7778d836149",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/the-god-of-all-comfort": {
 			"ground": "60c0cd82298088e0c2b88c57d87843cb64d73fc65254bf7627d5ebb9d98c4986",
 			"style": "devotional",
@@ -19576,6 +19626,22 @@
 			"layout": "wash/sage",
 			"bar": 0,
 			"caps": false,
+			"sitemark": null
+		},
+		"fa/the-key-in-my-hand": {
+			"ground": "41054aa6c5af211803035badf003df769aa75dcb404c50228e449dc413a865ec",
+			"style": "lettered",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"matte": true,
 			"sitemark": null
 		},
 		"fa/the-life-of-trust-children": {
