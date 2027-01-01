@@ -1,0 +1,128 @@
+{
+ "kind": "sermon",
+ "slug": "a-ribband-of-blue",
+ "language": "hi",
+ "job_issue": 13006,
+ "note": [
+  "Scripture: Indian Revised Version (IRV Hindi, irvhin, CC BY-SA 4.0), copied from the text and checked by script; adapted or paraphrased verses are self_rendered."
+ ],
+ "references": [
+  {
+   "reference": "Numbers 15",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 22:42",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 1
+  },
+  {
+   "reference": "Numbers 15:17-21",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Numbers 15:22-29",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Numbers 15:30",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Numbers 15:31",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 5
+  },
+  {
+   "reference": "1 John 1:9",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 6
+  },
+  {
+   "reference": "1 John 1:7",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 6
+  },
+  {
+   "reference": "1 John 1:7",
+   "status": "self_rendered",
+   "block_index": 6
+  },
+  {
+   "reference": "Ephesians 4:30",
+   "status": "self_rendered",
+   "block_index": 7
+  },
+  {
+   "reference": "Acts 7:51",
+   "status": "self_rendered",
+   "block_index": 7
+  },
+  {
+   "reference": "1 Thessalonians 5:19",
+   "status": "self_rendered",
+   "block_index": 7
+  },
+  {
+   "reference": "Numbers 15:32-36",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Exodus 16:22-24",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Numbers 15:38-41",
+   "status": "self_rendered",
+   "block_index": 11
+  },
+  {
+   "reference": "Exodus 34:29-30",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Ephesians 5:1",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 13
+  },
+  {
+   "reference": "Ephesians 5:2",
+   "status": "self_rendered",
+   "block_index": 13
+  },
+  {
+   "reference": "Matthew 5:48",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 13
+  },
+  {
+   "reference": "Matthew 5:13-14",
+   "status": "self_rendered",
+   "block_index": 14
+  },
+  {
+   "reference": "Matthew 5:19",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 5:37",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 5:44",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Numbers 15:40",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 11
+  }
+ ]
+}
