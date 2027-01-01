@@ -1059,6 +1059,19 @@
   "series": [
    "key-teachings"
   ],
+  "language": "fa",
+  "title": "آموزه‌های کلیدی",
+  "description": "راهنماهایی کوتاه و امین از Ochorus به قلب تعلیم یک نویسندهٔ کلاسیک — هر فصل با پرسش‌ها و دعایی پایان می‌یابد و خواننده را به کتاب‌های خود نویسنده رهنمون می‌شود.",
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "key-teachings"
+  ],
   "language": "fr",
   "title": "Les enseignements clés",
   "description": "De courts guides fidèles, écrits par Ochorus, au cœur de l’enseignement d’un auteur classique — chaque chapitre s’achève par des questions et une prière, et renvoie le lecteur aux livres de l’auteur lui-même.",

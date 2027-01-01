@@ -18601,6 +18601,41 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/key-teachings-of-gareth-evans": {
+			"ground": "4bf2608d54a56594111260836e74f0b42aa9b8aadd71401282e8de3baaa3e7b5",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[256, 105, 344, 134]
+				],
+				"title": [
+					[59, 192, 541, 255]
+				],
+				"subtitle": [
+					[116, 323, 333, 362],
+					[333, 323, 408, 362],
+					[408, 323, 484, 362]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				185,
+				359
+			]
+		},
 		"fa/lamentations": {
 			"ground": "5cbc5147ec278ebdd2633ee009a4100f36dbf8bdf2877ed85a5c3e344f315fa9",
 			"style": "devotional",
