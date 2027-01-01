@@ -19369,6 +19369,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fa/prayer-and-praying-men": {
+			"ground": "8cb2b094586edef665b44fd08ed3d6e5ed7c3b93d9d689cddd99ea54d9033983",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/prayer-the-pulse-of-life": {
 			"ground": "7194853a3992b6acc3480bb933e2a6f8be0bd242f5f6b721f371ce8da32bc032",
 			"style": "house",
