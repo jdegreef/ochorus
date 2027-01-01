@@ -20,7 +20,8 @@
     "id",
     "fa",
     "tl",
-    "ha"
+    "ha",
+    "ur"
   ],
   "modules": [
     "./local-plugins/plugin-message-format.js"
