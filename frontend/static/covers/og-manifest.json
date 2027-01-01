@@ -19056,6 +19056,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/ministry-of-intercession": {
+			"ground": "3e6e7e5a6366f13f2b75adce6f12c1ae971f33ca6f2db4074a362d98fe0f7a53",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/mortification-of-sin": {
 			"ground": "539ad0485ad28ff7c25bbd8eed7a29c32888a9ee3ff8bde7060e235553dba4f9",
 			"style": "press",
