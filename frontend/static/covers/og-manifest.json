@@ -11892,6 +11892,21 @@
 				500
 			]
 		},
+		"es/abide-in-christ": {
+			"ground": "d47f8418c2cfa49ac84f07a11a7e20ad5bcb0c4428de24bf538f5592343f45f4",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"es/absolute-surrender": {
 			"ground": "f13df3518a6dbf80aec789a4cc3a4617e7d40b704b6ce274f7bf068edf24a300",
 			"style": "devotional",
@@ -13425,6 +13440,21 @@
 			"medallion": null,
 			"layout": "diagonal/ochre",
 			"bar": 0.055,
+			"caps": false,
+			"sitemark": null
+		},
+		"es/how-to-pray": {
+			"ground": "492fe9edda6491d50f1c29e23bbfcacd46349c8bc0305b37b09cca02dde8ddb4",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
@@ -15642,6 +15672,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"es/secret-power": {
+			"ground": "e4139deb5369518e2d1d9ebeaa87a39f47fba72ee2ccb52e957cb7eae2b17e7b",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/ochre",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
+		},
 		"es/selected-sermons-edwards": {
 			"ground": "e1ba0ae042b70a3a531992afea4f192df2c1357c74508570174e16747a015def",
 			"style": "enlightenment",
@@ -16102,6 +16147,77 @@
 			"middle": [
 				259,
 				536
+			]
+		},
+		"es/the-crook-in-the-lot": {
+			"ground": "d167e1bb65017712b9c4ca817cac82e823f19c8428ce2e62b34b08f115c48837",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[
+						152,
+						102,
+						448,
+						131
+					]
+				],
+				"title": [
+					[
+						138,
+						286,
+						462,
+						359
+					],
+					[
+						137,
+						346,
+						463,
+						419
+					]
+				],
+				"subtitle": [
+					[
+						119,
+						471,
+						481,
+						492
+					],
+					[
+						117,
+						492,
+						483,
+						513
+					],
+					[
+						119,
+						513,
+						481,
+						534
+					]
+				],
+				"mark": [
+					[
+						232,
+						664,
+						368,
+						746
+					]
+				]
+			},
+			"middle": [
+				260,
+				534
 			]
 		},
 		"es/the-fire-on-the-altar": {

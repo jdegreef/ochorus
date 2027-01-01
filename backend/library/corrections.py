@@ -21287,6 +21287,13 @@ BODY_CORRECTIONS["secret-power"]["back_matter"] = [
     ("but in the power of God.”</p>", "<hr/> <p> WORKS BY D. L. MOODY</p>"),
     ("mais sur la puissance de Dieu. »</p>", "<hr/> <p> WORKS BY D. L. MOODY</p>"),  # fr
 ]
+# The closing words of new editions, so the printer's back matter stays cut.
+BODY_CORRECTIONS["how-to-pray"]["back_matter"] += [
+    ("y que venga pronto.</p>  <p> OREMOS</p>", "<p>[End of HOW TO PRAY, by R.A.Torrey]</p>"),  # es
+]
+BODY_CORRECTIONS["secret-power"]["back_matter"] += [
+    ("mas en poder de Dios».</p>", "<hr/> <p> WORKS BY D. L. MOODY</p>"),  # es
+]
 # Watson's A Body of Divinity: CCEL's TOC capitalises the small words ("The Being
 # Of God"); the house title case lowers them.
 CORRECTIONS["a-body-of-divinity"] = {"chapter_titles": {
