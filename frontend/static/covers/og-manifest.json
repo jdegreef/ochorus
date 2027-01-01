@@ -20264,6 +20264,36 @@
 				493
 			]
 		},
+		"fa/the-unselfishness-of-god": {
+			"ground": "640e8456fa08ca54f0a8084884083d649baf4b9b01fcf78580f0f303935440dd",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[231, 105, 369, 134]
+				],
+				"title": [
+					[63, 321, 537, 425]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				314,
+				493
+			]
+		},
 		"fa/the-way-to-god": {
 			"ground": "130683194e6dee58879cd75fa7c600bd61692c3ba16b2a37135831801bdcd308",
 			"style": "revival",
