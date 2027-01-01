@@ -1,0 +1,22 @@
+{
+ "kind": "bio",
+ "slug": "hannah-whitall-smith",
+ "language": "ha",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "John 16:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Galatians 2:20",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 16:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  }
+ ]
+}

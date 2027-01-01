@@ -1,0 +1,13 @@
+{
+ "kind": "bio",
+ "slug": "george-muller",
+ "language": "ha",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Psalms 119:68",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  }
+ ]
+}
