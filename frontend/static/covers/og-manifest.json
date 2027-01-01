@@ -1211,6 +1211,21 @@
 				547
 			]
 		},
+		"am/abide-in-christ": {
+			"ground": "8067af2b1ca00a662d2d15a4a67940c34a24b2034667fc9470827944ac10813b",
+			"style": "devotional",
+			"volume": null,
+			"script": "ethiopic",
+			"fonts": "df0e0bee0b8697755ef7ce127c99a66ae32622fb41428ae2ccba5a11d2fd6965",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"am/absolute-surrender": {
 			"ground": "de56955b8570e31c2e4da9e1372ca8503953339e847c34a9fb4c31e0904b6699",
 			"style": "devotional",
@@ -22639,6 +22654,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fr/how-to-pray": {
+			"ground": "9f92231ce659dadfa1cd4583723b7ed83497aa9d86f5e7eea22444ab9a9e7ac3",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fr/how-to-succeed-in-the-christian-life": {
 			"ground": "9e1741643b6b8e31067b45872fe42f8d2bcb23aac14cdfa1933bb5cdbefd691e",
 			"style": "revival",
@@ -25485,6 +25515,77 @@
 			"middle": [
 				295,
 				500
+			]
+		},
+		"fr/the-crook-in-the-lot": {
+			"ground": "fbbf6fef8ba08df048b0f1b462c81ecda0419df3dc553f47ece534639eec0547",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[
+						152,
+						102,
+						448,
+						131
+					]
+				],
+				"title": [
+					[
+						179,
+						286,
+						421,
+						359
+					],
+					[
+						123,
+						346,
+						477,
+						419
+					]
+				],
+				"subtitle": [
+					[
+						103,
+						471,
+						497,
+						492
+					],
+					[
+						135,
+						492,
+						465,
+						513
+					],
+					[
+						120,
+						513,
+						480,
+						534
+					]
+				],
+				"mark": [
+					[
+						232,
+						664,
+						368,
+						746
+					]
+				]
+			},
+			"middle": [
+				260,
+				534
 			]
 		},
 		"fr/the-fire-on-the-altar": {
@@ -58875,6 +58976,21 @@
 				500
 			]
 		},
+		"sw/abide-in-christ": {
+			"ground": "c169530be0b5335221e4d52ffdc1dc32dd1e9e7ce6cf9064d3cf269e6d8dfbf7",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"sw/absolute-surrender": {
 			"ground": "16a5c3ba386c02cdea3122b541a663237428273dfa88eb02ec5a007988d97c8f",
 			"style": "devotional",
@@ -60127,6 +60243,21 @@
 			"medallion": null,
 			"layout": "diagonal/ochre",
 			"bar": 0.055,
+			"caps": false,
+			"sitemark": null
+		},
+		"sw/how-to-pray": {
+			"ground": "f030b6a618f4c8251367174e943bc581715319bc2618334c1db75529e05c376a",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
@@ -61928,6 +62059,21 @@
 			"medallion": null,
 			"layout": "wash/sage",
 			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
+		"sw/secret-power": {
+			"ground": "37a4c157561c1c878407cf76ea122807d90516e96510eaa3518163d2ff01309c",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/ochre",
+			"bar": 0.03,
 			"caps": false,
 			"sitemark": null
 		},

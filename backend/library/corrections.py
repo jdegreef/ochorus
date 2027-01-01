@@ -25153,6 +25153,14 @@ BODY_CORRECTIONS.setdefault("rise-up-men-of-god-2", {}).setdefault("replacements
 BODY_CORRECTIONS.setdefault("key-teachings-of-richard-baxter", {}).setdefault("replacements", []).extend([
     ('ten-der', 'tender'),
 ])
+# The closing words of new editions, so the printer's back matter stays cut.
+BODY_CORRECTIONS["how-to-pray"]["back_matter"] += [
+    ("PRIONS</p>", "<p>[End of HOW TO PRAY, by R.A.Torrey]</p>"),  # fr
+    ("TUOMBE</p>", "<p>[End of HOW TO PRAY, by R.A.Torrey]</p>"),  # sw
+]
+BODY_CORRECTIONS["secret-power"]["back_matter"] += [
+    ("bali juu ya nguvu ya Mungu.”</p>", "<hr/> <p> WORKS BY D. L. MOODY</p>"),  # sw
+]
 # The fr edition ends on "FIN." like the es one; its seam for the transcriber's note.
 BODY_CORRECTIONS["separation-and-service"]["back_matter"].append(
     ("crucifié pour nous.</p> <p>FIN.</p>", "<p>Note du transcripteur :<br/>"),
