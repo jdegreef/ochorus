@@ -54,6 +54,10 @@ export const isTranslated = (sourceType: SourceType): boolean =>
 export { MODERN_EDITION } from './reading-schema';
 
 export interface BookSummary {
+	/** True on a new AI translation kept out of search engines until it is
+	 *  released (backend library/search_hold): its pages say `noindex` and the
+	 *  sitemap and hreflang skip it. Absent on every other book. */
+	search_held?: true;
 	slug: string;
 	language: string;
 	title: string;
@@ -137,7 +141,13 @@ export const COVER_BOOK_KEYS = [
 	'has_modern_edition'
 ] as const;
 // `hook`: only the teens hub's cards show it, and they read the full summary.
-export const COVER_BOOK_DROPS = ['topics', 'created_at', 'updated_at', 'hook'] as const;
+export const COVER_BOOK_DROPS = [
+	'topics',
+	'created_at',
+	'updated_at',
+	'hook',
+	'search_held'
+] as const;
 export const COVER_AUTHOR_KEYS = ['slug', 'name', 'birth_year'] as const;
 export type CoverBook = Pick<BookSummary, (typeof COVER_BOOK_KEYS)[number]> & {
 	author: Pick<Author, (typeof COVER_AUTHOR_KEYS)[number]>;
@@ -372,6 +382,10 @@ export interface BookDetail extends Omit<BookSummary, 'author'> {
 	 * excluded) — the only locales an hreflang alternate should point at, since
 	 * books are per-language rows with no English fallback. */
 	available_languages: string[];
+	/** `available_languages` without the editions held out of search
+	 * (`search_held`): the page's hreflang. Optional: an API behind this build
+	 * omits it, and nothing is held there. */
+	search_languages?: string[];
 	/** Painter, title and year of the cover artwork, for the books that wear a
 	 * real painting; null for every other cover. The art is Met Open Access
 	 * (CC0), so this is courtesy rather than obligation — and provenance a
@@ -486,6 +500,8 @@ export interface Chapter {
 	 * (`chapterHreflang`). Optional: an API behind this build omits it, and the
 	 * page then carries no hreflang, as before. */
 	indexed_languages?: string[];
+	/** This edition is held out of search (`BookSummary.search_held`). */
+	search_held?: boolean;
 	prev: ChapterNav | null;
 	next: ChapterNav | null;
 	/**
@@ -2058,7 +2074,8 @@ export interface GuideWeek {
 /** A young-reader edition's printable leader's guide. */
 export interface BookGuide {
 	book: BookSummary;
-	/** Every language this work has a guide in — the page's hreflang. */
+	/** Every language this work has a guide in, less any edition held out of
+	 *  search (`search_held`) — the page's hreflang. */
 	available_languages: string[];
 	intro: string[];
 	weeks: GuideWeek[];

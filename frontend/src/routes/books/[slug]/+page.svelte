@@ -42,6 +42,7 @@
 		bookId,
 		personId,
 		authorNodeId,
+		hreflangExact,
 		hreflangTag
 	} from '#lib/seo.ts';
 	import QandA from '#lib/components/QandA.svelte';
@@ -318,7 +319,11 @@
 	// A missing edition renders the English one (see languageFallback).
 	const fallback = $derived(languageFallback(getLang(), book.language));
 	const seo = $derived(editionSeo(path, book.available_languages, fallback));
-	const hreflang = $derived(seo.hreflang);
+	// What search engines are told of: the same set without the translations held
+	// out of search, and nothing at all from a held edition (its page is noindex).
+	const headHreflang = $derived(
+		book.search_held ? null : hreflangExact(path, book.search_languages ?? book.available_languages)
+	);
 	const canonical = $derived(seo.canonical);
 	// Localized fallback, not an English literal: this page prerenders per locale,
 	// so a work without a description was shipping an English <meta description>
@@ -346,11 +351,14 @@
 		const facts = measureFacts;
 		return truncateMeta(lead + (facts.length ? `${base} ${facts.join(' · ')}.` : base));
 	});
-	// The same work's other-language editions, reused from the hreflang set
-	// (already the intersection of available_languages with advertised locales,
-	// as absolute URLs) for the Book-level translation links below.
-	const enEdition = $derived(hreflang.alternates.find((a) => a.loc === 'en'));
-	const siblingEditions = $derived(hreflang.alternates.filter((a) => a.loc !== book.language));
+	// The same work's other-language editions (the intersection of
+	// available_languages with advertised locales, as absolute URLs) for the
+	// reader's links below: a held translation is listed, unlike in the head.
+	const enEdition = $derived(seo.hreflang.alternates.find((a) => a.loc === 'en'));
+	const siblingEditions = $derived(seo.hreflang.alternates.filter((a) => a.loc !== book.language));
+	const searchEditions = $derived(
+		(headHreflang?.alternates ?? []).filter((a) => a.loc !== book.language)
+	);
 	// The <title> carries the words people actually type. It was
 	// "{title} — {author} — Ochorus", which names the book and says nothing about
 	// what you can do with it; the query patterns this page competes for are
@@ -576,8 +584,8 @@
 			workExample: !retelling && editionLd.length ? editionLd.map((e) => e.ld) : undefined,
 			exampleOfWork: retelling ? editionLd.find((e) => e.slug === baseSlug)?.ld : undefined,
 			workTranslation:
-				book.language === 'en' && book.source_type === 'public_domain' && siblingEditions.length
-					? siblingEditions.map((a) => ({ '@type': 'Book', inLanguage: a.loc, url: a.href }))
+				book.language === 'en' && book.source_type === 'public_domain' && searchEditions.length
+					? searchEditions.map((a) => ({ '@type': 'Book', inLanguage: a.loc, url: a.href }))
 					: undefined
 		})
 	);
@@ -718,7 +726,8 @@
 	title={titleTag}
 	{description}
 	{canonical}
-	{hreflang}
+	hreflang={headHreflang}
+	searchHeld={book.search_held}
 	ogType="book"
 	ogTitle="{book.title} — {book.author.name}"
 	{ogImage}
@@ -748,7 +757,7 @@
 	<div class="page-col book-hero-col px-5 pt-10">
 		<Breadcrumb items={crumbs} />
 
-		<LanguageFallbackNotice {fallback} alternates={hreflang.alternates} browsePath="/books" />
+		<LanguageFallbackNotice {fallback} alternates={seo.hreflang.alternates} browsePath="/books" />
 
 		<!-- Two columns (design review #6). A grid, so on a phone the cover sits
 		     BESIDE the title block (a 9rem cover alone on its row left the right
@@ -1531,7 +1540,7 @@
 
 	     The languages: books are per-language rows sharing one slug with no
 	     English fallback, so every link is a real, published edition;
-	     `siblingEditions` is the hreflang alternate set minus this edition, and
+	     `siblingEditions` is every advertised edition minus this one, and
 	     localeName() gives each its autonym, in its own script. hreflang/lang
 	     announce the target language to the reader and to assistive tech, and
 	     dir="auto" sets each name's own direction on an Arabic page and off one.

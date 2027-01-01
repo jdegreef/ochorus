@@ -31,7 +31,9 @@
 	const pageTitle = $derived(t('guide.title').replace('%t%', book.title));
 	const path = $derived(`/books/${book.slug}/guide/`);
 	const canonical = $derived(`${SITE_URL}${localizeHref(path)}`);
-	const hreflang = $derived(hreflangExact(path, guide.available_languages));
+	const hreflang = $derived(
+		book.search_held ? null : hreflangExact(path, guide.available_languages)
+	);
 	const description = $derived(t('guide.description').replace('%t%', book.title));
 
 	const crumbs = $derived([
@@ -50,6 +52,7 @@
 	{description}
 	{canonical}
 	{hreflang}
+	searchHeld={book.search_held}
 	structuredData={[crumbsLd]}
 />
 

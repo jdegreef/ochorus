@@ -200,7 +200,7 @@
 	// BIBLE_CHAPTERS_INDEXED is off: noindex, and so no hreflang either.
 	const bibleNoindex = $derived(edition === null && isBibleChapter(chapter) && !BIBLE_CHAPTERS_INDEXED);
 	const headHreflang = $derived(
-		edition || shownElsewhere || bibleNoindex
+		edition || shownElsewhere || bibleNoindex || chapter.search_held
 			? null
 			: chapterHreflang(`${bookChapterPath(slug, chapter.order, false)}/`, chapter.indexed_languages ?? [], language)
 	);
@@ -2114,9 +2114,10 @@
 </script>
 
 <!-- A Modern English edition is AI-rewritten text: kept out of the index as well
-     as the sitemap while #lib/sitemap's MODERN_EDITIONS_INDEXED is off. -->
+     as the sitemap while #lib/sitemap's MODERN_EDITIONS_INDEXED is off. A
+     translation held out of search says noindex itself, in <Seo>. -->
 <svelte:head>
-	{#if (edition === 'modern' && !MODERN_EDITIONS_INDEXED) || bibleNoindex}
+	{#if (edition === 'modern' && !MODERN_EDITIONS_INDEXED) || (bibleNoindex && !chapter.search_held)}
 		<meta name="robots" content="noindex" />
 	{/if}
 	<!-- The payload minus its body, for the hydration load: the body is read back
@@ -2130,6 +2131,7 @@
 	description={metaText}
 	{canonical}
 	hreflang={headHreflang}
+	searchHeld={chapter.search_held}
 	ogType="article"
 	{ogImage}
 	ogImageWidth={LANDSCAPE_WIDTH}

@@ -41,6 +41,8 @@
     "library/serializers.py",
     "library/cover_face.py",
     "library/export_policy.py",
+    "library/search_hold.py",
+    "library/data/search_released.json",
     "library/meta_descriptions.py",
     "library/data/book_meta",
     "library/rights.py",

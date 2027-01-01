@@ -3,6 +3,7 @@ from collections import Counter
 from functools import reduce
 from html import unescape
 from operator import or_
+from typing import NamedTuple
 
 from django.db.models import Case, Count, Q, QuerySet, Sum, Value, When
 from django.db.models.functions import Substr
@@ -53,6 +54,7 @@ from .scripture_graph import (
     treated_passages,
 )
 from .search_aliases import cover_name, display_name
+from .search_hold import is_search_held
 from .text import word_count
 
 #: A dated book's slug → its year-long plan's slug.
@@ -363,8 +365,16 @@ _INDEXED_SOURCES = (Book.SourceType.PUBLIC_DOMAIN,)
 _BIBLE_SERIES = "the-bible"
 
 
-def _book_languages(slug: str) -> tuple[list[str], list[str]]:
-    """(available, indexed) locales of book ``slug``, in ONE query.
+class BookLanguages(NamedTuple):
+    """Which locales a book exists in, and which of them search may be told of."""
+
+    available: list[str]
+    indexed: list[str]
+    searchable: list[str]
+
+
+def _book_languages(slug: str) -> BookLanguages:
+    """(available, indexed, searchable) locales of book ``slug``, in ONE query.
 
     ``available`` is ``_available_languages(Book, slug)``. ``indexed`` is the
     subset whose CHAPTER pages are offered to search engines: English, plus any
@@ -378,6 +388,10 @@ def _book_languages(slug: str) -> tuple[list[str], list[str]]:
     apply (the sitemap's ``bible`` section lists the same chapters). The set is
     per book, so the book's introduction carries these alternates too, though
     the sitemap still leaves a translated introduction out: one page per book.
+
+    ``searchable`` is ``available`` without the editions held out of search
+    (``library/search_hold``): the book page's hreflang. A held edition is never
+    in ``indexed`` either, a Bible book included.
     """
     rows = set(
         Book.objects.filter(is_published=True, slug=slug)
@@ -386,14 +400,16 @@ def _book_languages(slug: str) -> tuple[list[str], list[str]]:
         .values_list("language", "source_type", "series__slug")
     )
     available = sorted({lang for lang, _, _ in rows})
+    offered = [r for r in rows if not is_search_held(slug, r[0], r[1])]
+    searchable = sorted({lang for lang, _, _ in offered})
     indexed = sorted(
         {
             lang
-            for lang, src, series in rows
+            for lang, src, series in offered
             if lang == "en" or src in _INDEXED_SOURCES or series == _BIBLE_SERIES
         }
     )
-    return available, indexed
+    return BookLanguages(available, indexed, searchable)
 
 
 def _topic_membership_map(
@@ -680,6 +696,17 @@ class BookListSerializer(LocalizedMixin, serializers.ModelSerializer):
             # touched on its import day.
             "updated_at",
         ]
+
+    def to_representation(self, obj):
+        """Adds ``search_held: true`` to an edition kept out of search engines
+        (``library/search_hold``) — the page's noindex and the sitemap follow
+        it. Left off every other card, so a shelf of them ships nothing extra."""
+        data = super().to_representation(obj)
+        if "source_type" in data and is_search_held(
+            obj.slug, obj.language, obj.source_type
+        ):
+            data["search_held"] = True
+        return data
 
     def get_topics(self, obj):
         """Published topics this book belongs to, for the shelf's topic filter.
@@ -2088,6 +2115,8 @@ class BookDetailSerializer(BookListSerializer):
     # Where this edition sits in its series (see `series_block`); null outside one.
     series = serializers.SerializerMethodField()
     available_languages = serializers.SerializerMethodField()
+    # `available_languages` minus the editions held out of search: the hreflang set.
+    search_languages = serializers.SerializerMethodField()
     artwork_credit = serializers.SerializerMethodField()
     # The author's authoritative identifiers, for the Person inside this page's
     # Book markup. NOT on AuthorSerializer, which draws cards: a card emits no
@@ -2299,6 +2328,7 @@ class BookDetailSerializer(BookListSerializer):
             "has_modern_edition",
             "editions",
             "available_languages",
+            "search_languages",
             "artwork_credit",
             "author_same_as",
             "alternate_titles",
@@ -2354,8 +2384,18 @@ class BookDetailSerializer(BookListSerializer):
     def get_ages(self, obj):
         return book_ages(obj)
 
+    def _languages(self, obj) -> BookLanguages:
+        """Both language fields from one query."""
+        memo = self.context.setdefault("_book_languages", {})
+        if obj.slug not in memo:
+            memo[obj.slug] = _book_languages(obj.slug)
+        return memo[obj.slug]
+
     def get_available_languages(self, obj):
-        return _available_languages(Book, obj.slug)
+        return self._languages(obj).available
+
+    def get_search_languages(self, obj):
+        return self._languages(obj).searchable
 
     def get_series(self, obj):
         return series_block(obj)
@@ -2656,6 +2696,13 @@ class ChapterDetailSerializer(serializers.ModelSerializer):
     def get_indexed_languages(self, obj):
         return self._batch(obj).indexed_languages
 
+    # This edition is kept out of search engines for now (library/search_hold):
+    # the chapter page says noindex.
+    search_held = serializers.SerializerMethodField()
+
+    def get_search_held(self, obj) -> bool:
+        return is_search_held(obj.book.slug, obj.book.language, obj.book.source_type)
+
     def get_book_audience(self, obj) -> str:
         return self._batch(obj).book_audience
 
@@ -2704,6 +2751,7 @@ class ChapterDetailSerializer(serializers.ModelSerializer):
             "has_modern_edition",
             "available_languages",
             "indexed_languages",
+            "search_held",
             "source_type",
             "public_domain",
             "book_audience",
@@ -2795,7 +2843,9 @@ class ChapterBatch:
         from .scripture_graph import link_url, pages_for
 
         # Both from one query: the batch's query count is pinned by a test.
-        self.available_languages, self.indexed_languages = _book_languages(book.slug)
+        languages = _book_languages(book.slug)
+        self.available_languages = languages.available
+        self.indexed_languages = languages.indexed
         self.book_audience = getattr(book.series, "audience", "")
         if book.language == MODERN_LANGUAGE:
             self.has_modern_edition = True

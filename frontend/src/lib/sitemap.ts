@@ -855,7 +855,10 @@ async function build(): Promise<SitemapData> {
 		(b) => {
 			const img = shareImage(b);
 			return img ? absUrl(img.url) : null;
-		}
+		},
+		// A new translation waits for its release (`search_held`): its page says
+		// noindex, and leaving it out here drops it from its siblings' alternates.
+		(b) => !b.search_held
 	);
 	// A sermon page shows its preacher's portrait by the byline — the one image
 	// on it that is about the page (the og card is drawn text, not shown there).
@@ -1034,7 +1037,7 @@ async function build(): Promise<SitemapData> {
 	const byBibleChapter = new Map<string, Entry>();
 	for (const slice of advertisedSlices) {
 		for (const b of slice.books) {
-			if (!isBibleBook(b)) continue;
+			if (!isBibleBook(b) || b.search_held) continue;
 			for (let order = 2; order <= b.chapter_count; order++) {
 				const key = `${b.slug}#${order}`;
 				let e = byBibleChapter.get(key);
@@ -1050,6 +1053,7 @@ async function build(): Promise<SitemapData> {
 	const byGuide = new Map<string, Entry>();
 	for (const { locale, books: guided } of guideShelves) {
 		for (const b of guided) {
+			if (b.search_held) continue;
 			let e = byGuide.get(b.slug);
 			if (!e) byGuide.set(b.slug, (e = { byLocale: new Map() }));
 			e.byLocale.set(locale, `/books/${b.slug}/guide/`);

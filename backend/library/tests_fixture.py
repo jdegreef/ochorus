@@ -3928,7 +3928,7 @@ class ContentSourceCoverageTests(SimpleTestCase):
             with self.subTest(root=root):
                 # assertTrue, not assertIn: assertIn would print the whole of
                 # render.yaml (30 KB) into the failure.
-                named = f"- backend/{root}/**" if not root.endswith(".py") else f"- backend/{root}"
+                named = f"- backend/{root}/**" if not Path(root).suffix else f"- backend/{root}"
                 self.assertTrue(
                     named in self.render_yaml,
                     f"backend/{root} holds reader content but render.yaml's "

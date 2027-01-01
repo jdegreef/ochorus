@@ -28,7 +28,8 @@
 		ogImageWidth,
 		ogImageHeight,
 		structuredData = [],
-		noindex = false
+		noindex = false,
+		searchHeld = false
 	}: {
 		/** The full <title> text (routes append " — Ochorus" themselves). */
 		title: string;
@@ -58,6 +59,10 @@
 		/** Keep this page out of search results (it stays crawlable, so its
 		 *  links are still followed) — a thin page, see `#lib/thinPages`. */
 		noindex?: boolean;
+		/** A new translation waiting for its release (`search_held`): noindex,
+		 *  marked so the recrawl sitemap, which asks Google to fetch pages we
+		 *  took OUT of search, doesn't announce one it has never seen. */
+		searchHeld?: boolean;
 	} = $props();
 
 	// Resolve the card image once. The default is a 1200×630 house raster, so it
@@ -87,7 +92,8 @@
 	<title>{fitTitle(title)}</title>
 	<meta name="description" content={meta} />
 	<link rel="canonical" href={canonical} />
-	{#if noindex}<meta name="robots" content="noindex" />{/if}
+	{#if searchHeld}<meta name="robots" content="noindex" data-search-held />
+	{:else if noindex}<meta name="robots" content="noindex" />{/if}
 	{#if hreflang}
 		{#each hreflang.alternates as a (a.loc)}
 			<link rel="alternate" hreflang={hreflangTag(a.loc)} href={a.href} />
