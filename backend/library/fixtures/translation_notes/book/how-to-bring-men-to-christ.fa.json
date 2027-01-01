@@ -1,0 +1,306 @@
+{
+ "kind": "book",
+ "slug": "how-to-bring-men-to-christ",
+ "language": "fa",
+ "references": [
+  {
+   "reference": "Luke 22:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Acts 1:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Romans 3:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "John 8:34",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Isaiah 57:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Galatians 3:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Romans 6:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Isaiah 53:5-6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "John 3:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Isaiah 53:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "John 1:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Romans 1:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 Corinthians 15:3-4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 Timothy 1:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Romans 5:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Jeremiah 29:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "John 6:37",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "John 5:40",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 13:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Romans 3:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "John 3:36",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Proverbs 14:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Ephesians 1:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Romans 10:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Jeremiah 2:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 Corinthians 1:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 Corinthians 2:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "2 Thessalonians 2:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Hebrews 10:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 John 5:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Romans 9:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Jeremiah 2:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Isaiah 55:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Proverbs 29:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 25:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Acts 8:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "2 Corinthians 6:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Amos 4:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Acts 20:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Acts 1:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Acts 2:39",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Acts 2:38",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Acts 5:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 11:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "James 1:6-7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 John 5:14-15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Acts 2:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 John 5:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Romans 10:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 130:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 28:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 22:37",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Romans 9:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 19:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 John 5:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 14:1",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 18:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Jeremiah 2:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 24:49",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Romans 2:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  }
+ ]
+}

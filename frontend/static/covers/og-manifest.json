@@ -18522,6 +18522,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/how-to-bring-men-to-christ": {
+			"ground": "2699dd8bb439f9da5ef0636d941ec018fc100026ca24591111b19e6dea777033",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.055,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/how-to-succeed-in-the-christian-life": {
 			"ground": "197b6a4c69069fcb2139678f34f742635578707b2b88c5062dcc85e65ad4bf9f",
 			"style": "revival",
@@ -18732,6 +18747,42 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/key-teachings-of-a-b-simpson": {
+			"ground": "98350c1be4a13471328caefa431c1c0defaf5acf448b6398196a049ed9c88190",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[175, 102, 425, 131]
+				],
+				"title": [
+					[155, 180, 445, 243],
+					[160, 257, 440, 320]
+				],
+				"subtitle": [
+					[116, 388, 333, 427],
+					[333, 388, 408, 427],
+					[408, 388, 484, 427]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				425
+			]
+		},
 		"fa/key-teachings-of-gareth-evans": {
 			"ground": "ccb43a9a237efb62448c99c0938a3c7126f0b407d8acbf9f62842ae5a6c8c1b7",
 			"style": "originals",
@@ -18765,6 +18816,42 @@
 			"middle": [
 				173,
 				347
+			]
+		},
+		"fa/key-teachings-of-richard-baxter": {
+			"ground": "234ba8b2f63afbd9359e64d73620ea7e4f4de1bd65e7f0f9b646603c8d764769",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 0.5,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[146, 102, 454, 131]
+				],
+				"title": [
+					[155, 180, 445, 243],
+					[181, 257, 419, 320]
+				],
+				"subtitle": [
+					[116, 388, 333, 427],
+					[333, 388, 408, 427],
+					[408, 388, 484, 427]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				425
 			]
 		},
 		"fa/lamentations": {
