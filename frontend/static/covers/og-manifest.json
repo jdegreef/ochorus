@@ -19578,6 +19578,22 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fa/the-key-in-my-hand": {
+			"ground": "41054aa6c5af211803035badf003df769aa75dcb404c50228e449dc413a865ec",
+			"style": "lettered",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"matte": true,
+			"sitemark": null
+		},
 		"fa/the-life-of-trust-children": {
 			"ground": "faf558f495c49d3b61696403ac5d70da2ebff1ee3064949e7f71c057dae6ac6d",
 			"style": "young",
