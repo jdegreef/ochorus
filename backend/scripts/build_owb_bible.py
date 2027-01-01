@@ -21,7 +21,7 @@ ids ``owb-am``, ``owb-sw`` and ``owb-ja`` from these files
 Portuguese, Hindi, Ukrainian, Vietnamese, Korean and Russian are bundled too
 (2026-11-20) so a new Ochorus Original's translations quote OWB in those
 languages; their classics keep the language's own Bible. Chinese (2026-11-30)
-Indonesian (2026-12-10), Persian (2026-12-14) and Tagalog (2026-12-16) quote OWB everywhere
+Indonesian (2026-12-10), Persian (2026-12-14), Tagalog (2026-12-16) and Hausa (2027-01-01) quote OWB everywhere
 from their launch. Arabic is bundled (2026-12-16) now that OWB renders all
 66 books in it, so the Today card's verse and any quotation that names OWB
 read offline; Arabic's seed still names Van Dyck as the Bible its translations

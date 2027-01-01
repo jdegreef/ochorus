@@ -82,13 +82,13 @@ See also `backend/CLAUDE.md` and `frontend/CLAUDE.md`.
   Questions, The Big Story, They Were Young) **keep the BSB on purpose**, and so
   does a further volume of one of those series: their teaching is written
   around the BSB's wording. Don't re-quote them. (Founder decision, 2026-10-25.)
-- **Amharic, Swahili, Japanese, Vietnamese, Russian, Simplified Chinese, Indonesian, Persian and Tagalog quote OWB everywhere**: Originals and classics
+- **Amharic, Swahili, Japanese, Vietnamese, Russian, Simplified Chinese, Indonesian, Persian, Tagalog and Hausa quote OWB everywhere**: Originals and classics
   alike, plus the site's own Scripture in those languages (footer blessings,
   About verses, topic-shelf verses; for Vietnamese the site's own Scripture is
   not switched yet; Russian's is). The text is the language's **OWB
   Balanced** (CC0), bundled as `backend/library/data/bible/owb-<lang>-b.json.gz`
   (`scripts/build_owb_bible.py --language <lang>`); the Bible codes are
-  `owb-am`, `owb-sw`, `owb-ja`, `owb-vi`, `owb-ru`, `owb-zh`, `owb-id`, `owb-fa` and `owb-tl`, and `translation.fetch_verse_text("owb-sw",
+  `owb-am`, `owb-sw`, `owb-ja`, `owb-vi`, `owb-ru`, `owb-zh`, `owb-id`, `owb-fa`, `owb-tl` and `owb-ha`, and `translation.fetch_verse_text("owb-sw",
   ref)` reads one offline. The works shipped before the switch (Amharic's 1962
   quotes, © UBS; Swahili's Union wording; Japanese's 口語訳) are being re-quoted
   to OWB (Vietnamese's Cadman 1925 quotes too, and Russian's Synodal ones — OWB-ru
@@ -99,7 +99,7 @@ See also `backend/CLAUDE.md` and `frontend/CLAUDE.md`.
   Japanese 2026-11-19; Vietnamese 2026-11-21; Russian 2026-11-28; Chinese,
   from its launch, 2026-11-30; Indonesian, from its launch, 2026-12-10;
   Persian, from its launch, 2026-12-14; Tagalog, from its launch,
-  2026-12-16.)
+  2026-12-16; Hausa, from its launch, 2027-01-01.)
 - **French sermons quote OWB** (`owb-fr`; owner decision 2026-12-10): the five
   Segond-quoting sermons of #11371 were re-quoted. Other French works are
   unchanged.

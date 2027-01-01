@@ -491,6 +491,19 @@ So when the English does not say what it should:
      "ikaw"/"kayo" in adult prose and keep the register warm and simple in
      children's and teens' editions. OWB-tl sets speech in straight quotes;
      the prose uses “ ” and ‘ ’. Names keep their English spelling.
+   - **Hausa (`ha`) quotes `owb-ha` from its first work** (registered
+     2027-01-01; no other Bible is bundled for it). OWB-ha says Allah for God,
+     UBANGIJI for the divine name and Ubangiji for "the Lord", Yesu Almasihu
+     (Almasihu for Christ) and Ruhu Mai Tsarki. Write standard written Hausa
+     (boko) with the hooked letters ɓ ɗ ƙ ƴ, never b d k y in their place, and
+     the glottal stop as ʼ (U+02BC, as OWB does: adduʼa, jamaʼa), not an ASCII
+     apostrophe. Cite books by OWB's own Hausa names (Yohanna 3:16, Romawa
+     8:28, Zabura 23; the full list is `data/books.json` in the open-word-bible
+     repo). Address one reader as "kai", many as "ku"; keep the register warm
+     and simple in children's and teens' editions. OWB-ha sets speech in
+     straight quotes; the prose uses “ ” and ‘ ’. Names keep their English
+     spelling (Spurgeon, Andrew Murray), except Bible names, which follow OWB
+     (Bulus, Bitrus, Musa, Dawuda).
    - **Japanese wording and register follow OWB**, which mixes である and
      です・ます by book; the translator's own prose stays です・ます. The bundle
      already drops the space OWB's exporter puts between poetic lines.

@@ -916,3 +916,23 @@ class ArabicBundleTests(SimpleTestCase):
         english, _ = scripture._owb("en")
         verses, _ = scripture._owb("ar")
         self.assertEqual(set(verses), set(english))
+
+
+class HausaQuotesOwbTests(SimpleTestCase):
+    """Hausa quotes OWB from its first work, offline from its bundle
+    (owb-ha-b.json.gz), with Allah for God and UBANGIJI for the divine name."""
+
+    def test_the_seed_points_at_the_bundle(self):
+        from library import translation as m
+        from library.language_seed import SEED_LANGUAGES
+
+        self.assertEqual(SEED_LANGUAGES["ha"]["bible"], "owb-ha")
+        with mock.patch.object(m.requests, "get", side_effect=AssertionError("network")):
+            self.assertTrue(
+                m.fetch_verse_text("owb-ha", "John 3:16").startswith("Gama ƙaunar Allah ga duniya")
+            )
+
+    def test_the_divine_name(self):
+        from library import scripture
+
+        self.assertTrue(scripture.owb_verse(19023001, "ha")[1].startswith("Zaburar Dawuda. UBANGIJI"))

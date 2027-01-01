@@ -109,7 +109,7 @@ OWB_LANGUAGE_NAMES = {
     "Amharic": "am", "Swahili": "sw", "Japanese": "ja", "English": "en",
     "Spanish": "es", "French": "fr", "Portuguese": "pt", "Hindi": "hi",
     "Ukrainian": "uk", "Vietnamese": "vi", "Korean": "ko", "Russian": "ru",
-    "Chinese": "zh", "Indonesian": "id", "Persian": "fa", "Tagalog": "tl",
+    "Chinese": "zh", "Indonesian": "id", "Persian": "fa", "Tagalog": "tl", "Hausa": "ha",
     "Arabic": "ar",
 }
 _OWB_REF = re.compile(
