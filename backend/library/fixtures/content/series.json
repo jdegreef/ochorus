@@ -859,6 +859,21 @@
   "series": [
    "daughters-of-the-king"
   ],
+  "language": "id",
+  "title": "Putri-Putri Sang Raja – 30 Hari bersama Allah untuk Anak Perempuan",
+  "description": "Renungan tiga puluh hari untuk anak perempuan berusia 9 sampai 12 tahun: siapa kamu sebagai putri Sang Raja, dan perempuan-perempuan pemberani dalam Alkitab dan dalam sejarah yang percaya kepada-Nya.",
+  "verse_text": "Aku akan menjadi Bapa kalian, dan kalian akan menjadi anak-anak-Ku laki-laki dan perempuan",
+  "verse_ref": "2 Korintus 6:18",
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "daughters-of-the-king"
+  ],
   "language": "ja",
   "title": "王さまの娘たち——女の子のための神さまとすごす30日",
   "description": "9歳から12歳の女の子のための、30日間のデボーション・シリーズ。王さまの娘であるあなたがだれなのか、そして神さまを信頼した聖書と歴史の中の勇敢な女性たちを伝えます。",
@@ -2215,6 +2230,19 @@
   "description": "बच्चों के लिए फिर से सुनाई गई बाइबल की अपनी कहानियाँ, तीन भागों में: पुराने नियम की कहानियाँ, यीशु का जीवन और नये नियम की कहानियाँ। हर कहानी इतनी छोटी है कि सोने से पहले पढ़कर सुनाई जा सके, और एक प्रार्थना तथा मिलकर बात करने के लिए प्रश्नों पर समाप्त होती है।",
   "created_at": "2026-11-09T00:00:00Z",
   "updated_at": "2026-11-09T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "tell-me-the-story"
+  ],
+  "language": "id",
+  "title": "Ceritakan Kisahnya",
+  "description": "Kisah-kisah Alkitab sendiri yang diceritakan kembali untuk anak-anak, dalam tiga bagian: Kisah-Kisah Perjanjian Lama, Kehidupan Yesus, dan Kisah-Kisah Perjanjian Baru. Setiap kisah cukup pendek untuk dibacakan sebelum tidur dan ditutup dengan doa serta pertanyaan untuk dibicarakan bersama-sama.",
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
  }
 },
 {

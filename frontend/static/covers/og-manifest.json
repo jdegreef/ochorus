@@ -31226,6 +31226,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"id/daughters-of-the-king-1": {
+			"ground": "514b08fe8020088e983303595494d91376fe896c7562720f2f455d716d007cb7",
+			"style": "young",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"id/deuteronomy": {
 			"ground": "ac2fe7c28b7939e0a0bfc545acc7e504736edea0ad16bfe86c33f3f3d6f09cf9",
 			"style": "devotional",
@@ -33315,6 +33330,21 @@
 			"lift": 1,
 			"medallion": null,
 			"layout": "teenposter/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"id/tell-me-the-story-1": {
+			"ground": "524708d36bc11045a7a0f5ef47d0da523f373bd84908d37d326464b5b656ece5",
+			"style": "young",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "storybook/oxblood",
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
