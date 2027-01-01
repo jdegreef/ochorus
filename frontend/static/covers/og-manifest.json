@@ -18088,6 +18088,39 @@
 				339
 			]
 		},
+		"fa/first-epistle-of-clement": {
+			"ground": "399d5e2bc75cd1b91a31d8378b53d703bbfc0e8778499fec666797d2dc81ea90",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[249, 105, 351, 134]
+				],
+				"title": [
+					[57, 314, 543, 422]
+				],
+				"subtitle": [
+					[176, 462, 424, 501]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				309,
+				498
+			]
+		},
 		"fa/galatians": {
 			"ground": "102616085b7b7ba94540b40f8074fd806314d73c41ecf9f3089d46ec4fe8cc96",
 			"style": "devotional",
