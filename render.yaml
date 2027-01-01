@@ -422,6 +422,8 @@ services:
         # EXPORT_PILOT at serialize time, so widening the pilot adds a button
         # to pages already on disk while touching no fixture or frontend.
         - backend/library/export_policy.py
+        - backend/library/search_hold.py
+        - backend/library/data/search_released.json
         # A book's hand-written search snippet (its <meta description>) and the
         # public-domain rule behind its JSON-LD `license` — both baked into the
         # prerendered book and chapter pages.

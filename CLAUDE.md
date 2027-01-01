@@ -41,7 +41,11 @@ See also `backend/CLAUDE.md` and `frontend/CLAUDE.md`.
   admin. Don't add one back (founder decision, 2026-12-07). Search is separate:
   an AI translation's chapters (past the opening) stay out of the sitemap and
   hreflang, and the Modern English edition is `noindex` (`MODERN_EDITIONS_INDEXED`
-  in `#lib/seo`) — opening those up is an SEO decision of its own.
+  in `#lib/seo`) — opening those up is an SEO decision of its own. A **new**
+  translated book is held out of search entirely (`noindex`, no sitemap, no
+  hreflang) until the founder releases it: `library/search_hold.py`,
+  `manage.py release_to_search` (founder decision 2027-01-01). Never release one
+  as part of shipping the translation.
 
 ## Covers
 

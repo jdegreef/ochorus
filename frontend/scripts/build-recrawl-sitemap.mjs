@@ -16,7 +16,8 @@
  * WHICH PAGES. Read off the built HTML itself, the one record that cannot
  * drift from the rules that wrote it: every index.html whose robots meta says
  * noindex. Left out: the SPA fallbacks (404.html, 200.html), the tombstones
- * (build-tombstones runs after this, and must stay last) and any path
+ * (build-tombstones runs after this, and must stay last), a new translation
+ * held until its release (`data-search-held`), and any path
  * robots.txt disallows (Google could not fetch it to see the noindex anyway).
  *
  * It is NOT linked from sitemap.xml: it advertises nothing. Over the protocol's
@@ -37,6 +38,10 @@ import {
 import { join, relative, sep } from 'node:path';
 
 export const RECRAWL_LASTMOD = '2026-12-19';
+
+/** A new translation waiting for its release (Seo.svelte `searchHeld`). Google
+ *  was never asked to index it, so it is not asked to fetch it again either. */
+const HELD = /<meta\s+name="robots"[^>]*\sdata-search-held/i;
 
 const NOINDEX = /<meta\s+name="robots"\s+content="[^"]*noindex/i;
 
@@ -157,7 +162,8 @@ export function noindexedPaths(buildDir) {
 	const out = [];
 	for (const { file, path } of pages(buildDir)) {
 		if (blocked.some((b) => path.startsWith(b))) continue;
-		if (NOINDEX.test(head(file))) out.push(path);
+		const html = head(file);
+		if (NOINDEX.test(html) && !HELD.test(html)) out.push(path);
 	}
 	return out.sort();
 }

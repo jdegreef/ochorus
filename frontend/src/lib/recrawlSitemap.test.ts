@@ -26,6 +26,7 @@ describe('the temporary recrawl sitemap (Google recovery, 2026-12-19)', () => {
 			'<script>' + 'x'.repeat(40000) + '</script><meta name="robots" content="noindex" />'
 		);
 		page(dir, 'fa/books/x', '<meta name="robots" content="noindex, follow" />');
+		page(dir, 'fr/books/new', '<meta name="robots" content="noindex" data-search-held=""/>');
 		page(dir, 'books/humility', '<title>Humility</title>');
 		page(dir, 'admin/users', '<meta name="robots" content="noindex" />');
 		page(dir, '', '<meta name="googlebot" content="max-image-preview:large" />');

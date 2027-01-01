@@ -200,7 +200,7 @@
 	// BIBLE_CHAPTERS_INDEXED is off: noindex, and so no hreflang either.
 	const bibleNoindex = $derived(edition === null && isBibleChapter(chapter) && !BIBLE_CHAPTERS_INDEXED);
 	const headHreflang = $derived(
-		edition || shownElsewhere || bibleNoindex
+		edition || shownElsewhere || bibleNoindex || chapter.search_held
 			? null
 			: chapterHreflang(`${bookChapterPath(slug, chapter.order, false)}/`, chapter.indexed_languages ?? [], language)
 	);
@@ -2130,6 +2130,7 @@
 	description={metaText}
 	{canonical}
 	hreflang={headHreflang}
+	searchHeld={chapter.search_held && !bibleNoindex}
 	ogType="article"
 	{ogImage}
 	ogImageWidth={LANDSCAPE_WIDTH}

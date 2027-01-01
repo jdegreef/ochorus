@@ -481,6 +481,27 @@ describe('build() chapter entries', () => {
 		}
 	});
 
+	it('leaves out a new translation held out of search, and drops it from its siblings’ alternates', async () => {
+		const by = { slug: 'open-word-bible', name: 'Open Word Bible' };
+		const bible = { slug: 'the-bible', title: 'Biblia', position: 19, total: 66 };
+		const row = { slug: 'psalms', chapter_count: 2, series: bible, topics: [], author: by };
+		english.books = [{ ...row, source_type: 'public_domain' }];
+		swahili.bible = [{ ...row, source_type: 'ai_translation', search_held: true }];
+		resetSitemapData();
+		try {
+			const { books, bible: listed } = await sitemapData();
+			const psalms = books.filter((e) => [...e.byLocale.values()].includes('/books/psalms/'));
+			expect(psalms.map((e) => [...e.byLocale.keys()])).toEqual([['en']]);
+			expect(listed.flatMap((e) => [...e.byLocale.keys()])).not.toContain('sw');
+			// An edition with no hold is listed as before.
+			expect(books.some((e) => e.byLocale.get('sw') === '/books/humility/')).toBe(true);
+		} finally {
+			english.books = [];
+			swahili.bible = [];
+			resetSitemapData();
+		}
+	});
+
 	it('lists each leader’s guide in the locales whose hub has it', async () => {
 		// The mock throws for a hub/locale it has nothing in, so asking the
 		// teens hub or Spanish would drop the row — the guide must still come

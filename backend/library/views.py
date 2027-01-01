@@ -81,6 +81,7 @@ from .search import (
     suggest,
     verse_quoted,
 )
+from .search_hold import is_search_held
 from .search_triage import hit_key, pinned_hit, rules
 from .serializers import (
     AUDIENCE_EDITION_SUFFIX,
@@ -1326,12 +1327,17 @@ class BookGuideView(PublicContentCacheMixin, APIView):
                 }
             )
         # The page's hreflang: the languages with a guide file AND a published
-        # edition, so no alternate points at a 404.
+        # edition, so no alternate points at a 404. Not an edition held out of
+        # search: its page says noindex.
         guided = {lang for s, lang in guide_editions() if s == slug}
         available = sorted(
-            Book.objects.filter(slug=slug, is_published=True, language__in=guided)
-            .values_list("language", flat=True)
-            .distinct()
+            {
+                lang
+                for lang, source in Book.objects.filter(
+                    slug=slug, is_published=True, language__in=guided
+                ).values_list("language", "source_type")
+                if not is_search_held(slug, lang, source)
+            }
         )
         ctx = {"request": request, "language": language, "book_topics": {}}
         return Response(
