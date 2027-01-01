@@ -19250,6 +19250,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/rise-up-men-of-god-2": {
+			"ground": "289de0d37d94e59da1fb05b57a2479951e860301532298562873d1fe05d332fe",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[97, 340, 503, 417]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				332,
+				463
+			]
+		},
 		"fa/romans": {
 			"ground": "11bf5b7f323c6b95f243cfe300a5661ef5754e49f832111a7ba17a65bdb58d53",
 			"style": "devotional",
