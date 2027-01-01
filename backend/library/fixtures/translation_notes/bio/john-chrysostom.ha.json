@@ -1,0 +1,18 @@
+{
+ "kind": "bio",
+ "slug": "john-chrysostom",
+ "language": "ha",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Psalms 24:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Job 1:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  }
+ ]
+}
