@@ -2578,6 +2578,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # tl
             ("<p>Sa kawili-wiling salaysay na ito",
              '<blockquote><em>“Narinig ko ang buong salaysay ng ginawa mo … kung paano mo iniwan ang iyong ama at ina at ang lupaing sinilangan mo, at pumarito ka sa isang bayang hindi mo pa nakikilala kailanman. Gantihan ka nawa ng PANGINOON sa iyong ginawa. Tanggapin mo nawa ang buo mong gantimpala mula sa PANGINOON, ang Diyos ng Israel, na sa ilalim ng Kaniyang mga pakpak ay pumarito ka upang manganlong” (Ruth 2:11, 12).</em></blockquote>'),
+            # ha
+            ("<p>A cikin wannan labari mai ban shaʼawa muna",
+             "<blockquote><em>“Na ji dukan labarin abin da kika yi … yadda kika bar mahaifinki da mahaifiyarki da ƙasar da aka haife ki, kika zo wurin mutanen da ba ki taɓa sani ba. Bari UBANGIJI ya saka miki abin da kika yi. Bari ki karɓi cikakken ladanki daga wurin UBANGIJI, Allahn Israʼila, wanda kika zo neman mafaka a ƙarƙashin fikafikansa” (Rut 2:11–12).</em></blockquote>"),
         ],
     },
     "self-denial-versus-self-assertion": {
