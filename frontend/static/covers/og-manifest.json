@@ -18317,6 +18317,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/gleanings-among-the-sheaves": {
+			"ground": "d022fcabbb8fed149f38940e1e23687c1911e6879ce251b6ac5e180c4691f4fc",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/gospel-of-john": {
 			"ground": "9574d10e8c46f5e38fbbdab12855541ecdca86cd45c0196cc052ae9f33c8e9cf",
 			"style": "devotional",
@@ -19040,6 +19055,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"fa/ministry-of-intercession": {
+			"ground": "3e6e7e5a6366f13f2b75adce6f12c1ae971f33ca6f2db4074a362d98fe0f7a53",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
 		},
 		"fa/mortification-of-sin": {
 			"ground": "539ad0485ad28ff7c25bbd8eed7a29c32888a9ee3ff8bde7060e235553dba4f9",
@@ -19979,6 +20009,36 @@
 			"middle": [
 				311,
 				496
+			]
+		},
+		"fa/the-masters-indwelling": {
+			"ground": "41368b49625f301d2dd1fab95358e55565916a32a980762a1029d38a536d5fa4",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 0.35,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[252, 105, 348, 134]
+				],
+				"title": [
+					[122, 321, 478, 425]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				314,
+				493
 			]
 		},
 		"fa/the-person-and-work-of-the-holy-spirit": {
