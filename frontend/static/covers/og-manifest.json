@@ -18037,6 +18037,42 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/feasting-at-the-table": {
+			"ground": "e395d753006e51a9bddf5d016094aedb91ef132d9d67d23eebdaa7dfe0e1fdf3",
+			"style": "lettered",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "92 52 22",
+			"matte": true,
+			"fade": 0.55,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[256, 105, 344, 134]
+				],
+				"title": [
+					[115, 192, 485, 270]
+				],
+				"subtitle": [
+					[164, 297, 436, 335]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				185,
+				339
+			]
+		},
 		"fa/galatians": {
 			"ground": "102616085b7b7ba94540b40f8074fd806314d73c41ecf9f3089d46ec4fe8cc96",
 			"style": "devotional",
@@ -18586,6 +18622,37 @@
 			"middle": [
 				332,
 				463
+			]
+		},
+		"fa/men-who-moved-heaven": {
+			"ground": "9015108ba35719136117fbaf24305b75d3d9143a9f03d5b9781c1070a68590ac",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[107, 293, 493, 370],
+					[106, 387, 494, 464]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				285,
+				510
 			]
 		},
 		"fa/micah": {
@@ -19238,6 +19305,21 @@
 			"lift": 1,
 			"medallion": null,
 			"layout": "teenposter/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"fa/tell-me-the-story-1": {
+			"ground": "0695b108c473c61ef092cfcc9e2eaeecd6252c0d047ba3e58d652596c7d8ef93",
+			"style": "young",
+			"volume": "۱",
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "storybook/oxblood",
 			"bar": 0,
 			"caps": false,
 			"sitemark": null

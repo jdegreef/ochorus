@@ -2212,6 +2212,19 @@
   "series": [
    "tell-me-the-story"
   ],
+  "language": "fa",
+  "title": "داستان را برایم بگو",
+  "description": "داستان‌های خود کتاب‌مقدس که برای کودکان بازگو شده‌اند، در سه بخش: داستان‌های عهد عتیق، زندگی عیسی، و داستان‌های عهد جدید. هر داستان آن‌قدر کوتاه است که می‌توان آن را وقت خواب بلند خواند، و با یک دعا و پرسش‌هایی برای گفتگوی با هم پایان می‌یابد.",
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "tell-me-the-story"
+  ],
   "language": "fr",
   "title": "Raconte-moi l’histoire",
   "description": "Les histoires de la Bible elle-même, racontées pour les enfants, en trois parties : Histoires de l’Ancien Testament, La vie de Jésus et Histoires du Nouveau Testament. Chaque histoire est assez courte pour être lue à voix haute au moment du coucher et se termine par une prière et des questions pour en parler ensemble.",
