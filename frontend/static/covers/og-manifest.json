@@ -18362,6 +18362,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/jesus-himself-2": {
+			"ground": "8214aed0d2bb0aa70a49ce2bd6154fb74ef2459ecc19ee4f1e846896a30056da",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[252, 105, 348, 134]
+				],
+				"title": [
+					[146, 314, 454, 432]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				306,
+				501
+			]
+		},
 		"fa/job": {
 			"ground": "995d054446709735ca60203f062fe3db9049fd77a7d269ec4a8d0792200b6a43",
 			"style": "devotional",
@@ -18976,6 +19006,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/purity-of-heart": {
+			"ground": "b6821ac72ab9751a10c5853cfefc55e736b1ed3b05e588f3938f50527819a4ec",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[256, 105, 344, 134]
+				],
+				"title": [
+					[179, 343, 422, 464]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				279,
+				528
+			]
+		},
 		"fa/purpose-in-prayer": {
 			"ground": "9fd689808e473668133061cf9d70c69819b8c651b1093960162fd37078e19012",
 			"style": "devotional",
@@ -19166,6 +19226,21 @@
 				311,
 				496
 			]
+		},
+		"fa/talks-to-the-farmer-teens": {
+			"ground": "298fd979dacc3685b013959bf9f25aa337d25ecbfb59fa92337927b8391b8fee",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"fa/the-bruised-reed": {
 			"ground": "b561b0e6aa74a9337054ecd2d7cbdf815c5091953ea6c5b1b5666e6edcb2be64",
