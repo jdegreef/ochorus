@@ -8946,6 +8946,8 @@ BODY_CORRECTIONS.setdefault("how-to-bring-men-to-christ", {}).setdefault("back_m
     ("神才能使用他们。</p>", "<p>“<i>Few books of recent years are better adapted to instruct"))  # zh
 BODY_CORRECTIONS["how-to-bring-men-to-christ"]["back_matter"].append(
     ("sebelum Allah dapat memakai mereka.</p>", "<p>“<i>Few books of recent years are better adapted to instruct"))  # id
+BODY_CORRECTIONS["how-to-bring-men-to-christ"]["back_matter"].append(
+    ("تا خدا بتواند به کارشان گیرد.</p>", "<p>“<i>Few books of recent years are better adapted to instruct"))  # fa
 # Two stanzas of verse lost at import (Gutenberg #73032). Every chapter heading
 # sits in its own wrapper div, so `import_gutenberg.split_by_heading` takes its
 # fallback walk, and that walk dropped every div that was not hand-made poem
