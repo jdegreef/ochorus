@@ -25160,6 +25160,13 @@ BODY_CORRECTIONS["separation-and-service"]["back_matter"].append(
 BODY_CORRECTIONS["separation-and-service"]["back_matter"].append(
     ("실제로 보여 줍니다.</p> <p>끝</p>", "<p>필사자 주:<br/>"),
 )
+# The closing words of new editions, so the printer's back matter stays cut.
+BODY_CORRECTIONS["how-to-pray"]["back_matter"] += [
+    ("e venha depressa.</p>  <p> OREMOS</p>", "<p>[End of HOW TO PRAY, by R.A.Torrey]</p>"),  # pt
+]
+BODY_CORRECTIONS["secret-power"]["back_matter"] += [
+    ("mas no poder de Deus.”</p>", "<hr/> <p> WORKS BY D. L. MOODY</p>"),  # pt
+]
 BODY_CORRECTIONS["separation-and-service"]["back_matter"].append(
     ("crucificado por nós.</p> <p>FIM.</p>", "<p>Nota do transcritor:<br/>"),
 )

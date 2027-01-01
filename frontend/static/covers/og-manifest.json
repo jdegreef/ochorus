@@ -49703,6 +49703,21 @@
 				524
 			]
 		},
+		"pt/abide-in-christ": {
+			"ground": "ff0f8c03279bc710c1bf6c244c8ad41c4a55d7506f9c130357354255ec829e92",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"pt/absolute-surrender": {
 			"ground": "53736338307423f5bf749f2a3ce62366c7f2f6909b42426959e319fcdc8aef66",
 			"style": "devotional",
@@ -51086,6 +51101,21 @@
 			"medallion": null,
 			"layout": "diagonal/ochre",
 			"bar": 0.055,
+			"caps": false,
+			"sitemark": null
+		},
+		"pt/how-to-pray": {
+			"ground": "bbbd04b26e28baef2fe412e68047b3ca75edba137690357b18ee59f94756ca6d",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
@@ -52907,6 +52937,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"pt/secret-power": {
+			"ground": "d736b1d2c9ae590e83891f4823278031f628383d0eb0cacedb05f04332ce2448",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/ochre",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
+		},
 		"pt/separation-and-service": {
 			"ground": "95a07b5281a3334b2565a1f3da01719cb9d095295d8747001d3c3e78c1c0c8a4",
 			"style": "revival",
@@ -53281,6 +53326,71 @@
 			"middle": [
 				295,
 				500
+			]
+		},
+		"pt/the-crook-in-the-lot": {
+			"ground": "fbcb4b6e8ff25294d22d8bc2315408bc27be3d7fc4bf4bd7c0fd2fd7f73b232f",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[
+						152,
+						102,
+						448,
+						131
+					]
+				],
+				"title": [
+					[
+						146,
+						292,
+						454,
+						370
+					],
+					[
+						147,
+						356,
+						453,
+						434
+					]
+				],
+				"subtitle": [
+					[
+						77,
+						487,
+						523,
+						508
+					],
+					[
+						62,
+						508,
+						538,
+						529
+					]
+				],
+				"mark": [
+					[
+						232,
+						664,
+						368,
+						746
+					]
+				]
+			},
+			"middle": [
+				266,
+				529
 			]
 		},
 		"pt/the-fourfold-gospel": {
