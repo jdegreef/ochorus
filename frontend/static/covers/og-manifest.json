@@ -18854,6 +18854,41 @@
 				425
 			]
 		},
+		"fa/key-teachings-of-watchman-nee": {
+			"ground": "00a6bd8c1d985cd8cac0966f91453da78af741101300a2e9ae2989c20fdff80a",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[161, 102, 439, 131]
+				],
+				"title": [
+					[74, 180, 526, 243]
+				],
+				"subtitle": [
+					[116, 311, 333, 350],
+					[333, 311, 408, 350],
+					[408, 311, 484, 350]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				347
+			]
+		},
 		"fa/lamentations": {
 			"ground": "5cbc5147ec278ebdd2633ee009a4100f36dbf8bdf2877ed85a5c3e344f315fa9",
 			"style": "devotional",
