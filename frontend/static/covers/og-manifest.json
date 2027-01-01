@@ -19816,6 +19816,21 @@
 				493
 			]
 		},
+		"fa/union-and-communion": {
+			"ground": "0d0617a0fcac8958968f48033234dd3a8b61a82227aac7c8ad72be1cd1baf585",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/teal",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/waiting-on-god": {
 			"ground": "a8d6ec6dd83ed688289f2df1544257b8cfa847351cf04385c47fce47bc70a844",
 			"style": "devotional",
