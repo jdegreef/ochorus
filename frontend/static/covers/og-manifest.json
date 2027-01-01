@@ -19006,6 +19006,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/purity-of-heart": {
+			"ground": "bfb3f09d6b1c2b335fbc2aa5b410abca08a42080e50cb4acda23a12ffa7a53d0",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[156, 102, 444, 131]
+				],
+				"title": [
+					[179, 337, 422, 458]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				273,
+				522
+			]
+		},
 		"fa/purpose-in-prayer": {
 			"ground": "9fd689808e473668133061cf9d70c69819b8c651b1093960162fd37078e19012",
 			"style": "devotional",
