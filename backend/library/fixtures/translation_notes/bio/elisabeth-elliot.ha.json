@@ -1,0 +1,18 @@
+{
+ "kind": "bio",
+ "slug": "elisabeth-elliot",
+ "language": "ha",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Deuteronomy 33:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Jeremiah 31:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  }
+ ]
+}
