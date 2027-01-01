@@ -1,0 +1,21 @@
+{
+ "why": "Print and transcription slips in the English found while translating it (December 2026): letter slips, stray commas and marks, and miscited Scripture references whose quoted words fix the right verse. Each pair occurs once. Doubtful readings were left as they stand.",
+ "replacements": [
+  [
+   "from Ramah to Succoth",
+   "from Rameses to Succoth"
+  ],
+  [
+   "a covenant with the dead and hell",
+   "a covenant with death and hell"
+  ],
+  [
+   "in danger in Keliah. This what",
+   "in danger in Keilah. This is what"
+  ],
+  [
+   "about there meaning",
+   "about their meaning"
+  ]
+ ]
+}

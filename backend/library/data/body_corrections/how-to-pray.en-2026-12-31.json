@@ -1,0 +1,29 @@
+{
+ "why": "Print and transcription slips in the English found while translating it (December 2026): letter slips, stray commas and marks, and miscited Scripture references whose quoted words fix the right verse. Each pair occurs once. Doubtful readings were left as they stand.",
+ "replacements": [
+  [
+   "this all-revailing prayer",
+   "this all-prevailing prayer"
+  ],
+  [
+   "Wesley and Whitfield,",
+   "Wesley and Whitefield,"
+  ],
+  [
+   "<p> ”‘Avenge me",
+   "<p> “‘Avenge me"
+  ],
+  [
+   "few hour’s notice",
+   "few hours’ notice"
+  ],
+  [
+   "the Spirit of God, It was not",
+   "the Spirit of God. It was not"
+  ],
+  [
+   "they are life. (John 6:33)",
+   "they are life. (John 6:63)"
+  ]
+ ]
+}
