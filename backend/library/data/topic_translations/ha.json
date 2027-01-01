@@ -1,0 +1,282 @@
+{
+  "_note": [
+    "Hausa shelf prose in standard written (Kano) Hausa with hooked letters and ʼ (U+02BC), following the OWB-ha glossary (Allah, Ubangiji, Almasihu, Ruhu Mai Tsarki, alheri, bangaskiya, adduʼa, ikkilisiya, bishara); people's names keep their English spelling; AI-written.",
+    "Shelf verses are WHOLE verses, verbatim from the Open Word Bible (OWB), Balanced, Hausa (CC0; bundled as data/bible/owb-ha-b.json.gz)."
+  ],
+  "prayer": {
+    "title": "Game da Adduʼa",
+    "description": "Koyon yin adduʼa, da kuma nacewa cikin adduʼa. Littattafan gargajiya a kan rayuwar adduʼa ta ciki, tun daga wurin ɓoye har zuwa roƙo mai rinjaye.",
+    "scripture": {
+      "reference": "Irmiya 33:3",
+      "text": "Ka kira gare ni, zan kuwa amsa maka. Zan sanar da kai manyan abubuwa, abubuwan da suka fi ƙarfin iyawarka, waɗanda ba ka sani ba."
+    }
+  },
+  "holy-spirit": {
+    "title": "Ruhu Mai Tsarki",
+    "description": "Baftisma, zama a cikinmu da aikin Ruhu Mai Tsarki: ikon da aka yi alkawarinsa domin rayuwar Kirista.",
+    "scripture": {
+      "reference": "Zakariya 4:6",
+      "text": "Sai ya ce mini, \"Ga maganar UBANGIJI zuwa ga Zarubabel: 'Ba ta wurin ƙarfi ba, ko ta wurin iko, sai dai ta wurin Ruhuna, in ji UBANGIJI Mai Runduna."
+    }
+  },
+  "deeper-life": {
+    "title": "Rayuwa Mai Zurfi",
+    "description": "Tsarki, miƙa kai da yalwar rai da take ɓoye tare da Almasihu: littattafai ga masu son su ƙara gaba.",
+    "scripture": {
+      "reference": "Kolosiyawa 3:3",
+      "text": "Gama kun mutu, kuma rayuwar da kuke da ita yanzu tana ɓoye tare da Almasihu cikin Allah."
+    }
+  },
+  "grace-and-comfort": {
+    "title": "Alheri da Taʼaziyya",
+    "description": "Alherin Allah wanda ba ya kasawa, da taʼaziyyarsa a cikin kowace wahala: labari mai daɗi ga waɗanda suka gaji.",
+    "scripture": {
+      "reference": "2 Korintiyawa 12:9",
+      "text": "Amma ya amsa mini ya ce, \"Alherina ya isar maka, gama a cikin rauni ne iko yake kai ga cikarsa.\" Saboda haka zan fi farin ciki in yi fahariya da raunina, domin ta haka ikon Almasihu ya shimfiɗa alfarwarsa a kaina."
+    }
+  },
+  "revival-and-missions": {
+    "title": "Farfaɗowa da Aikin Bishara",
+    "description": "Rayukan da aka ba da su duka domin bishara, da lokatan farkawa: itacen wuta ga zuciya mai ƙuna.",
+    "scripture": {
+      "reference": "Habakuk 3:2",
+      "text": "Ya UBANGIJI, na ji labarin shahararka, na kuwa cika da tsoron girmanka. Ya UBANGIJI, ka sabunta aikinka a zamaninmu; a zamaninmu ka sanar da shi; a cikin fushi, ka tuna da jinƙai."
+    }
+  },
+  "faith-and-guidance": {
+    "title": "Bangaskiya da Shiryarwa",
+    "description": "Dogara ga Allah domin abincin yau da kullum, da shiryarwa, da kowane alkawari: tafiya ta wurin bangaskiya, ba ta wurin gani ba.",
+    "scripture": {
+      "reference": "Karin Magana 3:6",
+      "text": "Ka tuna da shi a duk abin da kake yi, shi kuwa zai buɗe maka miƙaƙƙiyar hanya a gabanka."
+    }
+  },
+  "the-gospel-call": {
+    "title": "Kiran Bishara",
+    "description": "Gayyata mafi tsufa da ake da ita: ku zo, ku tuba, ku ba da gaskiya. Masu waʼazi suna roƙon waɗanda ba su tuba ba, da shaidar alherin da babban mai zunubi ya samu.",
+    "scripture": {
+      "reference": "2 Korintiyawa 5:20",
+      "text": "Saboda haka mu jakadu ne masu magana a madadin Almasihu, kuma Allah da kansa ne yake yin roƙonsa ta wurinmu. Muna magana a madadin Almasihu, muna roƙonku: ku sulhuntu da Allah."
+    }
+  },
+  "enduring-classics": {
+    "title": "Littattafan da Ba Sa Tsufa",
+    "description": "Littattafan da suka yi tafiya tare da matafiya ƙarnuka da yawa: ikirarin Augustine, mafarkin Bunyan, shawarar à Kempis. Tsofaffin hanyoyi, har yanzu masu kyau.",
+    "scripture": {
+      "reference": "Irmiya 6:16",
+      "text": "UBANGIJI ya faɗi wannan: Ku tsaya a mararrabar hanyoyi ku dudduba; ku tambaya game da tsofaffin hanyoyi, wacce ce hanya mai kyau, ku kuma bi ta; saʼan nan za ku sami hutu ga rayukanku. Amma suka amsa, \"Ba za mu bi wannan hanya ba.\""
+    }
+  },
+  "the-way-of-holiness": {
+    "title": "Hanyar Tsarki",
+    "description": "Keɓewa domin Allah: binciken dokokinsa, neman kamala da gaskiya, da gwada marmarin zuciya har a same shi na gaskiya.",
+    "scripture": {
+      "reference": "Ibraniyawa 12:14",
+      "text": "Ku nemi zaman salama da kowa, ku kuma bi tsarki, tun da in ba tare da shi ba babu wanda zai ga Ubangiji."
+    }
+  },
+  "the-preached-word": {
+    "title": "Maganar da Aka Yi Waʼazinta",
+    "description": "Babban waʼazi a rubuce: Whitefield da Wesley da ƙarfin muryarsu, Spurgeon a cikin manomansa, da gargaɗin Baxter ga kowane makiyayin rayuka.",
+    "scripture": {
+      "reference": "Romawa 10:14",
+      "text": "To, ta yaya za su kira shi, idan ba su ba da gaskiya gare shi ba? Ta yaya kuma za su ba da gaskiya gare shi idan ba su taɓa ji daga gare shi ba? Ta yaya kuma za su ji ba tare da wani ya yi shela ba?"
+    }
+  },
+  "christ-and-the-cross": {
+    "title": "Almasihu da Gicciye",
+    "description": "Shi wanene Mai Ceto da kuma aikinsa: Ɗan Ragon da aka yanka, kunya da nasarar gicciye, ɗaukakar Almasihu, da kabarin da babu kowa a ciki."
+  },
+  "the-puritans": {
+    "title": "ʼYan Puritan",
+    "description": "Koyarwar ʼyan Puritan mai sauƙi da mai bincike: matafiyin Bunyan, Owen a kan zunubin da ke ciki, ɗumin Watson da wutar Edwards. Koyarwa da aka kai har cikin zuciya.",
+    "scripture": {
+      "reference": "Ibraniyawa 4:12",
+      "text": "Gama maganar Allah tana da rai, tana kuma aiki, ta fi kowane takobi mai baki biyu kaifi. Tana shiga har ciki, tana rarrabe rai da ruhu, gaɓoɓi da ɓargo, tana kuma auna tunani da nufe-nufen zuciya."
+    }
+  },
+  "abiding-in-christ": {
+    "title": "Zama cikin Almasihu",
+    "description": "Reshe a jikin kuringa: haɗuwa da zumunci da Ubangiji Yesu, da rayuwar da ba ta fitowa daga wani wuri sai dai daga zama kusa da shi.",
+    "scripture": {
+      "reference": "Yohanna 15:4",
+      "text": "Ku zauna a cikina, ni kuma zan zauna a cikinku. Reshe ba zai iya ba da ʼyaʼya shi kaɗai ba; dole ne ya zauna a jikin kuringar. Haka ku ma, ba za ku iya ba da ʼyaʼya ba, sai kun zauna a cikina."
+    }
+  },
+  "women-of-faith": {
+    "title": "Mata Masu Bangaskiya",
+    "description": "Uwaye, masu aikin bishara da masu zurfin ruhu: bangaskiyar matan da suka yi adduʼa, suka sha wahala, suka kuma yi ƙarfin hali, tun daga ɗakin kurkukun Guyon har zuwa dandalin waʼazin baiwar da aka ʼyantar.",
+    "scripture": {
+      "reference": "Karin Magana 31:30",
+      "text": "Farin jini yakan yaudari mutum, kyau yakan shuɗe kamar numfashi, amma macen da take tsoron UBANGIJI ita ce za a yaba."
+    }
+  },
+  "voices-of-the-early-church": {
+    "title": "Muryoyin Ikkilisiya ta Farko",
+    "description": "Bangaskiyar ƙarnonin farko a cikin kalmominsu: zuciyar Augustine a buɗe, Athanasius a kan Kalmar da ta zama ɗan adam, da wasiƙun shahidai da makiyaya.",
+    "scripture": {
+      "reference": "Ibraniyawa 12:1",
+      "text": "Saboda haka, tun da mu ma muna da taron shaidu masu yawa ƙwarai kamar gajimare kewaye da mu, bari mu tuɓe kowane nauyi, da zunubin da yake saurin naɗe mu, mu kuma yi gudun tseren da aka shimfiɗa a gabanmu, mu yi shi da jimiri."
+    }
+  },
+  "day-by-day": {
+    "title": "Kowace Rana",
+    "description": "Karatu na safe da na yamma: abinci na yau da kullum domin rai, daga littattafan Spurgeon da ake ƙauna har zuwa littattafan lokacin shiru.",
+    "scripture": {
+      "reference": "Makoki 3:22–23",
+      "text": "Saboda amintacciyar ƙaunar UBANGIJI ne ba a shafe mu ba, gama jinƙansa ba ya kasawa. Sabo ne kowace safiya; ina misalin girman amincinka!"
+    }
+  },
+  "the-east-african-revival": {
+    "title": "Farfaɗowar Gabashin Afirka",
+    "description": "Tukutendereza Yesu: farkawar da ta taso daga wani tudu a Kampala ta ratsa ƙasashe shida kusan ƙarni guda, da tafiya cikin haske da ta koyar.",
+    "scripture": {
+      "reference": "1 Yohanna 1:7",
+      "text": "Amma in muna tafiya cikin haske, kamar yadda shi yake cikin haske, muna zumunci da juna, jinin Yesu, Ɗansa, kuma yana ci gaba da tsabtace mu daga kowane zunubi."
+    }
+  },
+  "contemporary-voices": {
+    "title": "Muryoyin Zamaninmu",
+    "description": "Tsohuwar hanya tana da masu jagora masu rai: malamai na yau da suke rubutu domin Gabashin Afirka da sauran wurare, suna tarar almajiri a inda tambayoyinsa suke a yau.",
+    "scripture": {
+      "reference": "Zabura 145:4",
+      "text": "Kowace tsara za ta yabi ayyukanka ga tsara mai zuwa, su kuma yi shelar ayyukanka masu iko."
+    }
+  },
+  "the-inner-life": {
+    "title": "Rayuwar Ciki",
+    "description": "Hanyar da take juyawa ciki: à Kempis, Law da Guyon, ƙaunar Allah da rufaffiyar ƙofar wurin ɓoye, rai shi kaɗai tare da shi.",
+    "scripture": {
+      "reference": "Matiyu 6:6",
+      "text": "Amma saʼad da kake adduʼa, ka shiga ɗaki na ciki, ka rufe ƙofa, ka yi adduʼa ga Ubanka wanda yake can a ɓoye. Ubanka yana ganin abin da ke ɓoye, kuma zai saka maka."
+    }
+  },
+  "the-great-awakening": {
+    "title": "Babbar Farkawa",
+    "description": "Waʼazin da ya girgiza nahiyoyi biyu: Whitefield da Wesley a fili, Edwards a cikin jamaʼarsa, Finney a kan farfaɗowa, da koyarwar da take ƙarƙashin harshen wutar.",
+    "scripture": {
+      "reference": "Zabura 85:6",
+      "text": "Ba za ka sake rayar da mu ba, ka sa mutanenka su yi farin ciki da kai?"
+    }
+  },
+  "the-body-of-christ": {
+    "title": "Jikin Almasihu",
+    "description": "Ikkilisiya a matsayin jiki ɗaya mai rai: gaɓoɓin juna, haɗe da Kai, da hidima da kiwon da suke fitowa daga gare ta.",
+    "scripture": {
+      "reference": "1 Korintiyawa 12:27",
+      "text": "Ku jikin Almasihu ne, kuma kowannenku gaɓa ce ta jikin."
+    }
+  },
+  "for-those-who-lead": {
+    "title": "Domin Masu Shugabanci",
+    "description": "Gargaɗi ga makiyaya da masu jawo rayuka: kulawar fasto, ikon mai waʼazi cikin adduʼa, da yadda ake kawo mutane ga Almasihu.",
+    "scripture": {
+      "reference": "1 Bitrus 5:2",
+      "text": "Ku yi kiwon garken Allah da yake cikinku kamar yadda makiyaya suke yi. Ku lura da shi da yardar rai, yadda Allah yake so, ba domin an tilasta muku ba; ba domin ku sami kuɗi wa kanku ba, amma da farin ciki da himma."
+    }
+  },
+  "the-wesleys-and-early-methodism": {
+    "title": "Wesley da Methodist na Farko",
+    "description": "Farkawar da ta zama ƙungiya: waʼazin John Wesley da bayaninsa mai sauƙi, mahaifiyar da ta rene shi, da himmar da ta biyo baya.",
+    "scripture": {
+      "reference": "Luka 24:32",
+      "text": "Suka ce wa juna, \"Ashe, ba mu ji zuciyarmu tana ci kamar wuta a cikinmu ba, saʼad da yake magana da mu a hanya, yana buɗe mana Nassosi?\""
+    }
+  },
+  "foundations-of-the-faith": {
+    "title": "Tushen Bangaskiya",
+    "description": "Tsofaffin koyarwa, riƙe da su a fili: zaman Kalmar ɗan adam, alheri da nufin Allah, dokokinsa, da tushen bangaskiyar da aka danƙa sau ɗaya, har abada.",
+    "scripture": {
+      "reference": "Yahuda 3",
+      "text": "Ƙaunatattuna, ina ta yin iyakar ƙoƙarina in rubuto muku game da ceton da muke da shi tare, amma na ga dole ne in rubuta in gargaɗe ku ku yi fama sosai domin bangaskiyar da aka danƙa wa mutanen Allah masu tsarki sau ɗaya, har abada."
+    }
+  },
+  "saints-of-the-african-diaspora": {
+    "title": "Tsarkakan Baƙaƙen Fata na Ƙetare",
+    "description": "Bishara a bakin muryoyin baƙaƙen fata: Richard Allen da masu waʼazi ʼyantattu, matan tsarki da ba su yarda a rufe musu baki ba, da Crowther a bakin Kogin Neja.",
+    "scripture": {
+      "reference": "Zabura 68:31",
+      "text": "Manyan jamiʼai za su fito daga Masar; Kush za ta yi hanzari ta ɗaga hannuwanta ga Allah cikin adduʼa."
+    }
+  },
+  "the-grace-of-god": {
+    "title": "Alherin Allah",
+    "description": "Alheri daga farko har ƙarshe: kyauta, mai iko duka kuma mai isarwa, yana malala ga babban mai zunubi, yana kuma riƙe mafi raunin cikin tsarkaka.",
+    "scripture": {
+      "reference": "Afisawa 2:8",
+      "text": "Gama ta alherin nan ne kuka sami ceto, ta hanyar bangaskiya. Babu wani abu a ciki da ya fito daga gare ku; kyauta ce ta Allah."
+    }
+  },
+  "victory-over-sin": {
+    "title": "Nasara a kan Zunubi",
+    "description": "Yaƙin ciki domin tsarki: kashe zunubi, tsabtar zuciya, daidaita marmarin zuciya, da hanyar shiga Wuri Mafi Tsarki.",
+    "scripture": {
+      "reference": "Romawa 6:14",
+      "text": "Zunubi ba zai zama ubangijinku ba, domin ba ƙarƙashin Attaura kuke rayuwa ba, sai dai ƙarƙashin alheri."
+    }
+  },
+  "to-the-ends-of-the-earth": {
+    "title": "Har Zuwa Iyakar Duniya",
+    "description": "Kundayen masu aikin bishara: Brainerd a cikin daji, Taylor a Sin, Carmichael a Indiya, Crowther a bakin Kogin Neja. Bisharar da aka kai ko da me zai biya.",
+    "scripture": {
+      "reference": "Ayyukan Manzanni 1:8",
+      "text": "Amma saʼad da Ruhu Mai Tsarki ya sauko a kanku, za ku sami iko, za ku kuma ba da shaida game da ni a Urushalima, da cikin dukan Yahudiya da Samariya, har zuwa can iyakar duniya.\""
+    }
+  },
+  "faith-for-the-impossible": {
+    "title": "Bangaskiya ga Abin da Ya Gagara",
+    "description": "Riƙe Allah a kan maganarsa: marayun Müller da aka ciyar ta wurin adduʼa kaɗai, alherin jiran sa, da bankin bangaskiya da ba ya karyewa.",
+    "scripture": {
+      "reference": "Markus 9:23",
+      "text": "Yesu ya ce masa, \"'In kana iya!' Kome yana yiwuwa ga wanda ya ba da gaskiya.\""
+    }
+  },
+  "men-of-valour": {
+    "title": "Jarumawan Maza",
+    "description": "Kira ga maza: su yi adduʼa, su yi jagoranci, su ba da kome, su kuma yi kiwon garke. Rayuka masu ƙarfin hali domin ʼyaʼyan Allah maza.",
+    "scripture": {
+      "reference": "1 Korintiyawa 16:13",
+      "text": "Ku zauna a faɗake. Ku tsaya daram cikin bangaskiya. Ku yi ƙarfin hali, ku kuma yi ƙarfi."
+    }
+  },
+  "for-teens": {
+    "title": "Domin Matasa",
+    "description": "Bangaskiya domin shekarun ƙuruciya: zuwa ga Almasihu, zama cikin jamaʼarsa, da ƙarfin halin binsa. Gajerun littattafai masu sauƙi da gaskiya, da labaran gaskiya na rayukan da aka ba da su domin shi, waɗanda aka rubuta domin matasa ko kuma suke cikin iyawarsu.",
+    "scripture": {
+      "reference": "1 Timoti 4:12",
+      "text": "Kada ka bar kowa ya raina ka don kai matashi ne, amma ka zama abin koyi ga masu ba da gaskiya a maganarka da rayuwarka, a ƙauna, a bangaskiya da kuma a tsabta."
+    }
+  },
+  "soar-like-the-eagle": {
+    "title": "Tashi Sama Kamar Gaggafa",
+    "description": "Waɗanda suke jiran UBANGIJI za su sami sabon ƙarfi: littattafan gargajiya a kan karɓar iko daga wurin Allah saʼad da naka ya ƙare. Littattafai domin waɗanda suka gaji: su jira, su huta, su kuma sake tashi sama da fikafikai kamar gaggafa.",
+    "scripture": {
+      "reference": "Ishaya 40:31",
+      "text": "Amma waɗanda suke jiran UBANGIJI za su sami sabon ƙarfi. Za su tashi can sama da fikafikai a buɗe kamar gaggafa. Za su yi gudu, ba za su gaji ba; za su yi tafiya, ba za su yi kasala ba."
+    }
+  },
+  "for-young-readers": {
+    "title": "Domin Yara Masu Karatu",
+    "description": "Bangaskiya da aka faɗa a sauƙaƙe domin yara da waɗanda suke karatu tare da su: babban labarin tafiya zuwa gida, a cikin harshen da yaro zai iya bi. Shiryayye ne da zai yi ta girma yayin da ake ƙara sake bayyana labarai da rubuta su domin yara.",
+    "scripture": {
+      "reference": "Matiyu 19:14",
+      "text": "Yesu ya ce, \"Ku bar yaran. Kada ku hana su zuwa wurina, domin Mulkin Sama na masu kama da su ne.\""
+    }
+  },
+  "humility": {
+    "title": "Tawaliʼu",
+    "description": "Ƙasƙantaccen tunanin Almasihu: alherin da yake ƙarƙashin kowane alheri, da hanyar hawa sama wadda take gangarawa ƙasa.",
+    "scripture": {
+      "reference": "1 Bitrus 5:6",
+      "text": "To, ku ƙasƙantar da kanku a ƙarƙashin hannun Allah mai iko, domin ya ɗaga ku saʼad da lokaci ya yi."
+    }
+  },
+  "suffering-and-hard-times": {
+    "title": "Wahala da Lokatan Ƙunci",
+    "description": "Domin ranar da komai ya rushe: littattafan gargajiya a kan dogara ga Allah cikin rashi, baƙin ciki da ƙaddarar rayuwa mai wuya.",
+    "scripture": {
+      "reference": "Zabura 34:18",
+      "text": "UBANGIJI yana kusa da waɗanda zuciyarsu ta karye, yana kuma ceton waɗanda aka murƙushe ruhunsu."
+    }
+  }
+}
