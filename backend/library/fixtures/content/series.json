@@ -831,6 +831,21 @@
   "series": [
    "daughters-of-the-king"
   ],
+  "language": "fa",
+  "title": "دختران پادشاه – 30 روز با خدا برای دختران",
+  "description": "تأملات سی‌روزه برای دختران 9 تا 12 ساله: این‌که به عنوان دختر پادشاه که هستید، و زنان شجاعی از کتاب‌مقدس و تاریخ که به او اعتماد کردند.",
+  "verse_text": "پدر شما خواهم بود، و شما پسران و دختران من خواهید بود.",
+  "verse_ref": "دوم قرنتیان 6:18",
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "daughters-of-the-king"
+  ],
   "language": "fr",
   "title": "Filles du Roi – 30 jours avec Dieu pour les filles",
   "description": "Des méditations sur trente jours pour les filles de 9 à 12 ans: qui tu es en tant que fille du Roi, et les femmes courageuses de la Bible et de l’histoire qui lui ont fait confiance.",
@@ -851,6 +866,21 @@
   "description": "9 से 12 वर्ष की लड़कियों के लिये 30 दिनों की भक्ति-वार्ताएँ: राजा की बेटी के रूप में तुम कौन हो, और बाइबल तथा इतिहास की वे साहसी स्त्रियाँ जिन्होंने उस पर भरोसा रखा।",
   "created_at": "2026-11-09T00:00:00Z",
   "updated_at": "2026-11-09T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "daughters-of-the-king"
+  ],
+  "language": "id",
+  "title": "Putri-Putri Sang Raja – 30 Hari bersama Allah untuk Anak Perempuan",
+  "description": "Renungan tiga puluh hari untuk anak perempuan berusia 9 sampai 12 tahun: siapa kamu sebagai putri Sang Raja, dan perempuan-perempuan pemberani dalam Alkitab dan dalam sejarah yang percaya kepada-Nya.",
+  "verse_text": "Aku akan menjadi Bapa kalian, dan kalian akan menjadi anak-anak-Ku laki-laki dan perempuan",
+  "verse_ref": "2 Korintus 6:18",
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
  }
 },
 {
@@ -1021,6 +1051,19 @@
   "description": "Guías breves y fieles de Ochorus al corazón de la enseñanza de un autor clásico: cada capítulo termina con preguntas y una oración, y remite al lector a los propios libros del autor.",
   "created_at": "2026-10-10T00:00:00Z",
   "updated_at": "2026-10-10T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "key-teachings"
+  ],
+  "language": "fa",
+  "title": "آموزه‌های کلیدی",
+  "description": "راهنماهایی کوتاه و امین از Ochorus به قلب تعلیم یک نویسندهٔ کلاسیک — هر فصل با پرسش‌ها و دعایی پایان می‌یابد و خواننده را به کتاب‌های خود نویسنده رهنمون می‌شود.",
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
  }
 },
 {
@@ -2197,6 +2240,19 @@
   "series": [
    "tell-me-the-story"
   ],
+  "language": "fa",
+  "title": "داستان را برایم بگو",
+  "description": "داستان‌های خود کتاب‌مقدس که برای کودکان بازگو شده‌اند، در سه بخش: داستان‌های عهد عتیق، زندگی عیسی، و داستان‌های عهد جدید. هر داستان آن‌قدر کوتاه است که می‌توان آن را وقت خواب بلند خواند، و با یک دعا و پرسش‌هایی برای گفتگوی با هم پایان می‌یابد.",
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "tell-me-the-story"
+  ],
   "language": "fr",
   "title": "Raconte-moi l’histoire",
   "description": "Les histoires de la Bible elle-même, racontées pour les enfants, en trois parties : Histoires de l’Ancien Testament, La vie de Jésus et Histoires du Nouveau Testament. Chaque histoire est assez courte pour être lue à voix haute au moment du coucher et se termine par une prière et des questions pour en parler ensemble.",
@@ -2215,6 +2271,19 @@
   "description": "बच्चों के लिए फिर से सुनाई गई बाइबल की अपनी कहानियाँ, तीन भागों में: पुराने नियम की कहानियाँ, यीशु का जीवन और नये नियम की कहानियाँ। हर कहानी इतनी छोटी है कि सोने से पहले पढ़कर सुनाई जा सके, और एक प्रार्थना तथा मिलकर बात करने के लिए प्रश्नों पर समाप्त होती है।",
   "created_at": "2026-11-09T00:00:00Z",
   "updated_at": "2026-11-09T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "tell-me-the-story"
+  ],
+  "language": "id",
+  "title": "Ceritakan Kisahnya",
+  "description": "Kisah-kisah Alkitab sendiri yang diceritakan kembali untuk anak-anak, dalam tiga bagian: Kisah-Kisah Perjanjian Lama, Kehidupan Yesus, dan Kisah-Kisah Perjanjian Baru. Setiap kisah cukup pendek untuk dibacakan sebelum tidur dan ditutup dengan doa serta pertanyaan untuk dibicarakan bersama-sama.",
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
  }
 },
 {
@@ -2702,6 +2771,21 @@
   "verse_ref": "1 Timoteo 4:12",
   "created_at": "2026-11-09T00:00:00Z",
   "updated_at": "2026-11-09T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
+  "language": "fa",
+  "title": "آنها جوان بودند",
+  "description": "داستان‌های واقعی برای خوانندگان 13 تا 17 ساله، دربارهٔ کسانی که ایمانشان پیش از بزرگ شدن شروع یا آزموده شد؛ کامل تعریف‌شده، با حرف‌های خودشان هر جا که در دست داریم، و با پرسش‌هایی برای فکر کردن.",
+  "verse_text": "مگذار کسی تو را به سبب جوانی‌ات کوچک بشمارد",
+  "verse_ref": "اول تیموتائوس 4:12",
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
  }
 },
 {

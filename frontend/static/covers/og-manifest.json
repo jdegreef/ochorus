@@ -17532,6 +17532,41 @@
 				496
 			]
 		},
+		"fa/a-short-and-easy-method-of-prayer": {
+			"ground": "a337e7fb0434cbd60c81b3416f86b356eca337aafc1f0431f2e894089f8647ad",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.3,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[259, 105, 341, 134]
+				],
+				"title": [
+					[161, 258, 439, 340],
+					[159, 352, 441, 434]
+				],
+				"subtitle": [
+					[152, 518, 281, 557],
+					[281, 518, 448, 557]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				253,
+				554
+			]
+		},
 		"fa/absolute-surrender": {
 			"ground": "e8b8f5d0b96af6638885d4e5c2bf363ec37b2f8a1186352f116bde8a3565289c",
 			"style": "devotional",
@@ -17854,6 +17889,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/daughters-of-the-king-1": {
+			"ground": "68698bc0bb0ba5761a49dc0c9cfa0c55265442b3aa6afa3619b7f9ed384b353b",
+			"style": "young",
+			"volume": "۱",
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/deuteronomy": {
 			"ground": "9e25f96a2ba046ed0db2656e0e3083682e5389f4c1919033a08c86c359a98c0b",
 			"style": "devotional",
@@ -18036,6 +18086,75 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"fa/feasting-at-the-table": {
+			"ground": "e395d753006e51a9bddf5d016094aedb91ef132d9d67d23eebdaa7dfe0e1fdf3",
+			"style": "lettered",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "92 52 22",
+			"matte": true,
+			"fade": 0.55,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[256, 105, 344, 134]
+				],
+				"title": [
+					[115, 192, 485, 270]
+				],
+				"subtitle": [
+					[164, 297, 436, 335]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				185,
+				339
+			]
+		},
+		"fa/first-epistle-of-clement": {
+			"ground": "399d5e2bc75cd1b91a31d8378b53d703bbfc0e8778499fec666797d2dc81ea90",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[249, 105, 351, 134]
+				],
+				"title": [
+					[57, 314, 543, 422]
+				],
+				"subtitle": [
+					[176, 462, 424, 501]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				309,
+				498
+			]
 		},
 		"fa/galatians": {
 			"ground": "102616085b7b7ba94540b40f8074fd806314d73c41ecf9f3089d46ec4fe8cc96",
@@ -18362,6 +18481,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/jesus-himself-2": {
+			"ground": "8214aed0d2bb0aa70a49ce2bd6154fb74ef2459ecc19ee4f1e846896a30056da",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[252, 105, 348, 134]
+				],
+				"title": [
+					[146, 314, 454, 432]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				306,
+				501
+			]
+		},
 		"fa/job": {
 			"ground": "995d054446709735ca60203f062fe3db9049fd77a7d269ec4a8d0792200b6a43",
 			"style": "devotional",
@@ -18451,6 +18600,41 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"fa/key-teachings-of-gareth-evans": {
+			"ground": "ccb43a9a237efb62448c99c0938a3c7126f0b407d8acbf9f62842ae5a6c8c1b7",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[59, 180, 541, 243]
+				],
+				"subtitle": [
+					[116, 311, 333, 350],
+					[333, 311, 408, 350],
+					[408, 311, 484, 350]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				347
+			]
 		},
 		"fa/lamentations": {
 			"ground": "5cbc5147ec278ebdd2633ee009a4100f36dbf8bdf2877ed85a5c3e344f315fa9",
@@ -18556,6 +18740,37 @@
 			"middle": [
 				332,
 				463
+			]
+		},
+		"fa/men-who-moved-heaven": {
+			"ground": "9015108ba35719136117fbaf24305b75d3d9143a9f03d5b9781c1070a68590ac",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[107, 293, 493, 370],
+					[106, 387, 494, 464]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				285,
+				510
 			]
 		},
 		"fa/micah": {
@@ -18976,6 +19191,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/purity-of-heart": {
+			"ground": "b6821ac72ab9751a10c5853cfefc55e736b1ed3b05e588f3938f50527819a4ec",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[256, 105, 344, 134]
+				],
+				"title": [
+					[179, 343, 422, 464]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				279,
+				528
+			]
+		},
 		"fa/purpose-in-prayer": {
 			"ground": "9fd689808e473668133061cf9d70c69819b8c651b1093960162fd37078e19012",
 			"style": "devotional",
@@ -19039,6 +19284,36 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"fa/rise-up-men-of-god-2": {
+			"ground": "289de0d37d94e59da1fb05b57a2479951e860301532298562873d1fe05d332fe",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[97, 340, 503, 417]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				332,
+				463
+			]
 		},
 		"fa/romans": {
 			"ground": "11bf5b7f323c6b95f243cfe300a5661ef5754e49f832111a7ba17a65bdb58d53",
@@ -19167,6 +19442,36 @@
 				496
 			]
 		},
+		"fa/talks-to-the-farmer-teens": {
+			"ground": "298fd979dacc3685b013959bf9f25aa337d25ecbfb59fa92337927b8391b8fee",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"fa/tell-me-the-story-1": {
+			"ground": "0695b108c473c61ef092cfcc9e2eaeecd6252c0d047ba3e58d652596c7d8ef93",
+			"style": "young",
+			"volume": "۱",
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "storybook/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/the-bruised-reed": {
 			"ground": "b561b0e6aa74a9337054ecd2d7cbdf815c5091953ea6c5b1b5666e6edcb2be64",
 			"style": "press",
@@ -19229,6 +19534,21 @@
 				323,
 				484
 			]
+		},
+		"fa/the-fourfold-gospel": {
+			"ground": "569993d23d146e4ef88dfa3c53e4ccb934e8e4bdb14ce2c21245f7778d836149",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"fa/the-god-of-all-comfort": {
 			"ground": "60c0cd82298088e0c2b88c57d87843cb64d73fc65254bf7627d5ebb9d98c4986",
@@ -19306,6 +19626,22 @@
 			"layout": "wash/sage",
 			"bar": 0,
 			"caps": false,
+			"sitemark": null
+		},
+		"fa/the-key-in-my-hand": {
+			"ground": "41054aa6c5af211803035badf003df769aa75dcb404c50228e449dc413a865ec",
+			"style": "lettered",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"matte": true,
 			"sitemark": null
 		},
 		"fa/the-life-of-trust-children": {
@@ -19513,6 +19849,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fa/they-were-young-1": {
+			"ground": "7ba6013da47e7a3b7f61531cd17e3405038b92b1a845dd19787c3acb59cb749d",
+			"style": "originals",
+			"volume": "۱",
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/titus": {
 			"ground": "d61aa5aa31a2355869c09fd375aec386251c4be826077508936c275c09b03fe9",
 			"style": "devotional",
@@ -19575,6 +19926,21 @@
 				302,
 				493
 			]
+		},
+		"fa/union-and-communion": {
+			"ground": "0d0617a0fcac8958968f48033234dd3a8b61a82227aac7c8ad72be1cd1baf585",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/teal",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
 		},
 		"fa/waiting-on-god": {
 			"ground": "a8d6ec6dd83ed688289f2df1544257b8cfa847351cf04385c47fce47bc70a844",
@@ -31226,6 +31592,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"id/daughters-of-the-king-1": {
+			"ground": "514b08fe8020088e983303595494d91376fe896c7562720f2f455d716d007cb7",
+			"style": "young",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"id/deuteronomy": {
 			"ground": "ac2fe7c28b7939e0a0bfc545acc7e504736edea0ad16bfe86c33f3f3d6f09cf9",
 			"style": "devotional",
@@ -33315,6 +33696,21 @@
 			"lift": 1,
 			"medallion": null,
 			"layout": "teenposter/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"id/tell-me-the-story-1": {
+			"ground": "524708d36bc11045a7a0f5ef47d0da523f373bd84908d37d326464b5b656ece5",
+			"style": "young",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "storybook/oxblood",
 			"bar": 0,
 			"caps": false,
 			"sitemark": null

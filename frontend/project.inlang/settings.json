@@ -19,7 +19,8 @@
     "zh",
     "id",
     "fa",
-    "tl"
+    "tl",
+    "ha"
   ],
   "modules": [
     "./local-plugins/plugin-message-format.js"

@@ -504,5 +504,33 @@ export const BLESSINGS = {
 			"passage": "13:14",
 			"text": "Sumainyo nawang lahat ang biyaya ng Panginoong Jesus Cristo, ang pag-ibig ng Diyos, at ang pakikipag-isa ng Banal na Espiritu."
 		}
+	},
+	"ha": {
+		"bible": "owb-ha",
+		"aaronic": {
+			"book": "Littafin Lissafi",
+			"passage": "6:24–26",
+			"text": "Bari UBANGIJI ya albarkace ka ya kuma kiyaye ka. Bari UBANGIJI ya sa fuskarsa ta haskaka a kanka ya kuma nuna maka tagomashi. Bari UBANGIJI ya ɗaga fuskarsa ya dube ka ya kuma ba ka salama."
+		},
+		"hope": {
+			"book": "Romawa",
+			"passage": "15:13",
+			"text": "Bari Allahn bege ya sa kowane irin farin ciki da salama su cika zukatanku yayin da kuke ba da gaskiya, domin ta wurin ikon Ruhu Mai Tsarki ku cika maƙil da bege."
+		},
+		"keep": {
+			"book": "Yahuda",
+			"passage": "24–25",
+			"text": "To, ga wanda yake da iko ya kiyaye ku daga tuntuɓe, ya kuma kawo ku a gaban ɗaukakarsa ba tare da aibi ba, kuna murna ƙwarai, ga Allah kaɗai, Mai Cetonmu, ta wurin Yesu Almasihu Ubangijinmu, bari ɗaukaka, girma, ƙarfi da iko su tabbata a gare shi, tun kafin farkon zamani, da yanzu, har zuwa dukan zamanai masu zuwa. Amin."
+		},
+		"shepherd": {
+			"book": "Ibraniyawa",
+			"passage": "13:20–21",
+			"text": "Allahn salama, wanda ya tayar da Ubangijinmu Yesu, babban makiyayin tumaki, daga matattu ta wurin jinin madawwamin alkawari, ya ba ku dukan abin da yake nagari domin ku yi nufinsa. Bari ya aikata a cikinmu duk abin da yake faranta masa rai, ta wurin Yesu Almasihu. Ɗaukaka ta tabbata a gare shi har dukan zamanai. Amin."
+		},
+		"grace": {
+			"book": "2 Korintiyawa",
+			"passage": "13:14",
+			"text": "Allah ya sa alherin Ubangiji Yesu Almasihu, ƙaunar Allah, da kuma tarayyar Ruhu Mai Tsarki su kasance tare da kowannenku."
+		}
 	}
 } as const;

@@ -683,4 +683,47 @@ SEED_LANGUAGES: dict[str, dict] = {
             "surrender": "pagsuko",
         },
     },
+    "ha": {
+        "name": "Hausa",
+        "native": "Hausa",
+        # The Open Word Bible, Hausa Balanced (CC0), bundled as
+        # data/bible/owb-ha-b.json.gz (scripts/build_owb_bible.py --language
+        # ha) and served offline by translation.fetch_chapter. Hausa quotes
+        # OWB from its first work, as Chinese, Indonesian, Persian and Tagalog
+        # did (the project rule: OWB only). OWB-ha is complete (66 books,
+        # 31,079 verses, built from OWB commit 7a9c62e), uses English verse
+        # numbering and is CC0, so no credit line is owed and no
+        # bibleCredit.ts entry.
+        #
+        # OWB-ha is standard written Hausa (boko, Latin script) of northern
+        # Nigeria and Niger, with the hooked letters (ɓ ɗ ƙ ƴ) and the glottal
+        # stop written with U+02BC (adduʼa, ʼyaʼya). It says Allah for God,
+        # UBANGIJI (small caps in print) for the divine name and Ubangiji for
+        # "the Lord", Yesu Almasihu and Ruhu Mai Tsarki. It sets speech in
+        # straight quotes; smartQuotes.ts curls them on the page.
+        "bible": "owb-ha",
+        # The NAME of the text, not a description: the translation prompt says
+        # "use the supplied {bible_label} wording", so this is what it quotes.
+        "bible_label": "Open Word Bible (OWB), Balanced",
+        # Each term follows OWB-ha's own Balanced wording: Romans 5:1 (an
+        # baratar da mu), Hebrews 10:10 (aka mai da mu tsarkaka), 1 John 2:2
+        # (hadayar kafara), Ephesians 2:8 (alheri), Romans 8:9 and Galatians
+        # 5:16 (halin mutuntaka for the flesh as a power), John 15:4 (ku
+        # zauna a cikina), 1 Timothy 4:7 (ibada) and 2:1 (roƙo a madadin
+        # waɗansu). Prose addresses the reader as "kai/ke" (one reader) or
+        # "ku" (many); a quoted verse keeps OWB's own wording.
+        "glossary": {
+            "justification": "baratarwa (an baratar da mu)",
+            "sanctification": "tsarkakewa",
+            "atonement": "kafara (hadayar kafara)",
+            "grace": "alheri",
+            "the flesh": "halin mutuntaka",
+            "abide": "zauna (cikin Almasihu)",
+            "the Holy Spirit": "Ruhu Mai Tsarki",
+            "the Lord": "Ubangiji",
+            "godliness": "ibada",
+            "intercession": "roƙo a madadin waɗansu",
+            "surrender": "miƙa kai (ga Allah)",
+        },
+    },
 }
