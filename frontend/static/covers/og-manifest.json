@@ -19753,6 +19753,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fa/they-were-young-1": {
+			"ground": "7ba6013da47e7a3b7f61531cd17e3405038b92b1a845dd19787c3acb59cb749d",
+			"style": "originals",
+			"volume": "۱",
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/titus": {
 			"ground": "d61aa5aa31a2355869c09fd375aec386251c4be826077508936c275c09b03fe9",
 			"style": "devotional",

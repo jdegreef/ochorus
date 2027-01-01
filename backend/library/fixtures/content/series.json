@@ -2766,6 +2766,21 @@
   "series": [
    "they-were-young"
   ],
+  "language": "fa",
+  "title": "آنها جوان بودند",
+  "description": "داستان‌های واقعی برای خوانندگان 13 تا 17 ساله، دربارهٔ کسانی که ایمانشان پیش از بزرگ شدن شروع یا آزموده شد؛ کامل تعریف‌شده، با حرف‌های خودشان هر جا که در دست داریم، و با پرسش‌هایی برای فکر کردن.",
+  "verse_text": "مگذار کسی تو را به سبب جوانی‌ات کوچک بشمارد",
+  "verse_ref": "اول تیموتائوس 4:12",
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
   "language": "fr",
   "title": "Ils étaient jeunes",
   "description": "Des histoires vraies, pour les lecteurs de 13 à 17 ans, de personnes dont la foi est née, ou a été mise à l’épreuve, avant l’âge adulte — racontées en entier, avec leurs propres mots quand nous les avons, et des questions pour réfléchir.",
