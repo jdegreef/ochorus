@@ -19309,6 +19309,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fa/tell-me-the-story-1": {
+			"ground": "0695b108c473c61ef092cfcc9e2eaeecd6252c0d047ba3e58d652596c7d8ef93",
+			"style": "young",
+			"volume": "۱",
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "storybook/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/the-bruised-reed": {
 			"ground": "b561b0e6aa74a9337054ecd2d7cbdf815c5091953ea6c5b1b5666e6edcb2be64",
 			"style": "press",
