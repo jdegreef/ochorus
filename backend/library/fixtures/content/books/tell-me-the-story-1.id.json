@@ -1,0 +1,655 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "ochorus-originals"
+  ],
+  "slug": "tell-me-the-story-1",
+  "language": "id",
+  "title": "Ceritakan Kisahnya – Buku 1: Pada Awal Mula",
+  "subtitle": "Kisah-Kisah Perjanjian Lama dari Kitab Kejadian",
+  "cover_title": "Pada Awal Mula",
+  "cover_byline": "Ceritakan Kisahnya",
+  "description": "Dua puluh satu kisah Alkitab dari Kejadian untuk anak-anak berusia 6 sampai 10 tahun, masing-masing cukup pendek untuk dibacakan sebelum tidur: Allah menciptakan dunia, tipu daya ular, Nuh dan pelangi, Abraham menghitung bintang-bintang, tangga Yakub yang sampai ke langit, dan Yusuf, dari jubahnya yang istimewa sampai “Akulah Yusuf!” Setiap kisah ditutup dengan doa dan tiga pertanyaan untuk dibicarakan bersama-sama. Buku pertama dari seri Ceritakan Kisahnya.",
+  "hook": "",
+  "about_html": "<p>Ceritakan Kisahnya adalah Alkitab cerita asli Ochorus untuk anak-anak berusia 6 sampai 10 tahun, dalam delapan buku dan tiga bagian: Kisah-Kisah Perjanjian Lama, Kehidupan Yesus, dan Kisah-Kisah Perjanjian Baru. Namanya berasal dari himne karya Katherine Hankey, “Tell Me the Old, Old Story” (“Ceritakan kepadaku kisah yang lama itu”). Allah adalah pahlawan dalam setiap kisah, dan seluruh Alkitab adalah satu kisah yang menuju kepada Yesus.</p><p>Buku 1, “Pada Awal Mula”, menceritakan dua puluh satu kisah dari Kejadian, mulai dari penciptaan sampai Yusuf mengampuni saudara-saudaranya. Setiap kisah memerlukan sekitar empat menit untuk dibacakan. Setiap kisah dibuka dengan satu ayat Alkitab dan ditutup dengan doa pendek. Bila Perjanjian Baru sendiri menghubungkan sebuah kisah dengan Yesus, seperti Yohanes 1:51 dengan tangga Yakub, ada satu bagian singkat yang mengatakannya.</p><p>Kisah-kisah ini tetap dekat dengan apa yang dikatakan Alkitab, dan orang-orang di dalamnya mengatakan apa yang menurut Alkitab mereka katakan, dengan kata-kata yang sederhana. Kisah-kisah yang sulit, seperti Kain dan Habel, air bah, dan Abraham di atas gunung, diceritakan dengan jujur tetapi lembut. Di bawah setiap kisah ada tiga pertanyaan untuk dibicarakan bersama-sama, dengan jawaban bagi orang dewasa yang ikut membaca, dan bagian Alkitab yang bisa dicari di Alkitabmu sendiri.</p>",
+  "qa": [
+   {
+    "question": "Apa itu Ceritakan Kisahnya?",
+    "answer": "Sebuah Alkitab cerita untuk anak-anak berusia 6 sampai 10 tahun, dalam delapan buku: tiga buku Kisah-Kisah Perjanjian Lama, tiga buku tentang kehidupan Yesus, dan dua buku Kisah-Kisah Perjanjian Baru. Setiap kisah cukup pendek untuk dibacakan sebelum tidur dan ditutup dengan doa serta tiga pertanyaan untuk dibicarakan bersama-sama."
+   },
+   {
+    "question": "Kisah apa saja yang ada dalam Buku 1?",
+    "answer": "Dua puluh satu kisah dari Kejadian: penciptaan, taman Eden, tipu daya ular, Kain dan Habel, Nuh, pelangi, menara Babel, Abram berangkat, menghitung bintang-bintang, Sara tertawa, Hagar dan Allah yang melihat, Abraham di atas gunung, Ribka di sumur, Yakub dan Esau, tangga Yakub, Yakub bergulat, dan lima kisah tentang Yusuf."
+   },
+   {
+    "question": "Apakah buku ini mengubah apa yang dikatakan Alkitab?",
+    "answer": "Tidak. Kisah-kisahnya diceritakan kembali dengan kata-kata sederhana, tetapi tidak menambahkan peristiwa, tokoh, atau percakapan yang tidak ada dalam Alkitab. Dalam edisi bahasa Indonesia ini, setiap ayat yang dikutip beserta rujukannya diambil dari Open Word Bible (OWB) edisi Balanced."
+   },
+   {
+    "question": "Apakah kisah-kisah yang sulit cocok untuk anak kecil?",
+    "answer": "Kisah-kisah itu diceritakan dengan jujur tetapi lembut, tanpa rincian yang menakutkan. Bagian yang berat dalam kisah Kain dan Habel, air bah, dan Abraham di atas gunung masing-masing hanya diceritakan dalam satu atau dua kalimat, lalu kisahnya beralih kepada apa yang Allah lakukan. Pertanyaan-pertanyaannya menolong orang dewasa membicarakannya bersama anak."
+   },
+   {
+    "question": "Bagaimana buku ini menunjuk kepada Yesus?",
+    "answer": "Bila Perjanjian Baru sendiri menghubungkan sebuah kisah Perjanjian Lama dengan Yesus, seperti tangga Yakub (Yohanes 1:51) atau anak domba yang Allah sediakan (Yohanes 1:29), kisah itu ditutup dengan bagian singkat “Memandang ke depan kepada Yesus”. Bila Perjanjian Baru tidak membuat hubungan itu, kisahnya tidak memaksakannya."
+   },
+   {
+    "question": "Bisakah buku ini dibacakan dengan suara keras?",
+    "answer": "Bisa, memang untuk itulah buku ini ditulis. Setiap kisah memerlukan sekitar empat menit untuk dibacakan. Setiap bab juga memiliki tombol Dengarkan yang membacakan kisahnya dengan kecepatan yang nyaman, lalu mengajukan ketiga pertanyaannya."
+   }
+  ],
+  "publication_year": 2026,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. Karya Asli Ochorus, ditulis untuk anak-anak, bebas dibaca dan dibagikan. Kisah-kisahnya adalah kisah Alkitab sendiri, diceritakan kembali dengan kata-kata sederhana. Kutipan Kitab Suci dalam edisi ini diambil dari Open Word Bible (OWB), edisi Balanced (domain publik, CC0).",
+  "cover_url": "/covers/art/tell-me-the-story-1.jpg",
+  "pdf_url": "",
+  "cover_color": "#2f6f8f",
+  "series": [
+   "tell-me-the-story"
+  ],
+  "series_position": 1,
+  "sort_order": 169,
+  "is_published": true,
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "id"
+  ],
+  "order": 1,
+  "title": "Pendahuluan: Kisah yang Paling Indah",
+  "summary": "Pendahuluan ini memberi tahu anak-anak bahwa kisah-kisah yang akan mereka baca itu benar dan berasal dari Alkitab, satu kisah panjang dari Allah, kisah yang paling indah. Buku pertama ini menceritakan kembali kitab Kejadian. Setiap kisah dibuka dengan satu ayat Alkitab dan ditutup dengan doa, untuk dibaca bersama-sama mulai dari awal mula.",
+  "body_html": "<blockquote><p>“Pada awal mula Allah menciptakan langit dan bumi.” — Kejadian 1:1</p></blockquote><p>Kamu suka kisah-kisah? Kisah tentang orang-orang pemberani, perjalanan panjang, dan kejutan-kejutan besar? Buku ini penuh dengan kisah seperti itu. Tetapi kisah-kisah ini istimewa, karena semuanya benar. Semuanya berasal dari Alkitab, buku yang Allah berikan kepada kita supaya kita dapat mengenal Dia.</p><p>Alkitab sebenarnya adalah satu kisah yang panjang, kisah yang paling indah dari semuanya. Kisah itu dimulai ketika Allah menciptakan dunia dan segala isinya. Lalu terjadi sesuatu yang sangat buruk, dan sisa kisahnya menceritakan bagaimana Allah mulai memulihkan semuanya. Ia membuat janji-janji, dan Ia menepati setiap janji itu. Dan dari awal sampai akhir, kisah itu sedang bersiap menyambut seseorang yang sangat penting: Anak Allah sendiri, Yesus.</p><p>Buku pertama ini menceritakan kisah-kisah dari Kejadian, kitab yang paling pertama dalam Alkitab. Kamu akan bertemu dengan Adam dan Hawa, Nuh dan kapalnya yang besar, Abraham yang memandang bintang-bintang, dan Yusuf dengan jubahnya yang istimewa. Sebagian dari mereka pemberani dan sebagian tidak. Sebagian dari mereka melakukan hal-hal yang sangat jahat. Tetapi dalam setiap kisah Allah ada di sana, menepati janji-janji-Nya dan memelihara umat-Nya.</p><p>Setiap kisah dibuka dengan satu ayat dari Alkitab dan ditutup dengan doa. Sesudah doa ada beberapa pertanyaan untuk dibicarakan bersama orang dewasa yang membaca bersamamu. Kalau kamu mau, kamu juga bisa mencari kisahnya di Alkitabmu sendiri dan membacanya di sana.</p><p>Nah, duduklah yang nyaman, dan mari kita mulai dari awal mula.</p><p><em>Ya Allah, terima kasih untuk Alkitab dan untuk semua kisah nyata di dalamnya. Saat kami membacanya, tolonglah kami mengenal Engkau dan mengasihi Engkau. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Dari mana kisah-kisah dalam buku ini berasal?",
+    "answer": "Dari Alkitab, buku yang Allah berikan kepada kita supaya kita dapat mengenal Dia. Itu berarti semuanya kisah nyata, bukan karangan."
+   },
+   {
+    "question": "Tentang apa satu kisah besar dalam Alkitab?",
+    "answer": "Allah menciptakan dunia yang baik, lalu terjadi sesuatu yang sangat buruk, dan Allah mulai memulihkannya sambil menepati setiap janji yang Ia buat. Seluruh kisah itu menuju kepada Yesus."
+   },
+   {
+    "question": "Kisah Alkitab mana yang sudah kamu kenal? Kisah mana yang paling kamu tunggu-tunggu?",
+    "answer": "Semua jawaban itu baik. Jika anak Anda sudah mengenal salah satu kisah, biarkan ia menceritakannya kepada Anda dengan kata-katanya sendiri."
+   }
+  ],
+  "word_count": 255
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "id"
+  ],
+  "order": 2,
+  "title": "Allah Menciptakan Segala Sesuatu",
+  "body_html": "<blockquote><p>“Allah memandang segala yang telah Dia buat, dan sungguh, semuanya sangat baik.” — Kejadian 1:31</p></blockquote><p>Dahulu kala, sebelum ada manusia, binatang, atau pohon, bahkan sebelum ada langit atau matahari, sudah ada Allah. Allah selalu ada. Ia tidak pernah punya permulaan, dan Ia tidak akan pernah punya akhir.</p><p>Pada mulanya belum ada dunia sama sekali. Yang ada hanya air yang dalam dan gelap, dan semuanya kosong. Tetapi Allah ada di sana, dan Allah berfirman.</p><p>“Jadilah terang,” kata Allah, dan terang pun ada! Allah melihat bahwa terang itu baik. Ia menamai terang itu “siang” dan gelap itu “malam”. Itulah hari pertama.</p><p>Pada hari kedua Allah membuat langit, tinggi di atas air, seperti atap biru yang sangat besar.</p><p>Pada hari ketiga Allah mengumpulkan air menjadi lautan, dan tanah yang kering pun muncul. Lalu Allah berkata, “Hendaklah tanah menumbuhkan tanaman,” dan seketika itu juga bumi menjadi hijau. Ada rumput dan ada bunga, dan pohon-pohon yang sarat dengan apel, buah ara, dan segala macam buah.</p><p>Pada hari keempat Allah membuat penerang-penerang di langit: matahari yang terang dan panas untuk menguasai siang, dan bulan keperakan yang lembut untuk menguasai malam. Ia juga membuat bintang-bintang, begitu banyak sampai tidak ada yang dapat menghitungnya.</p><p>Pada hari kelima Allah memenuhi laut dengan makhluk-makhluk yang berenang: ikan-ikan mungil dan paus-paus raksasa, yang meliuk-liuk dan yang berbintik-bintik. Ia juga memenuhi langit dengan burung-burung yang mengepakkan sayap, menukik, dan berkicau.</p><p>Pada hari keenam Allah menciptakan binatang-binatang yang hidup di darat: singa dan anak domba, gajah dan semut, sapi, kanguru, dan kumbang yang merayap-rayap.</p><p>Lalu Allah menciptakan sesuatu yang lebih istimewa lagi. Ia menciptakan manusia. “Jadi Allah menciptakan manusia menurut gambar-Nya” (Kejadian 1:27). Artinya, dengan cara yang istimewa manusia itu serupa dengan Allah. Kita bisa berpikir, mengasihi, dan berbicara dengan-Nya. Allah menciptakan seorang laki-laki dan seorang perempuan. Ia memberkati mereka dan memberikan seluruh dunia yang menakjubkan itu kepada mereka untuk dipelihara.</p><p>Allah memandang segala yang telah Ia buat: terang dan langit, laut dan darat, tanaman dan bintang, ikan, burung, binatang, dan manusia. Dan semuanya sangat, sangat baik.</p><p>Pada hari ketujuh Allah beristirahat. Ia tidak lelah, sebab Allah tidak pernah lelah. Ia beristirahat karena pekerjaan-Nya sudah selesai, dan Ia menjadikan hari ketujuh hari istimewa untuk beristirahat.</p><p>Segala yang bisa kamu lihat, matahari yang membangunkanmu, pohon-pohon dan hujan, anjing tetangga sebelah dan bintang-bintang di malam hari, semuanya Allah yang membuat. Dan Ia juga yang menciptakan kamu.</p><p><strong>Memandang ke depan kepada Yesus:</strong> Alkitab memberi tahu kita bahwa Anak Allah, Yesus, sudah ada sejak awal mula. “Segala sesuatu menjadi ada melalui Dia” (Yohanes 1:3). Dia yang membuat bintang-bintang kelak akan datang dan tinggal di bumi yang telah Ia ciptakan.</p><p><strong>Baca di Alkitabmu:</strong> Kejadian 1:1–2:3</p><p><em>Ya Allah, terima kasih karena Engkau menciptakan seluruh dunia, dan karena Engkau menciptakan aku. Terima kasih karena segala yang Engkau buat itu baik. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Apa yang Allah ciptakan pada hari pertama, dan apa yang Ia ciptakan pada hari keenam?",
+    "answer": "Pada hari pertama Allah menciptakan terang. Pada hari keenam Ia menciptakan binatang-binatang yang hidup di darat, lalu laki-laki dan perempuan yang pertama."
+   },
+   {
+    "question": "Bagaimana pendapat Allah tentang segala yang telah Ia ciptakan?",
+    "answer": "Ia melihat bahwa semuanya sangat baik. Tidak ada yang rusak atau cacat."
+   },
+   {
+    "question": "Ciptaan Allah mana yang paling kamu sukai? Mengapa?",
+    "answer": "Semua jawaban itu baik. Kalian bisa bersama-sama berterima kasih kepada Allah untuk ciptaan itu, karena segala yang baik di dunia ini berasal dari Dia."
+   }
+  ],
+  "word_count": 461
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "id"
+  ],
+  "order": 3,
+  "title": "Sebuah Taman untuk Adam dan Hawa",
+  "body_html": "<blockquote><p>“TUHAN Allah mengambil manusia itu dan menempatkannya di taman Eden untuk mengusahakan dan menjaga taman itu.” — Kejadian 2:15</p></blockquote><p>Alkitab bercerita lebih banyak lagi tentang cara Allah menciptakan manusia yang pertama. Allah mengambil sedikit debu dari tanah dan membentuk seorang manusia darinya. Lalu Allah mengembuskan napas kehidupan ke dalam dirinya, dan orang itu membuka matanya dan hidup! Namanya Adam.</p><p>Allah menanam sebuah taman yang indah di tempat yang bernama Eden. Taman itu penuh dengan pohon yang elok dipandang dan enak buahnya. Sebuah sungai mengalir melalui taman itu untuk mengairinya. Dan di tengah-tengah taman ada dua pohon yang istimewa: pohon kehidupan, dan pohon pengetahuan tentang yang baik dan yang jahat.</p><p>Allah menempatkan Adam di taman itu untuk bekerja di sana dan merawatnya. Adam boleh memetik buah dari pohon mana pun yang ia suka. Hanya ada satu aturan.</p><p>“Engkau boleh makan dari pohon mana pun di taman ini,” kata Allah kepadanya, “tetapi jangan makan dari pohon pengetahuan tentang yang baik dan yang jahat. Kalau engkau memakannya, engkau akan mati.”</p><p>Aturan itu sangat baik, dan mudah ditaati. Taman itu penuh dengan hal-hal yang baik, dan hanya satu pohon yang bukan untuk Adam.</p><p>Lalu Allah membawa semua binatang kepada Adam, untuk melihat nama apa yang akan ia berikan. Adam memandang binatang itu satu per satu dan memberinya nama. Mungkin ia memandang jerapah, kuda nil, dan landak. Apa pun sebutan yang Adam berikan kepada setiap binatang, itulah namanya.</p><p>Tetapi di antara semua binatang itu pun, tidak ada yang benar-benar seperti Adam, tidak ada yang bisa menjadi teman dan penolongnya. Allah berkata, “Tidak baik kalau manusia itu seorang diri.”</p><p>Jadi Allah membuat Adam tertidur nyenyak. Sementara ia tidur, Allah mengambil salah satu tulang rusuknya dan menutup kembali tempat itu. Dan dari tulang rusuk itu Allah membuat seorang perempuan, lalu membawanya kepada Adam.</p><p>Ketika Adam bangun dan melihat perempuan itu, ia senang sekali! “Akhirnya!” katanya. “Inilah tulang dari tulangku dan daging dari dagingku.” Akhirnya ada seseorang yang sama seperti dia. Adam dan perempuan itu menjadi suami istri. Kemudian Adam menamainya Hawa.</p><p>Maka Adam dan Hawa tinggal di taman Allah yang indah. Mereka punya segala yang mereka perlukan. Mereka punya pekerjaan untuk dilakukan, dan mereka saling mengasihi. Yang paling indah, Allah ada bersama mereka. Mereka tidak takut kepada-Nya, dan tidak ada yang perlu mereka sembunyikan. Semuanya persis seperti yang Allah kehendaki ketika Ia menciptakannya.</p><p><strong>Baca di Alkitabmu:</strong> Kejadian 2</p><p><em>Ya Allah, terima kasih karena Engkau memberi kami orang-orang untuk kami kasihi dan hal-hal baik untuk kami kerjakan. Terima kasih karena Engkau menciptakan kami untuk menjadi sahabat-Mu. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Dari apa Allah membuat Adam, dan bagaimana Adam menjadi hidup?",
+    "answer": "Allah membentuk Adam dari debu tanah dan mengembuskan napas kehidupan ke dalam dirinya."
+   },
+   {
+    "question": "Apa satu-satunya aturan di taman itu?",
+    "answer": "Adam dan Hawa boleh makan dari pohon mana saja, kecuali pohon pengetahuan tentang yang baik dan yang jahat."
+   },
+   {
+    "question": "Allah berkata bahwa tidak baik kalau Adam seorang diri. Siapa saja orang yang Allah berikan kepadamu untuk kamu kasihi?",
+    "answer": "Sebutkan keluarga dan teman-teman bersama-sama. Allah menciptakan kita untuk saling membutuhkan, dan setiap orang dari mereka adalah pemberian dari-Nya."
+   }
+  ],
+  "word_count": 419
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "id"
+  ],
+  "order": 4,
+  "title": "Tipu Daya Ular",
+  "body_html": "<blockquote><p>“Tetapi TUHAN Allah memanggil manusia itu, ‘Di mana engkau?’” — Kejadian 3:9</p></blockquote><p>Di taman itu ada seekor ular, dan ular itu lebih licik daripada semua binatang yang lain. Pada suatu hari ular itu datang kepada Hawa dan mengajukan pertanyaan yang licik.</p><p>“Benarkah Allah melarang kalian makan dari semua pohon di taman ini?”</p><p>Padahal sama sekali bukan itu yang Allah katakan. “Kami boleh makan buah dari pohon-pohon ini,” jawab Hawa. “Tetapi Allah berkata, ‘Jangan makan dari pohon yang ada di tengah-tengah taman, bahkan jangan menyentuhnya, supaya kalian jangan mati.’”</p><p>“Kalian tidak akan mati,” kata ular itu. “Allah tahu bahwa kalau kalian memakannya, mata kalian akan terbuka dan kalian akan menjadi seperti Allah, mengetahui yang baik dan yang jahat.”</p><p>Itu bohong. Tetapi Hawa memandang pohon itu. Buahnya tampak enak dimakan dan elok dipandang, dan ia ingin menjadi bijak. Jadi ia mengambil buah itu dan memakannya. Adam ada bersama dia, dan Hawa memberikan buah itu kepadanya, dan Adam pun memakannya.</p><p>Seketika itu juga semuanya berubah. Adam dan Hawa merasa malu. Mereka menjahit daun-daun ara untuk menutupi tubuh mereka. Dan ketika mereka mendengar Allah berjalan di taman pada waktu hari mulai sejuk, mereka melakukan sesuatu yang belum pernah mereka lakukan. Mereka bersembunyi dari Allah di antara pohon-pohon.</p><p>Tetapi Allah memanggil, “Di mana engkau?”</p><p>Allah tahu di mana mereka berada. Ia sedang memberi mereka kesempatan untuk keluar dan mengatakan yang sebenarnya. Adam pun keluar dengan gemetar. “Aku mendengar Engkau di taman,” katanya, “dan aku takut, jadi aku bersembunyi.”</p><p>“Apakah engkau makan dari pohon yang Kularang engkau makan?” tanya Allah.</p><p>Adam menyalahkan Hawa. “Perempuan yang Engkau berikan kepadaku itulah yang memberi aku buah itu.” Dan Hawa menyalahkan ular. “Ular itu menipu aku.” Tidak ada yang mau berkata, “Ini salahku.”</p><p>Tidak menaati Allah disebut dosa, dan dosa merusak segala sesuatu. Sekarang akan ada rasa sakit, kerja keras, dan kesedihan di dunia. Kelak manusia akan menjadi tua dan mati. Dan Adam dan Hawa harus meninggalkan taman yang indah itu.</p><p>Tetapi pada hari yang menyedihkan itu pun Allah baik hati. Ia membuat pakaian dari kulit binatang untuk Adam dan Hawa, dan Ia sendiri yang mengenakannya kepada mereka. Dan Ia membuat sebuah janji. Ia berkata kepada ular itu bahwa kelak akan lahir seorang anak, seorang keturunan Hawa, yang akan meremukkan kepala ular itu. Ular itu akan melukai-Nya, tetapi Ia akan menang.</p><p>Itulah janji bahwa Allah akan memulihkan semuanya. Dan seluruh Alkitab selanjutnya adalah kisah tentang Allah yang menepati janji itu.</p><p><strong>Memandang ke depan kepada Yesus:</strong> Anak yang dijanjikan itu adalah Yesus. “Untuk inilah Anak Allah datang, yaitu untuk membinasakan perbuatan-perbuatan Iblis” (1 Yohanes 3:8).</p><p><strong>Baca di Alkitabmu:</strong> Kejadian 3</p><p><em>Ya Allah, aku menyesal karena kadang-kadang aku tidak menaati Engkau, lalu bersembunyi atau menyalahkan orang lain. Terima kasih karena Engkau tidak berhenti mengasihi aku, dan karena Engkau mengutus Yesus untuk memulihkan semuanya. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Kebohongan apa yang dikatakan ular kepada Hawa?",
+    "answer": "Ular itu berkata bahwa Hawa tidak akan mati kalau ia makan buah itu, dan bahwa buah itu akan membuatnya menjadi seperti Allah. Ular itu membuat aturan Allah yang baik terdengar seolah-olah Allah menahan sesuatu yang baik darinya."
+   },
+   {
+    "question": "Apa yang dilakukan Adam dan Hawa ketika mereka mendengar Allah datang?",
+    "answer": "Mereka bersembunyi di antara pohon-pohon, dan ketika Allah bertanya apa yang telah terjadi, mereka menyalahkan yang lain."
+   },
+   {
+    "question": "Menurutmu, mengapa kita ingin bersembunyi atau menyalahkan orang lain ketika kita berbuat salah? Apa yang lebih baik untuk dilakukan?",
+    "answer": "Kita merasa malu dan takut. Yang lebih baik adalah keluar dan mengatakan yang sebenarnya, seperti yang Allah minta dari Adam, karena Allah siap mengampuni (1 Yohanes 1:9)."
+   }
+  ],
+  "word_count": 462
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "id"
+  ],
+  "order": 5,
+  "title": "Dua Bersaudara",
+  "body_html": "<blockquote><p>“Jika engkau berbuat baik, bukankah engkau akan diterima?” — Kejadian 4:7</p></blockquote><p>Setelah meninggalkan taman itu, Adam dan Hawa mempunyai dua anak laki-laki. Yang lebih tua bernama Kain, dan yang lebih muda bernama Habel.</p><p>Ketika kedua anak itu sudah besar, Habel menjadi gembala dan memelihara domba. Kain menjadi petani dan menanam tanaman di ladang.</p><p>Pada suatu hari kedua bersaudara itu membawa persembahan kepada Allah. Kain membawa sebagian dari hasil ladangnya. Habel membawa yang paling baik dari kawanan dombanya, anak-anak domba yang pertama lahir. Allah berkenan kepada Habel dan persembahannya. Tetapi Ia tidak berkenan kepada Kain dan persembahannya.</p><p>Alkitab tidak menjelaskan semua alasannya kepada kita. Tetapi Alkitab memberi tahu kita bahwa Habel memberikan persembahannya dengan iman (Ibrani 11:4), yaitu dengan percaya kepada Allah dan ingin memberikan yang terbaik kepada-Nya. Tampaknya hati Kain tidak seperti itu.</p><p>Kain sangat marah. Wajahnya menjadi muram dan cemberut.</p><p>Allah datang kepada Kain dan berbicara dengan lembut kepadanya. “Mengapa engkau marah?” tanya Allah. “Jika engkau berbuat baik, bukankah engkau juga akan diterima? Tetapi berhati-hatilah. Dosa sedang menunggu di depan pintumu seperti binatang lapar yang siap menerkam. Jangan biarkan dosa itu menang.”</p><p>Allah sedang memberi Kain peringatan, dan kesempatan untuk berubah. Tetapi Kain tidak mau mendengarkan.</p><p>Pada suatu hari Kain berkata kepada adiknya, “Mari kita pergi ke ladang.” Dan ketika mereka sudah berada di ladang, jauh dari semua orang, Kain menyerang Habel, adiknya, dan membunuhnya.</p><p>Lalu Allah bertanya kepada Kain, “Di mana Habel, adikmu?”</p><p>“Aku tidak tahu,” kata Kain berbohong. “Memangnya aku harus menjaga adikku?”</p><p>Tetapi Allah tahu. “Apa yang telah kaulakukan?” kata Allah. Tidak ada yang bisa disembunyikan dari Allah. Karena perbuatannya itu, Kain tidak dapat lagi mengolah tanah. Ia harus mengembara dari satu tempat ke tempat lain.</p><p>Kain ketakutan. “Nanti ada orang yang membunuh aku,” katanya.</p><p>Dan di sinilah ada sesuatu yang mengejutkan. Meskipun Kain telah melakukan hal yang begitu jahat, Allah tetap menjaganya. Allah menaruh tanda pada Kain, supaya siapa pun yang bertemu dengannya tidak akan membunuhnya.</p><p>Kisah ini sangat menyedihkan. Kisah ini menunjukkan betapa cepatnya dosa bertumbuh. Mula-mula ada rasa iri dan marah di hati Kain, dan akhirnya seorang adik mati. Itulah sebabnya Allah memperingatkan Kain untuk menghentikan dosa ketika dosa itu masih di depan pintu. Dan kisah ini juga menunjukkan bahwa Allah itu baik dan adil, dan murah hati bahkan kepada orang yang tidak layak menerimanya.</p><p><strong>Memandang ke depan kepada Yesus:</strong> Alkitab berkata bahwa darah Yesus “berbicara lebih baik daripada darah Habel” (Ibrani 12:24). Kematian Habel berseru menuntut keadilan. Yesus mati untuk membawa pengampunan.</p><p><strong>Baca di Alkitabmu:</strong> Kejadian 4:1–16</p><p><em>Ya Allah, ketika aku merasa iri atau marah, tolonglah aku menghentikannya sebelum perasaan itu menjadi besar. Terima kasih untuk kebaikan-Mu, bahkan ketika aku tidak layak menerimanya. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Apa pekerjaan Kain dan Habel, dan persembahan apa yang mereka bawa kepada Allah?",
+    "answer": "Habel seorang gembala dan membawa yang terbaik dari anak-anak dombanya yang pertama lahir. Kain seorang petani dan membawa sebagian dari hasil tanamannya."
+   },
+   {
+    "question": "Apa peringatan Allah kepada Kain sebelum hal yang buruk terjadi?",
+    "answer": "Allah berkata bahwa dosa sedang menunggu di depan pintunya seperti binatang yang siap menerkam, dan bahwa Kain tidak boleh membiarkannya menang."
+   },
+   {
+    "question": "Pernahkah rasa iri atau marah membuatmu ingin berbuat tidak baik? Apa yang bisa kamu lakukan ketika merasa seperti itu?",
+    "answer": "Semua orang kadang-kadang merasa iri atau marah. Kita bisa berhenti dulu dan berdoa, bercerita kepada orang dewasa, dan meminta Allah menolong kita sebelum perasaan itu berubah menjadi sesuatu yang menyakitkan."
+   }
+  ],
+  "word_count": 442
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "id"
+  ],
+  "order": 6,
+  "title": "Nuh Membuat Kapal",
+  "body_html": "<blockquote><p>“Nuh melakukan semuanya tepat seperti yang diperintahkan Allah kepadanya.” — Kejadian 6:22</p></blockquote><p>Tahun demi tahun berlalu, dan manusia di dunia semakin banyak. Tetapi mereka tidak seperti yang Allah kehendaki ketika Ia menciptakan mereka. Mereka kejam dan suka kekerasan, dan mereka terus-menerus memikirkan kejahatan. Allah sangat sedih. Hati-Nya terasa pilu.</p><p>Allah memutuskan untuk mendatangkan air bah yang besar untuk menyapu bersih semua kejahatan itu. Tetapi ada seorang yang berbeda. Namanya Nuh. Nuh mengasihi Allah dan hidup bersama-Nya, dan Allah berkenan kepada Nuh.</p><p>Allah berkata kepada Nuh, “Buatlah sebuah kapal, kapal yang sangat besar yang disebut bahtera.” Allah memberitahukan dengan tepat cara membuatnya: dari kayu, dan dilapisi ter supaya air tidak bisa masuk. Panjangnya harus lebih dari lapangan sepak bola, dengan tiga tingkat di dalamnya, banyak kamar, sebuah atap, dan sebuah pintu di sisinya.</p><p>“Aku akan mendatangkan air bah,” kata Allah. “Tetapi engkau akan Kujaga supaya selamat. Masuklah ke dalam bahtera itu bersama istrimu, ketiga anakmu, dan istri-istri mereka. Dan bawalah bersamamu sepasang dari setiap jenis binatang, jantan dan betina, supaya mereka tetap hidup.”</p><p>Tidak ada tanda-tanda bahaya di langit. Orang-orang pasti terheran-heran melihat Nuh membuat kapal raksasa di atas tanah yang kering. Tetapi Nuh percaya kepada Allah. Ia melakukan semuanya persis seperti yang Allah katakan kepadanya.</p><p>Ketika bahtera itu selesai, datanglah binatang-binatang. Mereka datang sepasang demi sepasang: sapi dan unta, rubah dan katak, elang dan gajah. Nuh dan keluarganya menyimpan makanan untuk semuanya. Lalu mereka semua masuk, dan Allah sendiri yang menutup pintunya.</p><p>Lalu hujan mulai turun. Turun. Dan terus turun. Air juga memancar dari bawah tanah. Hujan turun selama empat puluh hari empat puluh malam. Air naik semakin tinggi sampai menutupi ladang-ladang, lalu rumah-rumah, lalu bahkan gunung-gunung yang paling tinggi. Segala yang hidup di darat dan bernapas mati dalam air bah itu. Tetapi di dalam bahtera, Nuh, keluarganya, dan semua binatang itu terapung dengan selamat di atas air.</p><p>Kemudian hujan berhenti. “Tetapi Allah mengingat Nuh” (Kejadian 8:1). Ia mengirim angin, dan perlahan-lahan air itu mulai surut. Pada suatu hari bahtera itu kandas di pegunungan Ararat.</p><p>Nuh membuka jendela dan melepaskan seekor merpati untuk mengetahui apakah tanah sudah kering. Merpati itu kembali, karena tidak ada tempat untuk hinggap. Seminggu kemudian ia melepaskan merpati itu lagi. Sore itu merpati itu kembali dengan sehelai daun zaitun yang segar di paruhnya! Pohon-pohon sudah tumbuh lagi. Seminggu sesudah itu Nuh melepaskannya sekali lagi, dan kali ini merpati itu tidak kembali lagi.</p><p>Akhirnya Allah berkata, “Keluarlah dari bahtera itu.” Maka keluarlah Nuh dan keluarganya, dan keluarlah semua binatang itu, berlari, melompat, dan terbang ke dunia yang segar dan bersih.</p><p><strong>Memandang ke depan kepada Yesus:</strong> Yesus berkata bahwa kelak Ia akan datang kembali, dan saat itu akan sama seperti zaman Nuh (Matius 24:37). Setiap orang yang percaya kepada-Nya akan aman bersama-Nya, seperti Nuh aman di dalam bahtera.</p><p><strong>Baca di Alkitabmu:</strong> Kejadian 6–8</p><p><em>Ya Allah, terima kasih karena Engkau menjaga orang-orang yang percaya kepada-Mu. Tolonglah aku mendengarkan Engkau dan melakukan apa yang Engkau katakan, seperti Nuh. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Mengapa Allah mendatangkan air bah?",
+    "answer": "Karena manusia sudah menjadi kejam dan suka kekerasan, dan terus-menerus memikirkan kejahatan, dan hal itu membuat Allah sangat sedih."
+   },
+   {
+    "question": "Bagaimana Nuh tahu bahwa tanah mulai kering?",
+    "answer": "Ia melepaskan seekor merpati. Pada kali kedua, merpati itu kembali dengan sehelai daun zaitun yang segar di paruhnya, dan pada kali ketiga merpati itu tidak kembali lagi."
+   },
+   {
+    "question": "Nuh taat kepada Allah meskipun mungkin orang lain menganggapnya konyol. Pernahkah kamu merasa sulit melakukan yang benar ketika orang lain tidak melakukannya?",
+    "answer": "Memang bisa sulit. Bicarakan sebuah keadaan yang nyata, misalnya di sekolah atau dengan teman-teman, dan ingatlah bahwa Allah melihat dan senang ketika kita percaya kepada-Nya, seperti Ia senang kepada Nuh."
+   }
+  ],
+  "word_count": 489
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "id"
+  ],
+  "order": 7,
+  "title": "Janji Pelangi",
+  "body_html": "<blockquote><p>“Busur-Ku telah Aku taruh di awan, dan busur itu akan menjadi tanda perjanjian antara Aku dan bumi.” — Kejadian 9:13</p></blockquote><p>Ketika Nuh keluar dari bahtera, hal pertama yang ia lakukan adalah membangun mezbah dan menyembah Allah. Ia sangat bersyukur karena Allah telah menjaga keluarganya tetap selamat selama air bah.</p><p>Allah berkenan kepada penyembahan Nuh. Dan Allah membuat sebuah janji.</p><p>“Selama bumi masih ada,” kata Allah, “akan selalu ada musim menanam dan musim menuai, dingin dan panas, musim panas dan musim dingin, siang dan malam.”</p><p>Coba pikirkan. Setiap kali matahari terbit di pagi hari, Allah sedang menepati janji-Nya. Setiap kali musim panas berganti menjadi musim gugur dan musim gugur berganti menjadi musim dingin, Allah sedang menepati janji-Nya. Setiap kali seorang petani menanam benih dan benih itu tumbuh menjadi makanan, Allah sedang menepati janji-Nya kepada Nuh.</p><p>Lalu Allah memberkati Nuh dan anak-anaknya. “Milikilah banyak anak,” kata-Nya, “dan penuhilah bumi.” Dunia menjadi kosong setelah air bah, tetapi sekarang akan penuh lagi dengan keluarga-keluarga.</p><p>Allah berkata kepada Nuh bahwa manusia sangat berharga bagi-Nya, karena Ia menciptakan mereka menurut gambar-Nya sendiri. Itulah sebabnya mengambil nyawa seseorang adalah kesalahan yang sangat berat.</p><p>Lalu Allah membuat janji yang istimewa, yang disebut perjanjian, dengan Nuh dan anak-anaknya, dan dengan setiap makhluk hidup: burung-burung, ternak, dan semua binatang liar yang telah keluar dari bahtera.</p><p>“Inilah janji-Ku kepada kalian,” kata Allah. “Air bah tidak akan pernah lagi melenyapkan semua kehidupan. Air bah tidak akan pernah lagi memusnahkan seluruh bumi.”</p><p>Dan Allah memberi mereka sebuah tanda untuk menolong mereka mengingatnya. Ia menaruh busur-Nya, yaitu pelangi, di awan.</p><p>“Setiap kali Aku mendatangkan awan di atas bumi,” kata Allah, “dan pelangi tampak di awan, Aku akan mengingat janji-Ku kepada kalian dan kepada setiap makhluk hidup. Air tidak akan pernah lagi menjadi air bah yang memusnahkan semua kehidupan.”</p><p>Jadi, kalau nanti kamu melihat pelangi, setelah hujan turun dan matahari muncul, berhentilah dan pandanglah pelangi itu. Merah, jingga, kuning, hijau, biru, dan semua warna di antaranya, melengkung di langit. Pelangi itu adalah tanda janji Allah. Allah membuat janji itu ribuan tahun yang lalu, dan Ia masih menepatinya sampai hari ini.</p><p>Allah selalu menepati janji-Nya. Ia menepati janji-Nya kepada Nuh, dan Ia akan menepati setiap janji yang Ia buat kepadamu.</p><p><strong>Memandang ke depan kepada Yesus:</strong> Alkitab berkata, “Sebanyak apa pun janji yang telah Allah berikan, di dalam Dia setiap janji itu ‘Ya’” (2 Korintus 1:20). Setiap janji yang pernah Allah buat menjadi kenyataan karena Yesus.</p><p><strong>Baca di Alkitabmu:</strong> Kejadian 8:15–9:17</p><p><em>Ya Allah, terima kasih untuk pelangi, untuk musim-musim, dan untuk setiap matahari terbit. Terima kasih karena Engkau selalu menepati janji-Mu. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Apa hal pertama yang Nuh lakukan ketika ia keluar dari bahtera?",
+    "answer": "Ia membangun mezbah dan menyembah Allah, berterima kasih karena Allah telah menjaga keluarganya tetap selamat."
+   },
+   {
+    "question": "Apa janji Allah, dan tanda apa yang Ia berikan?",
+    "answer": "Allah berjanji bahwa air bah tidak akan pernah lagi memusnahkan semua kehidupan di bumi. Pelangi di awan adalah tanda janji itu."
+   },
+   {
+    "question": "Janji apa lagi yang Allah buat kepada kita dalam Alkitab?",
+    "answer": "Misalnya, bahwa Ia tidak akan pernah meninggalkan kita (Ibrani 13:5), bahwa Ia mendengar kita ketika kita berdoa, dan bahwa Ia mengampuni setiap orang yang percaya kepada Yesus. Berterima kasihlah bersama-sama kepada-Nya untuk salah satunya."
+   }
+  ],
+  "word_count": 425
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "id"
+  ],
+  "order": 8,
+  "title": "Menara yang Terlalu Tinggi",
+  "body_html": "<blockquote><p>“Itulah sebabnya kota itu disebut Babel, karena di sanalah TUHAN mengacaukan bahasa seluruh dunia.” — Kejadian 11:9</p></blockquote><p>Setelah air bah, keluarga Nuh semakin lama semakin besar. Lahirlah anak-anak, lalu cucu-cucu, lalu cicit-cicit. Dan pada masa itu semua orang di seluruh dunia berbicara dalam bahasa yang sama. Mereka semua memakai kata-kata yang sama.</p><p>Allah sudah menyuruh manusia menyebar dan memenuhi bumi. Tetapi ketika mereka pindah ke arah timur, mereka tiba di sebuah dataran yang luas dan rata di negeri yang bernama Sinear, dan mereka memutuskan untuk menetap di sana.</p><p>Mereka telah menemukan sesuatu yang baru. Untuk membangun, mereka tidak perlu memakai batu. Mereka bisa membuat batu bata dari lumpur dan membakarnya sampai keras di dalam api. Dan mereka bisa merekatkan batu-batu bata itu dengan ter.</p><p>“Ayo,” kata mereka satu sama lain. “Mari kita bangun sebuah kota, dengan menara yang sampai ke langit! Dengan begitu nama kita akan menjadi besar. Dan kita tidak akan tersebar ke seluruh bumi.”</p><p>Bisakah kamu melihat apa yang salah dengan rencana mereka? Mereka membangun bukan untuk menghormati Allah. Mereka ingin semua orang berkata betapa hebatnya mereka. Mereka ingin membuat nama bagi diri mereka sendiri. Dan mereka ingin tetap tinggal bersama di satu tempat, padahal Allah sudah menyuruh mereka menyebar ke seluruh dunia.</p><p>Jadi mereka mulai bekerja. Bata demi bata, semakin lama semakin tinggi, menara itu naik menuju awan. Mereka pasti sangat bangga.</p><p>Tetapi Allah turun untuk melihat kota dan menara yang sedang mereka bangun.</p><p>Begini, orang-orang itu mengira menara mereka sangat besar. Tetapi bagi Allah menara itu kecil sekali. Ia harus turun untuk melihatnya! Tidak ada menara, setinggi apa pun, yang bisa sampai kepada Allah. Allah jauh lebih besar daripada apa pun yang bisa dibangun manusia.</p><p>Allah berkata bahwa kalau sebagai satu bangsa dengan satu bahasa mereka bisa melakukan hal ini, tidak ada rencana mereka yang tidak akan terlaksana. Kesombongan mereka hanya akan semakin besar. Jadi Allah melakukan sesuatu yang luar biasa. Ia mengacaukan bahasa mereka.</p><p>Tiba-tiba para pembangun itu tidak bisa saling mengerti! Seorang meminta batu bata lagi, dan temannya hanya mendengar bunyi-bunyi yang aneh. Yang lain meminta ter, dan tidak ada yang tahu maksudnya. Bayangkan kacaunya dan teriakan-teriakannya!</p><p>Mereka tidak bisa bekerja sama lagi. Jadi mereka terpaksa berhenti membangun kota itu. Orang-orang yang bisa saling mengerti pergi bersama-sama, dan mereka tersebar ke seluruh bumi, seperti yang Allah kehendaki sejak semula.</p><p>Kota itu disebut Babel, karena di sanalah Allah mengacaukan bahasa seluruh dunia. Dan itulah sebabnya ada begitu banyak bahasa yang berbeda-beda di dunia sekarang ini.</p><p>Orang-orang Babel ingin membuat nama yang besar bagi diri mereka sendiri. Tetapi dalam kisah berikutnya, Allah memilih seseorang dan berjanji, “Aku akan membuat namamu besar.” Kebesaran adalah sesuatu yang Allah berikan. Kita tidak bisa merebutnya untuk diri kita sendiri.</p><p><strong>Baca di Alkitabmu:</strong> Kejadian 11:1–9</p><p><em>Ya Allah, Engkau lebih besar daripada apa pun yang bisa dibangun manusia. Jagalah aku supaya tidak menjadi sombong dan suka pamer, dan tolonglah aku hidup untuk-Mu, bukan untuk diriku sendiri. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Mengapa orang-orang itu ingin membangun menara?",
+    "answer": "Untuk membuat nama yang besar bagi diri mereka sendiri dan untuk tetap tinggal bersama di satu tempat, padahal Allah sudah menyuruh mereka menyebar ke seluruh bumi."
+   },
+   {
+    "question": "Apa yang Allah lakukan untuk menghentikan pembangunan itu?",
+    "answer": "Ia mengacaukan bahasa mereka, sehingga mereka tidak dapat saling mengerti, dan mereka pun tersebar ke seluruh bumi."
+   },
+   {
+    "question": "Kapan kamu merasa ingin pamer? Bagaimana caranya memberikan pujian itu kepada Allah?",
+    "answer": "Mungkin ketika kamu pandai melakukan sesuatu atau memenangkan permainan. Kita bisa berterima kasih kepada Allah untuk kemampuan yang Ia berikan, dan memakainya untuk menolong orang lain."
+   }
+  ],
+  "word_count": 485
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "id"
+  ],
+  "order": 9,
+  "title": "Abram Berangkat",
+  "body_html": "<blockquote><p>“TUHAN berfirman kepada Abram, ‘Tinggalkanlah negerimu, sanak saudaramu, dan keluarga ayahmu, lalu pergilah ke negeri yang akan Aku tunjukkan kepadamu.’” — Kejadian 12:1</p></blockquote><p>Bertahun-tahun setelah menara Babel, hiduplah seorang laki-laki bernama Abram. Ia tinggal di sebuah kota bernama Haran bersama istrinya, Sarai, dan keponakannya, Lot.</p><p>Pada suatu hari Allah berbicara kepada Abram. “Tinggalkanlah negerimu, sanak saudaramu, dan keluarga ayahmu,” kata Allah, “dan pergilah ke negeri yang akan Aku tunjukkan kepadamu.”</p><p>Allah tidak memberi tahu Abram di mana negeri itu. Ia tidak memberinya peta. Ia hanya berkata, “Pergilah, dan Aku akan menunjukkannya kepadamu.”</p><p>Lalu Allah memberikan beberapa janji yang indah kepada Abram. “Aku akan menjadikan engkau bangsa yang besar,” kata Allah. “Aku akan memberkati engkau dan membuat namamu besar, dan engkau akan menjadi berkat. Semua keluarga di bumi akan diberkati melalui engkau.”</p><p>Janji itu luar biasa. Abram dan Sarai sama sekali tidak punya anak. Bagaimana mungkin mereka menjadi bangsa yang besar? Dan bagaimana mungkin seluruh dunia diberkati melalui seorang laki-laki dan istrinya?</p><p>Tetapi Abram percaya kepada Allah. Ia tidak membantah, dan ia tidak menunggu untuk mengetahui lebih banyak. Alkitab berkata, “Abram berangkat seperti yang telah difirmankan TUHAN kepadanya” (Kejadian 12:4). Umurnya tujuh puluh lima tahun!</p><p>Jadi Abram mengemasi semua miliknya. Ada kemah dan periuk, domba dan kambing, sapi dan keledai, dan semua orang yang bekerja untuknya. Sarai ikut, dan Lot juga ikut. Maka berangkatlah mereka, barisan panjang manusia dan binatang, berjalan ke selatan melintasi tanah yang berdebu.</p><p>Hari demi hari mereka berjalan, sampai akhirnya mereka tiba di negeri yang bernama Kanaan. Di sana, di tempat yang bernama Sikhem, di dekat sebuah pohon besar, Allah menampakkan diri lagi kepada Abram.</p><p>“Aku akan memberikan negeri ini kepada anak cucumu,” kata Allah.</p><p>Abram masih belum punya anak. Tetapi ia percaya kepada Allah. Jadi di tempat itu juga ia membangun mezbah dari batu dan menyembah Allah, yang telah membawanya sejauh itu.</p><p>Lalu Abram meneruskan perjalanan di negeri itu, dan tinggal di kemah-kemah. Ke mana pun ia pergi, ia membangun mezbah, berdoa kepada Allah, dan menyembah-Nya. Abram tidak punya rumah atau kota sendiri. Tetapi ia punya sesuatu yang lebih baik. Ia punya janji-janji Allah, dan Allah sendiri menyertainya.</p><p>Alkitab berkata tentang Abram, “Ia berangkat tanpa mengetahui ke mana ia pergi” (Ibrani 11:8). Itulah artinya percaya kepada Allah. Kita tidak selalu tahu apa yang akan terjadi berikutnya, tetapi kita mengenal Allah, dan itu cukup.</p><p><strong>Memandang ke depan kepada Yesus:</strong> Allah berjanji bahwa semua keluarga di bumi akan diberkati melalui Abram. Alkitab memberi tahu kita bahwa janji ini menjadi kenyataan di dalam Yesus, keturunan Abram yang lahir banyak sekali generasi kemudian, yang datang untuk memberkati orang-orang dari setiap bangsa di dunia (Galatia 3:8, 16).</p><p><strong>Baca di Alkitabmu:</strong> Kejadian 12:1–9</p><p><em>Ya Allah, terima kasih karena aku bisa percaya kepada-Mu meskipun aku tidak tahu apa yang akan terjadi berikutnya. Tolonglah aku mengikuti Engkau ke mana pun Engkau memimpin aku. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Apa yang Allah suruh Abram lakukan?",
+    "answer": "Meninggalkan negerinya dan keluarganya lalu pergi ke negeri yang akan Allah tunjukkan kepadanya, tanpa memberitahukan di mana negeri itu."
+   },
+   {
+    "question": "Apa janji Allah kepada Abram?",
+    "answer": "Menjadikan dia bangsa yang besar, memberkati dia dan membuat namanya besar, dan memberkati semua keluarga di bumi melalui dia."
+   },
+   {
+    "question": "Abram harus percaya kepada Allah tanpa tahu apa yang akan terjadi. Adakah sesuatu yang baru atau menakutkan yang akan kamu hadapi, dan kamu bisa percaya kepada Allah di situ?",
+    "answer": "Mungkin sekolah baru, pindah rumah, atau hari yang berat. Berdoalah tentang hal itu bersama-sama, dan ingatlah bahwa Allah pergi bersamamu seperti Ia pergi bersama Abram."
+   }
+  ],
+  "word_count": 470
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "id"
+  ],
+  "order": 10,
+  "title": "Hitunglah Bintang-Bintang",
+  "body_html": "<blockquote><p>“Abram percaya kepada TUHAN, dan TUHAN memperhitungkan hal itu kepadanya sebagai kebenaran.” — Kejadian 15:6</p></blockquote><p>Abram sudah lama tinggal di negeri Kanaan. Allah telah memberkatinya. Ia punya banyak domba, sapi, perak, dan emas. Tetapi ada satu hal yang tidak ia punya. Ia dan Sarai masih belum punya anak.</p><p>Pada suatu malam, Allah berbicara kepada Abram dalam sebuah penglihatan. “Jangan takut, Abram,” kata Allah. “Akulah perisaimu, dan upahmu yang sangat besar.”</p><p>Tetapi Abram sedih. “Ya Tuhan Allah,” katanya, “apa yang dapat Engkau berikan kepadaku? Aku masih belum punya anak. Kalau aku mati, semua milikku akan jatuh kepada hambaku, Eliezer.”</p><p>“Tidak,” kata Allah. “Bukan orang itu. Engkau akan mempunyai anak kandungmu sendiri, dan dialah yang akan menerimanya.”</p><p>Lalu Allah membawa Abram ke luar, ke dalam malam yang gelap.</p><p>Pernahkah kamu berada di tempat yang benar-benar gelap, jauh dari kota atau lampu jalan, lalu memandang ke langit? Di mana-mana ada bintang. Ribuan bintang, yang besar dan yang mungil, begitu banyak sampai langit tampak seperti ditaburi debu.</p><p>Itulah yang dilihat Abram malam itu.</p><p>“Pandanglah ke langit,” kata Allah, “dan hitunglah bintang-bintang, kalau engkau bisa.”</p><p>Abram pun memandang. Satu, dua, tiga, empat... Tetapi ia tidak mungkin menghitung semuanya. Tidak ada yang bisa.</p><p>“Sebanyak itulah anak, cucu, dan cicitmu nanti,” kata Allah.</p><p>Abram sudah tua. Sarai juga sudah tua. Mereka sudah menunggu dan menunggu seorang bayi, dan bayi itu tidak pernah datang. Rasanya mustahil.</p><p>Tetapi Abram memandang semua bintang itu, dan ia percaya kepada Allah.</p><p>Itu kalimat yang sangat pendek dalam Alkitab, tetapi termasuk salah satu yang paling penting. “Abram percaya kepada TUHAN.” Ia yakin bahwa Allah akan melakukan apa yang telah Ia janjikan, meskipun ia tidak bisa melihat caranya. Dan Allah berkenan kepada iman Abram. Karena Abram percaya kepada-Nya, Allah menganggap dia benar di hadapan-Nya, sebagai sahabat-Nya.</p><p>Sampai hari ini pun begitulah caranya orang menjadi sahabat Allah. Bukan dengan menjadi cukup baik, melainkan dengan percaya kepada Allah, seperti Abram.</p><p><strong>Memandang ke depan kepada Yesus:</strong> Alkitab berkata, “Dan jika kalian milik Kristus, kalian juga adalah keturunan Abraham” (Galatia 3:29). Setiap orang yang percaya kepada Yesus menjadi bagian dari keluarga Abram. Jadi, kalau kamu percaya kepada Yesus, kamu adalah salah satu dari bintang-bintang itu!</p><p><strong>Baca di Alkitabmu:</strong> Kejadian 15:1–6</p><p><em>Ya Allah, terima kasih karena Engkau selalu menepati janji-Mu, bahkan ketika janji itu tampak mustahil. Tolonglah aku percaya kepada-Mu seperti Abram. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Mengapa Abram sedih ketika Allah berbicara kepadanya?",
+    "answer": "Karena ia dan Sarai masih belum punya anak, dan ia mengira semua miliknya akan jatuh kepada hambanya."
+   },
+   {
+    "question": "Apa yang Allah tunjukkan kepada Abram, dan apa artinya?",
+    "answer": "Allah menunjukkan bintang-bintang, yang terlalu banyak untuk dihitung. Artinya, Abram akan punya anak, cucu, dan cicit lebih banyak daripada yang bisa ia hitung."
+   },
+   {
+    "question": "Apa artinya percaya kepada Allah, seperti Abram?",
+    "answer": "Artinya yakin bahwa Allah akan melakukan apa yang telah Ia katakan, meskipun kita tidak bisa melihat caranya. Begitulah kita menjadi sahabat Allah: dengan percaya kepada-Nya, terutama dengan percaya kepada Yesus."
+   }
+  ],
+  "word_count": 384
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "id"
+  ],
+  "order": 11,
+  "title": "Sara Tertawa",
+  "body_html": "<blockquote><p>“Adakah sesuatu yang terlalu ajaib bagi TUHAN?” — Kejadian 18:14</p></blockquote><p>Allah memberi Abram dan Sarai nama baru. Abram menjadi Abraham, yang berarti “bapa banyak orang”. Dan Sarai menjadi Sara, yang berarti “putri bangsawan”. Tetapi mereka masih belum punya bayi. Umur Abraham sekarang hampir seratus tahun, dan umur Sara hampir sembilan puluh.</p><p>Pada suatu hari yang sangat panas, Abraham sedang duduk di pintu kemahnya, di bawah beberapa pohon besar. Ia mengangkat kepala, dan tampaklah tiga orang berdiri tidak jauh dari sana.</p><p>Abraham bangkit, berlari menyambut mereka, dan membungkuk dalam-dalam. “Singgahlah dahulu,” katanya. “Biarlah aku membawakan air untuk membasuh kaki kalian, dan kalian bisa beristirahat di bawah pohon. Aku akan mengambilkan makanan.”</p><p>Lalu Abraham bergegas masuk ke kemah. “Cepat, Sara!” katanya. “Buatlah roti!” Ia berlari ke kawanan ternaknya dan memilih seekor anak sapi yang gemuk dan empuk untuk dimasak oleh hambanya. Tidak lama kemudian ia menghidangkan jamuan bagi tamu-tamunya, dengan susu, dadih, dan daging itu, lalu berdiri di dekat mereka di bawah pohon sementara mereka makan.</p><p>Mereka bukan tamu biasa. Salah satunya adalah Allah sendiri, yang datang mengunjungi Abraham.</p><p>“Di mana Sara, istrimu?” tanya mereka.</p><p>“Di sana, di dalam kemah,” kata Abraham.</p><p>“Tahun depan, pada waktu seperti ini, Aku akan kembali kepadamu,” kata Tuhan, “dan Sara, istrimu, akan mempunyai seorang anak laki-laki.”</p><p>Waktu itu Sara ada di dalam kemah, tepat di balik pintunya, sedang mendengarkan. Dan ketika ia mendengar hal itu, ia tertawa dalam hati. “Aku? Punya bayi?” pikirnya. “Aku sudah terlalu tua untuk itu. Suamiku juga!”</p><p>Lalu Tuhan berkata kepada Abraham, “Mengapa Sara tertawa? Mengapa ia berkata, ‘Sungguhkah aku bisa punya bayi setelah setua ini?’ Adakah sesuatu yang terlalu ajaib bagi Tuhan? Tahun depan Aku akan kembali, dan Sara akan mempunyai seorang anak laki-laki.”</p><p>Sara ketakutan. “Aku tidak tertawa,” katanya.</p><p>“Engkau memang tertawa,” kata Tuhan.</p><p>Nah, setahun pun berlalu. Dan Tuhan melakukan bagi Sara persis seperti yang telah Ia janjikan. Sara melahirkan seorang bayi laki-laki! Umur Abraham seratus tahun.</p><p>Abraham menamainya Ishak, yang berarti “ia tertawa”. Dan kali ini Sara tertawa lagi. Tetapi itu bukan lagi tawa orang yang tidak percaya. Itu tawa sukacita!</p><p>“Allah telah membuat aku tertawa,” katanya, “dan setiap orang yang mendengar hal ini akan tertawa bersamaku. Siapa yang pernah menyangka akan berkata kepada Abraham bahwa Sara menyusui bayi? Tetapi aku telah melahirkan seorang anak laki-laki baginya pada masa tuanya!”</p><p>Allah telah membuat janji yang tampaknya mustahil. Dan Ia menepatinya. Tidak ada yang terlalu sulit bagi Tuhan.</p><p><strong>Baca di Alkitabmu:</strong> Kejadian 18:1–15; 21:1–7</p><p><em>Ya Allah, tidak ada yang terlalu sulit bagi-Mu. Ketika aku merasa sulit untuk percaya, tolonglah aku memercayai Engkau. Terima kasih untuk sukacita yang Engkau berikan. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Bagaimana Abraham melayani ketiga tamunya?",
+    "answer": "Ia berlari menyambut mereka, memberi mereka air untuk membasuh kaki, meminta Sara membuat roti dan menyuruh hambanya memasak seekor anak sapi, lalu menghidangkan jamuan bagi mereka."
+   },
+   {
+    "question": "Mengapa Sara tertawa yang pertama kali, dan mengapa ia tertawa yang kedua kali?",
+    "answer": "Yang pertama kali ia tertawa karena tidak percaya bahwa ia bisa punya bayi pada usia setua itu. Yang kedua kali ia tertawa karena sukacita, sebab Allah telah memberinya bayi Ishak."
+   },
+   {
+    "question": "Adakah sesuatu yang menurutmu terlalu sulit, bahkan bagi Allah?",
+    "answer": "Bicarakan dengan jujur. Pertanyaan Allah kepada Abraham tetap menjadi jawabannya: “Adakah sesuatu yang terlalu ajaib bagi TUHAN?” Ia mungkin tidak selalu melakukan apa yang kita inginkan, tetapi tidak ada yang terlalu sulit bagi-Nya."
+   }
+  ],
+  "word_count": 431
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "id"
+  ],
+  "order": 12,
+  "title": "Allah yang Melihat",
+  "body_html": "<blockquote><p>“Engkau Allah yang melihat aku.” — Kejadian 16:13</p></blockquote><p>Sebelum Ishak lahir, ketika Sara masih menunggu seorang bayi, ia mendapat sebuah ide. Ide itu tidak baik, dan itu bukan cara Allah.</p><p>Sara mempunyai seorang hamba perempuan dari Mesir yang bernama Hagar. “Allah belum memberiku anak,” kata Sara kepada Abraham. “Jadi ambillah Hagar menjadi istrimu juga, dan anak-anaknya bisa menjadi anakku.” Abraham setuju. Tidak lama kemudian Hagar mengandung.</p><p>Tetapi kemudian Hagar mulai memandang rendah Sara. Sara pun marah dan memperlakukan Hagar dengan begitu kasar sampai Hagar lari ke padang gurun.</p><p>Hagar sendirian. Ia jauh dari rumah. Tidak ada yang mencarinya, padahal ia akan melahirkan seorang bayi. Ia berhenti di dekat sebuah mata air di padang gurun.</p><p>Tetapi ada yang datang mencarinya. Malaikat Tuhan menemukan Hagar di dekat mata air itu.</p><p>“Hagar,” katanya, “dari mana engkau datang, dan ke mana engkau akan pergi?”</p><p>“Aku lari dari Sara,” jawabnya.</p><p>Malaikat itu menyuruh dia kembali. Dan malaikat itu memberinya sebuah janji. “Engkau akan melahirkan seorang anak laki-laki,” katanya. “Namailah dia Ismael, yang berarti ‘Allah mendengar’, karena Tuhan telah mendengar tentang kesusahanmu.”</p><p>Hagar terheran-heran. Tidak ada orang lain yang memperhatikannya. Tetapi Allah telah melihatnya. Jadi ia memberi Allah sebuah nama. Katanya, “Engkau Allah yang melihat aku.”</p><p>Maka Hagar kembali, dan ia melahirkan seorang bayi laki-laki, dan anak itu dinamai Ismael.</p><p>Bertahun-tahun kemudian, setelah Ishak lahir, ada masalah lagi dalam keluarga itu. Sara ingin Hagar dan Ismael pergi. Abraham sangat sedih, karena Ismael juga anaknya. Tetapi Allah berkata kepada Abraham, “Jangan sedih. Aku akan memelihara anak itu, dan keluarganya pun akan Kujadikan suatu bangsa.”</p><p>Jadi pagi-pagi sekali Abraham memberi Hagar roti dan sebuah kantong kulit yang penuh air, lalu menyuruh dia dan Ismael pergi.</p><p>Mereka mengembara di padang gurun. Matahari menyengat. Lalu air mereka habis. Hagar membaringkan anaknya di bawah naungan semak, lalu pergi duduk agak jauh dari sana. “Aku tidak sanggup melihat anakku mati,” katanya. Dan ia mulai menangis.</p><p>Tetapi Allah mendengar anak itu menangis. Malaikat Allah memanggil Hagar dari langit. “Ada apa, Hagar? Jangan takut, sebab Allah telah mendengar suara anak itu.” Lalu Allah membuka mata Hagar, dan ia melihat sebuah sumur yang berisi air! Ia mengisi kantong itu dan memberi anaknya minum.</p><p>Allah menyertai Ismael ketika ia bertumbuh besar di padang gurun. Ia menjadi pemanah yang mahir, dan pada waktunya ia mempunyai keluarga besar sendiri.</p><p>Hagar seorang hamba. Ia jauh dari rumah, dan orang-orang telah memperlakukannya dengan buruk. Tetapi Allah melihat dia dan mendengar anaknya, dan dua kali Allah datang menolong. Tidak ada orang yang terlalu kecil untuk diperhatikan Allah.</p><p><strong>Baca di Alkitabmu:</strong> Kejadian 16; 21:8–21</p><p><em>Ya Allah, terima kasih karena Engkau melihat aku dan mendengar aku, bahkan ketika aku merasa sendirian. Tolonglah orang-orang yang kesepian atau jauh dari rumah hari ini. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Di mana malaikat Tuhan menemukan Hagar yang pertama kali?",
+    "answer": "Di dekat sebuah mata air di padang gurun, setelah ia lari dari Sara."
+   },
+   {
+    "question": "Nama apa yang Hagar berikan kepada Allah, dan apa arti nama Ismael?",
+    "answer": "Ia menyebut-Nya “Allah yang melihat aku”. Ismael berarti “Allah mendengar”."
+   },
+   {
+    "question": "Pernahkah kamu merasa tidak ada yang memperhatikanmu? Bagaimana rasanya mengetahui bahwa Allah melihatmu?",
+    "answer": "Semua orang kadang-kadang merasa tersisih. Allah melihat kita setiap saat dan peduli kepada kita, bahkan ketika tampaknya tidak ada orang lain yang peduli. Kita juga bisa memperhatikan orang lain yang merasa tersisih, dan berbuat baik kepada mereka."
+   }
+  ],
+  "word_count": 449
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "id"
+  ],
+  "order": 13,
+  "title": "Allah Akan Menyediakan",
+  "body_html": "<blockquote><p>“Abraham menjawab, ‘Allah sendiri akan menyediakan anak domba untuk korban bakaran-Nya, anakku.’” — Kejadian 22:8</p></blockquote><p>Ishak bertumbuh dari bayi menjadi seorang anak laki-laki. Abraham dan Sara sangat menyayanginya. Dialah anak yang telah Allah janjikan, dan melalui dialah semua janji tentang bintang-bintang itu akan menjadi kenyataan.</p><p>Lalu pada suatu hari Allah menguji Abraham. “Abraham!” panggil Allah.</p><p>“Ya, aku di sini,” jawab Abraham.</p><p>“Bawalah anakmu, anakmu satu-satunya yang engkau kasihi, Ishak,” kata Allah, “dan pergilah ke tanah Moria. Persembahkanlah dia di sana kepada-Ku sebagai korban di atas sebuah gunung yang akan Kutunjukkan kepadamu.”</p><p>Pada masa itu orang memberikan persembahan kepada Allah yang disebut korban. Mereka menyembelih seekor binatang, misalnya anak domba, dan membakarnya di atas mezbah. Tetapi sekarang Allah meminta Ishak.</p><p>Ini salah satu kisah yang paling sulit dalam Alkitab. Hati Abraham pasti hancur. Tetapi ia tidak membantah. Pagi-pagi sekali keesokan harinya ia membelah kayu untuk api, memuati keledainya, dan berangkat bersama Ishak dan dua orang hamba.</p><p>Pada hari ketiga Abraham melihat gunung itu dari kejauhan. Ia berkata kepada hamba-hambanya, “Tinggallah di sini dengan keledai itu. Aku dan anak ini akan naik ke sana untuk menyembah, lalu kami akan kembali kepada kalian.” Apakah kamu memperhatikannya? Abraham berkata, “kami akan kembali”.</p><p>Abraham meletakkan kayu itu di punggung Ishak, dan ia sendiri membawa api dan pisau. Dan keduanya berjalan bersama-sama.</p><p>“Ayah?” kata Ishak.</p><p>“Ya, anakku.”</p><p>“Api dan kayunya sudah ada,” kata Ishak, “tetapi di mana anak dombanya?”</p><p>“Allah sendiri akan menyediakan anak domba itu, anakku,” kata Abraham. Dan keduanya berjalan bersama-sama.</p><p>Ketika mereka tiba di puncak gunung, Abraham membangun mezbah dan menata kayu di atasnya. Ia mengikat Ishak dan membaringkannya di atas mezbah. Lalu ia mengulurkan tangan untuk mengambil pisau.</p><p>Tetapi tepat pada saat itu malaikat Tuhan berseru dari langit. “Abraham! Abraham!”</p><p>“Ya, aku di sini.”</p><p>“Jangan sentuh anak itu!” kata malaikat itu. “Sekarang Aku tahu bahwa engkau takut akan Allah, karena engkau tidak menahan anakmu, anakmu satu-satunya, dari-Ku.”</p><p>Abraham mengangkat kepala, dan di semak-semak tampak seekor domba jantan, domba yang besar, yang tanduknya tersangkut. Abraham melepaskan ikatan Ishak. Lalu ia mengambil domba jantan itu dan mempersembahkannya kepada Allah menggantikan anaknya.</p><p>Abraham menamai tempat itu “Tuhan Akan Menyediakan”.</p><p>Allah tidak pernah menginginkan Ishak mati. Ia menghentikan Abraham, tepat seperti yang dipercayai Abraham. Alkitab memberi tahu kita bahwa Abraham percaya Allah bahkan sanggup menghidupkan Ishak kembali dari kematian kalau itu perlu (Ibrani 11:19). Abraham percaya bahwa Allah akan menepati janji-Nya, apa pun yang terjadi.</p><p>Dan Allah memang menyediakan. Ia memberikan seekor domba jantan untuk menggantikan Ishak.</p><p><strong>Memandang ke depan kepada Yesus:</strong> Ratusan tahun kemudian, Allah sungguh menyediakan Anak Domba itu. Ketika Yohanes Pembaptis melihat Yesus, ia berkata, “Lihat, itulah Anak Domba Allah, yang mengangkut dosa dunia!” (Yohanes 1:29). Allah menghentikan Abraham sehingga ia tidak perlu menyerahkan anaknya. Tetapi Allah “bahkan tidak menahan Anak-Nya sendiri, tetapi menyerahkan-Nya untuk kita semua” (Roma 8:32). Yesus menggantikan kita, seperti domba jantan itu menggantikan Ishak.</p><p><strong>Baca di Alkitabmu:</strong> Kejadian 22:1–19</p><p><em>Ya Allah, terima kasih karena Engkau menyediakan segala yang kami perlukan. Terutama, terima kasih karena Engkau memberikan Yesus, Anak-Mu yang tunggal, untuk menggantikan aku. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Apa yang Ishak tanyakan kepada ayahnya dalam perjalanan mendaki gunung, dan apa jawab Abraham?",
+    "answer": "Ishak bertanya, “Di mana anak dombanya?” Abraham menjawab, “Allah sendiri akan menyediakan anak domba itu, anakku.”"
+   },
+   {
+    "question": "Bagaimana Allah menghentikan Abraham, dan apa yang Ia sediakan?",
+    "answer": "Malaikat Tuhan berseru dari langit dan menyuruhnya jangan menyakiti anak itu. Lalu Allah menyediakan seekor domba jantan yang tersangkut di semak untuk dipersembahkan menggantikan Ishak."
+   },
+   {
+    "question": "Apa persamaan Yesus dengan domba jantan di gunung itu?",
+    "answer": "Domba jantan itu mati menggantikan Ishak. Yesus, Anak Domba Allah, mati menggantikan kita, untuk mengangkut dosa kita. Kisah ini bisa menimbulkan pertanyaan-pertanyaan besar, jadi biarkan anak Anda bertanya apa saja, dan ingatkan dia bahwa Allah tidak pernah menginginkan Ishak mati."
+   }
+  ],
+  "word_count": 505
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "id"
+  ],
+  "order": 14,
+  "title": "Seorang Pengantin Perempuan di Sumur",
+  "body_html": "<blockquote><p>“Lalu ia berdoa, ‘Ya TUHAN, Allah tuanku Abraham, buatlah segala sesuatu berjalan baik bagiku hari ini.’” — Kejadian 24:12</p></blockquote><p>Ishak bertumbuh menjadi dewasa, dan Abraham menjadi sangat tua. Sara sudah meninggal, dan Ishak sangat merindukan ibunya. Abraham ingin Ishak mempunyai istri. Tetapi bukan istri dari orang-orang Kanaan, yang menyembah allah-allah palsu. Ia ingin istri Ishak berasal dari keluarganya sendiri, jauh di negeri tempat ia dahulu tinggal.</p><p>Jadi Abraham memanggil hambanya yang paling tua dan paling dipercaya. “Pergilah ke negeri asalku, kepada sanak saudaraku,” kata Abraham, “dan carilah seorang istri untuk Ishak, anakku. Allah akan mengutus malaikat-Nya mendahului engkau.”</p><p>Hamba itu membawa sepuluh ekor unta milik Abraham, yang dimuati segala macam hadiah yang indah, lalu memulai perjalanan yang jauh. Ketika akhirnya ia tiba di kota tempat sanak saudara Abraham tinggal, hari sudah sore. Ia menyuruh unta-unta itu berlutut di dekat sumur di luar kota. Saat itulah waktunya para gadis keluar untuk mengambil air.</p><p>Hamba itu tidak tahu apa yang harus dilakukan selanjutnya. Jadi ia berdoa.</p><p>“Ya Tuhan, Allah tuanku Abraham,” doanya, “buatlah segala sesuatu berjalan baik bagiku hari ini. Aku berdiri di sini di dekat sumur. Biarlah terjadi seperti ini. Aku akan berkata kepada salah seorang gadis, ‘Tolong beri aku minum dari buyungmu.’ Kalau ia berkata, ‘Minumlah, dan unta-untamu juga akan kuberi minum,’ biarlah dia yang telah Engkau pilih bagi Ishak.”</p><p>Itu permintaan yang besar. Unta minum banyak sekali air, apalagi setelah perjalanan jauh, dan jumlahnya sepuluh ekor!</p><p>Bahkan sebelum ia selesai berdoa, datanglah seorang gadis yang cantik dengan buyung di bahunya. Namanya Ribka. Ia turun ke sumur dan mengisi buyungnya.</p><p>Hamba itu berlari menemuinya. “Tolong beri aku sedikit air dari buyungmu,” katanya.</p><p>“Minumlah, Tuan,” kata gadis itu, dan dengan cepat ia menurunkan buyungnya supaya hamba itu bisa minum. Lalu katanya, “Aku akan menimba air untuk unta-unta Tuan juga, sampai semuanya puas minum.” Dan ia berlari bolak-balik ke sumur, berkali-kali, sampai kesepuluh unta itu selesai minum.</p><p>Hamba itu memandangnya dengan takjub. Ketika unta-unta itu selesai minum, ia memberikan sebuah cincin emas dan dua gelang emas kepada gadis itu. “Anak siapakah engkau?” tanyanya.</p><p>Dan ternyata Ribka adalah cucu dari saudara Abraham sendiri!</p><p>Di tempat itu juga hamba itu bersujud dan menyembah Allah. “Terpujilah Tuhan, Allah tuanku Abraham,” katanya. “Tuhan telah menuntun aku langsung ke rumah sanak saudara tuanku!”</p><p>Keluarga Ribka menyambut dia, dan ia menceritakan seluruh kisahnya kepada mereka. Mereka bisa melihat bahwa Allah telah mengatur semuanya. Jadi mereka memanggil Ribka dan bertanya kepadanya, “Maukah engkau pergi bersama orang ini?”</p><p>“Aku mau,” katanya.</p><p>Maka Ribka menempuh perjalanan jauh ke Kanaan. Pada suatu sore Ishak sedang berjalan-jalan di ladang. Ia mengangkat kepala dan melihat unta-unta datang. Ribka menjadi istri Ishak, dan Ishak mengasihi dia. Dan Ribka menghiburnya setelah ibunya meninggal.</p><p><strong>Baca di Alkitabmu:</strong> Kejadian 24</p><p><em>Ya Allah, terima kasih karena aku bisa berdoa kepada-Mu tentang apa saja, yang besar maupun yang kecil. Bimbinglah aku, seperti Engkau membimbing hamba Abraham. Dan tolonglah aku menjadi baik hati dan suka menolong seperti Ribka. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Apa yang didoakan hamba Abraham di dekat sumur?",
+    "answer": "Ia meminta supaya Allah membuat semuanya berjalan baik, dan supaya gadis yang Allah pilih bagi Ishak menawarkan diri untuk memberi minum unta-untanya juga, bukan hanya memberi dia minum."
+   },
+   {
+    "question": "Bagaimana Ribka menunjukkan bahwa ia baik hati dan rajin?",
+    "answer": "Ia memberi hamba itu minum, lalu berlari bolak-balik ke sumur berkali-kali sampai kesepuluh unta yang kehausan itu puas minum."
+   },
+   {
+    "question": "Hamba itu berdoa sebelum melakukan hal lain. Dalam hal apa kamu bisa meminta Allah membimbingmu?",
+    "answer": "Pilihlah bersama-sama sesuatu yang nyata, misalnya persahabatan, keputusan, atau kekhawatiran, dan doakanlah. Lalu perhatikan bagaimana Allah menjawab."
+   }
+  ],
+  "word_count": 488
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "id"
+  ],
+  "order": 15,
+  "title": "Saudara Kembar",
+  "body_html": "<blockquote><p>“Setelah anak-anak itu besar, Esau menjadi seorang pemburu yang mahir, yang senang hidup di alam terbuka, sedangkan Yakub seorang yang tenang yang tinggal di antara kemah-kemah.” — Kejadian 25:27</p></blockquote><p>Ishak dan Ribka lama sekali menunggu anak. Ishak berdoa untuk istrinya, dan Allah menjawab doanya. Ribka akan melahirkan anak kembar!</p><p>Bahkan sebelum lahir, kedua bayi itu bergumul dan saling dorong di dalam perutnya. Allah berkata kepada Ribka, “Ada dua bangsa di dalam dirimu. Yang satu akan lebih kuat daripada yang lain, dan yang lebih tua akan melayani yang lebih muda.”</p><p>Bayi yang lahir lebih dulu seluruh tubuhnya merah dan penuh bulu, jadi mereka menamainya Esau. Lalu lahirlah saudara kembarnya, sambil memegang tumit Esau! Mereka menamainya Yakub, yang bunyinya mirip dengan kata “tumit” dalam bahasa Ibrani dan berarti “ia memegang erat”.</p><p>Kedua anak itu bertumbuh menjadi sangat berbeda. Esau suka berada di alam terbuka dan berburu binatang liar. Yakub tenang dan senang tinggal di rumah, di antara kemah-kemah. Ishak paling sayang kepada Esau, karena ia suka makan daging yang dibawa pulang oleh Esau. Tetapi Ribka paling sayang kepada Yakub.</p><p>Pada masa itu anak laki-laki yang tertua mempunyai tempat yang istimewa dalam keluarga, yang disebut hak kesulungan. Ia akan menerima bagian yang paling besar ketika ayahnya meninggal, dan ia akan memimpin keluarga.</p><p>Pada suatu hari Yakub sedang memasak sepanci sup kacang merah. Esau pulang dari padang, lapar sekali. “Cepat, beri aku sedikit sup merah itu!” katanya. “Aku lapar sekali!”</p><p>“Jual dulu hak kesulunganmu kepadaku,” kata Yakub.</p><p>“Lihat, aku sudah hampir mati kelaparan,” kata Esau. “Apa gunanya hak kesulungan bagiku?” Jadi Esau menjanjikan hak kesulungannya kepada Yakub sebagai ganti semangkuk sup dan sedikit roti. Ia makan, minum, lalu pergi. Esau tidak peduli pada pemberian istimewa yang Allah berikan kepadanya.</p><p>Bertahun-tahun kemudian, ketika Ishak sudah sangat tua dan tidak bisa melihat lagi, ia memanggil Esau. “Pergilah berburu dan masaklah makanan kesukaanku,” katanya. “Lalu aku akan memberikan berkatku kepadamu sebelum aku mati.”</p><p>Ribka mendengarnya. Ia ingin berkat itu untuk Yakub, jadi ia membuat rencana. Ia sendiri memasak makanan itu. Ia mengenakan pakaian Esau kepada Yakub, dan membalut tangan dan lehernya dengan kulit kambing supaya terasa berbulu seperti kakaknya. Lalu Yakub membawa makanan itu kepada ayahnya.</p><p>“Aku Esau, anak sulungmu,” kata Yakub berbohong.</p><p>Ishak meraba tangannya. “Suaranya suara Yakub, tetapi tangannya tangan Esau,” katanya. Dan ia memberikan berkat itu kepada Yakub.</p><p>Tidak lama sesudah itu Esau masuk membawa makanannya. Ketika ia tahu apa yang telah terjadi, ia berteriak dengan keras dan pilu. “Berkatilah aku juga, Ayah!” Tetapi berkat itu sudah diberikan.</p><p>Esau begitu marah sampai ia berencana membunuh adiknya. Jadi Yakub harus lari dari rumah, jauh sekali, sampai ke rumah pamannya, Laban, di Haran.</p><p>Keluarga itu penuh dengan pilih kasih, tipu daya, dan kebohongan, dan semuanya berakhir dengan air mata. Tetapi bahkan di tengah-tengah semua kekacauan itu, rencana Allah tidak gagal. Allah sudah berkata bahwa yang lebih tua akan melayani yang lebih muda. Dan Allah belum selesai dengan Yakub.</p><p><strong>Baca di Alkitabmu:</strong> Kejadian 25:19–34; 27</p><p><em>Ya Allah, tolonglah aku berkata jujur bahkan ketika aku sangat menginginkan sesuatu. Terima kasih karena rencana-Mu tidak gagal, bahkan ketika manusia berbuat salah. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Dengan apa Esau menukar hak kesulungannya?",
+    "answer": "Dengan semangkuk sup kacang merah dan sedikit roti, karena ia lapar dan tidak peduli pada hak kesulungannya."
+   },
+   {
+    "question": "Bagaimana Yakub menipu ayahnya?",
+    "answer": "Ia memakai pakaian Esau dan membalut tangan dan lehernya dengan kulit kambing supaya terasa berbulu, membawa makanan yang dimasak ibunya, dan berkata bahwa ia adalah Esau."
+   },
+   {
+    "question": "Yakub mendapat apa yang ia inginkan dengan berbohong, tetapi akibatnya sangat kacau. Mengapa kebohongan menimbulkan begitu banyak masalah?",
+    "answer": "Kebohongan merusak kepercayaan dan menyakiti orang, bahkan ketika kita mendapat apa yang kita inginkan. Yakub harus meninggalkan rumah dan keluarganya. Kita bisa meminta Allah menolong kita mengatakan yang sebenarnya, bahkan ketika itu sulit."
+   }
+  ],
+  "word_count": 512
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "id"
+  ],
+  "order": 16,
+  "title": "Tangga ke Surga",
+  "body_html": "<blockquote><p>“Ketika Yakub bangun dari tidurnya, ia berkata, ‘Sungguh, TUHAN ada di tempat ini, dan aku sama sekali tidak tahu!’” — Kejadian 28:16</p></blockquote><p>Yakub sedang melarikan diri. Esau, kakaknya, sangat marah kepadanya, jadi ia meninggalkan rumah dan berjalan kaki sampai ke rumah pamannya, Laban, yang jauhnya ratusan kilometer.</p><p>Ia sendirian. Ia telah menipu ayahnya dan kakaknya, dan sekarang ia tidak punya apa-apa selain pakaian yang ia kenakan dan sebuah tongkat.</p><p>Ketika matahari terbenam, Yakub berhenti untuk bermalam. Tidak ada rumah dan tidak ada tempat tidur, jadi ia mengambil sebuah batu, meletakkannya di bawah kepalanya sebagai bantal, dan berbaring untuk tidur di tempat terbuka.</p><p>Dan sementara ia tidur, Yakub bermimpi.</p><p>Ia melihat sebuah tangga yang berdiri di bumi, dan puncaknya sampai ke langit. Dan malaikat-malaikat Allah naik dan turun di atasnya!</p><p>Dan di sana, di atas tangga itu, berdirilah Tuhan. “Akulah Tuhan,” kata-Nya, “Allah Abraham, kakekmu, dan Allah Ishak, ayahmu. Tanah tempat engkau berbaring ini akan Kuberikan kepadamu dan kepada anak cucumu. Keluargamu akan sebanyak butir-butir debu di tanah. Mereka akan menyebar ke segala arah. Dan semua keluarga di bumi akan diberkati melalui engkau dan anak cucumu.”</p><p>Itulah janji yang sama yang telah Allah buat kepada Abraham. Lalu Allah mengatakan sesuatu yang khusus untuk Yakub.</p><p>“Aku menyertai engkau. Aku akan melindungi engkau ke mana pun engkau pergi dan membawa engkau kembali ke negeri ini. Aku tidak akan meninggalkan engkau sebelum Aku melakukan semua yang telah Kujanjikan kepadamu.”</p><p>Yakub tidak layak menerimanya. Ia telah berbohong dan menipu. Ia sedang melarikan diri. Tetapi Allah tetap datang kepadanya, dan membuat janji yang penuh kasih karunia kepadanya.</p><p>Ketika Yakub bangun, ia berkata, “Sungguh, Tuhan ada di tempat ini, dan aku sama sekali tidak tahu!” Ia takjub dan sedikit takut. “Ini tidak lain dari rumah Allah,” katanya. “Inilah pintu gerbang surga!”</p><p>Pagi-pagi sekali Yakub mengambil batu yang ia pakai sebagai bantal dan menegakkannya menjadi tugu. Ia menuangkan minyak ke atasnya, untuk menandai tempat istimewa di mana Allah telah menemuinya. Ia menamai tempat itu Betel, yang berarti “rumah Allah”.</p><p>Lalu Yakub sendiri membuat janji. “Jika Allah menyertai aku dan melindungi aku dalam perjalanan ini,” katanya, “dan memberi aku makanan untuk dimakan dan pakaian untuk dipakai, dan membawa aku pulang dengan selamat, maka Tuhan akan menjadi Allahku.”</p><p>Masih banyak yang harus dipelajari Yakub. Tetapi Allah telah menemukannya, di tempat yang jauh dari mana-mana. Dan Allah akan menepati janji-Nya untuk menyertai dia ke mana pun ia pergi.</p><p><strong>Memandang ke depan kepada Yesus:</strong> Yesus berkata kepada sahabat-sahabat-Nya, “Kalian akan melihat surga terbuka dan malaikat-malaikat Allah naik dan turun di atas Anak Manusia” (Yohanes 1:51). Yesus adalah tangga yang sejati antara surga dan bumi. Dialah jalan bagi kita untuk datang kepada Allah.</p><p><strong>Baca di Alkitabmu:</strong> Kejadian 28:10–22</p><p><em>Ya Allah, terima kasih karena Engkau menyertai aku ke mana pun aku pergi, bahkan ketika aku tidak menyadarinya. Terima kasih karena Yesus membuka jalan bagiku untuk datang kepada-Mu. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Apa yang Yakub lihat dalam mimpinya?",
+    "answer": "Sebuah tangga yang berdiri di bumi dan sampai ke langit, dengan malaikat-malaikat Allah naik dan turun di atasnya, dan Tuhan berdiri di atasnya."
+   },
+   {
+    "question": "Apa janji Allah kepada Yakub?",
+    "answer": "Bahwa Ia akan menyertainya, melindunginya ke mana pun ia pergi, membawanya pulang kembali, dan tidak pernah meninggalkannya sebelum Ia melakukan semua yang telah Ia janjikan."
+   },
+   {
+    "question": "Yakub tidak layak menerima kebaikan Allah, tetapi Allah tetap datang kepadanya. Apa yang hal itu ajarkan kepada kita tentang Allah?",
+    "answer": "Bahwa Allah penuh kasih karunia. Ia mengasihi dan menolong orang-orang yang tidak layak menerimanya, dan itu termasuk kita semua. Kita bisa berterima kasih kepada-Nya untuk kebaikan-Nya kepada kita."
+   }
+  ],
+  "word_count": 474
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "id"
+  ],
+  "order": 17,
+  "title": "Yakub Bergulat",
+  "body_html": "<blockquote><p>“Kata Yakub, ‘Aku tidak akan melepaskan engkau, sebelum engkau memberkati aku.’” — Kejadian 32:26</p></blockquote><p>Yakub tinggal di rumah pamannya, Laban, selama dua puluh tahun. Ia menikah dengan dua orang kakak beradik, Lea dan Rahel, dan mempunyai keluarga besar: sebelas anak laki-laki dan seorang anak perempuan. Ia mempunyai kawanan domba dan kambing yang sangat banyak. Tetapi akhirnya Allah berkata kepadanya, “Pulanglah ke negeri nenek moyangmu, dan Aku akan menyertai engkau.”</p><p>Jadi Yakub berangkat pulang dengan seluruh keluarganya dan semua ternaknya. Tetapi ada satu masalah besar. Esau.</p><p>Yakub mengutus beberapa orang mendahuluinya untuk memberi tahu Esau bahwa ia akan datang. Mereka kembali membawa kabar yang menakutkan. “Esau, kakak Tuan, sedang datang untuk menemui Tuan, dan ada empat ratus orang bersamanya!”</p><p>Yakub ketakutan sekali. Apakah Esau masih marah? Apakah ia datang untuk menyerang?</p><p>Yakub melakukan apa yang seharusnya ia lakukan sejak dulu. Ia berdoa. “Ya Allah ayahku Abraham dan Allah ayahku Ishak,” katanya, “aku tidak layak menerima segala kebaikan dan kesetiaan yang telah Engkau tunjukkan kepadaku. Ketika aku menyeberangi sungai ini bertahun-tahun yang lalu, aku hanya punya sebuah tongkat. Sekarang aku punya dua rombongan besar manusia dan ternak. Selamatkanlah aku dari Esau, kakakku. Aku takut. Tetapi Engkau telah berjanji untuk berbuat baik kepadaku.”</p><p>Lalu Yakub mengirim ratusan kambing dan domba, juga unta, sapi, dan keledai lebih dulu sebagai hadiah untuk Esau. Malam itu ia menyuruh keluarganya menyeberangi sungai dengan selamat, dan ia tinggal seorang diri.</p><p>Dan dalam kegelapan, datanglah seseorang dan bergulat dengannya. Mereka bergulat sepanjang malam, berguling-guling di debu, sampai langit mulai terang. Orang itu tidak bisa menang, jadi ia menyentuh pangkal paha Yakub, dan sendinya terkilir. Pasti sakit sekali. Tetapi Yakub tetap memegangnya erat-erat.</p><p>“Lepaskan aku,” kata orang itu, “sebab fajar sudah menyingsing.”</p><p>Tetapi Yakub berkata, “Aku tidak akan melepaskan engkau, sebelum engkau memberkati aku.”</p><p>“Siapa namamu?” tanya orang itu.</p><p>“Yakub,” jawabnya. Yakub, dia yang memegang erat. Si penipu.</p><p>“Namamu tidak akan disebut Yakub lagi,” kata orang itu. “Namamu Israel, sebab engkau telah bergumul dengan Allah dan dengan manusia, dan engkau menang.” Dan ia memberkati Yakub di tempat itu.</p><p>Yakub pun sadar dengan siapa ia telah bergulat. “Aku telah melihat Allah muka dengan muka,” katanya, “tetapi nyawaku diselamatkan!” Ketika matahari terbit, Yakub meneruskan perjalanannya dengan terpincang-pincang.</p><p>Lalu ia mengangkat kepala dan melihat Esau datang bersama keempat ratus orangnya. Yakub berjalan di depan keluarganya, dan bersujud sampai ke tanah tujuh kali sambil mendekati kakaknya.</p><p>Tetapi Esau berlari menyambutnya. Ia merangkul leher Yakub dan menciumnya. Dan mereka berdua menangis.</p><p>Setelah bertahun-tahun, Allah telah mengubah Yakub, dan Allah telah melembutkan hati Esau. Kedua saudara itu berbaikan kembali.</p><p><strong>Baca di Alkitabmu:</strong> Kejadian 32–33</p><p><em>Ya Allah, terima kasih karena aku bisa berpegang erat kepada-Mu ketika aku takut. Tolonglah aku berbaikan dengan orang-orang yang pernah kusakiti, dan tolonglah mereka mengampuni aku. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Mengapa Yakub begitu takut pulang?",
+    "answer": "Karena dua puluh tahun sebelumnya ia telah menipu Esau, kakaknya, dan sekarang Esau datang menemuinya bersama empat ratus orang."
+   },
+   {
+    "question": "Nama baru apa yang Yakub terima, dan apa yang terjadi ketika ia bertemu Esau?",
+    "answer": "Nama barunya adalah Israel, karena ia telah bergumul dengan Allah dan menang. Ketika ia bertemu Esau, Esau berlari kepadanya dan memeluknya, dan mereka berdua menangis."
+   },
+   {
+    "question": "Adakah orang yang perlu kamu mintai maaf, atau yang perlu kamu ajak berbaikan?",
+    "answer": "Bicarakan dengan lembut. Meminta maaf bisa terasa menakutkan, seperti bagi Yakub. Kita bisa berdoa dulu, seperti Yakub, dan meminta Allah menolong."
+   }
+  ],
+  "word_count": 455
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "id"
+  ],
+  "order": 18,
+  "title": "Jubah Istimewa Yusuf",
+  "body_html": "<blockquote><p>“Israel mengasihi Yusuf lebih daripada semua anaknya yang lain ... dan ia membuatkan baginya sebuah jubah berlengan panjang.” — Kejadian 37:3</p></blockquote><p>Yakub, yang sekarang bernama Israel, mempunyai dua belas anak laki-laki. Tetapi anak kesayangannya adalah Yusuf. Yusuf adalah anak Rahel, istri yang paling dikasihi Yakub, dan ia lahir ketika Yakub sudah tua. Yakub membuatkan Yusuf sebuah jubah yang istimewa, jubah indah yang berlengan panjang.</p><p>Ketika berumur tujuh belas tahun, Yusuf menggembalakan domba bersama kakak-kakaknya. Tetapi kakak-kakaknya membencinya. Mereka melihat bahwa ayah mereka lebih mengasihi Yusuf daripada mereka semua, dan mereka bahkan tidak bisa berbicara ramah kepadanya.</p><p>Lalu Yusuf bermimpi, dan ia menceritakannya kepada saudara-saudaranya. “Dengarkan mimpiku ini,” katanya. “Kita sedang mengikat berkas-berkas gandum di ladang. Tiba-tiba berkasku berdiri tegak, dan semua berkas kalian mengelilinginya dan sujud kepada berkasku!”</p><p>“Jadi kamu pikir kamu akan menjadi raja atas kami?” kata saudara-saudaranya. Dan mereka semakin membencinya.</p><p>Kemudian Yusuf bermimpi lagi. “Kali ini,” katanya, “matahari, bulan, dan sebelas bintang sujud kepadaku.” Bahkan ayahnya menegur dia karena mimpi itu.</p><p>Pada suatu hari saudara-saudaranya berada di tempat yang jauh, menggembalakan domba. Yakub menyuruh Yusuf pergi untuk mengetahui keadaan mereka. Yusuf berjalan jauh sekali, dan akhirnya ia melihat mereka di kejauhan.</p><p>Saudara-saudaranya juga melihat dia datang, dengan jubahnya yang indah. “Itu si tukang mimpi datang!” kata mereka satu sama lain. “Ayo, kita bunuh dia dan kita lemparkan ke dalam sumur kering. Kita akan berkata bahwa binatang buas memakannya. Lalu kita lihat apa jadinya mimpi-mimpinya itu!”</p><p>Tetapi Ruben, kakak yang tertua, berkata, “Jangan bunuh dia. Lemparkan saja dia ke dalam sumur yang kosong ini.” Diam-diam Ruben berencana kembali nanti untuk menyelamatkan Yusuf.</p><p>Jadi ketika Yusuf tiba, mereka menangkapnya dan menarik lepas jubahnya yang indah. Mereka melemparkannya ke dalam sumur yang dalam dan kering. Lalu mereka duduk untuk makan.</p><p>Sementara makan, mereka melihat barisan panjang unta datang. Mereka adalah para pedagang yang membawa rempah-rempah ke Mesir.</p><p>Yehuda, salah seorang dari saudara-saudara itu, mendapat ide. “Apa untungnya kalau kita membunuh adik kita?” katanya. “Lebih baik kita jual dia kepada para pedagang ini.” Jadi mereka menarik Yusuf keluar dari sumur itu dan menjualnya seharga dua puluh keping perak. Dan para pedagang itu membawa Yusuf ke Mesir.</p><p>Lalu saudara-saudara itu menyembelih seekor kambing dan mencelupkan jubah Yusuf ke dalam darahnya. Mereka membawanya pulang kepada ayah mereka. “Kami menemukan ini,” kata mereka. “Apakah ini jubah Yusuf?”</p><p>Yakub langsung mengenalinya. “Binatang buas telah memakannya!” tangisnya. Ia mengoyakkan pakaiannya dan meratap, dan tidak ada yang bisa menghiburnya.</p><p>Tampaknya semuanya telah menjadi kacau. Yusuf sudah tidak ada, menjadi budak di negeri yang jauh. Tetapi Allah tidak melupakan Yusuf. Dan Allah tidak melupakan mimpi-mimpi Yusuf.</p><p><strong>Baca di Alkitabmu:</strong> Kejadian 37</p><p><em>Ya Allah, tolonglah aku supaya tidak iri ketika orang lain mendapat sesuatu yang aku inginkan. Dan ketika keadaan menjadi kacau, tolonglah aku mengingat bahwa Engkau tidak melupakan aku. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Mengapa saudara-saudara Yusuf membencinya?",
+    "answer": "Karena ayah mereka lebih mengasihi Yusuf daripada mereka dan memberinya jubah yang istimewa, dan karena mimpi-mimpi Yusuf tentang mereka yang sujud kepadanya."
+   },
+   {
+    "question": "Apa yang saudara-saudara itu lakukan kepada Yusuf, dan apa yang mereka katakan kepada ayah mereka?",
+    "answer": "Mereka melemparkannya ke dalam sumur kering, lalu menjualnya kepada para pedagang yang sedang menuju Mesir. Mereka mencelupkan jubahnya ke dalam darah kambing supaya ayah mereka mengira ia dibunuh binatang buas."
+   },
+   {
+    "question": "Rasa iri membuat saudara-saudara itu melakukan hal yang sangat jahat. Apa yang bisa menghentikannya?",
+    "answer": "Kalau mereka jujur tentang perasaan mereka, atau mendengarkan Ruben, atau meminta pertolongan Allah, semuanya bisa berbeda. Rasa iri bertumbuh ketika kita memeliharanya, seperti yang terjadi pada Kain, jadi sebaiknya diatasi sejak awal."
+   }
+  ],
+  "word_count": 462
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "id"
+  ],
+  "order": 19,
+  "title": "Yusuf di Penjara",
+  "body_html": "<blockquote><p>“Tetapi TUHAN menyertai Yusuf. Dia menunjukkan kasih setia-Nya kepadanya.” — Kejadian 39:21</p></blockquote><p>Di Mesir, Yusuf dijual kepada seorang yang bernama Potifar, seorang pejabat penting dari Firaun, raja Mesir. Sekarang Yusuf seorang budak, jauh dari rumah dan dari ayahnya. Tetapi Alkitab mengatakan sesuatu yang indah: “TUHAN menyertai Yusuf” (Kejadian 39:2).</p><p>Yusuf bekerja keras, dan Allah membuat segala yang ia lakukan berhasil. Potifar melihatnya, dan ia mengangkat Yusuf menjadi pengurus seluruh rumahnya. Allah memberkati rumah Potifar karena Yusuf.</p><p>Tetapi istri Potifar mulai menimbulkan masalah. Yusuf tampan, dan hari demi hari perempuan itu berusaha membuat Yusuf mencintainya, padahal hanya suaminya yang boleh mencintainya seperti itu. Yusuf selalu menolak. “Tuanku memercayakan segalanya kepadaku,” katanya. “Bagaimana mungkin aku melakukan kejahatan seperti itu dan berdosa terhadap Allah?”</p><p>Pada suatu hari, ketika tidak ada orang lain di rumah, perempuan itu menarik jubah Yusuf. Yusuf lari dan meninggalkan jubahnya di tangan perempuan itu. Jadi perempuan itu mengatakan kebohongan tentang dia. Ia menunjukkan jubah itu kepada semua orang dan berkata bahwa Yusuf telah menyerangnya.</p><p>Potifar marah sekali. Dan ia memasukkan Yusuf ke dalam penjara.</p><p>Rasanya tidak adil, bukan? Yusuf telah melakukan yang benar, dan ia malah dihukum. Tetapi bahkan di penjara pun Tuhan menyertai Yusuf dan berbuat baik kepadanya. Tidak lama kemudian kepala penjara mengangkat Yusuf untuk mengurus semua tahanan yang lain.</p><p>Pada suatu hari datanglah dua tahanan baru. Yang satu adalah juru minuman Firaun, yang menghidangkan minuman bagi raja. Yang lain adalah juru roti Firaun. Pada suatu pagi Yusuf mendapati mereka berdua tampak sangat murung.</p><p>“Mengapa kalian begitu sedih hari ini?” tanya Yusuf.</p><p>“Kami berdua bermimpi,” kata mereka, “dan tidak ada yang bisa memberi tahu kami apa artinya.”</p><p>“Bukankah Allah yang dapat menerangkan arti mimpi?” kata Yusuf. “Ceritakanlah mimpi kalian kepadaku.”</p><p>Juru minuman bercerita lebih dulu. “Aku melihat pohon anggur dengan tiga cabang,” katanya. “Pohon itu bertunas dan berbunga, lalu berbuah anggur. Aku memeras buah anggur itu ke dalam cawan Firaun dan memberikannya kepadanya.”</p><p>Allah menunjukkan artinya kepada Yusuf. “Ketiga cabang itu adalah tiga hari,” kata Yusuf. “Dalam tiga hari Firaun akan mengembalikan pekerjaanmu. Dan kalau itu terjadi, tolong ingatlah aku. Ceritakanlah tentang aku kepada Firaun dan keluarkanlah aku dari penjara ini, karena aku tidak melakukan kesalahan apa pun.”</p><p>Mimpi juru roti artinya lebih menyedihkan. Dalam tiga hari, kata Yusuf, juru roti itu akan dihukum mati.</p><p>Tiga hari kemudian tibalah hari ulang tahun Firaun. Semuanya terjadi persis seperti yang dikatakan Yusuf. Juru minuman mendapatkan kembali pekerjaannya, dan juru roti dihukum mati.</p><p>Tetapi juru minuman itu lupa sama sekali kepada Yusuf.</p><p>Yusuf tinggal di penjara selama dua tahun penuh lagi. Ia pasti bertanya-tanya apakah ada orang yang akan mengingatnya. Tetapi Allah mengingatnya. Dan Allah sedang bersiap melakukan sesuatu yang luar biasa.</p><p><strong>Baca di Alkitabmu:</strong> Kejadian 39–40</p><p><em>Ya Allah, tolonglah aku melakukan yang benar bahkan ketika tidak ada orang lain yang melakukannya. Dan ketika aku harus menunggu, tolonglah aku percaya bahwa Engkau menyertai aku dan tidak melupakan aku. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Mengapa Yusuf dimasukkan ke dalam penjara?",
+    "answer": "Karena istri Potifar mengatakan kebohongan tentang dia setelah Yusuf menolak berbuat dosa dengannya dan lari."
+   },
+   {
+    "question": "Apa kata Yusuf ketika juru minuman dan juru roti berkata bahwa tidak ada yang bisa menjelaskan mimpi mereka?",
+    "answer": "Ia berkata, “Bukankah Allah yang dapat menerangkan arti mimpi? Ceritakanlah mimpi kalian kepadaku.” Ia tahu bahwa hanya Allah yang bisa memberikan artinya."
+   },
+   {
+    "question": "Yusuf melakukan yang benar tetapi tetap mendapat masalah. Bagaimana Allah memeliharanya?",
+    "answer": "Allah menyertai Yusuf di penjara, berbuat baik kepadanya, dan membuat kepala penjara mengangkat dia menjadi pengurus. Berbuat benar tidak selalu membuat hidup menjadi mudah, tetapi Allah tidak pernah meninggalkan kita."
+   }
+  ],
+  "word_count": 479
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "id"
+  ],
+  "order": 20,
+  "title": "Mimpi-Mimpi Firaun",
+  "body_html": "<blockquote><p>“Yusuf menjawab Firaun, ‘Itu bukan kuasa hamba. Allahlah yang akan memberikan jawaban yang baik bagi Firaun.’” — Kejadian 41:16</p></blockquote><p>Dua tahun penuh berlalu. Lalu pada suatu malam Firaun, raja Mesir, mendapat dua mimpi yang aneh.</p><p>Dalam mimpi yang pertama, ia berdiri di tepi Sungai Nil. Tujuh sapi yang gemuk dan sehat keluar dari sungai itu dan makan rumput. Lalu tujuh sapi lagi keluar menyusul, kurus, tinggal tulang, dan buruk rupanya. Dan ketujuh sapi yang kurus itu memakan habis ketujuh sapi yang gemuk!</p><p>Firaun terbangun. Lalu ia tertidur lagi, dan bermimpi lagi. Tujuh bulir gandum yang montok dan baik tumbuh pada satu tangkai. Lalu tujuh bulir lagi tumbuh, kurus dan kering karena angin panas. Dan bulir-bulir yang kurus itu menelan bulir-bulir yang baik!</p><p>Pagi harinya Firaun gelisah. Ia memanggil semua ahli sihir dan orang bijak di Mesir dan menceritakan mimpi-mimpinya kepada mereka. Tetapi tidak ada yang bisa memberitahukan artinya kepadanya.</p><p>Lalu tiba-tiba juru minuman itu teringat. “Hari ini hamba ingat akan kesalahan hamba,” katanya kepada Firaun. Dan ia bercerita kepada Firaun tentang seorang pemuda Ibrani di penjara yang telah menjelaskan mimpinya, dan bahwa semuanya terjadi persis seperti yang dikatakan pemuda itu.</p><p>Firaun segera memanggil Yusuf. Mereka cepat-cepat mengeluarkannya dari penjara. Ia bercukur dan berganti pakaian, lalu berdiri di hadapan raja Mesir.</p><p>“Aku bermimpi, dan tidak ada yang bisa memberitahukan artinya kepadaku,” kata Firaun. “Aku mendengar bahwa engkau bisa menjelaskan mimpi.”</p><p>“Itu bukan kuasa hamba,” kata Yusuf. “Allahlah yang akan memberikan jawaban yang baik bagi Firaun.”</p><p>Yusuf tidak menginginkan pujian bagi dirinya sendiri. Ia ingin Firaun tahu bahwa Allahlah yang mengetahui jawabannya.</p><p>Firaun menceritakan mimpi-mimpinya kepada Yusuf. Dan Allah menunjukkan artinya kepada Yusuf.</p><p>“Kedua mimpi itu sama artinya,” kata Yusuf. “Allah telah menunjukkan kepada Firaun apa yang akan segera Ia lakukan. Ketujuh sapi yang gemuk dan ketujuh bulir gandum yang baik itu adalah tujuh tahun. Akan ada tujuh tahun kelimpahan, dengan banyak makanan di seluruh Mesir. Lalu ketujuh sapi yang kurus dan ketujuh bulir yang kering itu adalah tujuh tahun berikutnya. Akan ada tujuh tahun kelaparan, ketika tidak ada yang tumbuh, dan orang-orang akan sangat kelaparan.”</p><p>Lalu Yusuf memberi nasihat kepada Firaun. “Carilah seorang yang bijaksana dan angkatlah dia untuk mengurus Mesir. Selama tahun-tahun yang baik, simpanlah sebagian dari makanan itu. Dengan begitu akan ada cukup makanan ketika kelaparan datang.”</p><p>Firaun takjub. “Bisakah kita menemukan orang seperti ini, yang memiliki Roh Allah di dalam dirinya?” katanya. Lalu ia berpaling kepada Yusuf. “Karena Allah telah menunjukkan semua ini kepadamu, tidak ada yang sebijak engkau. Engkau akan mengurus istanaku dan seluruh rakyatku. Hanya aku, sebagai raja, yang lebih tinggi daripada engkau.”</p><p>Firaun mengenakan cincinnya sendiri pada jari Yusuf. Ia memberinya pakaian yang indah, mengalungkan rantai emas di lehernya, dan memberinya kereta untuk dinaiki. Umur Yusuf tiga puluh tahun. Pagi itu ia masih seorang tahanan. Malamnya ia sudah menjadi orang yang paling penting di Mesir sesudah raja!</p><p>Selama tujuh tahun panen sangat melimpah, dan Yusuf menyimpan begitu banyak gandum sampai seperti pasir di tepi laut. Terlalu banyak untuk dihitung. Lalu datanglah kelaparan, persis seperti yang telah Allah katakan. Tetapi Mesir punya banyak makanan, karena Allah telah memberikan hikmat kepada Yusuf.</p><p><strong>Baca di Alkitabmu:</strong> Kejadian 41</p><p><em>Ya Allah, terima kasih karena Engkau mengetahui segala yang akan terjadi. Ketika aku berhasil melakukan sesuatu, tolonglah aku memberikan pujian itu kepada-Mu, seperti Yusuf. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Tentang apa kedua mimpi Firaun?",
+    "answer": "Tujuh sapi gemuk yang dimakan oleh tujuh sapi kurus, dan tujuh bulir gandum yang baik yang ditelan oleh tujuh bulir yang kurus."
+   },
+   {
+    "question": "Apa arti mimpi-mimpi itu, dan apa rencana Yusuf?",
+    "answer": "Tujuh tahun kelimpahan, lalu tujuh tahun kelaparan. Yusuf berkata bahwa Mesir harus menyimpan makanan selama tahun-tahun yang baik supaya cukup pada masa kelaparan."
+   },
+   {
+    "question": "Yusuf berkata bahwa bukan dia yang sanggup, melainkan Allah. Mengapa itu perkataan yang baik?",
+    "answer": "Karena itu benar, dan perkataan itu memberikan kemuliaan kepada Allah, bukan kepada dirinya sendiri. Ketika kita pandai melakukan sesuatu, kita bisa mengingat bahwa kemampuan kita berasal dari Allah."
+   }
+  ],
+  "word_count": 545
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "id"
+  ],
+  "order": 21,
+  "title": "Saudara-Saudara Yusuf Datang ke Mesir",
+  "body_html": "<blockquote><p>“Karena itu, izinkanlah saya, hamba Tuanku ini, tinggal di sini sebagai budak Tuanku menggantikan anak itu.” — Kejadian 44:33</p></blockquote><p>Kelaparan itu menyebar jauh sampai ke luar Mesir. Di Kanaan, Yakub dan keluarganya mulai kehabisan makanan. Lalu Yakub mendengar bahwa ada gandum di Mesir.</p><p>“Pergilah ke sana dan belilah gandum untuk kita,” kata Yakub kepada anak-anaknya, “supaya kita tidak mati.” Jadi sepuluh saudara Yusuf berangkat ke Mesir. Tetapi Yakub menahan yang bungsu, Benyamin, di rumah. Benyamin adalah satu-satunya saudara kandung Yusuf yang seibu, dan sekarang dialah anak kesayangan Yakub. Yakub tidak sanggup kehilangan dia juga.</p><p>Di Mesir, saudara-saudara itu menghadap gubernur yang mengurus penjualan gandum, dan mereka sujud di hadapannya dengan muka sampai ke tanah.</p><p>Gubernur itu adalah Yusuf! Ia langsung mengenali saudara-saudaranya. Tetapi mereka sama sekali tidak mengenalinya. Yusuf sekarang sudah dewasa, berpakaian seperti orang Mesir, dan berbicara bahasa Mesir. Dan Yusuf teringat akan mimpi-mimpinya tentang saudara-saudaranya yang sujud kepadanya.</p><p>Yusuf memutuskan untuk menguji mereka. Apakah mereka masih orang-orang kejam yang dulu menjualnya? Ia berbicara dengan kasar kepada mereka. “Kalian mata-mata!” katanya.</p><p>“Bukan, Tuanku!” kata mereka. “Kami orang-orang jujur. Kami dua belas bersaudara. Yang bungsu ada di rumah bersama ayah kami, dan yang seorang sudah tidak ada lagi.”</p><p>“Kalau begitu, buktikan,” kata Yusuf. “Salah seorang dari kalian harus tinggal di sini di penjara. Yang lain pulanglah membawa gandum, dan bawalah adik kalian yang bungsu kepadaku.”</p><p>Saudara-saudara itu berkata satu sama lain, “Ini terjadi karena apa yang kita lakukan kepada Yusuf. Kita melihat betapa sedihnya dia ketika ia memohon supaya kita melepaskannya, tetapi kita tidak mau mendengarkan.”</p><p>Mereka tidak tahu bahwa Yusuf bisa mengerti setiap kata. Yusuf berpaling dari mereka dan menangis.</p><p>Yusuf menahan Simeon di penjara dan menyuruh yang lain pulang dengan karung-karung penuh gandum. Ketika gandum itu habis, Yakub tidak punya pilihan. Ia harus melepaskan Benyamin. Yehuda berjanji kepada ayahnya, “Aku sendiri yang akan menjaganya. Kalau aku tidak membawanya kembali, Ayah boleh menyalahkan aku untuk selama-lamanya.”</p><p>Ketika saudara-saudara itu kembali ke Mesir bersama Benyamin, Yusuf mengadakan perjamuan bagi mereka. Lalu ia menguji mereka untuk terakhir kalinya. Ia menyuruh orang menyembunyikan cawan peraknya sendiri di dalam karung gandum Benyamin. Setelah saudara-saudara itu berangkat pulang, hamba Yusuf mengejar mereka dan menggeledah karung-karung mereka. Dan di sanalah cawan itu, di dalam karung Benyamin!</p><p>Saudara-saudara itu sangat terkejut. Mereka kembali kepada Yusuf dan menjatuhkan diri ke tanah.</p><p>“Orang yang membawa cawan itu akan menjadi budakku,” kata Yusuf. “Yang lain boleh pulang.”</p><p>Inilah ujian yang sebenarnya. Bertahun-tahun sebelumnya mereka membiarkan anak kesayangan ayah mereka dibawa pergi sebagai budak. Akankah mereka melakukannya lagi?</p><p>Yehuda maju ke depan. “Tolonglah, Tuanku,” katanya. “Kalau kami pulang tanpa anak ini, ayah kami akan mati karena sedih. Izinkanlah aku tinggal di sini sebagai budak Tuanku menggantikan dia. Biarlah anak ini pulang bersama saudara-saudaranya.”</p><p>Yehuda, yang dulu menjual Yusuf sebagai budak, sekarang siap menjadi budak untuk menyelamatkan adiknya. Saudara-saudara itu telah berubah.</p><p><strong>Baca di Alkitabmu:</strong> Kejadian 42–44</p><p><em>Ya Allah, terima kasih karena Engkau bisa mengubah hati manusia. Ubahlah juga hatiku, dan jadikanlah aku siap menolong dan melindungi orang lain. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Mengapa saudara-saudara Yusuf tidak mengenalinya?",
+    "answer": "Ia sudah dewasa, berpakaian seperti orang Mesir, berbicara bahasa Mesir, dan menjadi gubernur Mesir. Mereka mengira ia menjadi budak, atau sudah mati."
+   },
+   {
+    "question": "Apa yang Yehuda tawarkan ketika cawan itu ditemukan dalam karung Benyamin?",
+    "answer": "Ia menawarkan diri untuk tinggal di Mesir sebagai budak menggantikan Benyamin, supaya Benyamin bisa pulang kepada ayah mereka."
+   },
+   {
+    "question": "Bagaimana kita tahu bahwa saudara-saudara itu telah berubah?",
+    "answer": "Bertahun-tahun sebelumnya mereka menjual Yusuf dan menghancurkan hati ayah mereka. Sekarang mereka menyesali perbuatan mereka, dan Yehuda rela menyerahkan dirinya untuk menyelamatkan Benyamin. Allah bisa mengubah hati siapa pun."
+   }
+  ],
+  "word_count": 499
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "id"
+  ],
+  "order": 22,
+  "title": "“Akulah Yusuf!”",
+  "body_html": "<blockquote><p>“Kalian memang merencanakan yang jahat terhadap aku, tetapi Allah merencanakannya untuk kebaikan.” — Kejadian 50:20</p></blockquote><p>Ketika Yusuf mendengar Yehuda menawarkan diri menjadi budak menggantikan Benyamin, ia tidak bisa lagi menahan air matanya.</p><p>“Semua keluar dari ruangan ini!” serunya kepada hamba-hambanya orang Mesir. Ketika hanya saudara-saudaranya yang tinggal, pecahlah tangis Yusuf. Ia menangis begitu keras sampai orang-orang Mesir di luar bisa mendengarnya.</p><p>“Akulah Yusuf!” katanya. “Apakah ayahku masih hidup?”</p><p>Saudara-saudaranya terlalu terkejut untuk menjawab. Mereka ketakutan! Orang yang berkuasa ini adalah saudara yang telah mereka jual sebagai budak.</p><p>“Mari, mendekatlah kepadaku,” kata Yusuf. Dan mereka pun mendekat. “Akulah Yusuf, saudara kalian, yang kalian jual ke Mesir. Tetapi jangan bersedih, dan jangan menyalahkan diri karena kalian telah menjual aku ke sini. Untuk menyelamatkan nyawalah Allah mengutus aku mendahului kalian. Sudah dua tahun ada kelaparan, dan masih ada lima tahun lagi. Allah mengutus aku ke sini supaya kalian tetap hidup. Jadi sebenarnya bukan kalian yang mengirim aku ke sini. Allahlah yang melakukannya.”</p><p>Lalu Yusuf memeluk Benyamin, adiknya, dan menangis, dan Benyamin pun menangis. Dan ia mencium semua saudaranya dan menangis sambil memeluk mereka. Sesudah itu barulah saudara-saudaranya bisa berbicara dengannya.</p><p>“Cepatlah pulang kepada ayahku,” kata Yusuf. “Katakan kepadanya, ‘Allah telah menjadikan Yusuf, anakmu, penguasa atas seluruh Mesir. Datanglah kepadaku. Datanglah dan tinggallah di dekatku, Ayah beserta anak-anak, cucu-cucu, dan semua ternak Ayah. Aku akan memelihara Ayah.’”</p><p>Ketika saudara-saudara itu tiba di rumah dan memberi tahu Yakub, mula-mula ia tidak bisa percaya. Tetapi ketika ia melihat kereta-kereta yang dikirim Yusuf untuk menjemputnya, ia berkata, “Yusuf, anakku, masih hidup! Aku akan pergi menemuinya sebelum aku mati.”</p><p>Maka Yakub dan seluruh keluarganya pindah ke Mesir. Ketika Yusuf melihat ayahnya, ia memeluknya dan menangis lama sekali. Yusuf memberi mereka tanah yang baik untuk tempat tinggal, dan makanan sepanjang masa kelaparan itu.</p><p>Bertahun-tahun kemudian Yakub meninggal. Dan saudara-saudara Yusuf menjadi takut lagi. “Bagaimana kalau Yusuf masih membenci kita?” kata mereka. “Bagaimana kalau sekarang ia membalas kita atas apa yang telah kita lakukan?”</p><p>Mereka mengirim pesan kepada Yusuf, meminta supaya ia mengampuni mereka. Ketika Yusuf mendengarnya, ia menangis.</p><p>“Jangan takut,” kata Yusuf kepada mereka. “Apakah aku menggantikan Allah? Kalian memang merencanakan yang jahat terhadap aku, tetapi Allah merencanakannya untuk kebaikan, untuk memelihara hidup banyak orang. Jadi jangan takut. Aku akan memelihara kalian dan anak-anak kalian.” Dan ia berbicara dengan ramah kepada mereka.</p><p>Saudara-saudara Yusuf melakukan hal yang sangat jahat. Tetapi Allah mengambil hal yang sangat jahat itu dan mengubahnya menjadi sesuatu yang baik. Ia memakainya untuk menyelamatkan seluruh keluarga Yusuf, dan juga banyak orang lain. Sejak awal Allah yang memegang kendali, menepati janji-Nya kepada Abraham.</p><p><strong>Memandang ke depan kepada Yesus:</strong> Kelak musuh-musuh Yesus akan melakukan hal yang paling jahat dari semuanya. Mereka akan membunuh-Nya di kayu salib. Tetapi itu pun bagian dari rencana Allah, dan Allah membangkitkan Dia dari kematian (Kisah Para Rasul 2:23–24). Allah mengubah hal paling buruk yang pernah terjadi menjadi hal paling baik yang pernah terjadi: jalan bagi kita untuk diampuni.</p><p><strong>Baca di Alkitabmu:</strong> Kejadian 45; 50:15–21</p><p><em>Ya Allah, terima kasih karena Engkau bisa mendatangkan kebaikan dari hal-hal yang buruk. Tolonglah aku mengampuni orang-orang yang menyakiti aku, seperti Yusuf mengampuni saudara-saudaranya, dan seperti Engkau mengampuni aku. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Bagaimana perasaan saudara-saudara itu ketika Yusuf memberitahukan siapa dirinya?",
+    "answer": "Mereka terkejut dan ketakutan, karena saudara yang telah mereka jual sebagai budak sekarang menjadi penguasa Mesir."
+   },
+   {
+    "question": "Menurut Yusuf, apa yang Allah lakukan dengan perbuatan jahat saudara-saudaranya?",
+    "answer": "Ia berkata bahwa mereka memang merencanakan yang jahat terhadap dia, tetapi Allah merencanakannya untuk kebaikan. Allah memakainya untuk menyelamatkan banyak nyawa pada masa kelaparan."
+   },
+   {
+    "question": "Yusuf mengampuni saudara-saudaranya dan tidak membalas mereka. Adakah orang yang perlu kamu ampuni?",
+    "answer": "Bicarakan dengan lembut, tanpa memaksa. Mengampuni tidak berarti bahwa apa yang terjadi itu boleh-boleh saja. Mengampuni berarti memilih untuk tidak membalas orang itu, karena Allah telah mengampuni kita. Kita bisa meminta Allah menolong kita melakukannya."
+   }
+  ],
+  "word_count": 521
+ }
+}
+]
