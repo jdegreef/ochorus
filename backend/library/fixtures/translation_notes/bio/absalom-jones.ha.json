@@ -1,0 +1,18 @@
+{
+ "kind": "bio",
+ "slug": "absalom-jones",
+ "language": "ha",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Exodus 3:7-8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Hebrews 13:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  }
+ ]
+}
