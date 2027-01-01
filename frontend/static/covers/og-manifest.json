@@ -18362,6 +18362,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/jesus-himself-2": {
+			"ground": "8214aed0d2bb0aa70a49ce2bd6154fb74ef2459ecc19ee4f1e846896a30056da",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[252, 105, 348, 134]
+				],
+				"title": [
+					[146, 314, 454, 432]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				306,
+				501
+			]
+		},
 		"fa/job": {
 			"ground": "995d054446709735ca60203f062fe3db9049fd77a7d269ec4a8d0792200b6a43",
 			"style": "devotional",
