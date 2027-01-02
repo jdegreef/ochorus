@@ -70011,6 +70011,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/gleanings-among-the-sheaves": {
+			"ground": "bb2a5848d606b8a96a2b2967cd19f91eb0b11baa57f79bdec0347f81741becf1",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/gospel-of-john": {
 			"ground": "79aefbb8a681eacfb2cd54a307161b700f01d11a76a914193c6d2f00b24df5bb",
 			"style": "devotional",
