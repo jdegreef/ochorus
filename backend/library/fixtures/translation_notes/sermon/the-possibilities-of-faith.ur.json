@@ -1,0 +1,213 @@
+{
+ "kind": "sermon",
+ "slug": "the-possibilities-of-faith",
+ "language": "ur",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Mark 9:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Matthew 19:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "John 3:36",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Acts 16:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Mark 16:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Revelation 22:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Acts 26:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Acts 15:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Revelation 22:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "James 5:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "James 1:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Matthew 9:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Matthew 15:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Acts 6:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Acts 6:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Acts 11:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "2 Corinthians 4:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Zechariah 4:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "1 Corinthians 1:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Matthew 21:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Mark 11:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "1 Peter 1:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Isaiah 25:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Revelation 19:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "2 Kings 13:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Acts 20:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Philippians 4:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Galatians 1:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Hebrews 3:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Genesis 3:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "John 5:44",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Proverbs 3:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Habakkuk 2:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "2 Chronicles 14:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "2 Corinthians 4:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Hebrews 11:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Mark 11:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Galatians 2:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Mark 9:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Revelation 11:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Revelation 19:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  }
+ ]
+}
