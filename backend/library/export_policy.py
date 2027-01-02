@@ -1387,6 +1387,8 @@ EXPORT_PILOT = frozenset({
     ("daniel", "ha"),
     ("hosea", "ha"),
     ("joel", "ha"),
+    ("zechariah", "ha"),
+    ("malachi", "ha"),
     ("1-chronicles", "ha"),
     ("2-chronicles", "ha"),
     ("ezra", "ha"),
