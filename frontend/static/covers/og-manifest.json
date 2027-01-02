@@ -70146,6 +70146,37 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/godliness": {
+			"ground": "cede53be6a3b38e5e4cd8c166c74addf94a7ca74afb866aca7aeb4f26c132afe",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[133, 102, 467, 131]
+				],
+				"title": [
+					[129, 321, 471, 403],
+					[82, 391, 518, 473]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				270,
+				525
+			]
+		},
 		"tl/gospel-of-john": {
 			"ground": "79aefbb8a681eacfb2cd54a307161b700f01d11a76a914193c6d2f00b24df5bb",
 			"style": "devotional",
