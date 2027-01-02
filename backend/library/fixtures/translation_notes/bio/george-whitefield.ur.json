@@ -1,0 +1,18 @@
+{
+ "kind": "bio",
+ "slug": "george-whitefield",
+ "language": "ur",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Luke 5:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "John 3:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  }
+ ]
+}
