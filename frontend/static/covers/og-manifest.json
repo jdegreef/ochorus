@@ -27378,8 +27378,38 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ha/1-kings": {
+			"ground": "4b153dc088032d1cc0411743b4683436675ff7eb107630331c7e7e7427d488a1",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/1-peter": {
 			"ground": "f04fa61141e9110c6fd153cd190c2e702bbd0506cfc208a248a522b5bb60688d",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/1-samuel": {
+			"ground": "4ca8c5c41ac6eeb2f21a1d8e19332991b2f0c01fc78dc23d021ea491c2ac3d30",
 			"style": "devotional",
 			"volume": null,
 			"script": "latin",
@@ -27453,8 +27483,38 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ha/2-kings": {
+			"ground": "165a7604439113d24555258292d05bf8fbe41f6774a7de6a6111205541d3a97f",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/2-peter": {
 			"ground": "e49fa8a61e042e85d98dd18b3351251cfb69daf9752141e3bf251a5d81951dec",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/2-samuel": {
+			"ground": "48d3b8dda53b48df1244dab47b50f6f3abaf70307bdd261f8f68b9e330d3f2ae",
 			"style": "devotional",
 			"volume": null,
 			"script": "latin",
@@ -28187,6 +28247,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ha/joshua": {
+			"ground": "1436fed788a7b6d3e0b7a9dd8f0c18d081bc8d7756f2f37d3a3ec8cc339ba074",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/judges": {
+			"ground": "68e28851845d9c7c1ca20f81b101ed3794cb9b18ad9c413650a7363a663710a5",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/men-and-women-who-gave-everything-2": {
 			"ground": "11533bba6fedb15544273876ba499ef9683ca74aab9ac25e9163a71346b192ce",
 			"style": "originals",
@@ -28565,6 +28655,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/psalms": {
+			"ground": "71cb7a3d427492f3fba91d228801df12f5462b976196ee66efc0a30234105dba",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/purpose-in-prayer": {
 			"ground": "d6ff03655e9d945a413c9c717ce81121a5faa9c75d66f8897ac6e9b5561abc56",
 			"style": "devotional",
@@ -28663,6 +28768,21 @@
 				261,
 				534
 			]
+		},
+		"ha/ruth": {
+			"ground": "185ac13393ac1371a9362f6c7b5d2ed3c55e57fb62d54026032d77621495e5ae",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ha/school-of-prayer": {
 			"ground": "afd22362c2859a6fb8f07e3cb1bc74d22061d0bc8b7f98b3d06c272cc0f1c329",
