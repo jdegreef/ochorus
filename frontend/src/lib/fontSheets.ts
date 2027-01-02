@@ -5,8 +5,10 @@ import cjkSheets from './cjkFontSheets';
 import arFonts from './fonts-ar.css?url';
 import faFonts from './fonts-fa.css?url';
 import hiFonts from './fonts-hi.css?url';
+import paFonts from './fonts-pa.css?url';
 import ukFonts from './fonts-uk.css?url';
 import ruFonts from './fonts-ru.css?url';
+import urFonts from './fonts-ur.css?url';
 import readerFonts from './fonts-reader.css?url';
 
 /**
@@ -22,9 +24,11 @@ export const SCRIPT_FONTS: Readonly<Record<string, string>> = {
 	ar: arFonts,
 	fa: faFonts,
 	hi: hiFonts,
+	pa: paFonts,
 	uk: ukFonts,
 	am: amFonts,
 	ru: ruFonts,
+	ur: urFonts,
 	// Korean, Japanese, Chinese — absent from the app's build, which downloads
 	// those faces on demand (#lib/cjkFontSheets, #lib/cjkFonts).
 	...cjkSheets

@@ -543,6 +543,12 @@ services:
       - path: /ha/embed/*
         name: Content-Security-Policy
         value: "frame-ancestors *"
+      - path: /pa/embed/*
+        name: Content-Security-Policy
+        value: "frame-ancestors *"
+      - path: /ur/embed/*
+        name: Content-Security-Policy
+        value: "frame-ancestors *"
       - path: /*
         name: X-Content-Type-Options
         value: nosniff
@@ -998,6 +1004,12 @@ services:
       - type: rewrite
         source: /ha
         destination: /ha.html
+      - type: rewrite
+        source: /pa
+        destination: /pa.html
+      - type: rewrite
+        source: /ur
+        destination: /ur.html
       # Each UI locale's index pages: one `:lang` rule per page (Render
       # substitutes the placeholder into the destination). A `:lang` that is not
       # a locale (`/x/books`) rewrites to a .html that does not exist and gets a

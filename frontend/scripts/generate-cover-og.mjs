@@ -372,12 +372,12 @@ function twinPath(slug, language) {
 /** The `--cover-face-*` and `--font-display` declarations, as written. */
 const coverTokens = (face = null) =>
 	[...APP_CSS.matchAll(/^\s*(--(?:cover-face-[a-z]+|font-display):[^;]+);/gm)].map(([, decl]) =>
-		withoutOtherCjk(decl.trim(), face)
+		withoutLateFaces(decl.trim(), face)
 	);
 
 /**
  * A token as a card in `face` is set: without the JP families off a Japanese
- * card, and without the SC ones off a Chinese card.
+ * card, the SC ones off a Chinese card, and the Gurmukhi ones off a Punjabi one.
  *
  * They were added to the stacks after ~1,700 twins were drawn, and the tokens
  * are re-emitted into each card's face block, so naming them everywhere moved
@@ -386,11 +386,15 @@ const coverTokens = (face = null) =>
  * they stay where they draw something. (Korean's KR was in the stacks before
  * the first twin, so it stays everywhere.)
  */
-const LATE_CJK = { japanese: 'JP', chinese: 'SC' };
-const withoutOtherCjk = (decl, face) =>
-	Object.entries(LATE_CJK).reduce(
-		(d, [script, tag]) =>
-			script === face ? d : d.replace(new RegExp(`,\\s*'Noto (?:Serif|Sans) ${tag}'`, 'g'), ''),
+const LATE_FACES = {
+	japanese: 'Noto (?:Serif|Sans) JP',
+	chinese: 'Noto (?:Serif|Sans) SC',
+	gurmukhi: '(?:Tiro|Noto Sans) Gurmukhi'
+};
+const withoutLateFaces = (decl, face) =>
+	Object.entries(LATE_FACES).reduce(
+		(d, [script, family]) =>
+			script === face ? d : d.replace(new RegExp(`,\\s*'${family}'`, 'g'), ''),
 		decl
 	);
 
@@ -553,6 +557,7 @@ function buildFontCss(face) {
 const FACE_SUBSET = {
 	Arab: 'arabic',
 	Deva: 'devanagari',
+	Guru: 'gurmukhi',
 	Cyrl: 'cyrillic',
 	Ethi: 'ethiopic',
 	Kore: 'korean',

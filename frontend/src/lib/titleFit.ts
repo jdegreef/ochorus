@@ -20,6 +20,7 @@ const WRAPS_ANYWHERE = /[\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff]/;
 const HANGUL = /[\u1100-\u11ff\u3130-\u318f\uac00-\ud7af]/;
 const ETHIOPIC = /[\u1200-\u139f\u2d80-\u2ddf]/;
 const DEVANAGARI = /[\u0900-\u097f]/;
+const GURMUKHI = /[\u0a00-\u0a7f]/;
 
 const graphemes = (word: string): string[] =>
 	typeof Intl !== 'undefined' && 'Segmenter' in Intl
@@ -34,6 +35,8 @@ function wordEm(word: string): number {
 		// A Devanagari cluster's width follows its code points (a conjunct is
 		// wide, a vowel sign narrow): ~0.36em each.
 		else if (DEVANAGARI.test(g)) em += 0.36 * [...g].length;
+		// Gurmukhi the same way, a little wider (Tiro Gurmukhi averages 0.40em).
+		else if (GURMUKHI.test(g)) em += 0.45 * [...g].length;
 		else em += 0.66;
 	}
 	return em;

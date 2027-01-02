@@ -504,6 +504,34 @@ So when the English does not say what it should:
      straight quotes; the prose uses “ ” and ‘ ’. Names keep their English
      spelling (Spurgeon, Andrew Murray), except Bible names, which follow OWB
      (Bulus, Bitrus, Musa, Dawuda).
+   - **Punjabi (`pa`) quotes `owb-pa` from its first work** (registered
+     2027-01-01; no other Bible is bundled for it). Write standard written
+     Punjabi of Indian Punjab in Gurmukhi, with the nukta where the dictionary
+     has it (ਸ਼ ਖ਼ ਗ਼ ਜ਼ ਫ਼) and no Devanagari letters. OWB-pa says ਪਰਮੇਸ਼ੁਰ for
+     God (never ਰੱਬ or ਵਾਹਿਗੁਰੂ), ਪ੍ਰਭੂ for the divine name and "the Lord" alike
+     (not ਯਹੋਵਾਹ), ਯਿਸੂ ਮਸੀਹ and ਪਵਿੱਤਰ ਆਤਮਾ. God and Jesus take the honorific
+     plural (ਪਰਮੇਸ਼ੁਰ ਪਿਆਰ ਕਰਦੇ ਹਨ), and so do authors and missionaries; the
+     Holy Spirit and Bible figures are singular, as OWB has them. Address the
+     reader as ਤੁਸੀਂ, children included, and God in prayer as ਤੂੰ. Keep clear of
+     Sikh and Hindu institutional words (ਅਰਦਾਸ, ਸੰਗਤ, ਪੂਜਾ, ਸੰਤ): prayer is
+     ਪ੍ਰਾਰਥਨਾ, the church ਕਲੀਸਿਯਾ, worship ਅਰਾਧਨਾ. Cite books by OWB's own
+     Punjabi names with Western digits (ਯੂਹੰਨਾ 3:16, ਰੋਮੀਆਂ 8:28, ਜ਼ਬੂਰ 23; the
+     full list is `data/books.json` in the open-word-bible repo). End sentences
+     with the danda (।). OWB-pa sets speech in straight quotes; the prose uses
+     “ ” and ‘ ’. Names are written in Gurmukhi by sound (ਸਪਰਜਨ, ਐਂਡਰਿਊ ਮਰੇ),
+     Bible names as OWB has them; only Ochorus stays in Latin letters.
+   - **Urdu (`ur`) quotes `owb-ur` from its first work** (registered
+     2027-01-01; no other Bible is bundled for it). OWB-ur says خدا for God,
+     خداوند for the divine name and for "the Lord", یسوع مسیح (مسیح for
+     Christ) and روح القدس. Write standard modern Urdu prose (Pakistani church
+     usage, not Hindi vocabulary and not heavy Persianate diction); address
+     the reader as آپ, and keep the register warm and simple in children's
+     and teens' editions. Questions end with ؟, sentences with ۔, and the
+     comma is ،. Cite books by OWB's own Urdu names with Western digits
+     (یوحنا 3:16، رومیوں 8:28، زبور 23; the full list is `data/books.json` in
+     the open-word-bible repo). OWB-ur sets speech in straight quotes; the
+     prose uses “ ” and ‘ ’. Bible names follow OWB (پولس، پطرس، موسیٰ،
+     داؤد); other names are written in Urdu script (سپرجن، اینڈریو مرے).
    - **Japanese wording and register follow OWB**, which mixes である and
      です・ます by book; the translator's own prose stays です・ます. The bundle
      already drops the space OWB's exporter puts between poetic lines.

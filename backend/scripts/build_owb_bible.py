@@ -21,12 +21,13 @@ ids ``owb-am``, ``owb-sw`` and ``owb-ja`` from these files
 Portuguese, Hindi, Ukrainian, Vietnamese, Korean and Russian are bundled too
 (2026-11-20) so a new Ochorus Original's translations quote OWB in those
 languages; their classics keep the language's own Bible. Chinese (2026-11-30)
-Indonesian (2026-12-10), Persian (2026-12-14), Tagalog (2026-12-16) and Hausa (2027-01-01) quote OWB everywhere
+Indonesian (2026-12-10), Persian (2026-12-14), Tagalog (2026-12-16), Hausa,
+Punjabi and Urdu (all 2027-01-01) quote OWB everywhere
 from their launch. Arabic is bundled (2026-12-16) now that OWB renders all
 66 books in it, so the Today card's verse and any quotation that names OWB
 read offline; Arabic's seed still names Van Dyck as the Bible its translations
 quote, which only a founder decision changes. Luganda has no OWB text. OWB
-also renders all 66 books in Bengali, German, Dutch and Punjabi; they are not
+also renders all 66 books in Bengali, German and Dutch; they are not
 bundled because Ochorus has no edition in those languages.
 
 Run it when the OWB text changes, review the diff of the manifest it prints,
@@ -72,6 +73,13 @@ _UNSPACED_JOIN = re.compile(r"(?<![A-Za-z0-9]) (?![A-Za-z0-9])")
 SETTINGS = {"en": {"deity_pronoun": 0}, "zh": {"deity_pronoun": 0}}
 
 
+#: Punjabi Job 38-42 was written with the drafting shorthand "DN" where OWB's
+#: markup for the divine name belongs, and the exporter prints it as text. Put
+#: the markup back (as Punjabi has it everywhere else) before it reads the record.
+_BARE_DIVINE_NAME = re.compile(r"(?<![A-Za-z{])DN(?![A-Za-z}])")
+DIVINE_NAME = {"pa": "{{divine_name:ਪ੍ਰਭੂ|ਯਾਹਵੇ}}"}
+
+
 def out_path(language: str) -> Path:
     return BIBLE_DIR / f"owb-{language}-b.json.gz"
 
@@ -91,6 +99,12 @@ def main() -> None:
         for f in sorted(glob.glob(str(root / "content" / "*" / "*.json")))
         for r in json.loads(Path(f).read_text(encoding="utf-8"))["records"]
     ]
+    if divine_name := DIVINE_NAME.get(args.language):
+        for r in records:
+            levels = r.get("renderings", {}).get(args.language, {})
+            for level, text in levels.items():
+                if isinstance(text, str):
+                    levels[level] = _BARE_DIVINE_NAME.sub(divine_name, text)
     commit = subprocess.run(
         ["git", "-C", str(root), "rev-parse", "HEAD"], capture_output=True, text=True, check=True
     ).stdout.strip()

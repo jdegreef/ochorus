@@ -73,7 +73,7 @@ describe('plateStyle — the cover face the plate is lettered in', () => {
 		}
 	});
 	it('falls back through faces for every script, ending on a generic', () => {
-		for (const face of ['Amiri', 'Tiro Devanagari Hindi', 'PT Serif', 'Noto Serif Ethiopic', 'Noto Serif KR', 'Noto Serif JP'])
+		for (const face of ['Amiri', 'Tiro Devanagari Hindi', 'Tiro Gurmukhi', 'PT Serif', 'Noto Serif Ethiopic', 'Noto Serif KR', 'Noto Serif JP'])
 			expect(plateFontStack('press')).toContain(`'${face}'`);
 		expect(plateFontStack('press').endsWith('serif')).toBe(true);
 		expect(plateFontStack('young').endsWith('sans-serif')).toBe(true);
@@ -93,6 +93,7 @@ describe('scripts and direction', () => {
 		expect(textScripts('王明')).toEqual(['japanese']);
 		expect(textScripts('山田はなこ', 'zh')).toEqual(['japanese']);
 		expect(textScripts('प्रिया')).toEqual(['devanagari']);
+		expect(textScripts('ਪ੍ਰੀਤ')).toEqual(['gurmukhi']);
 	});
 	it('reads RTL from the first strong letter', () => {
 		expect(isRtl('مريم أحمد')).toBe(true);

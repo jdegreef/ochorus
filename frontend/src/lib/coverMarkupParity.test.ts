@@ -311,6 +311,7 @@ describe('the two cover renderers agree', () => {
 		for (const [lang, script] of [
 			['ar', 'arabic'],
 			['hi', 'devanagari'],
+			['pa', 'gurmukhi'],
 			['uk', 'cyrillic']
 		]) {
 			const el = builtType({
