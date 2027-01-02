@@ -2877,6 +2877,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # tl
             ("<p>ANG pinakamabuting katibayan ng Cristianismo ",
              "<p>“Ang sinumang may ibig ay kumuha ng tubig ng buhay, nang walang bayad”<br/> (Pahayag 22:17)</p>"),
+            # ha
+            ("<p>MAFI kyawun shaidar gaskiyar addinin",
+             "<p>“… duk mai so, ya ɗibi ruwan rai ba tare da biya ba.”<br/> (Wahayin Yohanna 22:17)</p>"),
         ],
     },
     "essentials-of-prayer": {
