@@ -27471,6 +27471,41 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/at-the-masters-feet": {
+			"ground": "589102effdb939520e7b30a548d3dfefef990374fb4c727b36a0cdff6614c788",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[103, 102, 497, 131]
+				],
+				"title": [
+					[159, 289, 441, 371],
+					[183, 360, 417, 442]
+				],
+				"subtitle": [
+					[81, 514, 519, 535],
+					[59, 535, 541, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
+		},
 		"ha/brave-for-god": {
 			"ground": "8fa0323ee17142d2bb5caa3a735a1eebc4ef6256d07614f23e1417cea5f9b675",
 			"style": "young",
@@ -27580,6 +27615,21 @@
 				485
 			]
 		},
+		"ha/grace-abounding": {
+			"ground": "822cb45d5513b69f26ded0b13448f1fb747605c60963197eb8f3bba48e347e6c",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/teal",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
 		"ha/he-holds-my-tomorrows": {
 			"ground": "08e8c97ff17eb797b861b23cdf29f3f9b0f2fa32275b3971849a33a34f8cc9f6",
 			"style": "lettered",
@@ -27660,6 +27710,68 @@
 			"middle": [
 				315,
 				480
+			]
+		},
+		"ha/men-and-women-who-gave-everything-2": {
+			"ground": "11533bba6fedb15544273876ba499ef9683ca74aab9ac25e9163a71346b192ce",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[75, 275, 525, 351],
+					[135, 341, 465, 417],
+					[167, 407, 433, 483]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				280,
+				515
+			]
+		},
+		"ha/men-of-prayer-2": {
+			"ground": "18e5d2193ae31c87f6e211b52f8b28bd3a46a79e16e568de1ee5bb11ad0d5112",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.25,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[88, 341, 512, 417]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				346,
+				449
 			]
 		},
 		"ha/mortification-of-sin": {
@@ -27930,6 +28042,40 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/religious-experience-and-journal": {
+			"ground": "b1a285fcee6298cdf751a5c304feaf6323e84051fcd7a79142e2b5ac2eeaa81d",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[195, 102, 405, 131]
+				],
+				"title": [
+					[74, 172, 526, 235],
+					[55, 234, 545, 297]
+				],
+				"subtitle": [
+					[95, 361, 505, 389]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				389
+			]
+		},
 		"ha/rooted-1": {
 			"ground": "7e511eca4b35c9f961f335a6f23496fc86a851ce30e2ef5c33a14bd3d4ae0f5e",
 			"style": "young",
@@ -28155,6 +28301,39 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/tukutendereza": {
+			"ground": "d763667118fabb629c20bdae152f3654398efe775736e869b5eda9a3be22e065",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[71, 314, 529, 390]
+				],
+				"subtitle": [
+					[84, 448, 516, 476]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				319,
+				476
+			]
+		},
 		"ha/waiting-on-god": {
 			"ground": "fb07894e73f0c64e87203d28dc0704ebb01813472282eb206e1ed9b54c332916",
 			"style": "devotional",
@@ -28169,6 +28348,37 @@
 			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
+		},
+		"ha/women-who-moved-heaven-2": {
+			"ground": "126189ebbb3ec9fa503ef5b868f4f8bed9a2a699b6b49e522fbfdf4d7ea02007",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[79, 308, 521, 384],
+					[100, 374, 500, 450]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				313,
+				482
+			]
 		},
 		"habakkuk": {
 			"ground": "cd023676dbc973fcd2c8763c4093ecaa895fa207d4924ad4a59729e4c15a05b1",
@@ -70443,6 +70653,38 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/rise-up-men-of-god-2": {
+			"ground": "c2a6407feece53f491593d65c5209a25c72a8a72eae43907b937ebe75d86cd9d",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[134, 275, 466, 351],
+					[141, 341, 459, 417],
+					[70, 407, 530, 483]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				280,
+				515
+			]
+		},
 		"tl/romans": {
 			"ground": "8f03b93ac3c03e62e74998e5b4f82d7e5ee7311faacb576857b997ce0208a9f3",
 			"style": "devotional",
@@ -70961,6 +71203,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/they-were-young-1": {
+			"ground": "40048dfff9e7841c792f8a6bfe43fe5e6b67bcfdcb090e1ea8965e67b2f569d4",
+			"style": "originals",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/titus": {
 			"ground": "966ad3da8034d6a2339f3b0d33aeacbe98bbaab6233d2a8b50d14c22cadbdf64",
 			"style": "devotional",
@@ -71024,6 +71281,21 @@
 				305,
 				490
 			]
+		},
+		"tl/union-and-communion": {
+			"ground": "49193a4188c9ea2e36cacafe7b1764facbdb08e439da97593e714fe06cab2d0b",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/teal",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
 		},
 		"tl/waiting-on-god": {
 			"ground": "fda89cdbed9d5ac975280091a3ab1ba52bd5ef9b340ffbca664e77f6f756bec8",
@@ -75029,6 +75301,39 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ur/a-retrospect-children": {
+			"ground": "71cfe03bb59263bce09e2c50cde87ce20f603d589f99015f85538f73bf38a17e",
+			"style": "young",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.15,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[257, 105, 343, 134]
+				],
+				"title": [
+					[70, 317, 530, 398]
+				],
+				"edition": [
+					[222, 414, 378, 458]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				311,
+				496
+			]
+		},
 		"ur/absolute-surrender": {
 			"ground": "cd170b7ca22c17b236eda8c4389da2441b4b114f63a3d6578b13b2ef5c34267d",
 			"style": "devotional",
@@ -75073,6 +75378,40 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"ur/amanda-smith-autobiography-children": {
+			"ground": "fc13c889a1b64d1bfb50a865c3e903405d02015720594ff52bba9ed88d75b953",
+			"style": "young",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[234, 105, 366, 134]
+				],
+				"title": [
+					[136, 270, 464, 351],
+					[178, 364, 422, 445]
+				],
+				"edition": [
+					[222, 461, 378, 505]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				264,
+				543
+			]
 		},
 		"ur/answers-to-prayer": {
 			"ground": "c0140e5b1ac8e7e63619e713f712fdebd91f76399c459c526197a1ef8c9e8f1c",
@@ -75212,6 +75551,37 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ur/clothed-with-strength-and-dignity": {
+			"ground": "cce8d437fde19d639e73b50ba9d60e457ec1207a6b0f803992842ebf3f31190e",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[148, 293, 452, 370],
+					[198, 387, 402, 464]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				285,
+				510
+			]
+		},
 		"ur/confessions": {
 			"ground": "6392d5129ece72faabd86c95b175575e1ae36bee6a93de6b59f6aa971a50bb3d",
 			"style": "inscriptional",
@@ -75320,6 +75690,39 @@
 			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
+		},
+		"ur/growing-in-wisdom": {
+			"ground": "a2f7d47c02ecfedfa025b07b87996bca8f5ba2947a3e3de47238f228a073899a",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[136, 310, 464, 387]
+				],
+				"subtitle": [
+					[108, 456, 492, 495]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				302,
+				493
+			]
 		},
 		"ur/he-holds-my-tomorrows": {
 			"ground": "ad7ac3e3a716a5e7deb03797c67dba9df8a5cd19f3ae343cfded54d05743128c",
@@ -75958,6 +76361,39 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ur/the-life-of-trust-children": {
+			"ground": "a090014773402dd50a5fa8d566a3ce34ad8db731a481c9999e4f7460f2e0b009",
+			"style": "young",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.35,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[255, 105, 345, 134]
+				],
+				"title": [
+					[62, 317, 538, 398]
+				],
+				"edition": [
+					[222, 414, 378, 458]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				311,
+				496
+			]
+		},
 		"ur/the-person-and-work-of-the-holy-spirit": {
 			"ground": "249d289832b9d3296eb769e16f518ee5798902c95ea287bf36ae3468b1e0f7c1",
 			"style": "revival",
@@ -76023,6 +76459,40 @@
 				567
 			]
 		},
+		"ur/the-practice-of-the-presence-of-god-children": {
+			"ground": "16f8ceb28c0bc83e2e4772930597874d1c8a9e30e008aedb1972543963ce441d",
+			"style": "young",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[250, 105, 350, 134]
+				],
+				"title": [
+					[93, 270, 507, 351],
+					[176, 364, 424, 445]
+				],
+				"edition": [
+					[222, 461, 378, 505]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				264,
+				543
+			]
+		},
 		"ur/the-pursuit-of-god": {
 			"ground": "8f0544c39d03c202d94e1792461dd5776f16b1d27768714ab2cbecfb65b32807",
 			"style": "revival",
@@ -76083,6 +76553,39 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ur/tukutendereza": {
+			"ground": "230890e107a41f5f039d43f33b5b42adb685a761b0fff3008bf56c9b1f2bef54",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[179, 310, 421, 387]
+				],
+				"subtitle": [
+					[138, 456, 462, 495]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				302,
+				493
+			]
+		},
 		"ur/waiting-on-god": {
 			"ground": "bc270635436f8c6f4d4eafac573a25b8bf53ea327db21e736eba6507552badc6",
 			"style": "devotional",
@@ -76097,6 +76600,37 @@
 			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
+		},
+		"ur/women-who-moved-heaven-2": {
+			"ground": "8214d6ff5ac80acaa7b056f5118640bb3e298cf29495644aad23b1d7c6dfd9ab",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[132, 293, 468, 370],
+					[90, 387, 510, 464]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				285,
+				510
+			]
 		},
 		"vi/1-chronicles": {
 			"ground": "6064c724d3a8f3d67c0ffe186b75bb0244d4bb158b10efd70c6fd85f26446556",
