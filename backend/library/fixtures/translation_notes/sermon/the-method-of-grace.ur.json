@@ -1,0 +1,135 @@
+{
+ "kind": "sermon",
+ "slug": "the-method-of-grace",
+ "language": "ur",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Jeremiah 6:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Jeremiah 6:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Jeremiah 6:11-12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Luke 17:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Romans 2:28-29",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Ezekiel 18:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Galatians 3:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Psalm 38:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Romans 7:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Isaiah 64:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Romans 8:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Romans 14:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "John 16:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "John 20:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Matthew 11:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Romans 8:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "John 20:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "John 20:17",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Mark 16:7",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 14:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Psalm 119:165",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Isaiah 48:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Romans 10:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Galatians 6:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "John 18:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Matthew 25:41",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  }
+ ]
+}
