@@ -21,7 +21,8 @@
     "fa",
     "tl",
     "ha",
-    "pa"
+    "pa",
+    "ur"
   ],
   "modules": [
     "./local-plugins/plugin-message-format.js"
