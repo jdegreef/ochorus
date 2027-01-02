@@ -17945,6 +17945,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fa/cheque-book": {
+			"ground": "23704bd66ddaeb9bfff56b79dd40bbf26c0f2a92e9be6e787a313b33d2bcdcd7",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0.025,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/clothed-with-strength-and-dignity": {
 			"ground": "2b7c5c9211827085991cd73bc0dffacfbde7af524d3df1f655ffdedbef543f46",
 			"style": "originals",
@@ -19788,6 +19803,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/spurgeon-on-prayer": {
+			"ground": "4503b9d5dc056ec7badefc680f636e6210c65f23f2a6a0ad1dd387db4e1be84c",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/stepping-stones-2": {
 			"ground": "ae3ccc584ae77f66d043c3292e25be3bf05585cb73fcefae136f2cf1e680b3d1",
 			"style": "lettered",
@@ -20296,6 +20326,21 @@
 				185,
 				418
 			]
+		},
+		"fa/the-reformed-pastor": {
+			"ground": "634eb97b2d92e506a9d790acbf59f895a05f7c0f95b4b274be88afe1e1a9ae4d",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "bc8303af0c583d18a6a5d67c3a8fe2449de039df506184fcc7772878457c7def",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/rust",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
 		},
 		"fa/the-secret-of-guidance": {
 			"ground": "b6978ce98c9f4fd765811e6c89615f8f5d40c4fa3b8e0fefbf11299bb853f56a",
@@ -55279,6 +55324,42 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"romans-with-the-great-commentators": {
+			"ground": "5caffa72f7c77006aeaefcd70b097b8d41fa89c1e4c7f79a5506da62cd839a48",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"art": true,
+			"scrim": 0.35,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[100, 233, 500, 309],
+					[160, 300, 440, 376],
+					[72, 366, 528, 442]
+				],
+				"subtitle": [
+					[107, 500, 493, 528],
+					[111, 528, 489, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
+		},
 		"rooted-1": {
 			"ground": "fdca6cce9b64c87e4a8432e1dc1eab802fcfa67243f5984c33f019a5654092f5",
 			"style": "young",
@@ -67336,6 +67417,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/jesus-himself-2": {
+			"ground": "8f6a2b774a8bc4a3c4208eb59d5a5cb0b40b207c71f9f3ae262ac9fde2249122",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[148, 102, 452, 131]
+				],
+				"title": [
+					[60, 314, 540, 419]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				321,
+				474
+			]
+		},
 		"tl/job": {
 			"ground": "c830ffe8b64f8096ecef0d533c4bbec3b14fb95583430fff2d5def4128e8aee2",
 			"style": "devotional",
@@ -67958,6 +68069,37 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/purity-of-heart": {
+			"ground": "4a5389434cbdf66cda79350da58ce9ccbb447d534280485df41e213283ab9f08",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[156, 102, 444, 131]
+				],
+				"title": [
+					[131, 321, 469, 403],
+					[189, 391, 411, 473]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				270,
+				525
+			]
+		},
 		"tl/purpose-in-prayer": {
 			"ground": "953ac12185200fa3b102769398c43b20f05198b611c2bde7a7c44d930e49a2b7",
 			"style": "devotional",
@@ -68152,6 +68294,21 @@
 				290,
 				504
 			]
+		},
+		"tl/talks-to-the-farmer-teens": {
+			"ground": "65203dc3d7a05048736b10b30a2166f49a2c13602d949ceb83ba5e75efbbc3c6",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"tl/the-bruised-reed": {
 			"ground": "79804481c60617a767ded628a26be00357e9b4eece7565414f7f1c2821d12058",
