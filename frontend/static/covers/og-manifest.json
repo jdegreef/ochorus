@@ -69933,6 +69933,42 @@
 				460
 			]
 		},
+		"tl/key-teachings-of-richard-baxter": {
+			"ground": "069af189854f4c8e81477e6aa062397ed8b15f11468f470feb2b30392bded8f9",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.5,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[146, 102, 454, 131]
+				],
+				"title": [
+					[188, 169, 412, 232],
+					[61, 225, 539, 288],
+					[76, 280, 524, 343]
+				],
+				"subtitle": [
+					[138, 404, 462, 432],
+					[166, 432, 434, 460]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				460
+			]
+		},
 		"tl/lamentations": {
 			"ground": "0c4faecf4545357a469512c4b6c8d3aa64f2cefbe9878a94c3f6e05729d65cb2",
 			"style": "devotional",
