@@ -1,0 +1,655 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "ochorus-originals"
+  ],
+  "slug": "tell-me-the-story-1",
+  "language": "tl",
+  "title": "Ikuwento Mo sa Akin – Aklat 1: Sa Pasimula",
+  "subtitle": "Mga Kuwento sa Lumang Tipan mula sa Genesis",
+  "cover_title": "Sa Pasimula",
+  "cover_byline": "Ikuwento Mo sa Akin",
+  "description": "Dalawampu’t isang kuwento ng Bibliya mula sa Genesis para sa mga batang 6 hanggang 10 taong gulang, bawat isa ay sapat ang ikli para basahin nang malakas bago matulog: ang paggawa ng Diyos sa mundo, ang panlilinlang ng ahas, si Noe at ang bahaghari, si Abraham na nagbibilang ng mga bituin, ang hagdan ni Jacob papunta sa langit, at si Jose mula sa maganda niyang damit hanggang sa “Ako si Jose!” Nagtatapos ang bawat kuwento sa isang panalangin at tatlong tanong na pag-uusapan nang magkasama. Ang unang aklat ng Ikuwento Mo sa Akin.",
+  "hook": "",
+  "about_html": "<p>Ang Ikuwento Mo sa Akin ay isang orihinal na aklat ng mga kuwento ng Bibliya ng Ochorus para sa mga batang 6 hanggang 10 taong gulang, sa walong aklat at tatlong bahagi: Mga Kuwento sa Lumang Tipan, Ang Buhay ni Jesus, at Mga Kuwento sa Bagong Tipan. Galing ang pangalan nito sa himno ni Katherine Hankey na “Tell Me the Old, Old Story” (“Ikuwento mo sa akin ang luma, lumang kuwento”). Ang Diyos ang bayani ng bawat kuwento, at ang buong Bibliya ay iisang kuwentong papunta kay Jesus.</p><p>Isinasalaysay ng Aklat 1, “Sa Pasimula”, ang dalawampu’t isang kuwento mula sa Genesis, mula sa paglikha hanggang sa pagpapatawad ni Jose sa mga kapatid niya. Mga apat na minuto ang pagbabasa nang malakas ng bawat isa. Nagsisimula ito sa isang talata mula sa Bibliya at nagtatapos sa isang maikling panalangin. Kung saan ang Bagong Tipan mismo ang nag-uugnay ng kuwento kay Jesus, gaya ng ginagawa ng Juan 1:51 sa hagdan ni Jacob, sinasabi iyon ng isang maikling bahagi.</p><p>Nananatiling malapit ang mga kuwento sa sinasabi ng Bibliya, at sinasabi ng mga tao sa mga ito ang sinasabi ng Bibliya na sinabi nila, sa payak na mga salita. Ang mahihirap na kuwento, gaya ng kina Cain at Abel, ng baha at ni Abraham sa bundok, ay isinasalaysay nang tapat pero malumanay. Sa ilalim ng bawat kuwento ay may tatlong tanong na pag-uusapan nang magkasama, na may mga sagot para sa nakatatandang kasamang nagbabasa, at ang bahaging hahanapin sa sarili ninyong Bibliya.</p>",
+  "qa": [
+   {
+    "question": "Ano ang Ikuwento Mo sa Akin?",
+    "answer": "Isang aklat ng mga kuwento ng Bibliya para sa mga batang 6 hanggang 10 taong gulang, sa walong aklat: tatlo ng Mga Kuwento sa Lumang Tipan, tatlo tungkol sa buhay ni Jesus, at dalawa ng Mga Kuwento sa Bagong Tipan. Sapat ang ikli ng bawat kuwento para basahin nang malakas bago matulog, at nagtatapos ito sa isang panalangin at tatlong tanong na pag-uusapan nang magkasama."
+   },
+   {
+    "question": "Aling mga kuwento ang nasa Aklat 1?",
+    "answer": "Dalawampu’t isang kuwento mula sa Genesis: ang paglikha, ang halamanan, ang panlilinlang ng ahas, sina Cain at Abel, si Noe, ang bahaghari, ang tore ng Babel, ang pag-alis ni Abram, ang pagbibilang ng mga bituin, ang pagtawa ni Sara, si Agar at ang Diyos na nakakakita, si Abraham sa bundok, si Rebeca sa tabi ng balon, sina Jacob at Esau, ang hagdan ni Jacob, ang pakikipagbuno ni Jacob, at limang kuwento tungkol kay Jose."
+   },
+   {
+    "question": "Binabago ba nito ang sinasabi ng Bibliya?",
+    "answer": "Hindi. Muling isinalaysay ang mga kuwento sa payak na mga salita, pero wala itong idinaragdag na pangyayari, tauhan o pananalitang hindi ibinibigay ng Bibliya. Bawat talatang sinipi nang may sanggunian ay salita-por-salitang mula sa Open Word Bible."
+   },
+   {
+    "question": "Angkop ba sa maliliit na bata ang mahihirap na kuwento?",
+    "answer": "Isinasalaysay ang mga ito nang tapat pero malumanay, nang walang nakakatakot na detalye. Ang kina Cain at Abel, ang baha at si Abraham sa bundok ay isinasalaysay sa isa o dalawang pangungusap, at pagkatapos ay bumabaling ang kuwento sa ginawa ng Diyos. Nakatutulong ang mga tanong para mapag-usapan ang mga ito kasama ng isang nakatatanda."
+   },
+   {
+    "question": "Paano nito itinuturo si Jesus?",
+    "answer": "Kung saan ang Bagong Tipan mismo ang nag-uugnay ng isang kuwento sa Lumang Tipan kay Jesus, gaya ng hagdan ni Jacob (Juan 1:51) o ng korderong inilaan ng Diyos (Juan 1:29), nagtatapos ang kuwento sa isang maikling bahaging “Pagtanaw kay Jesus”. Kung saan walang pag-uugnay ang Bagong Tipan, hindi ito ipinipilit ng kuwento."
+   },
+   {
+    "question": "Puwede ba itong basahin nang malakas?",
+    "answer": "Oo, iyon ang dahilan kung bakit ito isinulat. Mga apat na minuto ang pagbabasa nang malakas ng bawat kuwento, at sumusunod ang tatlong tanong para mapag-usapan nang magkasama."
+   }
+  ],
+  "publication_year": 2026,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. Isang Ochorus Original, isinulat para sa mga bata, malayang basahin at ibahagi. Ang mga kuwento ay sa Bibliya mismo, na muling isinalaysay sa payak na mga salita. Ang mga sipi mula sa Kasulatan sa edisyong ito ay mula sa Open Word Bible (OWB), edisyong Balanced (pampublikong pag-aari, CC0).",
+  "cover_url": "/covers/art/tell-me-the-story-1.jpg",
+  "pdf_url": "",
+  "cover_color": "#2f6f8f",
+  "series": [
+   "tell-me-the-story"
+  ],
+  "series_position": 1,
+  "sort_order": 169,
+  "is_published": true,
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "tl"
+  ],
+  "order": 1,
+  "title": "Panimula: Ang Pinakamagandang Kuwento sa Lahat",
+  "summary": "Sinasabi ng panimulang ito sa mga bata na totoo ang mga kuwentong babasahin nila at galing ang mga ito sa Bibliya, ang iisang mahabang kuwento ng Diyos, ang pinakamagandang kuwento sa lahat. Muling isinasalaysay ng unang aklat ang Genesis; nagsisimula ang bawat kuwento sa isang talata ng Bibliya at nagtatapos sa panalangin, para basahin nang magkasama mula sa pinakasimula.",
+  "body_html": "<blockquote><p>“Sa pasimula ay nilikha ng Diyos ang kalangitan at ang lupa.” — Genesis 1:1</p></blockquote><p>Mahilig ka ba sa mga kuwento? Mga kuwento tungkol sa matatapang na tao, at mahahabang paglalakbay, at malalaking sorpresa? Punong-puno ng mga iyon ang aklat na ito. Pero espesyal ang mga kuwentong ito, dahil totoo ang mga ito. Galing ang mga ito sa Bibliya, ang aklat na ibinigay sa atin ng Diyos para makilala natin Siya.</p><p>Ang Bibliya ay talagang iisang mahabang kuwento, ang pinakamagandang kuwento sa lahat. Nagsisimula ito sa paggawa ng Diyos sa mundo at sa lahat ng naroon. Pagkatapos ay may nangyaring napakasama, at ang natitirang bahagi ng kuwento ay tungkol sa kung paano kumilos ang Diyos para ayusin ito. Nangangako Siya, at tinutupad Niya ang bawat isa sa mga pangakong iyon. At mula umpisa hanggang dulo, naghahanda ang kuwento para sa isang napakahalaga: ang sariling Anak ng Diyos, si Jesus.</p><p>Isinasalaysay ng unang aklat na ito ang mga kuwento mula sa Genesis, ang pinakaunang aklat ng Bibliya. Makikilala mo sina Adan at Eva, si Noe at ang napakalaki niyang bangka, si Abraham na tumingala sa mga bituin, at si Jose na may magandang damit. Matapang ang ilan sa kanila at hindi ang iba. Gumawa ang ilan sa kanila ng masasamang bagay. Pero sa bawat kuwento ay naroon ang Diyos, tinutupad ang Kaniyang mga pangako at inaalagaan ang Kaniyang bayan.</p><p>Nagsisimula ang bawat kuwento sa isang talata mula sa Bibliya at nagtatapos sa isang panalangin. Pagkatapos ng panalangin ay may ilang tanong na puwede ninyong pag-usapan ng nakatatandang nagbabasa kasama mo. Kung gusto mo, puwede mo ring hanapin ang kuwento sa sarili mong Bibliya at basahin ito roon.</p><p>Kaya yumakap ka na, at magsimula tayo sa pinakasimula.</p><p><em>Mahal na Diyos, salamat po sa Bibliya at sa lahat ng totoong kuwento nito. Habang binabasa namin ang mga ito, tulungan Mo kaming makilala Ka at ibigin Ka. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Saan galing ang mga kuwento sa aklat na ito?",
+    "answer": "Sa Bibliya, ang aklat na ibinigay sa atin ng Diyos para makilala natin Siya. Ibig sabihin, mga totoong kuwento ang mga ito, hindi gawa-gawa lang."
+   },
+   {
+    "question": "Tungkol saan ang iisang malaking kuwento ng Bibliya?",
+    "answer": "Gumawa ang Diyos ng isang mabuting mundo, may nangyaring napakasama, at kumilos ang Diyos para ayusin ito, na tinutupad ang bawat pangakong ginawa Niya. Ang buong kuwento ay papunta kay Jesus."
+   },
+   {
+    "question": "Aling kuwento sa Bibliya ang alam mo na? Alin ang inaabangan mo?",
+    "answer": "Mabuti ang kahit anong sagot. Kung may alam nang kuwento ang iyong anak, hayaan mong ikuwento niya ito sa iyo sa sarili niyang mga salita."
+   }
+  ],
+  "word_count": 313
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "tl"
+  ],
+  "order": 2,
+  "title": "Ginawa ng Diyos ang Lahat",
+  "body_html": "<blockquote><p>“Tiningnan ng Diyos ang lahat ng Kaniyang ginawa, at talagang napakabuti nito.” — Genesis 1:31</p></blockquote><p>Noong unang-una, bago pa nagkaroon ng mga tao o hayop o puno, bago pa nga nagkaroon ng langit o araw, naroon na ang Diyos. Noon pa man ay naroon na ang Diyos. Wala Siyang simula, at hindi Siya magkakaroon ng wakas.</p><p>Noong simula ay walang mundo, kundi malalim at madilim na tubig lang, at walang laman ang lahat. Pero naroon ang Diyos, at nagsalita ang Diyos.</p><p>“Magkaroon ng liwanag,” sabi ng Diyos, at nagkaroon nga ng liwanag! Nakita ng Diyos na mabuti ang liwanag. Tinawag Niyang “araw” ang liwanag at “gabi” ang dilim. Iyon ang unang araw.</p><p>Noong ikalawang araw, ginawa ng Diyos ang langit, na mataas sa ibabaw ng tubig, parang isang napakalaking asul na bubong.</p><p>Noong ikatlong araw, tinipon ng Diyos ang tubig para maging mga dagat, at lumitaw ang tuyong lupa. Pagkatapos ay sinabi ng Diyos, “Tumubo sa lupa ang mga halaman,” at bigla na lang naging luntian ang mundo. May damo at may mga bulaklak, at mga punong hitik sa mansanas at igos at lahat ng uri ng prutas.</p><p>Noong ikaapat na araw, ginawa ng Diyos ang mga ilaw sa langit: ang maliwanag at mainit na araw para maghari sa maghapon, at ang banayad at pilak na buwan para maghari sa gabi. At ginawa rin Niya ang mga bituin, napakarami kaya walang makabibilang sa mga iyon.</p><p>Noong ikalimang araw, pinuno ng Diyos ang mga dagat ng mga lumalangoy na nilalang: maliliit na isda at dambuhalang balyena, mga malilikot at mga batik-batik. At pinuno Niya ang langit ng mga ibong pumapagaspas at sumisisid at umaawit.</p><p>Noong ikaanim na araw, ginawa ng Diyos ang mga hayop na nakatira sa lupa: mga leon at mga kordero, mga elepante at mga langgam, mga baka at mga kangaroo at mga gumagapang na salagubang.</p><p>Pagkatapos ay gumawa ang Diyos ng mas espesyal pa. Gumawa Siya ng mga tao. Sabi sa Genesis 1:27, “Kaya nilikha ng Diyos ang tao ayon sa Kaniyang larawan.” Ibig sabihin, may espesyal na paraan kung paano katulad ng Diyos ang mga tao. Nakapag-iisip tayo at nakapagmamahal at nakakausap natin Siya. Gumawa ang Diyos ng isang lalaki at isang babae, at pinagpala Niya sila, at ibinigay sa kanila ang buong kahanga-hangang mundo para alagaan.</p><p>Tiningnan ng Diyos ang lahat ng ginawa Niya: ang liwanag at ang langit, ang mga dagat at ang lupa, ang mga halaman at ang mga bituin, ang mga isda at ang mga ibon at ang mga hayop at ang mga tao. At ito ay napaka-napakabuti.</p><p>Noong ikapitong araw, nagpahinga ang Diyos. Hindi Siya pagod, dahil hindi kailanman napapagod ang Diyos. Nagpahinga Siya dahil tapos na ang Kaniyang gawa, at ginawa Niyang espesyal na araw ng pahinga ang ikapitong araw.</p><p>Lahat ng nakikita mo, ang araw na gumigising sa iyo, ang mga puno at ang ulan, ang aso ng kapitbahay at ang mga bituin sa gabi, ginawa ng Diyos ang lahat ng iyon. At ginawa ka rin Niya.</p><p><strong>Pagtanaw kay Jesus:</strong> Sinasabi sa atin ng Bibliya na ang Anak ng Diyos, si Jesus, ay naroon na noong pinakasimula. Sabi sa Juan 1:3, “Sa pamamagitan Niya ay umiral ang lahat ng bagay, at walang anumang umiral na hindi sa pamamagitan Niya.” Ang gumawa ng mga bituin ay darating balang araw para manirahan sa lupang ginawa Niya.</p><p><strong>Basahin ito sa iyong Bibliya:</strong> Genesis 1:1–2:3</p><p><em>Mahal na Diyos, salamat po sa paggawa Mo ng buong mundo, at sa paggawa Mo sa akin. Salamat po na mabuti ang lahat ng ginagawa Mo. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang ginawa ng Diyos noong unang araw, at ano ang ginawa Niya noong ikaanim na araw?",
+    "answer": "Noong unang araw, ginawa ng Diyos ang liwanag. Noong ikaanim na araw, ginawa Niya ang mga hayop na nakatira sa lupa, at pagkatapos ay ang unang lalaki at babae."
+   },
+   {
+    "question": "Ano ang naisip ng Diyos tungkol sa lahat ng ginawa Niya?",
+    "answer": "Nakita Niyang napakabuti nito. Walang anumang sira o nadungisan."
+   },
+   {
+    "question": "Ano ang paborito mong bagay na ginawa ng Diyos? Bakit?",
+    "answer": "Mabuti ang kahit anong sagot. Puwede ninyong pasalamatan ang Diyos nang magkasama para sa bagay na iyon, dahil galing sa Kaniya ang lahat ng mabuti sa mundo."
+   }
+  ],
+  "word_count": 588
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "tl"
+  ],
+  "order": 3,
+  "title": "Isang Halamanan para kina Adan at Eva",
+  "body_html": "<blockquote><p>“Kinuha ng PANGINOONG Diyos ang tao at pinatira siya sa halamanan ng Eden upang bungkalin ito at alagaan ito.” — Genesis 2:15</p></blockquote><p>May sinasabi pa sa atin ang Bibliya kung paano ginawa ng Diyos ang unang tao. Kumuha ang Diyos ng alabok mula sa lupa at humubog ng isang lalaki mula rito. Pagkatapos ay hiningahan siya ng Diyos ng hininga ng buhay, at dumilat ang lalaki at nabuhay! Adan ang pangalan niya.</p><p>Nagtanim ang Diyos ng isang magandang halamanan sa lugar na tinatawag na Eden. Puno ito ng mga punong kaysarap tingnan at masarap ang bunga. May ilog na dumadaloy sa halamanan para diligan ito. At sa gitna ng halamanan ay may dalawang espesyal na puno: ang puno ng buhay, at ang puno ng pagkakilala ng mabuti at masama.</p><p>Inilagay ng Diyos si Adan sa halamanan para magtrabaho roon at alagaan ito. Puwedeng pumitas si Adan ng bunga mula sa bawat punong gusto niya. Iisa lang ang tuntunin.</p><p>“Puwede kang kumain mula sa kahit anong puno sa halamanan,” sabi ng Diyos sa kaniya, “pero huwag kang kakain mula sa puno ng pagkakilala ng mabuti at masama. Kapag kumain ka mula roon, mamamatay ka.”</p><p>Napakabuting tuntunin iyon, at madaling sundin. Puno ng mabubuting bagay ang halamanan, at iisang puno lang ang hindi para kay Adan.</p><p>Pagkatapos ay dinala ng Diyos kay Adan ang lahat ng hayop para makita kung ano ang itatawag niya sa mga iyon. Tiningnan ni Adan ang bawat isa at binigyan ng pangalan. Baka tiningnan niya ang giraffe at ang hippo at ang hedgehog. Kung ano ang itinawag ni Adan sa bawat hayop, iyon ang naging pangalan nito.</p><p>Pero kahit naroon ang lahat ng hayop na iyon, wala pa ring katulad ni Adan, walang puwedeng maging kaibigan at katuwang niya. Sinabi ng Diyos, “Hindi mabuti na mag-isa ang tao.”</p><p>Kaya pinatulog ng Diyos si Adan nang mahimbing. Habang natutulog siya, kinuha ng Diyos ang isa sa mga tadyang ni Adan at isinara ang bahaging iyon. At mula sa tadyang ay gumawa ang Diyos ng isang babae, at dinala siya kay Adan.</p><p>Nang magising si Adan at makita siya, tuwang-tuwa siya! “Sa wakas!” sabi niya. “Siya ay buto ng aking mga buto at laman ng aking laman.” Narito na sa wakas ang isang katulad niya. Naging mag-asawa si Adan at ang babae. Pagkaraan, pinangalanan siya ni Adan na Eva.</p><p>Kaya tumira sina Adan at Eva sa magandang halamanan ng Diyos. Nasa kanila ang lahat ng kailangan nila. May trabaho silang magagawa, at may isa’t isa silang mamahalin. At ang pinakamaganda sa lahat, kasama nila ang Diyos. Hindi sila takot sa Kaniya, at wala silang itinatago. Ang lahat ay ganoon mismo sa kung paano ito ginawa ng Diyos.</p><p><strong>Basahin ito sa iyong Bibliya:</strong> Genesis 2</p><p><em>Mahal na Diyos, salamat po sa pagbibigay Mo sa amin ng mga taong mamahalin, at ng mabubuting bagay na magagawa. Salamat po na ginawa Mo kami para maging mga kaibigan Mo. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang ginamit ng Diyos para gawin si Adan, at paano nabuhay si Adan?",
+    "answer": "Hinubog ng Diyos si Adan mula sa alabok ng lupa at hiningahan siya ng hininga ng buhay."
+   },
+   {
+    "question": "Ano ang iisang tuntunin sa halamanan?",
+    "answer": "Puwedeng kumain sina Adan at Eva mula sa kahit anong puno maliban sa puno ng pagkakilala ng mabuti at masama."
+   },
+   {
+    "question": "Sinabi ng Diyos na hindi mabuti na mag-isa si Adan. Sino ang mga taong ibinigay ng Diyos sa iyo para mahalin mo?",
+    "answer": "Magkasama ninyong pangalanan ang pamilya at mga kaibigan. Ginawa tayo ng Diyos na nangangailangan sa isa’t isa, at bawat isa sa kanila ay regalo mula sa Kaniya."
+   }
+  ],
+  "word_count": 487
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "tl"
+  ],
+  "order": 4,
+  "title": "Ang Panlilinlang ng Ahas",
+  "body_html": "<blockquote><p>“Ngunit tinawag ng PANGINOONG Diyos ang lalaki, ‘Nasaan ka?’” — Genesis 3:9</p></blockquote><p>May isang ahas sa halamanan, at mas tuso ito kaysa sa lahat ng ibang hayop. Isang araw ay lumapit ang ahas kay Eva at nagtanong nang may panlilinlang.</p><p>“Talaga bang sinabi ng Diyos, ‘Huwag kayong kakain mula sa kahit anong puno sa halamanan’?”</p><p>Hindi naman iyon ang sinabi ng Diyos. “Puwede kaming kumain ng bunga mula sa mga puno,” sagot ni Eva. “Pero sinabi ng Diyos, ‘Huwag kayong kakain mula sa puno sa gitna ng halamanan, at huwag ninyo itong hahawakan, dahil kung hindi, mamamatay kayo.’”</p><p>“Hindi kayo mamamatay,” sabi ng ahas. “Alam ng Diyos na kapag kinain ninyo iyon, mabubuksan ang mga mata ninyo at magiging katulad kayo ng Diyos, na nakakakilala ng mabuti at masama.”</p><p>Kasinungalingan iyon. Pero tiningnan ni Eva ang puno. Mukhang masarap kainin ang bunga, at magandang tingnan, at gusto niyang maging marunong. Kaya kumuha siya ng bunga at kinain ito. Kasama niya si Adan, at binigyan niya ito, at kumain din ito.</p><p>Biglang nagbago ang lahat. Nahiya sina Adan at Eva. Pinagtahi-tahi nila ang mga dahon ng igos para takpan ang kanilang sarili. At nang marinig nila ang Diyos na naglalakad sa halamanan sa malamig na bahagi ng araw, ginawa nila ang isang bagay na hindi pa nila kailanman nagawa. Nagtago sila mula sa Kaniya sa gitna ng mga puno.</p><p>Pero tumawag ang Diyos, “Nasaan ka?”</p><p>Alam ng Diyos kung nasaan sila. Binibigyan Niya sila ng pagkakataong lumabas at magsabi ng totoo. Lumabas si Adan, na nanginginig. “Narinig Kita sa halamanan,” sabi niya, “at natakot ako, kaya nagtago ako.”</p><p>“Kumain ka ba mula sa punong sinabi kong huwag mong kainan?” tanong ng Diyos.</p><p>Sinisi ni Adan si Eva. “Ang babaeng ibinigay Mo sa akin, siya ang nagbigay sa akin ng bunga.” At sinisi naman ni Eva ang ahas. “Nilinlang ako ng ahas.” Walang may gustong magsabi, “Kasalanan ko iyon.”</p><p>Kasalanan ang tawag sa pagsuway sa Diyos, at sinisira ng kasalanan ang lahat. Magkakaroon na ngayon ng sakit at mabigat na trabaho at lungkot sa mundo. Balang araw ay tatanda at mamamatay ang mga tao. At kinailangang umalis nina Adan at Eva sa magandang halamanan.</p><p>Pero kahit noong malungkot na araw na iyon, mabait ang Diyos. Gumawa Siya ng mga damit mula sa balat ng hayop para kina Adan at Eva, at Siya mismo ang nagdamit sa kanila. At nangako Siya. Sinabi Niya sa ahas na balang araw ay may isisilang na bata, isang inapo ni Eva, na dudurog sa ulo ng ahas. Sasaktan siya ng ahas, pero Siya ang mananalo.</p><p>Pangako iyon na aayusin ng Diyos ang lahat. At ang buong natitirang bahagi ng Bibliya ay ang kuwento ng pagtupad ng Diyos sa pangakong iyon.</p><p><strong>Pagtanaw kay Jesus:</strong> Si Jesus ang ipinangakong batang iyon. Sabi sa 1 Juan 3:8, “Ito ang dahilan kung bakit nahayag ang Anak ng Diyos: upang wasakin ang mga gawa ng diyablo.”</p><p><strong>Basahin ito sa iyong Bibliya:</strong> Genesis 3</p><p><em>Mahal na Diyos, patawad po sa mga pagkakataong sinuway Kita at pagkatapos ay nagtago ako o nanisi ng iba. Salamat po na hindi Ka tumitigil sa pagmamahal sa akin, at na isinugo Mo si Jesus para ayusin ang lahat. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Anong kasinungalingan ang sinabi ng ahas kay Eva?",
+    "answer": "Sinabi ng ahas na hindi siya mamamatay kapag kinain niya ang bunga, at na gagawin siya nitong katulad ng Diyos. Pinalabas nito na parang may ipinagkakait na mabuti sa kaniya ang Diyos dahil sa mabuting tuntunin Niya."
+   },
+   {
+    "question": "Ano ang ginawa nina Adan at Eva nang marinig nilang dumarating ang Diyos?",
+    "answer": "Nagtago sila sa gitna ng mga puno, at nang tanungin sila ng Diyos kung ano ang nangyari, sinisi nila ang iba."
+   },
+   {
+    "question": "Sa tingin mo, bakit gusto nating magtago o manisi ng iba kapag may nagawa tayong mali? Ano ang mas mabuting gawin?",
+    "answer": "Nahihiya tayo at natatakot. Ang mas mabuti ay lumabas at magsabi ng totoo, gaya ng paanyaya ng Diyos kay Adan, dahil handang magpatawad ang Diyos (1 Juan 1:9)."
+   }
+  ],
+  "word_count": 531
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "tl"
+  ],
+  "order": 5,
+  "title": "Dalawang Magkapatid",
+  "body_html": "<blockquote><p>“Kung ginagawa mo ang tama, hindi ka ba tatanggapin?” — Genesis 4:7</p></blockquote><p>Pagkaalis nila sa halamanan, nagkaroon sina Adan at Eva ng dalawang anak na lalaki. Cain ang pangalan ng mas matanda, at Abel ang pangalan ng mas bata.</p><p>Nang lumaki ang mga bata, naging pastol si Abel at nag-alaga ng mga tupa. Naging magsasaka naman si Cain at nagtanim sa bukid.</p><p>Isang araw ay parehong nagdala ng regalo sa Diyos ang magkapatid. Dinala ni Cain ang ilan sa mga itinanim niya. Dinala ni Abel ang pinakamabuti mula sa kaniyang kawan, ang mga unang korderong isinilang. Nalugod ang Diyos kay Abel at sa regalo niya. Pero hindi Siya nalugod kay Cain at sa regalo nito.</p><p>Hindi sinasabi sa atin ng Bibliya ang lahat ng dahilan. Pero sinasabi nito na ibinigay ni Abel ang kaniyang regalo nang may pananampalataya (Hebreo 11:4), na nagtitiwala sa Diyos at gustong ibigay sa Kaniya ang pinakamabuti. Mukhang hindi ganoon ang puso ni Cain.</p><p>Galit na galit si Cain. Dumilim at sumimangot ang kaniyang mukha.</p><p>Lumapit ang Diyos kay Cain at kinausap siya nang may kabaitan. “Bakit ka nagagalit?” tanong ng Diyos. “Kung gagawin mo ang tama, hindi ba’t tatanggapin ka rin? Pero mag-ingat ka. Nakaabang ang kasalanan sa pintuan mo na parang gutom na hayop, handang sumunggab. Huwag mo itong hahayaang manalo.”</p><p>Binibigyan ng Diyos si Cain ng babala, at ng pagkakataong magbago. Pero hindi nakinig si Cain.</p><p>Isang araw ay kinausap ni Cain ang kaniyang kapatid. At nang nasa bukid sila, malayo sa lahat, sinalakay ni Cain ang kapatid niyang si Abel at pinatay ito.</p><p>Pagkatapos ay tinanong ng Diyos si Cain, “Nasaan ang kapatid mong si Abel?”</p><p>“Hindi ko alam,” pagsisinungaling ni Cain. “Ako ba ang dapat magbantay sa kapatid ko?”</p><p>Pero alam ng Diyos. “Ano ang ginawa mo?” sabi ng Diyos. Walang maitatago sa Diyos. Dahil sa ginawa niya, hindi na makapagsasaka si Cain sa lupa. Kakailanganin niyang magpalipat-lipat sa iba’t ibang lugar.</p><p>Natakot si Cain. “May papatay sa akin,” sabi niya.</p><p>At heto ang nakagugulat. Kahit na gumawa si Cain ng isang bagay na napakasama, inalagaan pa rin siya ng Diyos. Nilagyan ng Diyos ng tanda si Cain, para walang makakita sa kaniya na papatay sa kaniya.</p><p>Napakalungkot na kuwento nito. Ipinapakita nito kung gaano kabilis lumaki ang kasalanan. Nagsimula ito sa inggit at galit sa puso ni Cain, at nagtapos sa pagkamatay ng isang kapatid. Kaya binalaan ng Diyos si Cain na pigilan ang kasalanan habang nasa pintuan pa lang ito. At ipinapakita rin nito na mabuti at makatarungan ang Diyos, at mabait kahit sa mga taong hindi karapat-dapat dito.</p><p><strong>Pagtanaw kay Jesus:</strong> Sinasabi sa Hebreo 12:24 na ang dugo ni Jesus ay “nagsasalita ng higit na mabuti kaysa sa sinabi ni Abel.” Sumigaw ng katarungan ang kamatayan ni Abel. Namatay si Jesus para magdala ng kapatawaran.</p><p><strong>Basahin ito sa iyong Bibliya:</strong> Genesis 4:1–16</p><p><em>Mahal na Diyos, kapag naiinggit o nagagalit ako, tulungan Mo po akong pigilan ito bago ito lumaki. Salamat po sa Iyong kabaitan, kahit hindi ako karapat-dapat dito. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang trabaho nina Cain at Abel, at anong mga regalo ang dinala nila sa Diyos?",
+    "answer": "Pastol si Abel at dinala niya ang pinakamabuti sa mga unang kordero niya. Magsasaka si Cain at dinala niya ang ilan sa kaniyang mga ani."
+   },
+   {
+    "question": "Ano ang ibinabala ng Diyos kay Cain bago may nangyaring masama?",
+    "answer": "Sinabi ng Diyos na nakaabang ang kasalanan sa pintuan niya na parang hayop na handang sumunggab, at na hindi ito dapat hayaan ni Cain na manalo."
+   },
+   {
+    "question": "Dahil ba sa inggit o galit ay ginusto mo nang gumawa ng hindi mabait? Ano ang puwede mong gawin kapag ganoon ang nararamdaman mo?",
+    "answer": "Naiinggit o nagagalit ang lahat paminsan-minsan. Puwede tayong huminto at manalangin, magsabi sa isang nakatatanda, at humingi ng tulong sa Diyos bago maging nakasasakit ang damdaming iyon."
+   }
+  ],
+  "word_count": 502
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "tl"
+  ],
+  "order": 6,
+  "title": "Gumawa si Noe ng Bangka",
+  "body_html": "<blockquote><p>“Ginawa ni Noe ang lahat ng bagay ayon sa iniutos sa kaniya ng Diyos.” — Genesis 6:22</p></blockquote><p>Sa paglipas ng mga taon, parami nang parami ang mga tao sa mundo. Pero hindi sila katulad ng mga taong nilayon ng Diyos. Malupit sila at marahas, at lagi nilang iniisip na gumawa ng masama. Lungkot na lungkot ang Diyos. Nasaktan Siya sa Kaniyang puso.</p><p>Ipinasiya ng Diyos na magpapadala Siya ng isang malaking baha para hugasan ang lahat ng kasamaang iyon. Pero may isang lalaking naiiba. Noe ang pangalan niya. Mahal ni Noe ang Diyos at lumakad siyang kasama Niya, at nalugod ang Diyos kay Noe.</p><p>Sinabi ng Diyos kay Noe, “Gumawa ka ng bangka, isang napakalaking bangka na tatawaging arko.” Sinabi sa kaniya ng Diyos kung paano mismo ito gagawin, mula sa kahoy at binalutan ng alkitran para hindi makapasok ang tubig. Magiging mas mahaba ito kaysa sa isang palaruan ng football, may tatlong palapag sa loob, maraming silid, isang bubong at isang pinto sa gilid.</p><p>“Magpapadala ako ng baha,” sabi ng Diyos. “Pero iingatan kitang ligtas. Pumasok ka sa arko kasama ang asawa mo, at ang tatlong anak mong lalaki at ang mga asawa nila. At magdala ka ng dalawa sa bawat uri ng hayop, isang lalaki at isang babae, para manatili silang buhay.”</p><p>Wala namang palatandaan ng kaguluhan sa langit. Siguradong tinitigan ng mga tao si Noe habang gumagawa siya ng dambuhalang bangka sa tuyong lupa. Pero nagtiwala si Noe sa Diyos. Ginawa niya ang lahat ayon mismo sa sinabi ng Diyos sa kaniya.</p><p>Nang matapos ang arko, dumating ang mga hayop. Dala-dalawa silang dumating: mga baka at mga kamelyo, mga soro at mga palaka, mga agila at mga elepante. Nag-imbak si Noe at ang pamilya niya ng pagkain para sa lahat. Pagkatapos ay pumasok silang lahat, at ang Diyos mismo ang nagsara ng pinto.</p><p>Pagkatapos ay nagsimulang umulan. At umulan. At umulan. Bumulwak din ang tubig mula sa ilalim ng lupa. Umulan nang apatnapung araw at apatnapung gabi. Tumaas nang tumaas ang tubig hanggang sa matakpan nito ang mga bukid, pagkatapos ay ang mga bahay, pagkatapos ay pati ang pinakamatataas na bundok. Namatay sa baha ang lahat ng nakatira sa lupa na humihinga ng hangin. Pero sa loob ng arko, ligtas na nakalutang sa ibabaw ng tubig si Noe at ang pamilya niya at ang lahat ng hayop.</p><p>Pagkatapos ay tumigil ang ulan. Sinasabi ng Genesis 8:1 na inalaala ng Diyos si Noe. Nagpadala Siya ng hangin, at unti-unting bumaba ang tubig. Isang araw ay sumadsad ang arko sa mga bundok ng Ararat.</p><p>Nagbukas si Noe ng bintana at nagpalipad ng isang kalapati para tingnan kung tuyo na ang lupa. Bumalik ang kalapati, dahil wala itong madapuan. Pagkaraan ng isang linggo ay pinalipad niya ulit ito. Nang gabing iyon ay bumalik ito na may sariwang dahon ng olibo sa tuka! Tumutubo na ulit ang mga puno. Isang linggo pagkatapos noon ay pinalipad niya ito nang isa pang beses, at ngayon ay hindi na talaga ito bumalik.</p><p>Sa wakas ay sinabi ng Diyos, “Lumabas na kayo sa arko.” Lumabas si Noe at ang pamilya niya, at lumabas ang lahat ng hayop, na tumatakbo at lumulundag at lumilipad papunta sa isang sariwa at malinis na mundo.</p><p><strong>Pagtanaw kay Jesus:</strong> Sinabi ni Jesus na balang araw ay babalik Siya, at magiging katulad iyon ng mga araw ni Noe (Mateo 24:37). Lahat ng nagtitiwala sa Kaniya ay magiging ligtas kasama Niya, gaya ng pagiging ligtas ni Noe sa arko.</p><p><strong>Basahin ito sa iyong Bibliya:</strong> Genesis 6–8</p><p><em>Mahal na Diyos, salamat po na inaalagaan Mo ang mga nagtitiwala sa Iyo. Tulungan Mo po akong makinig sa Iyo at gawin ang sinasabi Mo, gaya ng ginawa ni Noe. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Bakit nagpadala ang Diyos ng baha?",
+    "answer": "Dahil naging malupit at marahas ang mga tao at lagi nilang iniisip na gumawa ng masama, at lubhang ikinalungkot iyon ng Diyos."
+   },
+   {
+    "question": "Paano nalaman ni Noe na natutuyo na ang lupa?",
+    "answer": "Nagpalipad siya ng isang kalapati. Sa ikalawang beses, bumalik ito na may sariwang dahon ng olibo sa tuka, at sa ikatlong beses ay hindi na ito bumalik."
+   },
+   {
+    "question": "Sinunod ni Noe ang Diyos kahit malamang na mukha iyong katawa-tawa sa ibang tao. Nahihirapan ka ba minsan na gawin ang tama kapag hindi ito ginagawa ng iba?",
+    "answer": "Puwedeng mahirap nga. Pag-usapan ninyo ang isang totoong sitwasyon, gaya ng sa paaralan o sa mga kaibigan, at tandaan na nakikita tayo ng Diyos at nalulugod Siya kapag nagtitiwala tayo sa Kaniya, gaya noon kay Noe."
+   }
+  ],
+  "word_count": 615
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "tl"
+  ],
+  "order": 7,
+  "title": "Ang Pangako ng Bahaghari",
+  "body_html": "<blockquote><p>“Inilagay ko ang aking busog sa mga ulap, at ito ang magiging tanda ng tipan sa pagitan ko at ng lupa.” — Genesis 9:13</p></blockquote><p>Nang lumabas si Noe sa arko, ang unang ginawa niya ay magtayo ng altar at sumamba sa Diyos. Laking pasasalamat niya na iningatan ng Diyos na ligtas ang pamilya niya sa baha.</p><p>Nalugod ang Diyos sa pagsamba ni Noe. At nangako ang Diyos.</p><p>“Habang may lupa,” sabi ng Diyos, “laging may pagtatanim at pag-aani, lamig at init, tag-araw at tag-ulan, araw at gabi.”</p><p>Isipin mo iyon. Tuwing sumisikat ang araw sa umaga, tinutupad ng Diyos ang Kaniyang pangako. Tuwing nagiging tag-ulan ang tag-araw at nagiging tag-araw ulit ang tag-ulan, tinutupad ng Diyos ang Kaniyang pangako. Tuwing nagtatanim ang magsasaka ng mga binhi at nagiging pagkain ang mga iyon, tinutupad ng Diyos ang Kaniyang pangako kay Noe.</p><p>Pagkatapos ay pinagpala ng Diyos si Noe at ang mga anak niya. “Magkaroon kayo ng maraming anak,” sabi Niya, “at punuin ninyo ang lupa.” Nawalan ng laman ang mundo pagkatapos ng baha, pero ngayon ay mapupuno ulit ito ng mga pamilya.</p><p>Sinabi ng Diyos kay Noe na napakahalaga sa Kaniya ng mga tao, dahil ginawa Niya sila ayon sa sarili Niyang larawan. Kaya napakabigat na kasalanan ang kumitil ng buhay ng tao.</p><p>Pagkatapos ay gumawa ang Diyos ng isang espesyal na pangako, na tinatawag na tipan, kay Noe at sa mga anak niya, at sa bawat buhay na nilalang: ang mga ibon at ang mga baka at ang lahat ng mailap na hayop na lumabas sa arko.</p><p>“Ito ang ipinapangako ko sa inyo,” sabi ng Diyos. “Hindi na muling lilipulin ng baha ang lahat ng may buhay. Hindi na muling gugunawin ng baha ang buong lupa.”</p><p>At binigyan sila ng Diyos ng isang tanda para tulungan silang makaalala. Inilagay Niya ang Kaniyang busog, ang bahaghari, sa mga ulap.</p><p>“Tuwing magdadala ako ng mga ulap sa ibabaw ng lupa,” sabi ng Diyos, “at lilitaw ang bahaghari sa mga ulap, aalalahanin ko ang aking pangako sa inyo at sa bawat buhay na nilalang. Hindi na muling magiging baha ang tubig na lilipol sa lahat ng may buhay.”</p><p>Kaya sa susunod na makakita ka ng bahaghari, pagkatapos ng ulan kapag sumikat ang araw, huminto ka at tingnan mo ito. Pula, kahel, dilaw, berde, asul, at ang lahat ng kulay sa pagitan, na nakaarko sa langit. Ang bahagharing iyon ay tanda ng pangako ng Diyos. Nangako ang Diyos libu-libong taon na ang nakalipas, at tinutupad pa rin Niya ito ngayon.</p><p>Laging tinutupad ng Diyos ang Kaniyang mga pangako. Tinupad Niya ang pangako Niya kay Noe, at tutuparin Niya ang bawat pangakong ginagawa Niya sa iyo.</p><p><strong>Pagtanaw kay Jesus:</strong> Sinasabi ng Bibliya sa 2 Corinto 1:20, “Gaano man karami ang mga pangako ng Diyos, sa Kaniya ay ‘Oo’ ang bawat isa.” Nagkakatotoo ang bawat pangakong ginawa ng Diyos dahil kay Jesus.</p><p><strong>Basahin ito sa iyong Bibliya:</strong> Genesis 8:15–9:17</p><p><em>Mahal na Diyos, salamat po sa bahaghari at sa mga panahon at sa bawat pagsikat ng araw. Salamat po na lagi Mong tinutupad ang Iyong mga pangako. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang unang ginawa ni Noe nang lumabas siya sa arko?",
+    "answer": "Nagtayo siya ng altar at sumamba sa Diyos, na nagpapasalamat sa Kaniya sa pag-iingat sa pamilya niya."
+   },
+   {
+    "question": "Ano ang ipinangako ng Diyos, at anong tanda ang ibinigay Niya?",
+    "answer": "Ipinangako ng Diyos na hindi na muling lilipulin ng baha ang lahat ng may buhay sa lupa. Ang bahaghari sa mga ulap ang tanda ng pangakong iyon."
+   },
+   {
+    "question": "Ano pa ang ilang pangakong ginagawa ng Diyos sa atin sa Bibliya?",
+    "answer": "Halimbawa, na hindi Niya tayo iiwan kailanman (Hebreo 13:5), na naririnig Niya tayo kapag nananalangin tayo, at na pinapatawad Niya ang lahat ng nagtitiwala kay Jesus. Magkasama ninyo Siyang pasalamatan para sa isa sa mga iyon."
+   }
+  ],
+  "word_count": 511
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "tl"
+  ],
+  "order": 8,
+  "title": "Ang Toreng Umabot nang Napakataas",
+  "body_html": "<blockquote><p>“Kaya tinawag itong Babel, sapagkat doon ginulo ng PANGINOON ang wika ng buong daigdig.” — Genesis 11:9</p></blockquote><p>Pagkatapos ng baha, lumaki nang lumaki ang pamilya ni Noe. May mga isinilang na anak, at pagkatapos ay mga apo, at mga apo sa tuhod. At noong mga araw na iyon, iisa ang wika ng lahat ng tao sa buong mundo. Pare-pareho ang mga salitang ginagamit nila.</p><p>Sinabi na ng Diyos sa mga tao na kumalat at punuin ang lupa. Pero habang lumilipat sila pasilangan, nakarating sila sa isang malawak at patag na lugar sa lupaing tinatawag na Sinar, at nagpasiya silang doon na manirahan.</p><p>May natuklasan silang bago. Sa halip na gumamit ng mga bato sa pagtatayo, nakagagawa sila ng mga ladrilyo mula sa putik at niluluto ang mga iyon sa apoy hanggang tumigas. At napagdidikit nila ang mga ladrilyo gamit ang alkitran.</p><p>“Halikayo,” sabi nila sa isa’t isa. “Magtayo tayo ng isang lungsod para sa atin, na may toreng aabot hanggang langit! Sa ganoon ay magiging tanyag tayo. At hindi tayo mangangalat sa buong lupa.”</p><p>Nakikita mo ba kung ano ang mali sa plano nila? Hindi sila nagtatayo para parangalan ang Diyos. Gusto nilang sabihin ng lahat kung gaano sila kagaling. Gusto nilang maging tanyag. At gusto nilang manatiling magkakasama sa iisang lugar, gayong sinabi na sa kanila ng Diyos na kumalat sa buong mundo.</p><p>Kaya nagsimula silang magtrabaho. Ladrilyo sa ibabaw ng ladrilyo, pataas nang pataas, umakyat ang tore papunta sa mga ulap. Siguradong ipinagmamalaki nila ito.</p><p>Pero bumaba ang Diyos para tingnan ang lungsod at ang toreng itinatayo nila.</p><p>Alam mo, akala ng mga tao ay dambuhala ang tore nila. Pero para sa Diyos, napakaliit nito. Kinailangan pa Niyang bumaba para tingnan ito! Walang tore, gaano man kataas, na makaaabot sa Diyos. Mas dakila ang Diyos kaysa sa kahit anong kayang itayo ng mga tao.</p><p>Sinabi ng Diyos na kung magagawa nila ito bilang iisang bayan na may iisang wika, wala nang binabalak nila ang hindi nila makakaya. Lalaki lang nang lalaki ang pagmamataas nila. Kaya gumawa ang Diyos ng kamangha-manghang bagay. Ginulo Niya ang wika nila.</p><p>Bigla na lang, hindi na maintindihan ng mga manggagawa ang isa’t isa! May hihingi ng mga ladrilyo, at ang maririnig ng kaibigan niya ay mga kakatwang tunog lang. May iba namang hihingi ng alkitran, at walang makaaalam kung ano ang ibig niyang sabihin. Isipin mo ang gulo at ang sigawan!</p><p>Hindi na sila makapagtrabaho nang magkakasama. Kaya kinailangan nilang ihinto ang pagtatayo ng lungsod. Ang mga taong nagkakaintindihan ay umalis nang magkakasama, at nangalat sila sa buong lupa, gaya ng gusto ng Diyos noon pa.</p><p>Tinawag na Babel ang lungsod na iyon, dahil doon ginulo ng Diyos ang wika ng buong mundo. At kaya napakaraming iba’t ibang wika sa mundo ngayon.</p><p>Gusto ng mga tao sa Babel na gumawa ng dakilang pangalan para sa sarili nila. Pero sa susunod na kuwento, pumili ang Diyos ng isang lalaki at nangako sa kaniya na gagawin Niyang dakila ang pangalan nito. Ang Diyos ang nagbibigay ng kadakilaan. Hindi natin ito maaagaw para sa sarili natin.</p><p><strong>Basahin ito sa iyong Bibliya:</strong> Genesis 11:1–9</p><p><em>Mahal na Diyos, mas dakila Ka po kaysa sa kahit anong kayang itayo ng mga tao. Ilayo Mo po ako sa pagiging mayabang at pasikat, at tulungan Mo akong mabuhay para sa Iyo at hindi para sa sarili ko. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Bakit gustong itayo ng mga tao ang tore?",
+    "answer": "Para gumawa ng dakilang pangalan para sa sarili nila at manatiling magkakasama sa iisang lugar, kahit sinabi na sa kanila ng Diyos na kumalat sa buong lupa."
+   },
+   {
+    "question": "Ano ang ginawa ng Diyos para ihinto ang pagtatayo?",
+    "answer": "Ginulo Niya ang wika nila, kaya hindi na nila maintindihan ang isa’t isa, at nangalat sila sa buong lupa."
+   },
+   {
+    "question": "Kailan mo gustong magpasikat? Paano mo maibibigay sa Diyos ang papuri sa halip?",
+    "answer": "Baka kapag magaling ka sa isang bagay o nanalo ka sa laro. Puwede nating pasalamatan ang Diyos sa mga kakayahang ibinigay Niya sa atin, at gamitin ang mga iyon para tumulong sa iba."
+   }
+  ],
+  "word_count": 557
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "tl"
+  ],
+  "order": 9,
+  "title": "Umalis si Abram",
+  "body_html": "<blockquote><p>“Sinabi ng PANGINOON kay Abram, ‘Iwan mo ang iyong bayan, ang iyong mga kamag-anak at ang sambahayan ng iyong ama, at pumunta ka sa lupaing ituturo ko sa iyo.’” — Genesis 12:1</p></blockquote><p>Maraming taon pagkatapos ng tore ng Babel, may isang lalaking nagngangalang Abram. Nakatira siya sa isang bayang tinatawag na Haran kasama ang asawa niyang si Sarai at ang pamangkin niyang si Lot.</p><p>Isang araw ay nagsalita ang Diyos kay Abram. “Iwan mo ang iyong bayan at ang iyong mga kamag-anak at ang pamilya ng iyong ama,” sabi ng Diyos, “at pumunta ka sa lupaing ituturo ko sa iyo.”</p><p>Hindi sinabi ng Diyos kay Abram kung nasaan ang lupain. Hindi Niya siya binigyan ng mapa. Ang sinabi lang Niya ay umalis siya, at ituturo Niya ito sa kaniya.</p><p>At pagkatapos ay gumawa ang Diyos ng ilang kahanga-hangang pangako kay Abram. “Gagawin kitang isang dakilang bansa,” sabi ng Diyos. “Pagpapalain kita, at gagawin kong dakila ang pangalan mo, at magiging pagpapala ka. Pagpapalain ang lahat ng angkan sa lupa sa pamamagitan mo.”</p><p>Kamangha-manghang pangako iyon. Wala man lang anak sina Abram at Sarai. Paano sila magiging isang dakilang bansa? At paano pagpapalain ang buong mundo sa pamamagitan ng isang lalaki at ng asawa niya?</p><p>Pero nagtiwala si Abram sa Diyos. Hindi siya nakipagtalo, at hindi siya naghintay para makaalam pa. Sabi ng Bibliya sa Genesis 12:4, “Umalis si Abram ayon sa sinabi sa kaniya ng PANGINOON, at sumama sa kaniya si Lot.” Pitumpu’t limang taong gulang na siya!</p><p>Kaya inimpake ni Abram ang lahat ng pag-aari niya. May mga tolda at mga palayok, mga tupa at mga kambing, mga baka at mga asno, at ang lahat ng taong nagtatrabaho para sa kaniya. Sumama si Sarai, at pati si Lot. At umalis sila, isang mahabang hanay ng mga tao at hayop, na naglalakad patimog sa maalikabok na lupain.</p><p>Araw-araw silang naglakbay, hanggang sa wakas ay nakarating sila sa lupaing tinatawag na Canaan. Doon, sa lugar na tinatawag na Siquem, sa tabi ng isang malaking puno, nagpakita ulit ang Diyos kay Abram.</p><p>“Ibibigay ko ang lupaing ito sa iyong mga inapo,” sabi ng Diyos.</p><p>Wala pa ring anak si Abram. Pero naniwala siya sa Diyos. Kaya doon mismo ay nagtayo siya ng altar na gawa sa mga bato at sumamba sa Diyos, na nagdala sa kaniya hanggang doon.</p><p>Pagkatapos ay nagpatuloy si Abram sa lupain, na nakatira sa mga tolda. Saan man siya pumunta, nagtayo siya ng altar at nanalangin sa Diyos at sumamba sa Kaniya. Walang bahay o sariling lungsod si Abram. Pero may mas maganda siyang taglay. Nasa kaniya ang mga pangako ng Diyos, at kasama niya ang Diyos mismo.</p><p>Sinasabi ng Bibliya sa Hebreo 11:8 na sinunod ni Abraham ang tawag ng Diyos, “at umalis siya nang hindi nalalaman kung saan siya patungo.” Iyan ang ibig sabihin ng magtiwala sa Diyos. Hindi natin laging alam kung ano ang susunod na mangyayari, pero kilala natin ang Diyos, at sapat na iyon.</p><p><strong>Pagtanaw kay Jesus:</strong> Ipinangako ng Diyos na pagpapalain ang lahat ng angkan sa lupa sa pamamagitan ni Abram. Sinasabi sa atin ng Bibliya na nagkatotoo ang pangakong ito kay Jesus, ang apo sa tuhod ng mga apo sa tuhod ni Abram, maraming beses pa, na dumating para pagpalain ang mga tao mula sa bawat bansa sa mundo (Galacia 3:8, 16).</p><p><strong>Basahin ito sa iyong Bibliya:</strong> Genesis 12:1–9</p><p><em>Mahal na Diyos, salamat po na mapagkakatiwalaan Kita kahit hindi ko alam kung ano ang susunod na mangyayari. Tulungan Mo po akong sumunod sa Iyo saan Mo man ako akayin. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang sinabi ng Diyos na gawin ni Abram?",
+    "answer": "Iwan ang kaniyang bayan at pamilya at pumunta sa isang lupaing ituturo ng Diyos sa kaniya, nang hindi sinasabi kung nasaan iyon."
+   },
+   {
+    "question": "Ano ang ipinangako ng Diyos kay Abram?",
+    "answer": "Na gagawin siyang isang dakilang bansa, pagpapalain siya at gagawing dakila ang pangalan niya, at pagpapalain ang lahat ng angkan sa lupa sa pamamagitan niya."
+   },
+   {
+    "question": "Kinailangang magtiwala ni Abram sa Diyos nang hindi alam kung ano ang mangyayari. May bago o nakakatakot bang darating sa iyo na puwede mong ipagtiwala sa Diyos?",
+    "answer": "Baka isang bagong paaralan, paglipat ng bahay, o isang mahirap na araw. Magkasama ninyo itong ipanalangin, at tandaan na sasama sa iyo ang Diyos gaya ng pagsama Niya kay Abram."
+   }
+  ],
+  "word_count": 589
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "tl"
+  ],
+  "order": 10,
+  "title": "Bilangin ang mga Bituin",
+  "body_html": "<blockquote><p>“Nagtiwala si Abram sa PANGINOON, at ibinilang iyon ng PANGINOON sa kaniya bilang katuwiran.” — Genesis 15:6</p></blockquote><p>Matagal nang nakatira si Abram sa lupain ng Canaan. Pinagpala siya ng Diyos. Marami siyang tupa at baka at pilak at ginto. Pero may isang bagay na wala kay Abram. Wala pa rin silang anak ni Sarai.</p><p>Isang gabi, nagsalita ang Diyos kay Abram sa isang pangitain. “Huwag kang matakot, Abram,” sabi ng Diyos. “Ako ang iyong kalasag, at napakalaki ng magiging gantimpala mo.”</p><p>Pero malungkot si Abram. “Panginoong Diyos,” sabi niya, “ano po ang maibibigay Mo sa akin? Wala pa rin akong anak. Kapag namatay ako, mapupunta ang lahat ng pag-aari ko sa lingkod kong si Eliezer.”</p><p>“Hindi,” sabi ng Diyos. “Hindi siya ang magmamana. Magkakaroon ka ng sarili mong anak, at siya ang magmamana.”</p><p>Pagkatapos ay dinala ng Diyos si Abram sa labas, sa madilim na gabi.</p><p>Nakapunta ka na ba sa isang lugar na talagang madilim, malayo sa mga bayan o mga ilaw sa kalye, at tumingala sa langit? Nasa lahat ng dako ang mga bituin. Libu-libo at libu-libo, malalaki at maliliit, napakarami kaya parang maalikabok ang langit sa dami ng mga iyon.</p><p>Iyon ang nakita ni Abram nang gabing iyon.</p><p>“Tumingala ka sa langit,” sabi ng Diyos, “at bilangin mo ang mga bituin, kung kaya mo.”</p><p>Kaya tumingin si Abram. Isa, dalawa, tatlo, apat... Pero hindi niya mabibilang ang lahat ng iyon. Walang makakaya.</p><p>“Ganiyan karami ang magiging mga anak at apo at apo sa tuhod mo,” sabi ng Diyos.</p><p>Matandang lalaki na si Abram. Matandang babae na si Sarai. Naghintay sila nang naghintay ng isang sanggol, at walang sanggol na dumating. Parang imposible.</p><p>Pero tumingala si Abram sa lahat ng bituing iyon, at naniwala siya sa Diyos.</p><p>Napakaikling pangungusap niyan sa Bibliya, pero isa iyan sa pinakamahalaga. Nagtiwala si Abram sa PANGINOON. Nagtiwala siyang gagawin ng Diyos ang ipinangako Niya, kahit hindi niya nakikita kung paano. At nalugod ang Diyos sa pananampalataya ni Abram. Dahil nagtiwala si Abram sa Kaniya, ibinilang siya ng Diyos na matuwid sa harap Niya, bilang kaibigan Niya.</p><p>Ganiyan pa rin nagiging mga kaibigan ng Diyos ang mga tao ngayon. Hindi sa pagiging sapat na mabait, kundi sa pagtitiwala sa Diyos, gaya ng ginawa ni Abram.</p><p><strong>Pagtanaw kay Jesus:</strong> Sinasabi ng Bibliya sa Galacia 3:29, “At kung kayo ay kay Cristo, kayo nga ay mga inapo ni Abraham, mga tagapagmana ayon sa pangako.” Lahat ng nagtitiwala kay Jesus ay nagiging bahagi ng pamilya ni Abram. Kaya kung nagtitiwala ka kay Jesus, isa ka sa mga bituing iyon!</p><p><strong>Basahin ito sa iyong Bibliya:</strong> Genesis 15:1–6</p><p><em>Mahal na Diyos, salamat po na lagi Mong tinutupad ang Iyong mga pangako, kahit parang imposible ang mga iyon. Tulungan Mo po akong magtiwala sa Iyo gaya ni Abram. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Bakit malungkot si Abram nang magsalita sa kaniya ang Diyos?",
+    "answer": "Dahil wala pa rin silang anak ni Sarai, at akala niya ay mapupunta sa lingkod niya ang lahat ng pag-aari niya."
+   },
+   {
+    "question": "Ano ang ipinakita ng Diyos kay Abram, at ano ang ibig sabihin niyon?",
+    "answer": "Ipinakita sa kaniya ng Diyos ang mga bituin, na napakarami para bilangin. Ang ibig sabihin niyon ay magkakaroon si Abram ng mas maraming anak, apo at apo sa tuhod kaysa sa kaya niyang bilangin."
+   },
+   {
+    "question": "Ano ang ibig sabihin ng maniwala sa Diyos, gaya ng ginawa ni Abram?",
+    "answer": "Ibig sabihin nito ay magtiwalang gagawin ng Diyos ang sinabi Niya, kahit hindi natin nakikita kung paano. Ganiyan tayo nagiging mga kaibigan ng Diyos: sa pagtitiwala sa Kaniya, lalo na sa pagtitiwala kay Jesus."
+   }
+  ],
+  "word_count": 460
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "tl"
+  ],
+  "order": 11,
+  "title": "Tumawa si Sara",
+  "body_html": "<blockquote><p>“May bagay bang napakahirap para sa PANGINOON?” — Genesis 18:14</p></blockquote><p>Binigyan ng Diyos ng mga bagong pangalan sina Abram at Sarai. Naging Abraham si Abram, na ang ibig sabihin ay “ama ng marami”. At naging Sara si Sarai, na ang ibig sabihin ay “prinsesa”. Pero wala pa rin silang sanggol. Halos isandaang taong gulang na ngayon si Abraham, at halos siyamnapu na si Sara.</p><p>Isang napakainit na araw, nakaupo si Abraham sa pasukan ng tolda niya, sa ilalim ng ilang malalaking puno. Tumingala siya, at may tatlong lalaking nakatayo sa malapit.</p><p>Agad na tumayo si Abraham at tumakbo para salubungin sila, at yumukod siya nang mababa. “Pakiusap, dito muna kayo,” sabi niya. “Ikukuha ko kayo ng tubig para hugasan ang mga paa ninyo, at makapagpapahinga kayo sa ilalim ng puno. Ikukuha ko kayo ng makakain.”</p><p>Pagkatapos ay nagmadali si Abraham papasok sa tolda. “Bilis, Sara!” sabi niya. “Magluto ka ng tinapay!” Tumakbo siya sa kaniyang kawan at pumili ng isang mabuti at malambot na guya para iluto ng isang lingkod. At di-nagtagal ay naghain siya ng handaan para sa mga bisita niya, na may gatas at kesong puti at karne, at tumayo siya malapit sa kanila sa ilalim ng puno habang kumakain sila.</p><p>Hindi ordinaryong mga bisita ang mga ito. Ang isa sa kanila ay ang Diyos mismo, na dumalaw kay Abraham.</p><p>“Nasaan ang asawa mong si Sara?” tanong nila.</p><p>“Naroon po, sa tolda,” sabi ni Abraham.</p><p>“Babalik ako sa iyo sa ganitong panahon sa susunod na taon,” sabi ng Panginoon, “at magkakaroon ng anak na lalaki ang asawa mong si Sara.”</p><p>Nasa loob ng tolda si Sara, sa likod lang ng pasukan, at nakikinig. At nang marinig niya iyon, tumawa siya sa loob-loob niya. “Ako? Magkakaanak?” naisip niya. “Napakatanda ko na para diyan. At ganoon din ang asawa ko!”</p><p>Pagkatapos ay sinabi ng Panginoon kay Abraham, “Bakit tumawa si Sara? Bakit niya sinabi, ‘Magkakaanak pa ba talaga ako gayong matanda na ako?’ May bagay bang napakahirap para sa Panginoon? Babalik ako sa susunod na taon, at magkakaroon ng anak na lalaki si Sara.”</p><p>Natakot si Sara. “Hindi po ako tumawa,” sabi niya.</p><p>“Tumawa ka,” sabi ng Panginoon.</p><p>Lumipas nga ang isang taon. At ginawa ng Panginoon para kay Sara ang mismong ipinangako Niya. Nagkaroon si Sara ng isang sanggol na lalaki! Isandaang taong gulang na si Abraham.</p><p>Pinangalanan siya ni Abraham na Isaac, na ang ibig sabihin ay “tumatawa siya”. At ngayon ay tumawa ulit si Sara. Pero hindi na ito tawa ng hindi paniniwala. Tawa ito ng tuwa!</p><p>“Pinatawa ako ng Diyos,” sabi niya, “at lahat ng makaririnig nito ay makikitawa sa akin. Sino ang mag-aakalang magsasabi kay Abraham na magpapasuso si Sara ng sanggol? Pero nagkaanak ako sa kaniya ng lalaki sa katandaan niya!”</p><p>Gumawa ang Diyos ng pangakong parang imposible. At tinupad Niya ito. Walang napakahirap para sa Panginoon.</p><p><strong>Basahin ito sa iyong Bibliya:</strong> Genesis 18:1–15; 21:1–7</p><p><em>Mahal na Diyos, walang napakahirap para sa Iyo. Kapag nahihirapan akong maniwala, tulungan Mo po akong magtiwala sa Iyo. Salamat po sa tuwang ibinibigay Mo. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Paano inasikaso ni Abraham ang tatlong bisita niya?",
+    "answer": "Tumakbo siya para salubungin sila, binigyan sila ng tubig para hugasan ang mga paa nila, nagpaluto ng tinapay kay Sara at nagpaluto ng guya, at pinakain sila ng masarap."
+   },
+   {
+    "question": "Bakit tumawa si Sara noong una, at bakit siya tumawa noong ikalawa?",
+    "answer": "Noong una, tumawa siya dahil hindi siya naniwalang magkakaanak pa siya gayong matandang-matanda na siya. Noong ikalawa, tumawa siya sa tuwa, dahil ibinigay sa kaniya ng Diyos ang sanggol na si Isaac."
+   },
+   {
+    "question": "May bagay ba na sa tingin mo ay napakahirap kahit para sa Diyos?",
+    "answer": "Pag-usapan ninyo ito nang tapat. Ang tanong ng Diyos kay Abraham ang sagot pa rin: “May bagay bang napakahirap para sa PANGINOON?” Baka hindi Niya laging gawin ang gusto natin, pero walang napakahirap para sa Kaniya."
+   }
+  ],
+  "word_count": 507
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "tl"
+  ],
+  "order": 12,
+  "title": "Ang Diyos na Nakakakita",
+  "body_html": "<blockquote><p>“Ikaw ang Diyos na nakakakita sa akin.” — Genesis 16:13</p></blockquote><p>Bago isinilang si Isaac, habang naghihintay pa si Sara ng sanggol, may naisip siya. Hindi iyon magandang ideya, at hindi iyon ang paraan ng Diyos.</p><p>May aliping babae si Sara na galing sa Egipto, na nagngangalang Agar. “Hindi ako binigyan ng Diyos ng anak,” sabi ni Sara kay Abraham. “Kaya kunin mo ring asawa si Agar, at ang mga anak niya ay puwedeng maging akin.” Pumayag si Abraham. Di-nagtagal ay nagdalang-tao si Agar.</p><p>Pero pagkatapos ay nagsimulang maliitin ni Agar si Sara. At nagalit si Sara at naging napakalupit kay Agar, kaya tumakas si Agar papunta sa ilang.</p><p>Nag-iisa si Agar. Malayo siya sa kaniyang tahanan. Walang naghahanap sa kaniya, at magkakaanak na siya. Huminto siya sa tabi ng isang bukal ng tubig sa ilang.</p><p>Pero may dumating para hanapin siya. Natagpuan ng anghel ng Panginoon si Agar sa tabi ng bukal.</p><p>“Agar,” sabi niya, “saan ka nanggaling, at saan ka pupunta?”</p><p>“Tumatakas po ako kay Sara,” sabi niya.</p><p>Sinabi sa kaniya ng anghel na bumalik. At binigyan siya nito ng pangako. “Magkakaroon ka ng anak na lalaki,” sabi niya. “Tawagin mo siyang Ismael, na ang ibig sabihin ay ‘nakikinig ang Diyos’, dahil narinig ng Panginoon ang tungkol sa paghihirap mo.”</p><p>Namangha si Agar. Walang ibang nakapansin sa kaniya. Pero nakita siya ng Diyos. Kaya binigyan niya ng pangalan ang Diyos. Sabi niya, “Ikaw ang Diyos na nakakakita sa akin.”</p><p>Kaya bumalik si Agar, at nagkaroon siya ng sanggol na lalaki, at tinawag itong Ismael.</p><p>Pagkaraan ng maraming taon, pagkatapos isilang si Isaac, nagkagulo ulit sa pamilya. Gusto ni Sara na umalis sina Agar at Ismael. Labis na nabahala si Abraham, dahil anak din niya si Ismael. Pero sinabi ng Diyos kay Abraham, “Huwag kang mabahala. Aalagaan ko ang bata at gagawin ko ring isang bansa ang pamilya niya.”</p><p>Kaya nang madaling-araw, binigyan ni Abraham si Agar ng pagkain at isang balat na sisidlang puno ng tubig, at pinaalis siya at si Ismael.</p><p>Naglagalag sila sa ilang. Matindi ang sikat ng araw. At pagkatapos ay naubos ang tubig. Inihiga ni Agar ang kaniyang anak sa lilim ng isang palumpong, at lumayo siya nang kaunti at naupo. “Hindi ko kayang panooring mamatay ang anak ko,” sabi niya. At nagsimula siyang umiyak.</p><p>Pero narinig ng Diyos ang pag-iyak ng bata. Tinawag ng anghel ng Diyos si Agar mula sa langit. “Ano ang problema, Agar? Huwag kang matakot, dahil narinig ng Diyos ang tinig ng bata.” Pagkatapos ay binuksan ng Diyos ang mga mata ni Agar, at nakakita siya ng isang balon ng tubig! Pinuno niya ang sisidlan at pinainom ang kaniyang anak.</p><p>Kasama ni Ismael ang Diyos habang lumalaki siya sa ilang. Naging bihasa siya sa pana at palaso, at pagdating ng panahon ay nagkaroon siya ng sarili niyang malaking pamilya.</p><p>Isang alipin si Agar. Malayo siya sa kaniyang tahanan, at masama ang naging trato sa kaniya ng mga tao. Pero nakita siya ng Diyos at narinig ang anak niya, sa parehong pagkakataon. Walang taong napakaliit para mapansin ng Diyos.</p><p><strong>Basahin ito sa iyong Bibliya:</strong> Genesis 16; 21:8–21</p><p><em>Mahal na Diyos, salamat po na nakikita Mo ako at naririnig Mo ako, kahit pakiramdam ko ay nag-iisa ako. Tulungan Mo po ang mga taong nalulungkot o malayo sa tahanan ngayon. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Saan natagpuan ng anghel ng Panginoon si Agar noong unang beses?",
+    "answer": "Sa tabi ng isang bukal ng tubig sa ilang, pagkatapos niyang tumakas kay Sara."
+   },
+   {
+    "question": "Anong pangalan ang ibinigay ni Agar sa Diyos, at ano ang ibig sabihin ng pangalan ni Ismael?",
+    "answer": "Tinawag niya Siyang “ang Diyos na nakakakita sa akin”. Ang ibig sabihin ng Ismael ay “nakikinig ang Diyos”."
+   },
+   {
+    "question": "Naramdaman mo na ba na parang walang nakapapansin sa iyo? Paano nakatutulong na malaman mong nakikita ka ng Diyos?",
+    "answer": "Nararamdaman ng lahat paminsan-minsan na parang napag-iiwanan sila. Nakikita tayo ng Diyos sa lahat ng oras at nagmamalasakit Siya sa atin, kahit parang walang ibang nagmamalasakit. Puwede rin nating pansinin ang ibang taong parang napag-iiwanan, at maging mabait sa kanila."
+   }
+  ],
+  "word_count": 548
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "tl"
+  ],
+  "order": 13,
+  "title": "Ang Diyos ang Bahala",
+  "body_html": "<blockquote><p>“Sumagot si Abraham, ‘Ang Diyos ang bahala sa kordero para sa Kaniyang handog na sinusunog, anak ko.’” — Genesis 22:8</p></blockquote><p>Mula sa pagiging sanggol ay lumaki si Isaac at naging isang batang lalaki. Mahal na mahal siya nina Abraham at Sara. Siya ang anak na ipinangako ng Diyos, ang magiging daan para magkatotoo ang lahat ng pangakong iyon na kasindami ng mga bituin.</p><p>Isang araw ay sinubok ng Diyos si Abraham. “Abraham!” tawag ng Diyos.</p><p>“Narito po ako,” sagot ni Abraham.</p><p>“Isama mo ang iyong anak, ang kaisa-isa mong anak na si Isaac, na minamahal mo,” sabi ng Diyos, “at pumunta ka sa lupain ng Moria. Ihandog mo siya sa akin doon sa isang bundok na ituturo ko sa iyo.”</p><p>Noong mga araw na iyon, nagbibigay ang mga tao sa Diyos ng mga regalong tinatawag na handog. Pumapatay sila ng hayop, gaya ng kordero, at sinusunog ito sa altar. Pero ngayon ay si Isaac ang hinihingi ng Diyos.</p><p>Isa ito sa pinakamahirap na kuwento sa Bibliya. Siguradong nadurog ang puso ni Abraham. Pero hindi siya nakipagtalo. Madaling-araw kinabukasan, nagsibak siya ng kahoy para sa apoy, inihanda ang kaniyang asno, at umalis kasama si Isaac at ang dalawang lingkod.</p><p>Sa ikatlong araw ay natanaw ni Abraham ang bundok sa malayo. Sinabi niya sa mga lingkod, “Dito muna kayo kasama ng asno. Aakyat kami roon ng bata para sumamba, at pagkatapos ay babalik kami sa inyo.” Napansin mo ba? Sinabi ni Abraham na “babalik kami”.</p><p>Ipinapasan ni Abraham kay Isaac ang kahoy, at siya ang nagdala ng apoy at ng kutsilyo. At magkasamang naglakad ang dalawa.</p><p>“Ama ko?” sabi ni Isaac.</p><p>“Narito ako, anak ko.”</p><p>“May apoy po tayo at kahoy,” sabi ni Isaac, “pero nasaan po ang kordero?”</p><p>“Ang Diyos ang bahala sa kordero, anak ko,” sabi ni Abraham. At magkasamang naglakad ang dalawa.</p><p>Nang makarating sila sa tuktok ng bundok, nagtayo si Abraham ng altar at inilagay ang kahoy sa ibabaw nito. Tinalian niya si Isaac at inihiga sa altar. Pagkatapos ay inabot niya ang kutsilyo.</p><p>Pero sa mismong sandaling iyon, tumawag ang anghel ng Panginoon mula sa langit. “Abraham! Abraham!”</p><p>“Narito po ako.”</p><p>“Huwag mong saktan ang bata!” sabi ng anghel. “Alam ko na ngayon na may takot ka sa Diyos, dahil hindi mo ipinagkait sa akin ang iyong anak, ang kaisa-isa mong anak.”</p><p>Tumingala si Abraham, at naroon sa isang palumpong ang isang malaking lalaking tupa na nasabit ang mga sungay. Kinalagan ni Abraham si Isaac. Pagkatapos ay kinuha niya ang lalaking tupa at inihandog ito sa Diyos kapalit ng kaniyang anak.</p><p>Tinawag ni Abraham ang lugar na iyon na “Ang PANGINOON ang Bahala”.</p><p>Hindi kailanman ginusto ng Diyos na mamatay si Isaac. Pinigilan Niya si Abraham, gaya ng ipinagtiwala ni Abraham na gagawin Niya. Sinasabi sa atin ng Bibliya na naniwala si Abraham na kaya pa ngang buhayin ng Diyos si Isaac mula sa mga patay kung kailangan (Hebreo 11:19). Nagtiwala si Abraham na tutuparin ng Diyos ang Kaniyang pangako, anuman ang mangyari.</p><p>At naglaan nga ang Diyos. Nagbigay Siya ng lalaking tupa bilang kapalit ni Isaac.</p><p><strong>Pagtanaw kay Jesus:</strong> Pagkaraan ng daan-daang taon, ibinigay nga ng Diyos ang Kordero. Nang makita ni Juan na Tagapagbautismo si Jesus, sinabi niya sa Juan 1:29, “Tingnan ninyo, narito ang Kordero ng Diyos, na nag-aalis ng kasalanan ng sanlibutan!” Pinigilan ng Diyos si Abraham na ibigay ang anak nito. Pero sabi sa Roma 8:32, “Hindi ipinagkait ng Diyos maging ang Kaniyang sariling Anak, kundi ibinigay Siya para sa ating lahat.” Pumalit si Jesus sa atin, gaya ng pagpalit ng lalaking tupa kay Isaac.</p><p><strong>Basahin ito sa iyong Bibliya:</strong> Genesis 22:1–19</p><p><em>Mahal na Diyos, salamat po na ibinibigay Mo ang lahat ng kailangan namin. Higit sa lahat, salamat po sa pagbibigay Mo kay Jesus, ang kaisa-isa Mong Anak, para pumalit sa akin. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang itinanong ni Isaac sa kaniyang ama habang paakyat sila sa bundok, at ano ang sagot ni Abraham?",
+    "answer": "Itinanong ni Isaac kung nasaan ang kordero. Sumagot si Abraham na ang Diyos ang bahala sa kordero."
+   },
+   {
+    "question": "Paano pinigilan ng Diyos si Abraham, at ano ang inilaan Niya?",
+    "answer": "Tumawag ang anghel ng Panginoon mula sa langit at sinabi sa kaniyang huwag saktan ang bata. Pagkatapos ay naglaan ang Diyos ng isang lalaking tupa na nasabit sa palumpong para ihandog kapalit ni Isaac."
+   },
+   {
+    "question": "Paano naging katulad si Jesus ng lalaking tupa sa bundok?",
+    "answer": "Namatay ang lalaking tupa kapalit ni Isaac. Si Jesus, ang Kordero ng Diyos, ay namatay kapalit natin, para alisin ang ating kasalanan. Puwedeng magbangon ng malalaking tanong ang kuwentong ito, kaya hayaan ang iyong anak na itanong ang kahit anong gusto niya, at ipaalala sa kaniya na hindi kailanman ginusto ng Diyos na mamatay si Isaac."
+   }
+  ],
+  "word_count": 632
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "tl"
+  ],
+  "order": 14,
+  "title": "Isang Nobya sa Tabi ng Balon",
+  "body_html": "<blockquote><p>“Pagkatapos ay nanalangin siya: ‘PANGINOON, Diyos ng aking panginoong si Abraham, pagbutihin Mo ang lakad ko ngayon.’” — Genesis 24:12</p></blockquote><p>Lumaki si Isaac at naging isang ganap na lalaki, at tumanda nang husto si Abraham. Namatay na si Sara, at labis na nangulila si Isaac sa kaniyang ina. Gusto ni Abraham na magkaasawa si Isaac. Pero hindi mula sa mga tao sa Canaan, na sumasamba sa mga huwad na diyos. Gusto niyang manggaling ito sa sarili niyang pamilya, malayo sa lupaing dati niyang tinirahan.</p><p>Kaya tinawag ni Abraham ang pinakamatanda at pinakapinagkakatiwalaan niyang lingkod. “Pumunta ka sa aking bayan at sa aking mga kamag-anak,” sabi ni Abraham, “at humanap ka ng mapapangasawa ng anak kong si Isaac. Magsusugo ang Diyos ng Kaniyang anghel sa unahan mo.”</p><p>Kumuha ang lingkod ng sampung kamelyo ni Abraham, na kargado ng lahat ng uri ng magagandang regalo, at umalis sa mahabang paglalakbay. Nang dumating siya sa wakas sa bayang tinitirahan ng mga kamag-anak ni Abraham, gabi na. Pinaluhod niya ang mga kamelyo sa tabi ng balon sa labas ng bayan. Iyon ang oras na lumalabas ang mga dalaga para umigib ng tubig.</p><p>Hindi alam ng lingkod kung ano ang susunod na gagawin. Kaya nanalangin siya.</p><p>“Panginoon, Diyos ng aking panginoong si Abraham,” panalangin niya, “pagbutihin Mo po ang lakad ko ngayon. Nakatayo ako rito sa tabi ng balon. Ganito po nawa ang mangyari. Sasabihin ko sa isa sa mga dalaga, ‘Pakiusap, painumin mo ako mula sa iyong banga.’ Kung sasabihin niya, ‘Uminom ka, at paiinumin ko rin ang mga kamelyo mo,’ siya nawa ang pinili Mo para kay Isaac.”</p><p>Malaking bagay ang hiningi niya. Napakaraming tubig ang iniinom ng mga kamelyo, lalo na pagkatapos ng mahabang paglalakbay, at sampu ang mga iyon!</p><p>Hindi pa siya tapos manalangin nang lumabas ang isang magandang dalaga na may banga ng tubig sa balikat. Rebeca ang pangalan niya. Bumaba siya sa balon at pinuno ang kaniyang banga.</p><p>Tumakbo ang lingkod para salubungin siya. “Pakiusap, bigyan mo ako ng kaunting tubig mula sa iyong banga,” sabi niya.</p><p>“Uminom po kayo,” sabi niya, at mabilis niyang ibinaba ang banga para makainom ito. Pagkatapos ay sinabi niya, “Iigib din po ako ng tubig para sa mga kamelyo ninyo, hanggang sa mapawi ang uhaw nila.” At tumakbo siya nang paulit-ulit sa balon hanggang matapos uminom ang lahat ng sampung kamelyo.</p><p>Pinanood siya ng lingkod nang may pagkamangha. Nang matapos ang mga kamelyo, binigyan niya ito ng isang singsing na ginto at dalawang pulseras na ginto. “Kanino kang anak?” tanong niya.</p><p>At lumabas na apo pala si Rebeca ng sariling kapatid ni Abraham!</p><p>Yumukod ang lingkod at sumamba sa Diyos doon mismo. “Purihin ang Panginoon, ang Diyos ng aking panginoong si Abraham,” sabi niya. “Pinatnubayan ako ng Panginoon nang tuloy-tuloy sa bahay ng mga kamag-anak ng aking panginoon!”</p><p>Malugod siyang tinanggap ng pamilya ni Rebeca, at ikinuwento niya sa kanila ang lahat. Nakita nilang ang Diyos ang nag-ayos ng lahat ng iyon. Kaya tinawag nila si Rebeca at tinanong, “Sasama ka ba sa lalaking ito?”</p><p>“Sasama po ako,” sabi niya.</p><p>Kaya naglakbay si Rebeca hanggang sa Canaan. Isang gabi, naglalakad si Isaac sa bukid nang tumingala siya at nakakita ng mga kamelyong dumarating. Naging asawa ni Isaac si Rebeca, at minahal niya ito. At naaliw siya nito pagkatapos ng pagkamatay ng kaniyang ina.</p><p><strong>Basahin ito sa iyong Bibliya:</strong> Genesis 24</p><p><em>Mahal na Diyos, salamat po na makapananalangin ako sa Iyo tungkol sa kahit ano, malaki man o maliit. Gabayan Mo po ako, gaya ng paggabay Mo sa lingkod ni Abraham. At tulungan Mo po akong maging mabait at matulungin gaya ni Rebeca. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang ipinanalangin ng lingkod ni Abraham sa tabi ng balon?",
+    "answer": "Hiniling niya sa Diyos na pagbutihin ang lakad niya, at na ang dalagang pinili ng Diyos para kay Isaac ay mag-alok na painumin ang mga kamelyo niya bukod sa pagpapainom sa kaniya."
+   },
+   {
+    "question": "Paano ipinakita ni Rebeca na mabait at masipag siya?",
+    "answer": "Pinainom niya ang lingkod at pagkatapos ay tumakbo siya nang paulit-ulit sa balon hanggang mapawi ang uhaw ng lahat ng sampung kamelyo."
+   },
+   {
+    "question": "Nanalangin ang lingkod bago siya gumawa ng kahit ano. Saan mo puwedeng hilingin sa Diyos na gabayan ka?",
+    "answer": "Magkasama kayong pumili ng isang totoong bagay, gaya ng pakikipagkaibigan, isang pasiya o isang alalahanin, at ipanalangin ito. Pagkatapos ay abangan kung paano sasagot ang Diyos."
+   }
+  ],
+  "word_count": 600
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "tl"
+  ],
+  "order": 15,
+  "title": "Ang Kambal na Magkapatid",
+  "body_html": "<blockquote><p>“Nang lumaki ang mga bata, naging bihasang mangangaso si Esau, sanay sa ilang na lupain, ngunit si Jacob ay isang mahinahong lalaki na namumuhay sa gitna ng mga tolda.” — Genesis 25:27</p></blockquote><p>Matagal na naghintay ng anak sina Isaac at Rebeca. Nanalangin si Isaac para sa kaniyang asawa, at sinagot ng Diyos ang panalangin niya. Magkakaroon si Rebeca ng kambal!</p><p>Bago pa sila isilang, naglaban at nagtulakan na ang kambal sa loob niya. Sinabi ng Diyos kay Rebeca, “Dalawang bansa ang nasa loob mo. Ang isa ay magiging mas malakas kaysa sa isa, at ang nakatatanda ay maglilingkod sa nakababata.”</p><p>Ang unang sanggol na isinilang ay mapula ang buong katawan at puno ng balahibo, kaya tinawag nila siyang Esau. Pagkatapos ay lumabas ang kakambal niya, na nakahawak sa sakong ni Esau! Tinawag nila siyang Jacob, na katunog ng salita para sa “sakong” at ang ibig sabihin ay “humahawak siya”.</p><p>Lumaking magkaibang-magkaiba ang mga bata. Gustong-gusto ni Esau na nasa labas, nanghuhuli ng maiilap na hayop. Tahimik naman si Jacob at gustong manatili sa bahay sa gitna ng mga tolda. Mas mahal ni Isaac si Esau, dahil gustong-gusto niya ang karneng iniuuwi ni Esau. Pero mas mahal ni Rebeca si Jacob.</p><p>Noong mga araw na iyon, may espesyal na lugar sa pamilya ang pinakamatandang anak na lalaki, na tinatawag na karapatan ng panganay. Makukuha niya ang pinakamalaking bahagi ng lahat kapag namatay ang kaniyang ama, at siya ang mamumuno sa pamilya.</p><p>Isang araw ay nagluluto si Jacob ng isang palayok ng pulang nilagang lentil. Dumating si Esau mula sa parang, gutom na gutom. “Bilis, bigyan mo ako ng kaunti sa pulang nilagang iyan!” sabi niya. “Gutom na gutom ako!”</p><p>“Ipagbili mo muna sa akin ang karapatan mo bilang panganay,” sabi ni Jacob.</p><p>“Tingnan mo, mamamatay na ako sa gutom,” sabi ni Esau. “Ano ang silbi sa akin ng karapatan ng panganay?” Kaya ipinangako ni Esau kay Jacob ang karapatan niya bilang panganay kapalit ng isang mangkok ng nilaga at kaunting tinapay. Kumain siya, at uminom, at umalis. Hindi pinahalagahan ni Esau ang espesyal na regalong ibinigay sa kaniya ng Diyos.</p><p>Pagkaraan ng maraming taon, nang napakatanda na ni Isaac at hindi na makakita, tinawag niya si Esau. “Lumabas ka at manghuli ng hayop at ipagluto mo ako ng paborito kong pagkain,” sabi niya. “Pagkatapos ay ibibigay ko sa iyo ang aking pagpapala bago ako mamatay.”</p><p>Narinig ito ni Rebeca. Gusto niyang kay Jacob mapunta ang pagpapala, kaya gumawa siya ng plano. Siya mismo ang nagluto ng pagkain. Isinuot niya kay Jacob ang mga damit ni Esau, at nilagyan ng balat ng kambing ang mga kamay at leeg nito para magmukhang mabalahibo gaya ng kapatid nito kapag hinawakan. Pagkatapos ay dinala ni Jacob ang pagkain sa kaniyang ama.</p><p>“Ako po si Esau, ang panganay ninyo,” pagsisinungaling ni Jacob.</p><p>Hinawakan ni Isaac ang mga kamay niya. “Ang boses ay boses ni Jacob, pero ang mga kamay ay mga kamay ni Esau,” sabi niya. At ibinigay niya kay Jacob ang pagpapala.</p><p>Di-nagtagal ay dumating si Esau dala ang kaniyang pagkain. Nang malaman niya kung ano ang nangyari, umiyak siya nang malakas at mapait. “Pagpalain mo rin po ako, ama ko!” Pero naibigay na ang pagpapala.</p><p>Galit na galit si Esau kaya binalak niyang patayin ang kaniyang kapatid. Kaya kinailangang tumakas ni Jacob mula sa kanilang tahanan, hanggang sa tiyuhin niyang si Laban sa Haran, na napakalayo.</p><p>Puno ang pamilya ng mga pagtatangi at panlilinlang at kasinungalingan, at nauwi iyon sa pagluha. Pero kahit sa gitna ng lahat ng gulong iyon, hindi nabigo ang plano ng Diyos. Sinabi ng Diyos na maglilingkod ang nakatatanda sa nakababata. At hindi pa tapos ang Diyos kay Jacob.</p><p><strong>Basahin ito sa iyong Bibliya:</strong> Genesis 25:19–34; 27</p><p><em>Mahal na Diyos, tulungan Mo po akong maging tapat kahit gustong-gusto ko ang isang bagay. Salamat po na hindi nabibigo ang Iyong mga plano, kahit nagkakamali ang mga tao. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Sa ano ipinagpalit ni Esau ang kaniyang karapatan bilang panganay?",
+    "answer": "Sa isang mangkok ng pulang nilagang lentil at kaunting tinapay, dahil gutom siya at hindi niya pinahalagahan ang karapatan niya bilang panganay."
+   },
+   {
+    "question": "Paano nilinlang ni Jacob ang kaniyang ama?",
+    "answer": "Isinuot niya ang mga damit ni Esau at nilagyan ng balat ng kambing ang mga kamay at leeg niya para magmukhang mabalahibo kapag hinawakan, dinala ang pagkaing niluto ng kaniyang ina, at sinabing siya si Esau."
+   },
+   {
+    "question": "Nakuha ni Jacob ang gusto niya sa pagsisinungaling, pero naging napakagulo ng lahat. Bakit napakaraming problemang dulot ng pagsisinungaling?",
+    "answer": "Sinisira ng kasinungalingan ang tiwala at nakasasakit ito ng mga tao, kahit makuha natin ang gusto natin. Kinailangang iwan ni Jacob ang kaniyang tahanan at pamilya. Puwede tayong humingi ng tulong sa Diyos para magsabi ng totoo, kahit mahirap."
+   }
+  ],
+  "word_count": 647
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "tl"
+  ],
+  "order": 16,
+  "title": "Isang Hagdan Papunta sa Langit",
+  "body_html": "<blockquote><p>“Nang magising si Jacob, sinabi niya, ‘Tunay na naririto ang PANGINOON sa lugar na ito, at hindi ko man lang alam!’” — Genesis 28:16</p></blockquote><p>Tumatakas si Jacob. Galit na galit sa kaniya ang kapatid niyang si Esau, kaya iniwan niya ang kanilang tahanan at naglalakad hanggang sa bahay ng tiyuhin niyang si Laban, na daan-daang kilometro ang layo.</p><p>Nag-iisa siya. Nilinlang niya ang kaniyang ama at ang kaniyang kapatid, at ngayon ay wala siyang dala kundi ang suot niyang damit at isang tungkod.</p><p>Habang lumulubog ang araw, huminto si Jacob para magpalipas ng gabi. Walang bahay at walang higaan, kaya kumuha siya ng bato, inilagay ito sa ilalim ng ulo niya bilang unan, at humiga para matulog sa labas.</p><p>At habang natutulog siya, nanaginip si Jacob.</p><p>Nakakita siya ng isang hagdang nakatayo sa lupa, na umaabot ang dulo hanggang langit. At umaakyat at bumababa roon ang mga anghel ng Diyos!</p><p>At doon, sa itaas nito, nakatayo ang Panginoon. “Ako ang Panginoon,” sabi Niya, “ang Diyos ng lolo mong si Abraham at ang Diyos ng ama mong si Isaac. Ibibigay ko sa iyo at sa iyong mga inapo ang lupang hinihigaan mo. Magiging kasindami ng alabok sa lupa ang pamilya mo. Lalaganap sila sa lahat ng direksiyon. At pagpapalain ang lahat ng angkan sa lupa sa pamamagitan mo at ng iyong mga inapo.”</p><p>Iyon din ang pangakong ginawa ng Diyos kay Abraham. At pagkatapos ay may sinabi ang Diyos na para lang kay Jacob.</p><p>“Kasama mo ako, at babantayan kita saan ka man pumunta, at ibabalik kita sa lupaing ito. Hindi kita iiwan hanggang magawa ko ang ipinangako ko sa iyo.”</p><p>Hindi karapat-dapat doon si Jacob. Nagsinungaling siya at nandaya. Tumatakas siya. Pero lumapit pa rin sa kaniya ang Diyos, at nangako sa kaniya nang puno ng biyaya.</p><p>Nang magising si Jacob, sinabi niya, “Talagang narito ang Panginoon sa lugar na ito, at hindi ko alam!” Namangha siya at medyo natakot. “Ito mismo ang bahay ng Diyos,” sabi niya. “Ito ang pintuan ng langit!”</p><p>Madaling-araw kinabukasan, kinuha ni Jacob ang batong inunan niya at itinayo iyon bilang haligi. Binuhusan niya ng langis ang ibabaw nito, para markahan ang espesyal na lugar na pinagtagpuan nila ng Diyos. Pinangalanan niya ang lugar na iyon na Betel, na ang ibig sabihin ay “bahay ng Diyos”.</p><p>Pagkatapos ay gumawa si Jacob ng sarili niyang pangako. “Kung sasamahan ako ng Diyos at babantayan ako sa paglalakbay na ito,” sabi niya, “at bibigyan ako ng pagkaing makakain at damit na maisusuot, at iuuwi ako nang ligtas, kung ganoon ang Panginoon ang magiging Diyos ko.”</p><p>Marami pang dapat matutuhan si Jacob. Pero natagpuan siya ng Diyos, doon sa malayo at walang tao. At tutuparin ng Diyos ang Kaniyang pangako na sasamahan siya saan man siya pumunta.</p><p><strong>Pagtanaw kay Jesus:</strong> Sinabi ni Jesus sa mga kaibigan Niya sa Juan 1:51, “makikita ninyo ang langit na nakabukas, at ang mga anghel ng Diyos na umaakyat at bumababa sa Anak ng Tao.” Si Jesus ang tunay na hagdan sa pagitan ng langit at lupa. Siya ang daan para makalapit tayo sa Diyos.</p><p><strong>Basahin ito sa iyong Bibliya:</strong> Genesis 28:10–22</p><p><em>Mahal na Diyos, salamat po na kasama Kita saan man ako pumunta, kahit hindi ko namamalayan. Salamat po na ginagawa ni Jesus ang daan para makalapit ako sa Iyo. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang nakita ni Jacob sa panaginip niya?",
+    "answer": "Isang hagdang mula sa lupa hanggang langit, na inaakyat at binababaan ng mga anghel ng Diyos, at ang Panginoon na nakatayo sa itaas nito."
+   },
+   {
+    "question": "Ano ang ipinangako ng Diyos kay Jacob?",
+    "answer": "Na sasamahan Niya siya, babantayan saan man siya pumunta, iuuwi siya ulit, at hindi siya iiwan hanggang magawa Niya ang lahat ng ipinangako Niya."
+   },
+   {
+    "question": "Hindi karapat-dapat si Jacob sa kabaitan ng Diyos, pero lumapit pa rin sa kaniya ang Diyos. Ano ang sinasabi niyan sa atin tungkol sa Diyos?",
+    "answer": "Na puno ng biyaya ang Diyos. Minamahal at tinutulungan Niya ang mga taong hindi karapat-dapat dito, at kasama roon tayong lahat. Puwede natin Siyang pasalamatan sa kabaitan Niya sa atin."
+   }
+  ],
+  "word_count": 548
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "tl"
+  ],
+  "order": 17,
+  "title": "Nakipagbuno si Jacob",
+  "body_html": "<blockquote><p>“Sinabi ni Jacob, ‘Hindi kita pakakawalan malibang pagpalain mo ako.’” — Genesis 32:26</p></blockquote><p>Tumira si Jacob sa tiyuhin niyang si Laban nang dalawampung taon. Napangasawa niya ang dalawang magkapatid, sina Lea at Raquel, at nagkaroon siya ng malaking pamilya na may labing-isang anak na lalaki at isang anak na babae. Malalaki ang kaniyang mga kawan ng tupa at kambing. Pero sa wakas ay sinabi sa kaniya ng Diyos, “Umuwi ka sa lupain ng iyong mga ninuno, at sasamahan kita.”</p><p>Kaya umuwi si Jacob kasama ang buong pamilya niya at ang lahat ng kaniyang hayop. Pero may isang malaking problema. Si Esau.</p><p>Nagpadala si Jacob ng mga sugo sa unahan para sabihin kay Esau na dumarating siya. Bumalik ang mga ito na may nakakatakot na balita. “Dumarating ang kapatid ninyong si Esau para salubungin kayo, at may kasama siyang apatnaraang lalaki!”</p><p>Takot na takot si Jacob. Galit pa ba si Esau? Dumarating ba siya para sumalakay?</p><p>Ginawa ni Jacob ang dapat sana ay matagal na niyang ginawa. Nanalangin siya. “Diyos ng aking amang si Abraham, Diyos ng aking amang si Isaac,” sabi niya, “hindi po ako karapat-dapat sa lahat ng kabaitan at katapatang ipinakita Mo sa akin. Nang tumawid ako sa ilog na ito maraming taon na ang nakalipas, tungkod lang ang dala ko. Ngayon ay may dalawang buong kampamento na ako ng mga tao at hayop. Iligtas Mo po ako sa kapatid kong si Esau. Natatakot ako. Pero nangako Kang magiging mabuti Ka sa akin.”</p><p>Pagkatapos ay nagpadala si Jacob sa unahan ng daan-daang kambing at tupa, kamelyo at baka at asno bilang mga regalo para kay Esau. Nang gabing iyon ay ligtas niyang pinatawid ang pamilya niya sa batis, at naiwan siyang mag-isa.</p><p>At sa dilim, may dumating na isang lalaki at nakipagbuno sa kaniya. Nagbuno sila nang magdamag, gumugulong sa alabok, hanggang magsimulang lumiwanag ang langit. Hindi manalo ang lalaki, kaya hinawakan niya ang balakang ni Jacob, at nalinsad ito. Siguradong napakasakit niyon. Pero hindi pa rin bumitaw si Jacob.</p><p>“Pakawalan mo ako,” sabi ng lalaki, “dahil nagbubukang-liwayway na.”</p><p>Pero sinabi ni Jacob, “Hindi kita pakakawalan malibang pagpalain mo ako.”</p><p>“Ano ang pangalan mo?” tanong ng lalaki.</p><p>“Jacob,” sagot niya. Jacob, ang humahawak. Ang manlilinlang.</p><p>“Hindi ka na tatawaging Jacob,” sabi ng lalaki, “kundi Israel, dahil nakipagtunggali ka sa Diyos at sa mga tao, at nagwagi ka.” At pinagpala niya si Jacob doon.</p><p>Naunawaan ni Jacob kung sino ang nakabuno niya. “Nakita ko ang Diyos nang mukhaan,” sabi niya, “pero naligtas ang buhay ko!” Habang sumisikat ang araw, iika-ikang nagpatuloy si Jacob.</p><p>Pagkatapos ay tumingala siya at nakita niyang dumarating si Esau, kasama ang apatnaraang lalaki nito. Nauna si Jacob sa pamilya niya, na pitong beses na yumukod sa lupa habang papalapit siya sa kaniyang kapatid.</p><p>Pero tumakbo si Esau para salubungin siya. Niyakap niya sa leeg si Jacob at hinalikan ito. At pareho silang umiyak.</p><p>Pagkatapos ng lahat ng taong iyon, binago ng Diyos si Jacob, at pinalambot ng Diyos ang puso ni Esau. Magkaibigan na ulit ang magkapatid.</p><p><strong>Basahin ito sa iyong Bibliya:</strong> Genesis 32–33</p><p><em>Mahal na Diyos, salamat po na makakakapit ako sa Iyo kapag natatakot ako. Tulungan Mo po akong makipagbati sa mga taong nasaktan ko, at tulungan Mo silang patawarin ako. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Bakit takot na takot si Jacob na umuwi?",
+    "answer": "Dahil nilinlang niya ang kapatid niyang si Esau dalawampung taon na ang nakalipas, at ngayon ay dumarating si Esau para salubungin siya kasama ang apatnaraang lalaki."
+   },
+   {
+    "question": "Anong bagong pangalan ang natanggap ni Jacob, at ano ang nangyari nang magkita sila ni Esau?",
+    "answer": "Israel ang bago niyang pangalan, dahil nakipagtunggali siya sa Diyos at nagwagi. Nang magkita sila ni Esau, tumakbo si Esau sa kaniya at niyakap siya, at pareho silang umiyak."
+   },
+   {
+    "question": "May tao bang kailangan mong hingan ng tawad, o makipagbati ka?",
+    "answer": "Pag-usapan ninyo ito nang malumanay. Puwedeng nakakatakot humingi ng tawad, gaya ng naramdaman ni Jacob. Puwede muna tayong manalangin, gaya ng ginawa ni Jacob, at humingi ng tulong sa Diyos."
+   }
+  ],
+  "word_count": 539
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "tl"
+  ],
+  "order": 18,
+  "title": "Ang Magandang Damit ni Jose",
+  "body_html": "<blockquote><p>“Mas mahal ni Israel si Jose kaysa sa alinman sa kaniyang ibang mga anak” — Genesis 37:3</p></blockquote><p>May labindalawang anak na lalaki si Jacob, na tinatawag na ngayong Israel. Pero si Jose ang paborito niya. Si Jose ang anak ni Raquel, ang asawang pinakamamahal ni Jacob, at isinilang siya noong matanda na si Jacob. Nagpagawa si Jacob ng espesyal na damit para kay Jose, isang magandang mahabang damit na may mahahabang manggas.</p><p>Nang labimpitong taong gulang na si Jose, nag-aalaga siya ng mga tupa kasama ang mga nakatatanda niyang kapatid. Pero kinapopootan siya ng mga kapatid niya. Nakikita nilang mas mahal ng kanilang ama si Jose kaysa sa sinuman sa kanila, at hindi man lang sila makapagsalita sa kaniya nang mabait.</p><p>Pagkatapos ay nanaginip si Jose, at ikinuwento niya ito sa mga kapatid niya. “Pakinggan ninyo ang napanaginipan ko,” sabi niya. “Nagtatali tayo ng mga bigkis ng trigo sa bukid. Bigla na lang tumayo nang tuwid ang bigkis ko, at pumalibot dito ang lahat ng bigkis ninyo at yumukod sa bigkis ko!”</p><p>“Kaya akala mo ay magiging hari ka namin, ha?” sabi ng mga kapatid niya. At lalo pa nila siyang kinapootan.</p><p>Pagkatapos ay nanaginip ulit si Jose. “Ngayon naman,” sabi niya, “yumuyukod sa akin ang araw at ang buwan at ang labing-isang bituin.” Pati ang kaniyang ama ay pinagsabihan siya dahil doon.</p><p>Isang araw ay nasa malayo ang magkakapatid, nag-aalaga ng mga tupa. Isinugo ni Jacob si Jose para alamin ang kalagayan nila. Malayo ang nilakad ni Jose, at sa wakas ay natanaw niya sila.</p><p>Nakita rin siya ng mga kapatid niya na dumarating, suot ang maganda niyang damit. “Narito na ang mapanaginipin!” sabi nila sa isa’t isa. “Halikayo, patayin natin siya at ihagis sa isang hukay. Sasabihin nating kinain siya ng isang mabangis na hayop. Tingnan natin kung ano ang mangyayari sa mga panaginip niya!”</p><p>Pero sinabi ni Ruben, ang pinakamatandang kapatid, “Huwag ninyo siyang patayin. Ihagis na lang ninyo siya sa walang lamang hukay na ito.” Lihim na binalak ni Ruben na bumalik at iligtas si Jose pagkatapos.</p><p>Kaya nang dumating si Jose, sinunggaban nila siya at hinubad ang maganda niyang damit. Inihagis nila siya sa isang malalim at tuyong hukay. At pagkatapos ay naupo sila para kumain.</p><p>Habang kumakain sila, nakakita sila ng mahabang hanay ng mga kamelyong dumarating. Mga mangangalakal ang mga ito, na nagdadala ng mga pampalasa papunta sa Egipto.</p><p>May naisip si Juda, isa pang kapatid. “Ano ang mapapala natin kung papatayin natin ang ating kapatid?” sabi niya. “Ipagbili na lang natin siya sa mga mangangalakal na ito.” Kaya iniahon nila si Jose mula sa hukay at ipinagbili siya sa halagang dalawampung pirasong pilak. At dinala ng mga mangangalakal si Jose sa Egipto.</p><p>Pagkatapos ay pumatay ang magkakapatid ng isang kambing at isinawsaw ang damit ni Jose sa dugo nito. Iniuwi nila ito sa kanilang ama. “Natagpuan po namin ito,” sabi nila. “Damit po ba ito ni Jose?”</p><p>Nakilala agad iyon ni Jacob. “Kinain siya ng isang mabangis na hayop!” iyak niya. Pinunit niya ang kaniyang damit at umiyak, at walang makaaliw sa kaniya.</p><p>Mukhang naging mali ang lahat. Wala na si Jose, isang alipin sa malayong lupain. Pero hindi nakalimutan ng Diyos si Jose. At hindi nakalimutan ng Diyos ang mga panaginip ni Jose.</p><p><strong>Basahin ito sa iyong Bibliya:</strong> Genesis 37</p><p><em>Mahal na Diyos, tulungan Mo po akong huwag mainggit kapag nakuha ng iba ang bagay na gusto ko. At kapag naging mali ang mga bagay, tulungan Mo akong tandaan na hindi Mo ako nakalimutan. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Bakit kinapootan si Jose ng mga kapatid niya?",
+    "answer": "Dahil mas mahal siya ng kanilang ama kaysa sa kanila at binigyan siya ng espesyal na damit, at dahil sa mga panaginip ni Jose na yumuyukod sila sa kaniya."
+   },
+   {
+    "question": "Ano ang ginawa ng magkakapatid kay Jose, at ano ang sinabi nila sa kanilang ama?",
+    "answer": "Inihagis nila siya sa isang hukay at pagkatapos ay ipinagbili sa mga mangangalakal na papunta sa Egipto. Isinawsaw nila ang damit niya sa dugo ng kambing para isipin ng kanilang ama na isang mabangis na hayop ang pumatay sa kaniya."
+   },
+   {
+    "question": "Dahil sa inggit ay gumawa ang magkakapatid ng napakasama. Ano sana ang makapipigil dito?",
+    "answer": "Kung nagsabi sila ng totoo tungkol sa nararamdaman nila, o nakinig kay Ruben, o humingi ng tulong sa Diyos, baka naging iba ang nangyari. Lumalaki ang inggit kapag pinakakain natin ito, gaya ng nangyari kay Cain, kaya mas mabuting harapin ito nang maaga."
+   }
+  ],
+  "word_count": 584
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "tl"
+  ],
+  "order": 19,
+  "title": "Si Jose sa Bilangguan",
+  "body_html": "<blockquote><p>“Ngunit ang PANGINOON ay sumasa kay Jose. Pinakitaan siya ng tapat na pag-ibig” — Genesis 39:21</p></blockquote><p>Sa Egipto, ipinagbili si Jose sa isang lalaking nagngangalang Potifar, isang mahalagang opisyal ni Faraon, ang hari ng Egipto. Alipin na ngayon si Jose, malayo sa kaniyang tahanan at sa kaniyang ama. Pero may sinasabing kahanga-hanga ang Bibliya: kasama ni Jose ang PANGINOON (Genesis 39:2).</p><p>Nagsikap si Jose, at pinagtagumpay ng Diyos ang lahat ng ginawa niya. Nakita iyon ni Potifar, at ginawa niyang tagapamahala si Jose ng buong bahay niya. Pinagpala ng Diyos ang bahay ni Potifar dahil kay Jose.</p><p>Pero nagsimulang manggulo ang asawa ni Potifar. Makisig si Jose, at araw-araw ay sinisikap nitong mahalin siya ni Jose sa paraang para lang sa kaniyang asawa. Laging tumatanggi si Jose. “Ipinagkakatiwala sa akin ng panginoon ko ang lahat,” sabi niya. “Paano ko magagawa ang ganiyan kasamang bagay at magkasala laban sa Diyos?”</p><p>Isang araw, nang walang ibang tao sa bahay, sinunggaban niya si Jose sa balabal nito. Tumakbo palayo si Jose at naiwan ang balabal niya sa kamay nito. Kaya nagsinungaling ito tungkol sa kaniya. Ipinakita nito ang balabal sa lahat at sinabing sinalakay siya ni Jose.</p><p>Galit na galit si Potifar. At ipinakulong niya si Jose.</p><p>Parang hindi iyon patas, hindi ba? Tama ang ginawa ni Jose, at pinarusahan siya dahil doon. Pero kahit sa bilangguan, kasama ni Jose ang Panginoon at mabait ito sa kaniya. Di-nagtagal ay ginawa ng tagapamahala ng bilangguan na si Jose ang mamahala sa lahat ng ibang bilanggo.</p><p>Isang araw ay may dumating na dalawang bagong bilanggo. Ang isa ay ang katiwala ng kopa ni Faraon, na nagsisilbi ng inumin sa hari. Ang isa naman ay ang panadero ni Faraon. Isang umaga ay nakita ni Jose na pareho silang mukhang balisang-balisa.</p><p>“Bakit malungkot kayo ngayon?” tanong ni Jose.</p><p>“Pareho kaming nanaginip,” sabi nila, “at walang makapagsabi sa amin kung ano ang ibig sabihin ng mga iyon.”</p><p>“Hindi ba’t ang Diyos ang nagbibigay ng kahulugan?” sabi ni Jose. “Ikuwento ninyo sa akin ang mga panaginip ninyo.”</p><p>Nauna ang katiwala ng kopa. “Nakakita ako ng isang puno ng ubas na may tatlong sanga,” sabi niya. “Nagkaroon ito ng mga usbong at namulaklak, at namunga ito ng mga ubas. Piniga ko ang mga ubas sa kopa ni Faraon at ibinigay iyon sa kaniya.”</p><p>Ipinakita ng Diyos kay Jose kung ano ang ibig sabihin niyon. “Tatlong araw ang tatlong sanga,” sabi ni Jose. “Sa loob ng tatlong araw, ibabalik sa iyo ni Faraon ang trabaho mo. At kapag nangyari iyon, pakiusap, alalahanin mo ako. Sabihin mo kay Faraon ang tungkol sa akin at ilabas mo ako sa bilangguang ito, dahil wala akong ginawang masama.”</p><p>Mas malungkot ang kahulugan ng panaginip ng panadero. Sa loob ng tatlong araw, sabi ni Jose, papatayin ang panadero.</p><p>Pagkaraan ng tatlong araw ay kaarawan ni Faraon. Nangyari ang lahat gaya ng sinabi ni Jose. Naibalik sa katiwala ng kopa ang trabaho niya, at pinatay ang panadero.</p><p>Pero tuluyang nakalimutan ng katiwala ng kopa si Jose.</p><p>Nanatili si Jose sa bilangguan nang dalawang buong taon pa. Siguradong iniisip niya kung may makaaalala pa sa kaniya. Pero naalala siya ng Diyos. At naghahanda ang Diyos na gumawa ng isang bagay na kamangha-mangha.</p><p><strong>Basahin ito sa iyong Bibliya:</strong> Genesis 39–40</p><p><em>Mahal na Diyos, tulungan Mo po akong gawin ang tama kahit walang ibang gumagawa nito. At kapag kailangan kong maghintay, tulungan Mo akong magtiwala na kasama Kita at hindi Mo ako nakalimutan. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Bakit ikinulong si Jose?",
+    "answer": "Dahil nagsinungaling ang asawa ni Potifar tungkol sa kaniya matapos tumanggi si Jose na gumawa ng masama kasama nito at tumakbo palayo."
+   },
+   {
+    "question": "Ano ang sinabi ni Jose nang sabihin sa kaniya ng katiwala ng kopa at ng panadero na walang makapagpaliwanag ng mga panaginip nila?",
+    "answer": "Sinabi niyang ang Diyos ang nagbibigay ng kahulugan, at hiniling niyang ikuwento nila ang mga panaginip nila. Alam niyang ang Diyos lang ang makapagbibigay ng kahulugan."
+   },
+   {
+    "question": "Tama ang ginawa ni Jose pero napahamak pa rin siya. Paano siya inalagaan ng Diyos?",
+    "answer": "Kasama ni Jose ang Diyos sa bilangguan, naging mabait sa kaniya, at ginawa na siya ang pamahalain ng tagapamahala ng bilangguan. Hindi laging nagpapadali ng buhay ang paggawa ng tama, pero hindi tayo iniiwan ng Diyos kailanman."
+   }
+  ],
+  "word_count": 574
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "tl"
+  ],
+  "order": 20,
+  "title": "Ang mga Panaginip ni Faraon",
+  "body_html": "<blockquote><p>“Sumagot si Jose kay Faraon, ‘Wala po iyon sa aking kapangyarihan. Ang Diyos ang magbibigay kay Faraon ng sagot para sa kaniyang ikabubuti.’” — Genesis 41:16</p></blockquote><p>Lumipas ang dalawang buong taon. Pagkatapos, isang gabi, nagkaroon si Faraon, ang hari ng Egipto, ng dalawang kakatwang panaginip.</p><p>Sa unang panaginip, nakatayo siya sa tabi ng Ilog Nilo. Umahon mula sa ilog ang pitong mataba at malusog na baka at kumain ng damo. Pagkatapos ay umahon kasunod ng mga iyon ang pito pang baka, payat at buto’t balat at pangit. At kinain ng pitong payat na baka ang pitong matatabang baka!</p><p>Nagising si Faraon. Pagkatapos ay nakatulog siya ulit, at nanaginip na naman. Pitong uhay ng butil, na matataba at mabubuti, ang tumutubo sa iisang tangkay. Pagkatapos ay may tumubong pito pang uhay ng butil, na payat at tinuyo ng mainit na hangin. At nilamon ng mga payat na uhay ang mabubuti!</p><p>Kinaumagahan ay balisa si Faraon. Ipinatawag niya ang lahat ng salamangkero at marurunong na tao ng Egipto at ikinuwento sa kanila ang mga panaginip niya. Pero walang makapagsabi sa kaniya kung ano ang ibig sabihin ng mga iyon.</p><p>Pagkatapos ay biglang naalala ng katiwala ng kopa. “Ngayon ko po naaalala ang mga pagkakamali ko,” sabi niya kay Faraon. At sinabi niya kay Faraon ang tungkol sa binatang Hebreo sa bilangguan na nagpaliwanag ng panaginip niya, at kung paanong nangyari ang lahat gaya ng sinabi nito.</p><p>Agad na ipinatawag ni Faraon si Jose. Dali-dali nila siyang inilabas sa bilangguan. Nag-ahit siya at nagpalit ng damit, at pagkatapos ay tumayo siya sa harap ng hari ng Egipto.</p><p>“Nanaginip ako, at walang makapagsabi sa akin kung ano ang ibig sabihin niyon,” sabi ni Faraon. “Nabalitaan kong nakapagpapaliwanag ka ng mga panaginip.”</p><p>“Hindi ko po iyon kaya,” sabi ni Jose, “pero ang Diyos ang magbibigay kay Faraon ng mabuting sagot.”</p><p>Ayaw ni Jose ng anumang papuri para sa sarili niya. Gusto niyang malaman ni Faraon na ang Diyos ang nakaaalam ng sagot.</p><p>Ikinuwento ni Faraon kay Jose ang mga panaginip niya. At ipinakita ng Diyos kay Jose kung ano ang ibig sabihin ng mga iyon.</p><p>“Iisa ang ibig sabihin ng dalawang panaginip,” sabi ni Jose. “Ipinakita ng Diyos kay Faraon ang malapit na Niyang gawin. Pitong taon ang pitong matatabang baka at ang pitong mabubuting uhay ng butil. Magkakaroon ng pitong taon ng kasaganaan, na maraming pagkain sa buong Egipto. At pitong taon pa ang pitong payat na baka at ang pitong tuyong uhay ng butil. Magkakaroon ng pitong taon ng taggutom, na walang tumutubo, at magugutom nang husto ang mga tao.”</p><p>Pagkatapos ay binigyan ni Jose si Faraon ng payo. “Humanap po kayo ng isang marunong na tao at ipamahala ninyo sa kaniya ang Egipto. Sa mabubuting taon, mag-imbak kayo ng ilan sa pagkain. Sa ganoon ay may sapat na makakain pagdating ng taggutom.”</p><p>Namangha si Faraon. “May makikita pa ba tayong katulad ng lalaking ito, na nasa kaniya ang Espiritu ng Diyos?” sabi niya. Pagkatapos ay humarap siya kay Jose. “Dahil ipinakita sa iyo ng Diyos ang lahat ng ito, walang sinumang kasindunong mo. Ikaw ang mamamahala sa palasyo ko at sa buong bayan ko. Ako lang, bilang hari, ang magiging mas mataas sa iyo.”</p><p>Isinuot ni Faraon ang sarili niyang singsing sa daliri ni Jose. Dinamitan niya siya ng magagandang damit at sinuotan ng gintong kuwintas sa leeg, at binigyan siya ng karwaheng masasakyan. Tatlumpung taong gulang si Jose. Nang umagang iyon ay isa siyang bilanggo. Pagsapit ng gabi ay siya na ang pinakamahalagang tao sa Egipto sunod sa hari!</p><p>Sa loob ng pitong taon ay napakalaki ng mga ani, at nag-imbak si Jose ng napakaraming butil kaya parang buhangin iyon sa dalampasigan. Napakarami para bilangin. Pagkatapos ay dumating ang taggutom, gaya ng sinabi ng Diyos. Pero maraming pagkain ang Egipto, dahil binigyan ng Diyos si Jose ng karunungan.</p><p><strong>Basahin ito sa iyong Bibliya:</strong> Genesis 41</p><p><em>Mahal na Diyos, salamat po na alam Mo ang lahat ng mangyayari. Kapag may nagawa akong mabuti, tulungan Mo po akong ibigay sa Iyo ang papuri, gaya ng ginawa ni Jose. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Tungkol saan ang dalawang panaginip ni Faraon?",
+    "answer": "Pitong matatabang baka na kinain ng pitong payat na baka, at pitong mabubuting uhay ng butil na nilamon ng pitong payat na uhay."
+   },
+   {
+    "question": "Ano ang ibig sabihin ng mga panaginip, at ano ang plano ni Jose?",
+    "answer": "Pitong taon ng kasaganaan, pagkatapos ay pitong taon ng taggutom. Sinabi ni Jose na dapat mag-imbak ang Egipto ng pagkain sa mabubuting taon para may sapat sa panahon ng taggutom."
+   },
+   {
+    "question": "Sinabi ni Jose na hindi niya iyon kaya, kundi ang Diyos ang gagawa niyon. Bakit mabuting sabihin iyon?",
+    "answer": "Dahil totoo iyon, at ibinigay nito ang kaluwalhatian sa Diyos sa halip na sa sarili niya. Kapag magaling tayo sa isang bagay, puwede nating tandaan na galing sa Diyos ang mga kakayahan natin."
+   }
+  ],
+  "word_count": 676
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "tl"
+  ],
+  "order": 21,
+  "title": "Dumating sa Egipto ang Magkakapatid",
+  "body_html": "<blockquote><p>“Kaya ngayon po, pakiusap, hayaan mong ako, na iyong lingkod, ang manatili rito bilang alipin ng aking panginoon kapalit ng bata” — Genesis 44:33</p></blockquote><p>Kumalat ang taggutom nang malayo sa labas ng Egipto. Sa Canaan, nauubusan na ng pagkain si Jacob at ang pamilya niya. Pagkatapos ay nabalitaan ni Jacob na may butil sa Egipto.</p><p>“Pumunta kayo roon at bumili ng butil para sa atin,” sabi ni Jacob sa mga anak niya, “para hindi tayo mamatay.” Kaya umalis papunta sa Egipto ang sampu sa mga kapatid ni Jose. Pero iniwan ni Jacob sa bahay ang bunso, si Benjamin. Si Benjamin lang ang kapatid ni Jose sa parehong ama at ina, at siya na ngayon ang paborito ni Jacob. Hindi makakaya ni Jacob na mawala rin siya.</p><p>Sa Egipto, pumunta ang magkakapatid sa gobernador na namamahala sa pagbebenta ng butil, at yumukod sila sa harap niya na nakasubsob ang mukha sa lupa.</p><p>Si Jose ang gobernador! Nakilala niya agad ang mga kapatid niya. Pero hindi talaga nila siya nakilala. Malaki na si Jose, at nakadamit siya na parang Egipcio at nagsasalita ng wika ng Egipto. At naalala ni Jose ang mga panaginip niya tungkol sa pagyukod sa kaniya ng mga kapatid niya.</p><p>Nagpasiya si Jose na subukin sila. Sila pa rin ba ang malulupit na lalaking nagbili sa kaniya? Kinausap niya sila nang marahas. “Mga espiya kayo!” sabi niya.</p><p>“Hindi po, panginoon ko!” sabi nila. “Mga tapat na tao po kami. Labindalawa kaming magkakapatid. Nasa bahay kasama ng aming ama ang bunso, at wala na ang isa.”</p><p>“Kung ganoon, patunayan ninyo,” sabi ni Jose. “Dapat manatili rito sa bilangguan ang isa sa inyo. Umuwi ang iba sa inyo na may dalang butil, at dalhin ninyo sa akin ang bunso ninyong kapatid.”</p><p>Sinabi ng magkakapatid sa isa’t isa, “Nangyayari ito dahil sa ginawa natin kay Jose. Nakita natin kung gaano siya nahirapan nang magmakaawa siya sa atin, pero hindi tayo nakinig.”</p><p>Hindi nila alam na naiintindihan ni Jose ang bawat salita. Tumalikod si Jose sa kanila at umiyak.</p><p>Iniwan ni Jose si Simeon sa bilangguan at pinauwi ang iba na may mga sakong puno ng butil. Nang maubos ang butil, walang nagawa si Jacob. Kinailangan niyang payagang umalis si Benjamin. Nangako si Juda sa kaniyang ama, “Ako mismo ang mag-aalaga sa kaniya. Kung hindi ko siya maibabalik sa inyo, puwede ninyo akong sisihin habambuhay.”</p><p>Nang bumalik ang magkakapatid sa Egipto kasama si Benjamin, naghanda si Jose ng handaan para sa kanila. Pagkatapos ay sinubok niya sila sa huling pagkakataon. Ipinatago niya ang sarili niyang kopang pilak sa sako ng butil ni Benjamin. Nang makaalis na pauwi ang magkakapatid, hinabol sila ng lingkod ni Jose at hinalughog ang mga sako. At naroon ang kopa, sa sako ni Benjamin!</p><p>Takot na takot ang magkakapatid. Bumalik sila kay Jose at nagpatirapa sa lupa.</p><p>“Magiging alipin ko ang taong nasa kaniya ang kopa,” sabi ni Jose. “Puwede nang umuwi ang iba sa inyo.”</p><p>Ito ang tunay na pagsubok. Maraming taon na ang nakalipas, hinayaan nilang dalhin palayo ang paboritong anak ng kanilang ama bilang alipin. Gagawin ba nila ulit iyon?</p><p>Lumapit si Juda. “Pakiusap po, panginoon ko,” sabi niya. “Kung uuwi kami nang wala ang bata, mamamatay sa lungkot ang aming ama. Hayaan ninyo akong manatili rito bilang alipin ninyo kapalit niya. Hayaan ninyong umuwi ang bata kasama ng mga kapatid niya.”</p><p>Si Juda, na minsan ay nagbili kay Jose bilang alipin, ay handa na ngayong maging alipin mismo para iligtas ang kaniyang kapatid. Nagbago na ang magkakapatid.</p><p><strong>Basahin ito sa iyong Bibliya:</strong> Genesis 42–44</p><p><em>Mahal na Diyos, salamat po na kaya Mong baguhin ang puso ng mga tao. Baguhin Mo rin po ang puso ko, at gawin Mo akong handang tumulong at magprotekta sa iba. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Bakit hindi nakilala si Jose ng mga kapatid niya?",
+    "answer": "Malaki na siya, nakadamit na parang Egipcio, nagsasalita ng wika ng Egipto, at gobernador ng Egipto. Akala nila ay alipin siya, o patay na."
+   },
+   {
+    "question": "Ano ang inialok ni Juda na gawin nang matagpuan ang kopa sa sako ni Benjamin?",
+    "answer": "Inialok niyang manatili sa Egipto bilang alipin kapalit ni Benjamin, para makauwi si Benjamin sa kanilang ama."
+   },
+   {
+    "question": "Paano natin nalaman na nagbago na ang magkakapatid?",
+    "answer": "Maraming taon na ang nakalipas nang ipagbili nila si Jose at durugin ang puso ng kanilang ama. Ngayon ay pinagsisisihan na nila ang ginawa nila, at handa si Juda na ibigay ang sarili niya para iligtas si Benjamin. Kayang baguhin ng Diyos ang puso ng sinuman."
+   }
+  ],
+  "word_count": 621
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "tell-me-the-story-1",
+   "tl"
+  ],
+  "order": 22,
+  "title": "“Ako si Jose!”",
+  "body_html": "<blockquote><p>“Kasamaan ang binalak ninyo laban sa akin; kabutihan ang binalak ng Diyos sa pamamagitan nito” — Genesis 50:20</p></blockquote><p>Nang marinig ni Jose ang alok ni Juda na maging alipin kapalit ni Benjamin, hindi na niya napigilan ang mga luha niya.</p><p>“Lumabas kayong lahat!” tawag niya sa mga lingkod niyang Egipcio. Nang ang magkakapatid na lang ang natira, humagulgol si Jose. Napakalakas ng iyak niya kaya narinig siya ng mga Egipcio sa labas.</p><p>“Ako si Jose!” sabi niya. “Buhay pa ba ang aking ama?”</p><p>Gulat na gulat ang mga kapatid niya kaya hindi sila makasagot. Takot na takot sila! Ang makapangyarihang lalaking ito ang kapatid na ipinagbili nila bilang alipin.</p><p>“Pakiusap, lumapit kayo sa akin,” sabi ni Jose. At lumapit sila. “Ako ang kapatid ninyong si Jose, ang ipinagbili ninyo sa Egipto. Pero huwag kayong mabalisa, at huwag kayong magalit sa sarili ninyo dahil ipinagbili ninyo ako rito. Isinugo ako ng Diyos sa unahan ninyo para magligtas ng mga buhay. Dalawang taon na ang taggutom, at may limang taon pang darating. Isinugo ako ng Diyos dito para panatilihin kayong buhay. Kaya hindi talaga kayo ang nagpadala sa akin dito. Ang Diyos ang nagpadala.”</p><p>Pagkatapos ay niyakap ni Jose ang bunso niyang kapatid na si Benjamin at umiyak, at umiyak din si Benjamin. At hinalikan niya ang lahat ng kapatid niya at umiyak sa kanila. Pagkatapos niyon, sa wakas, nakausap na siya ng mga kapatid niya.</p><p>“Umuwi kayo agad sa aking ama,” sabi ni Jose. “Sabihin ninyo sa kaniya, ‘Ginawa ng Diyos ang anak ninyong si Jose na pinuno ng buong Egipto. Pumarito kayo sa akin. Dito kayo tumira malapit sa akin, kayo at ang mga anak at apo ninyo at ang lahat ng inyong mga hayop. Aalagaan ko kayo.’”</p><p>Nang makauwi ang magkakapatid at sabihin iyon kay Jacob, hindi siya makapaniwala noong una. Pero nang makita niya ang mga kariton na ipinadala ni Jose para sunduin siya, sinabi niya, “Buhay pa ang anak kong si Jose! Pupunta ako at makikita ko siya bago ako mamatay.”</p><p>Kaya lumipat sa Egipto si Jacob at ang buong pamilya niya. Nang makita ni Jose ang kaniyang ama, niyakap niya ito at umiyak nang matagal. Binigyan sila ni Jose ng mabuting lupaing matitirahan, at ng pagkain sa buong panahon ng taggutom.</p><p>Pagkaraan ng maraming taon, namatay si Jacob. At natakot ulit ang mga kapatid ni Jose. “Paano kung galit pa rin sa atin si Jose?” sabi nila. “Paano kung gantihan niya tayo ngayon sa ginawa natin?”</p><p>Nagpadala sila kay Jose ng mensahe, na humihingi ng tawad sa kaniya. Nang marinig iyon ni Jose, umiyak siya.</p><p>“Huwag kayong matakot,” sabi ni Jose sa kanila. “Ako ba ang Diyos? Kasamaan ang binalak ninyo sa akin, pero kabutihan ang binalak ng Diyos, para iligtas ang buhay ng maraming tao. Kaya huwag kayong matakot. Aalagaan ko kayo at ang mga anak ninyo.” At kinausap niya sila nang may kabaitan.</p><p>Gumawa ang mga kapatid ni Jose ng isang napakasamang bagay. Pero kinuha ng Diyos ang napakasamang bagay na iyon at ginawa itong mabuti. Ginamit Niya ito para iligtas ang buong pamilya ni Jose, at marami pang ibang tao. Ang Diyos ang namamahala sa simula pa lang, na tinutupad ang Kaniyang pangako kay Abraham.</p><p><strong>Pagtanaw kay Jesus:</strong> Balang araw ay gagawin ng mga kaaway ni Jesus ang pinakamasamang bagay sa lahat. Papatayin nila Siya sa krus. Pero bahagi rin iyon ng plano ng Diyos, at binuhay Siya ng Diyos mula sa mga patay (Mga Gawa 2:23–24). Ginawa ng Diyos ang pinakamasamang bagay na nangyari kailanman na pinakamabuting bagay na nangyari kailanman: ang daan para mapatawad tayo.</p><p><strong>Basahin ito sa iyong Bibliya:</strong> Genesis 45; 50:15–21</p><p><em>Mahal na Diyos, salamat po na kaya Mong maglabas ng mabuti mula sa masasamang bagay. Tulungan Mo po akong patawarin ang mga taong nakasasakit sa akin, gaya ng pagpapatawad ni Jose sa mga kapatid niya, at gaya ng pagpapatawad Mo sa akin. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang naramdaman ng magkakapatid nang sabihin sa kanila ni Jose kung sino siya?",
+    "answer": "Nagulat sila at takot na takot, dahil ang kapatid na ipinagbili nila bilang alipin ay pinuno na ngayon ng Egipto."
+   },
+   {
+    "question": "Ano ang sinabi ni Jose na ginawa ng Diyos sa masamang ginawa ng mga kapatid niya?",
+    "answer": "Sinabi niyang kasamaan ang binalak nila laban sa kaniya, pero kabutihan ang binalak ng Diyos. Ginamit iyon ng Diyos para iligtas ang maraming buhay sa panahon ng taggutom."
+   },
+   {
+    "question": "Pinatawad ni Jose ang mga kapatid niya sa halip na gumanti sa kanila. May tao bang kailangan mong patawarin?",
+    "answer": "Pag-usapan ninyo ito nang malumanay, nang walang pamimilit. Hindi ibig sabihin ng pagpapatawad na ayos lang ang nangyari. Ibig sabihin nito ay pinipili nating huwag gumanti sa isang tao, dahil pinatawad tayo ng Diyos. Puwede tayong humingi ng tulong sa Diyos para magawa ito."
+   }
+  ],
+  "word_count": 645
+ }
+}
+]
