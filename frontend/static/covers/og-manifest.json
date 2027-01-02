@@ -49386,6 +49386,82 @@
 				498
 			]
 		},
+		"pa/answers-to-prayer": {
+			"ground": "3a90a8c4659d3bd7df1067706694750ebab2e2428043f15a80d6b811c012e07f",
+			"style": "revival",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/oxblood",
+			"bar": 0.105,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/prayer-the-pulse-of-life": {
+			"ground": "534f39ca2b590255310209f9468fcdc2b726981d0cfc0194cf5fe44b703cdd08",
+			"style": "house",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[143, 102, 457, 131]
+				],
+				"title": [
+					[200, 333, 400, 404],
+					[149, 421, 451, 492]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				294,
+				501
+			]
+		},
+		"pa/prevailing-prayer": {
+			"ground": "29cc21b00d448832747ad79c83d802e938550cee92831d493de4a5c203bb4185",
+			"style": "revival",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/purpose-in-prayer": {
+			"ground": "3c7101a5a274dffe3f06fbe8f29821590374739e3b3fff26c3533ddb4fe4fe74",
+			"style": "devotional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
 		"pandita-ramabai-a-life": {
 			"ground": "f529b736015efebaa85f936f36c7aeb29630bc99117bec96a20159d3335bf589",
 			"style": "house",
