@@ -1,0 +1,57 @@
+{
+ "kind": "sermon",
+ "slug": "himself",
+ "language": "ur",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Colossians 1:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Galatians 2:20",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 13:43",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Mark 11:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Colossians 1:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Matthew 8:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "1 Peter 2:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Ephesians 3:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Matthew 22:42",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Philippians 2:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  }
+ ]
+}
