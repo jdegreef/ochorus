@@ -49615,6 +49615,39 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"pa/amanda-smith-autobiography-children": {
+			"ground": "d9e34f5985a51ec4c7babc877d17ac1b7018d3192e8b1d0c859dd0929a8163d3",
+			"style": "young",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[103, 102, 498, 131]
+				],
+				"title": [
+					[68, 317, 532, 386]
+				],
+				"edition": [
+					[223, 402, 377, 446]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				311,
+				484
+			]
+		},
 		"pa/answers-to-prayer": {
 			"ground": "3a90a8c4659d3bd7df1067706694750ebab2e2428043f15a80d6b811c012e07f",
 			"style": "revival",
@@ -49657,6 +49690,66 @@
 			"medallion": null,
 			"layout": "diagonal/ochre",
 			"bar": 0.085,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/brave-for-god": {
+			"ground": "8e8a251129efa7c450aa6b1ddde2a14e10813f90f5bed9e496516d02434aac6d",
+			"style": "young",
+			"volume": "1",
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/brave-for-god-2": {
+			"ground": "79a7865934d3df47b19abc76c132ce2e4ed359f4918b2e8f47b220cb195ba3ac",
+			"style": "young",
+			"volume": "2",
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/brave-for-god-3": {
+			"ground": "2a7651ed07fbbfe694f5bc0b5477ecf078d8318c4bc8d990814f2cf1b6ee01f4",
+			"style": "young",
+			"volume": "3",
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/indigo",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/brave-for-god-4": {
+			"ground": "0832859a2298eb1d58d04774d0e7cb94df3e30d367d7b6be17ed91eb4550884a",
+			"style": "young",
+			"volume": "4",
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/slate",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
@@ -50074,6 +50167,21 @@
 				484
 			]
 		},
+		"pa/pilgrims-progress-teens": {
+			"ground": "492d81ca6154967836e10411af32f1da98546dbd88c47ac75f5368473fa98a3d",
+			"style": "press",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"pa/power-through-prayer": {
 			"ground": "07b8362062a5c04a1d087a8dec74b4e1d34ebce814b7480488e95a67f64e4164",
 			"style": "devotional",
@@ -50149,6 +50257,41 @@
 			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
+		},
+		"pa/rooted-1": {
+			"ground": "83efddfd561cdfbc231490892ddfaa221aca02ef02286243ce2261aaef02ab70",
+			"style": "young",
+			"volume": "1",
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[292, 257, 308, 301],
+					[219, 346, 381, 415]
+				],
+				"subtitle": [
+					[141, 488, 459, 510],
+					[147, 521, 453, 543]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				245,
+				549
+			]
 		},
 		"pa/school-of-prayer": {
 			"ground": "8a37b0b3167b783b749708108be4506ccfb92fbe240d4ce5ae06566dfae56823",
@@ -50402,6 +50545,40 @@
 			"middle": [
 				253,
 				542
+			]
+		},
+		"pa/the-practice-of-the-presence-of-god-children": {
+			"ground": "c5ab86edf107fdfd7a953646bdb4279cc8e3056bddc8d72253c4262090151da5",
+			"style": "young",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[118, 102, 482, 131]
+				],
+				"title": [
+					[119, 276, 481, 345],
+					[178, 358, 422, 427]
+				],
+				"edition": [
+					[223, 443, 377, 487]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				270,
+				525
 			]
 		},
 		"pa/the-pursuit-of-god": {
