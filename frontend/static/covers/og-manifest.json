@@ -27353,7 +27353,7 @@
 			"style": "press",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -27368,7 +27368,7 @@
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -27383,7 +27383,7 @@
 			"style": "young",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 0.15,
 			"lift": 1,
@@ -27416,7 +27416,7 @@
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -27431,7 +27431,7 @@
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -27441,12 +27441,98 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/confessions": {
+			"ground": "c5621517f105c39dc62999acca901cadae5fa8ce9c9761c9fe97c11f41511a86",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/rust",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"ha/epistles-of-ignatius": {
+			"ground": "3d2a66630215ff2d01d8d10322a3e8fcbea05cf922aa8ce1fd6040562a1fa30a",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[101, 102, 499, 131]
+				],
+				"title": [
+					[144, 299, 456, 378],
+					[140, 357, 460, 436]
+				],
+				"subtitle": [
+					[59, 463, 541, 484]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				310,
+				485
+			]
+		},
+		"ha/he-holds-my-tomorrows": {
+			"ground": "08e8c97ff17eb797b861b23cdf29f3f9b0f2fa32275b3971849a33a34f8cc9f6",
+			"style": "lettered",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "16 70 118",
+			"matte": true,
+			"fade": 0.55,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[89, 157, 511, 297],
+					[126, 266, 474, 406]
+				],
+				"subtitle": [
+					[171, 404, 429, 442]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				441
+			]
+		},
 		"ha/how-to-succeed-in-the-christian-life": {
 			"ground": "9e9577b01f411574cf435a57ecf8aa3e9673c3675dd879eeb64e89bed110b534",
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -27456,12 +27542,95 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/mortification-of-sin": {
+			"ground": "5bdfe37ad1f283e58b1c26a35f1caebabda13798a6c8ee77fa226e83864097fe",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[196, 102, 404, 131]
+				],
+				"title": [
+					[116, 307, 484, 380],
+					[131, 367, 469, 440]
+				],
+				"subtitle": [
+					[116, 492, 484, 513]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				281,
+				513
+			]
+		},
+		"ha/on-loving-god": {
+			"ground": "2fbdb789b93066b6bb37de4b50b8956f13d435bf1ff944ebd875e6426ee2f3ac",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[85, 102, 515, 131]
+				],
+				"title": [
+					[157, 300, 443, 379],
+					[190, 358, 410, 437]
+				],
+				"subtitle": [
+					[188, 463, 412, 484]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				311,
+				484
+			]
+		},
+		"ha/on-the-incarnation": {
+			"ground": "aa75ea81bfa046ed4e45adc4effd79594ca6c2e48d831fa9c92e59bd2d3ef215",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/indigo",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ha/orthodoxy": {
 			"ground": "cb82e3f3adcadc31280a80697602de5bf7fc55832a6622ef8348751be9b9b37b",
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 0.4,
 			"lift": 1,
@@ -27487,12 +27656,79 @@
 				525
 			]
 		},
+		"ha/pensees": {
+			"ground": "76a896b234880da0ef3288eca1c21521ebbdf0fcd4404ae5ede025ad7cab15f4",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.25,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[166, 102, 434, 131]
+				],
+				"title": [
+					[168, 321, 432, 426]
+				],
+				"subtitle": [
+					[154, 476, 446, 497]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				298,
+				497
+			]
+		},
+		"ha/the-bruised-reed": {
+			"ground": "a9af9e1a1f6daf161312b132983cca809c9ac21795796f72d944ed9df61799b3",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[153, 102, 447, 131]
+				],
+				"title": [
+					[153, 302, 447, 380],
+					[182, 366, 418, 444]
+				],
+				"subtitle": [
+					[95, 497, 505, 518]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				276,
+				519
+			]
+		},
 		"ha/the-way-to-god": {
 			"ground": "cb4d12f995c39b22d31c523a43e7c04b78f303bfc7696e75f0e34f7fe9ad0021",
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
