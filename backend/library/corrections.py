@@ -5292,6 +5292,7 @@ BODY_CORRECTIONS: dict[str, dict] = {
             ("Слава Его благословенному имени!</p>", "<p>КОНЕЦ</p>"),  # ru
             ("Utukufu kwa jina Lake lililobarikiwa!</p>", "<p>MWISHO.</p>"),  # sw
             ("Luwalhati sa Kaniyang pinagpalang pangalan!</p>", "<p>WAKAS</p>"),  # tl
+            ("Ɗaukaka ga sunansa mai albarka!</p>", "<p>ƘARSHE</p>"),  # ha
             ("Слава Його благословенному імені!</p>", "<p>КІНЕЦЬ</p>"),  # uk
             ("اس کے مبارک نام کو جلال ہو!</p>", "<p>ختم شد</p>"),  # ur
             ("Vinh hiển thay danh phước hạnh của Ngài!</p>", "<p>HẾT</p>"),  # vi

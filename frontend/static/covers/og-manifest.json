@@ -27486,6 +27486,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/all-things-for-good": {
+			"ground": "f939a253c9f5207bf25ee8cb0869939122313739571f00688ca16edb24e82401",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fade/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ha/answers-to-prayer": {
 			"ground": "3bfd4cbb8bfb0cc7a4dd0b3e3961d6941561c03b5842da9f3530cf74fbfb8d01",
 			"style": "revival",
@@ -27551,6 +27566,21 @@
 				556
 			]
 		},
+		"ha/baptism-with-the-holy-spirit": {
+			"ground": "5642a8b30936abe2bafd4a5d384997f24f23de70d03757b4cff9bbd587143a78",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.085,
+			"caps": false,
+			"sitemark": null
+		},
 		"ha/confessions": {
 			"ground": "c5621517f105c39dc62999acca901cadae5fa8ce9c9761c9fe97c11f41511a86",
 			"style": "inscriptional",
@@ -27563,6 +27593,21 @@
 			"medallion": null,
 			"layout": "rail/rust",
 			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"ha/divine-healing": {
+			"ground": "95946e46e130daf048efc52554810e629be2ddf90b01bd1393f186de2364916d",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.05,
 			"caps": false,
 			"sitemark": null
 		},
@@ -27598,6 +27643,37 @@
 			"middle": [
 				310,
 				485
+			]
+		},
+		"ha/ever-increasing-faith": {
+			"ground": "d3c3e25bc7e9f418d057bea28a24d9d232c0f356cc5940fa432c7e7c2440c99a",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[96, 102, 504, 131]
+				],
+				"title": [
+					[97, 223, 503, 299],
+					[93, 289, 507, 365]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				417
 			]
 		},
 		"ha/gospel-of-john": {
@@ -28202,6 +28278,72 @@
 				536
 			]
 		},
+		"ha/the-god-of-all-comfort": {
+			"ground": "4cabf0e557be7eea073be42ad4bda33ee0b0cea65e9bbcd3fc1f0bc1250d8fd6",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[175, 290, 425, 372],
+					[94, 362, 506, 444]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				295,
+				500
+			]
+		},
+		"ha/the-imitation-of-christ": {
+			"ground": "c24eeea15bdf8f4c788c484b611c9bda486f1267ab17a8f42de88b9ded76a692",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[138, 102, 462, 131]
+				],
+				"title": [
+					[176, 230, 424, 335],
+					[145, 322, 455, 427]
+				],
+				"subtitle": [
+					[154, 502, 446, 530],
+					[186, 530, 414, 558]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				237,
+				558
+			]
+		},
 		"ha/the-inner-chamber": {
 			"ground": "a0c6d4f49dc6ddb99f024009526429a9cc1cf0761ef2c7ec5cac2bfdf7e5465a",
 			"style": "devotional",
@@ -28216,6 +28358,38 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"ha/the-person-and-work-of-the-holy-spirit": {
+			"ground": "bd72e5bc900f7a525fdfb79477d5966393acbfb3c213093b107895481c0bb0d2",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[183, 102, 417, 131]
+				],
+				"title": [
+					[76, 293, 524, 369],
+					[141, 359, 459, 435],
+					[119, 424, 481, 500]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				243,
+				552
+			]
 		},
 		"ha/the-practice-of-the-presence-of-god": {
 			"ground": "85b2a5068247f97893adb00de756f3cf629b1dd2f936ac7ff7c74a1b23476648",
@@ -28279,6 +28453,37 @@
 			"middle": [
 				173,
 				370
+			]
+		},
+		"ha/the-secret-of-guidance": {
+			"ground": "4e4ebd23a40e9e31b414853d4bc56814ba3cab180c16da9bdca06b0f3c448b77",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.45,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[197, 102, 403, 131]
+				],
+				"title": [
+					[215, 284, 385, 372],
+					[71, 361, 529, 449]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				290,
+				505
 			]
 		},
 		"ha/the-way-to-god": {
@@ -70002,6 +70207,42 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/key-teachings-of-gareth-evans": {
+			"ground": "1978080d5283e10f75638244fa46d3babc08c59a2e17feccd85361732f0a90da",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[188, 169, 412, 232],
+					[61, 225, 539, 288],
+					[99, 280, 501, 343]
+				],
+				"subtitle": [
+					[138, 404, 462, 432],
+					[166, 432, 434, 460]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				460
+			]
+		},
 		"tl/lamentations": {
 			"ground": "0c4faecf4545357a469512c4b6c8d3aa64f2cefbe9878a94c3f6e05729d65cb2",
 			"style": "devotional",
@@ -70920,6 +71161,21 @@
 				536
 			]
 		},
+		"tl/the-fourfold-gospel": {
+			"ground": "dd03da60fa96d883d428250e8d2b7f4de8b57a1023caa07a740000ff51b1ed63",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/the-god-of-all-comfort": {
 			"ground": "ab96da0752c44139fbd6a410cc44cf91691d891e7a690630dea6fbcd37ee0517",
 			"style": "devotional",
@@ -70999,6 +71255,22 @@
 			"layout": "wash/sage",
 			"bar": 0,
 			"caps": false,
+			"sitemark": null
+		},
+		"tl/the-key-in-my-hand": {
+			"ground": "6518b958596c546a28f77843f43ade22457432a1506dd8003fe7e8a3169d8ef9",
+			"style": "lettered",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"matte": true,
 			"sitemark": null
 		},
 		"tl/the-life-of-trust-children": {
