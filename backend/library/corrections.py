@@ -2260,6 +2260,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             ("<p>Deus queria que todo o seu povo usasse u", '<p>"FITA AZUL."</p>'),
             # es
             ("<p>DIOS quería que todo Su pueblo llevar", '<p>"CORDÓN DE AZUL."</p>'),
+            # ur
+            ("<p>خدا چاہتا تھا کہ اس کے سب لوگ ایک نشان پہن",
+             "<p>“نیلی ڈوری”</p>"),
         ],
     },
     # --- The rest of Gutenberg #23438, "A Ribband of Blue" --------------------
@@ -2581,6 +2584,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # ha
             ("<p>A cikin wannan labari mai ban shaʼawa muna",
              "<blockquote><em>“Na ji dukan labarin abin da kika yi … yadda kika bar mahaifinki da mahaifiyarki da ƙasar da aka haife ki, kika zo wurin mutanen da ba ki taɓa sani ba. Bari UBANGIJI ya saka miki abin da kika yi. Bari ki karɓi cikakken ladanki daga wurin UBANGIJI, Allahn Israʼila, wanda kika zo neman mafaka a ƙarƙashin fikafikansa” (Rut 2:11–12).</em></blockquote>"),
+            # ur
+            ("<p>اس دلچسپ سرگزشت میں ہمیں اس طریقے کی ایک ا",
+             "<blockquote><em>“میں نے وہ سب کچھ سنا ہے جو تم نے … کیا: کیسے تم اپنے ماں باپ اور اپنی پیدائش کے ملک کو چھوڑ کر ایسے لوگوں کے پاس آ گئیں جنہیں تم پہلے کبھی نہیں جانتی تھیں۔ جو کچھ تم نے کیا ہے خداوند تمہیں اس کا بدلہ دے۔ خداوند اسرائیل کے خدا کی طرف سے، جس کے پروں کے نیچے تم پناہ لینے آئی ہو، تمہیں پورا اجر ملے” (روت 2:11–12)۔</em></blockquote>"),
         ],
     },
     "self-denial-versus-self-assertion": {
