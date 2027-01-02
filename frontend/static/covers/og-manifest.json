@@ -18552,6 +18552,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/holy-in-christ": {
+			"ground": "0827119f637bc604fee2e66b0168e0ce049b746b374456a4b0a483d903aa819c",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/hosea": {
 			"ground": "399ce02550a0e6b1d9918e6b8afa095a1e98d6a385ca646dfc39b1f11d53c9f8",
 			"style": "devotional",

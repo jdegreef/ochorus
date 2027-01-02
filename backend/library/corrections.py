@@ -1508,6 +1508,7 @@ _HOLY_IN_CHRIST_COLOPHON: list[tuple[str, str]] = [
     ("決して破られません」</p>", "<p>終わり。</p>"),
     ("他自己的印。”</p>", "<p>完。</p>"),
     ("tidak akan pernah mematahkan meterai-Nya sendiri.”</p>", "<p>TAMAT.</p>"),  # id
+    ("هرگز مهر خود را نخواهد شکست.»</p>", "<p>پایان.</p>"),  # fa
 ]
 
 
