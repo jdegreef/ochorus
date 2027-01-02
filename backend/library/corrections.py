@@ -5295,6 +5295,7 @@ BODY_CORRECTIONS: dict[str, dict] = {
             ("Слава Його благословенному імені!</p>", "<p>КІНЕЦЬ</p>"),  # uk
             ("Vinh hiển thay danh phước hạnh của Ngài!</p>", "<p>HẾT</p>"),  # vi
             ("荣耀归于他可称颂的名！</p>", "<p>（完）</p>"),  # zh
+            ("ਉਨ੍ਹਾਂ ਦੇ ਧੰਨ ਨਾਂ ਦੀ ਮਹਿਮਾ ਹੋਵੇ!</p>", "<p>ਸਮਾਪਤ</p>"),  # pa
         ],
     },
     "the-gospel-of-healing": {
