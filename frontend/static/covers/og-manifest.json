@@ -71720,6 +71720,37 @@
 				504
 			]
 		},
+		"tl/the-masters-indwelling": {
+			"ground": "76230dd55c2a54398b0ea90a19f48152651079ef3c1f4e6ef6b5b9695af1551f",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.35,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[148, 102, 452, 131]
+				],
+				"title": [
+					[102, 290, 498, 372],
+					[126, 362, 474, 444]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				295,
+				500
+			]
+		},
 		"tl/the-person-and-work-of-the-holy-spirit": {
 			"ground": "a9a6bb97d9e8f67f2b3b69b647539cf85bf724666809942970779066200c5348",
 			"style": "revival",
