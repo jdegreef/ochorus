@@ -255,7 +255,10 @@ class AdminStatsView(APIView):
 
     def _recent_books(self, limit: int = 8) -> list[dict]:
         books = (
-            Book.objects.select_related("author")
+            # Published only, before the cut: a batch of drafts would otherwise
+            # push every book that went live off the list.
+            Book.objects.filter(is_published=True)
+            .select_related("author")
             .order_by("-created_at")[:limit]
         )
         return [

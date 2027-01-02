@@ -225,6 +225,21 @@
 					<p class="rounded-card border border-border bg-surface p-5 text-body text-muted">
 						No open jobs. File one from the dashboard's Translate buttons or a book's Fix title.
 					</p>
+				{:else if !shown.length}
+					<p class="rounded-card border border-border bg-surface p-5 text-body text-muted">
+						No open jobs match these filters.
+						<button
+							type="button"
+							class="text-accent hover:underline"
+							onclick={() => {
+								status = '';
+								language = '';
+								kind = '';
+							}}
+						>
+							Clear filters
+						</button>
+					</p>
 				{:else}
 					<ul class="divide-y divide-border rounded-card border border-border bg-surface">
 						{#each shown as j (j.url || `${j.kind}:${j.type}:${j.slug}:${j.language}`)}
