@@ -1,0 +1,50 @@
+{
+ "kind": "sermon",
+ "slug": "how-to-cultivate-the-holy-spirits-companionship",
+ "language": "pa",
+ "note": [
+  "Quotes the Open Word Bible, Balanced edition (owb-pa, CC0), as Punjabi does for every work from its launch (2027-01-01). A `mined` row is a quotation whose words are OWB-pa's own; a `self_rendered` row is a verse the author adapts, re-persons, paraphrases or argues from another wording, rendered by the translator. Rows are measured from the text by script."
+ ],
+ "references": [
+  {
+   "reference": "Amos 3:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi"
+  },
+  {
+   "reference": "John 14:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 0
+  },
+  {
+   "reference": "John 14:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 0
+  },
+  {
+   "reference": "John 14:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 1
+  },
+  {
+   "reference": "Amos 3:3",
+   "status": "self_rendered",
+   "block_index": 43
+  },
+  {
+   "reference": "1 Peter 3:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 69
+  },
+  {
+   "reference": "Romans 15:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 74
+  }
+ ]
+}
