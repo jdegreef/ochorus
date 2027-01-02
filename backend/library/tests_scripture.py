@@ -956,3 +956,8 @@ class PunjabiQuotesOwbTests(SimpleTestCase):
         from library import scripture
 
         self.assertTrue(scripture.owb_verse(19023001, "pa")[1].startswith("ਦਾਊਦ ਦਾ ਭਜਨ। ਪ੍ਰਭੂ"))
+        # Job 38-42's source records say "DN" for the divine name's markup, and the
+        # first bundle printed "DN" ten times (scripts/build_owb_bible.py).
+        verse = scripture.owb_verse(18042007, "pa")[1]
+        self.assertNotIn("DN", verse)
+        self.assertIn("ਪ੍ਰਭੂ", verse)
