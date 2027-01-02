@@ -1,0 +1,377 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "george-muller"
+  ],
+  "slug": "the-life-of-trust-children",
+  "language": "ha",
+  "title": "Rayuwar Dogara ga Allah (Na Yara)",
+  "subtitle": "",
+  "description": "George Müller ya kula da dubban marayu a Ingila, kuma ya yi haka ba tare da ya roƙi kowa ba sai Allah kaɗai domin kuɗi, da abinci, da taimakon da yake buƙata — yana kuma yin adduʼa. Wannan bugu na yara yana sake ba da labarin gaskiya na rayuwarsa cikin gajerun babi da aka shirya domin a karanta da babbar murya: ayar Littafi Mai Tsarki, labarin adduʼar da Allah ya amsa, abu ɗaya da yake nufi gare ka, da gajeriyar adduʼa.",
+  "qa": [
+   {
+    "question": "Me littafin Rayuwar Dogara ga Allah (Na Yara) yake magana a kai?",
+    "answer": "Bugu ne na yara na labarin rayuwar George Müller wanda shi da kansa ya rubuta. Müller ya kula da dubban marayu a Ingila, kuma maimakon ya roƙi mutane kuɗi, ya roƙi Allah — Allah kuwa ya biya buƙatunsu sau da sau. Kowane gajeren babi yana ba da labarin gaskiya guda na adduʼar da Allah ya amsa."
+   },
+   {
+    "question": "Wane ne George Müller?",
+    "answer": "Mutum ne da ya zauna a Ingila tun da daɗewa, ya kuma gina gidajen da suka kula da dubban marayu — yaran da ba su da uwa ko uba. Ya ƙudura kada ya taɓa roƙon kowa sai Allah domin abin da yaran suke buƙata, ya kuma rubuta yadda Allah ya amsa adduʼoʼinsa domin wasu su dogara ga Allah su ma."
+   },
+   {
+    "question": "Yaya aka tsara kowane babi?",
+    "answer": "Kowane babi gajere ne, kuma an shirya shi domin a karanta shi da babbar murya. Yana farawa da aya daga Littafi Mai Tsarki, sai ya ba da labarin gaskiya daga rayuwar George Müller, ya nuna abu ɗaya mai sauƙi da labarin yake nufi gare ka, saʼan nan ya ƙare da gajeriyar adduʼa da yaro zai iya yi."
+   },
+   {
+    "question": "Su wane ne aka rubuta wannan littafi domin su?",
+    "answer": "An rubuta shi domin yara — babba ya karanta musu da babbar murya, ko kuma babban yaro ya karanta shi shi kaɗai. Akwai kuma cikakken labarin rayuwar George Müller da shi da kansa ya rubuta, mai suna Rayuwar Dogara ga Allah, domin manyan masu karatu da suke so su ƙara sani game da shi."
+   },
+   {
+    "question": "Mene ne babban abin da littafin yake koyarwa?",
+    "answer": "Cewa Allah yana ji yana kuma amsa adduʼa, kuma za a iya dogara gare shi ya biya abin da muke buƙata da gaske. Rayuwar George Müller dogon labarin gaskiya ɗaya ce ta roƙon Allah taimako da kuma ganin Allah yana biyan buƙata, domin yara su koyi dogara gare shi su ma."
+   },
+   {
+    "question": "Labaran gaskiya ne?",
+    "answer": "I, gaskiya ne. An sake ba da su a sauƙaƙe domin yara, amma sun fito ne daga labarin rayuwarsa da George Müller shi da kansa ya rubuta — ainihin gidajen marayu da ya gina, da ainihin adduʼoʼin da Allah ya amsa, waɗanda ya rubuta a lokacin da suke faruwa."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. An Ochorus retelling for young readers of George Müller’s The Life of Trust, which is in the public domain. The telling is our own, free to read and share.",
+  "cover_url": "/covers/art/the-life-of-trust-children.jpg",
+  "pdf_url": "",
+  "cover_color": "",
+  "sort_order": 22,
+  "is_published": true,
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "ha"
+  ],
+  "order": 1,
+  "title": "Tsabar Kuɗi a cikin Takalmi",
+  "summary": "Za ka gaskata cewa George Müller, wanda ya kula da dubban marayu, ɓarawo ne saʼad da yake yaro? Babansa ya ƙirga kuɗi domin ya kama shi, amma George ya ci gaba da sata. Babin yana gaya wa yara cewa labarinsa ya fara da munanan abubuwan da ya yi ne domin a nuna cewa babu wanda ya fi ƙarfin Allah ya sāke shi.",
+  "body_html": "<blockquote>“Kowannenmu ya yi ta yawo kamar ɓatacciyar tunkiya.” — daga Ishaya 53</blockquote> <p>Za ka gaskata cewa mutumin da ya kula da dubban marayu ɓarawo ne saʼad da yake yaro? Gaskiya ne. Sunansa George Müller, kuma saʼad da yake ƙarami ba nagari ba ne ko kaɗan.</p> <p>George yana son ɗaukar kuɗin da ba nasa ba. Wata rana babansa ya so ya gane ko George yana sata. Sai ya ƙirga waɗansu kuɗi, ya bar su a ɗakin, ya fita, domin ya ga ko wani abu zai ɓace.</p> <p>Aka bar George shi kaɗai tare da kuɗin. Me ya yi? Ya ɗauki waɗansu — ya kuma ɓoye tsabar kuɗi guda a ƙarƙashin ƙafarsa, a cikin takalminsa! Amma saʼad da babansa ya dawo ya ƙirga, kuɗin sun ɓace. Aka bincike George, sai ga tsabar kuɗin nan, a ɓoye a cikin takalminsa.</p> <p>George bai tsaya a nan ba. Da ya ƙara girma, ya riƙa yin ƙarya, yana kashe kuɗin da ba shi da su, har wata rana, saʼad da yake da shekara goma sha shida, aka ma sa shi a kurkuku na ɗan lokaci.</p> <p>To, me ya sa labarinsa na gaskiya ya fara da dukan munanan abubuwan da ya yi? Domin yana sa sauran labarin ya zama abin alʼajabi ƙwarai. Allah bai gama da George ba. Allah zai iya ɗaukar yaron da yake ƙarya yana sata ya sāke shi gaba ɗaya — wata rana kuma ya yi amfani da shi ya taimaki yara fiye da yadda George zai iya ƙirgawa.</p> <p>Don haka idan ka yi munanan abubuwa, kada ka taɓa tunanin cewa ka fi muni har Allah ya kasa. Babu wanda haka yake. Allah yana son sāke zukata.</p> <p><em>Ya Allah ƙaunatacce, na gode maka da kake iya sāke kowa, har da ni. Ina roƙonka ka mai da zuciyata mai kyau da tsabta. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ina ƙaramin George ya ɓoye tsabar kuɗin da ya ɗauka daga wurin babansa?",
+    "answer": "Ya ɓoye ta a ƙarƙashin ƙafarsa, a cikin takalminsa. Saʼad da babansa ya ƙirga kuɗin ya bincike shi, aka same ta a can."
+   },
+   {
+    "question": "Me ya sa labarin George ya fara da dukan munanan abubuwan da ya yi?",
+    "answer": "Domin yana sa sauran labarin ya zama abin alʼajabi: Allah bai gama da George ba, kuma Allah zai iya sāke yaron da yake ƙarya yana sata gaba ɗaya."
+   },
+   {
+    "question": "Ka taɓa jin kamar ka yi rashin ji har Allah ba zai ƙaunace ka ba? Me labarin George ya ce game da wannan?",
+    "answer": "Abin da babin yake nufi: babu wanda ya fi muni har Allah ya kasa. Allah yana son sāke zukata, kuma zai iya mai da zukatanmu masu kyau da tsabta."
+   }
+  ],
+  "word_count": 297
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "ha"
+  ],
+  "order": 2,
+  "title": "Ƙofa a Buɗe",
+  "body_html": "<blockquote>“Mahaifinsa ya hango shi tun yana can nesa … Ya ruga ya tarye shi.” — daga Luka 15</blockquote> <p>Wata ranar Asabar da yamma, saʼad da George yake saurayi, abokinsa ya kai shi wani gida inda waɗansu Kiristoci suke taro. George ya ji kunya. Bai taɓa zuwa wani wuri irin wannan ba.</p> <p>A ciki, mutanen suka karanta Littafi Mai Tsarki tare, suka rera waƙa, saʼan nan wani abu ya faru da George bai taɓa mantawa da shi ba. Wani mutum ya durƙusa domin ya yi adduʼa. George bai taɓa ganin wani ya durƙusa yana adduʼa ba — shi kansa bai taɓa yin adduʼa a durƙushe ba. Abin ya taɓa shi har can cikin zuciyarsa.</p> <p>Maigidan, mutumin kirki, ya ga cewa George yana jin kamar baƙo a wurin. Sai ya faɗi wata magana mafi daɗi: “Ka riƙa zuwa duk lokacin da ka ga dama. Gidana da zuciyata a buɗe suke gare ka.”</p> <p>George ya koma gida a wannan dare — kuma maimakon ya ji fanko da rashin natsuwa kamar yadda ya saba, ya kwanta a gadonsa da salama da farin ciki. Wani sabon abu ya fara a cikinsa. Daga baya ya ce wannan shi ne juyin rayuwarsa gaba ɗaya. Wannan shi ne daren da George ya komo gida wurin Allah.</p> <p>Allah yana kama da wannan mutumin kirki a bakin ƙofa, sai dai ya fi shi alheri nesa ba kusa ba. Ko da nisan da ka yi yawo daga gare shi ya kai ina, zuciyarsa a buɗe take gare ka. Ba sai ka zama nagari sosai tukuna ba. Kai dai sai ka zo kawai.</p> <p><em>Ya Allah ƙaunatacce, na gode maka da zuciyarka kullum a buɗe take gare ni. Ina so in zo gare ka. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me George ya gani a gidan Kiristocin da bai taɓa gani ba a dā?",
+    "answer": "Wani mutum ya durƙusa ya yi adduʼa. George bai taɓa ganin wani ya durƙusa yana adduʼa ba, kuma abin ya taɓa shi har can cikin zuciyarsa."
+   },
+   {
+    "question": "Waɗanne kalmomi masu alheri ne maigidan ya faɗa wa George?",
+    "answer": "Ya ce, “Ka riƙa zuwa duk lokacin da ka ga dama. Gidana da zuciyata a buɗe suke gare ka.” George ya koma gida da salama da farin ciki."
+   },
+   {
+    "question": "Sai ka zama nagari sosai tukuna kafin ka zo wurin Allah?",
+    "answer": "Abin da babin yake nufi: Allah yana kama da wannan mutumin kirki a bakin ƙofa, sai dai ya fi shi alheri nesa ba kusa ba. Zuciyarsa a buɗe take gare ka, kai dai sai ka zo kawai."
+   }
+  ],
+  "word_count": 282
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "ha"
+  ],
+  "order": 3,
+  "title": "Adduʼar da Ta Sa Abokansa Kuka",
+  "body_html": "<blockquote>“… kuna kuma yi wa juna adduʼa.” — daga Yakubu 5</blockquote> <p>Yanzu da George yake farin ciki ƙwarai domin ya san Allah, ya so abokansa su yi farin ciki su ma. Saboda haka ya gaya wa biyu daga cikin tsofaffin abokansa dukan labarin.</p> <p>Amma suka ɗaga kafaɗa kawai. Suka ce, “Ba ma jin cewa mu masu zunubi ne. Ba ma jin cewa mun yi wani abin da yake buƙatar gafara.”</p> <p>Me George zai yi? Ba zai iya sa su gani ba. Saboda haka ya yi abin da kawai ya zo masa a rai — ya yi adduʼa. Nan take, ya durƙusa ya roƙi Allah ya nuna wa abokansa biyu gaskiya game da zukatansu. Saʼan nan ya tafi ɗakin kwanansa ya ci gaba da yi musu adduʼa.</p> <p>Saʼad da George ya dawo kuwa — abokansa biyu suna kuka. Dukansu biyu! Allah ya yi abin da George ya kasa yi. Suka gaya masa cewa yanzu sun gane su masu zunubi ne, kuma su ma suna buƙatar Allah.</p> <p>George yana koyon wani abu da zai yi amfani da shi dukan sauran rayuwarsa: <strong>saʼad da ba za mu iya sāke wani abu da kanmu ba, za mu iya yin adduʼa, Allah kuwa zai iya.</strong></p> <p>Akwai wani da kake so ya san Allah — aboki, ɗanʼuwa ko ʼyarʼuwa, wani a cikin iyalinka? Ba sai ka tilasta masa ya gaskata ba. Za ka iya yin abin da George ya yi. Za ka iya yi masa adduʼa, ka bar sauran a hannun Allah.</p> <p><em>Ya Allah ƙaunatacce, ina roƙonka ka taimaki mutanen da nake ƙauna su san ka. Ni ba zan iya ba, amma kai za ka iya. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me abokan George biyu suka ce saʼad da ya gaya musu game da Allah?",
+    "answer": "Suka ɗaga kafaɗa suka ce ba sa jin cewa su masu zunubi ne, ko kuwa sun yi wani abin da yake buƙatar gafara."
+   },
+   {
+    "question": "Me George ya yi saʼad da ya kasa sa abokansa su gane?",
+    "answer": "Ya durƙusa ya yi musu adduʼa, saʼan nan ya ci gaba da yin adduʼa a ɗakin kwanansa. Da ya dawo, abokansa biyu suna kuka, suka ce su ma suna buƙatar Allah."
+   },
+   {
+    "question": "Akwai wani da kake so ya san Allah? Me za mu iya yi masa?",
+    "answer": "Abin da babin yake nufi: ba sai mun tilasta wa kowa ya gaskata ba. Saʼad da ba za mu iya sāke wani abu da kanmu ba, za mu iya yin adduʼa, Allah kuwa zai iya."
+   }
+  ],
+  "word_count": 271
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "ha"
+  ],
+  "order": 4,
+  "title": "Ba Albashi, sai Allah Kaɗai",
+  "body_html": "<blockquote>“Allahna kuwa zai biya kowace buƙatarku.” — daga Filibiyawa 4</blockquote> <p>Saʼad da George ya girma ya zama mai waʼazi, ikkilisiya tana biyansa albashi, kamar aiki. Amma George yana da wani raʼayi dabam. Ya yanke shawara ya daina karɓar albashi gaba ɗaya!</p> <p>Maimakon haka, zai dogara ga Allah ya biya buƙatunsa. Ya sa wani ɗan ƙaramin akwati a jikin bangon ikkilisiya, domin duk wanda yake so ya bayar ya bayar — amma ya yi ƙaƙƙarfar doka: ba zai taɓa roƙon mutum ko ɗaya kuɗi ba. <em>Allah</em> kaɗai zai riƙa roƙa. Idan yana da wata buƙata, zai gaya wa Allah, ba kowa ba.</p> <p>Yana ɗan ban tsoro, ko ba haka ba? Ba da daɗewa ba kuwa, wata rana aka gwada shi. George da matarsa ba su da sauran kuɗi sai kaɗan — ʼyan tsabar kuɗi kaɗan kawai. Saboda haka suka yi abin da suka yi alkawari: suka durƙusa suka gaya wa Allah.</p> <p>Bayan ʼyan saʼoʼi kaɗan, wata mace ta zo bakin ƙofarsu ta tambaya, “Kuna buƙatar kuɗi?” Ta ba su waɗansu — ga kuma ɓangaren abin alʼajabi. Ta ce Allah ya sa a zuciyarta ta ba da kuɗin makonni biyu da suka wuce! Allah ya fara amsar tun kafin George ma ya yi adduʼa. George kuma bai taɓa gaya mata cewa suna cikin buƙata ba. Allah kaɗai ya sani.</p> <p>Allah ya san daidai abin da kake buƙata tun kafin ma ka roƙe shi. Za ka iya gaya masa kome, ka kuma dogara gare shi ya kula da kai.</p> <p><em>Ya Allah ƙaunatacce, na gode maka da ka riga ka san abin da nake buƙata. Ka taimake ni in dogara gare ka in kuma gaya maka kome. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Wace ƙaƙƙarfar doka ce George ya yi game da kuɗi bayan ya daina karɓar albashi?",
+    "answer": "Ba zai taɓa roƙon mutum ko ɗaya kuɗi ba. Allah kaɗai zai roƙa, ba kuma zai gaya wa kowa buƙatunsa ba."
+   },
+   {
+    "question": "Me ya sa labarin matar da ta zo bakin ƙofa da kuɗi ya zama abin alʼajabi haka?",
+    "answer": "Ta ce Allah ya sa a zuciyarta ta bayar makonni biyu da suka wuce, wato Allah ya fara amsar tun kafin George ma ya yi adduʼa. George kuma bai taɓa gaya mata buƙatarsu ba."
+   },
+   {
+    "question": "Waɗanne abubuwa ne za ka iya gaya wa Allah yau?",
+    "answer": "Abin da babin yake nufi: Allah ya san daidai abin da kake buƙata tun kafin ka roƙa. Za ka iya gaya masa kome, ka kuma dogara gare shi ya kula da kai."
+   }
+  ],
+  "word_count": 274
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "ha"
+  ],
+  "order": 5,
+  "title": "Ƙwanƙwasa a Ƙofa",
+  "body_html": "<blockquote>“Ka ba mu yau abincin da muke buƙata.” — daga Matiyu 6</blockquote> <p>Wata ranar Lahadi, George da matarsa sun kai ga ʼyan kuɗinsu na ƙarshe. Burodin da yake cikin gida da ƙyar ya isa na wannan rana ɗaya, ba su kuma da kuɗin da za su sayi ƙari domin maraice.</p> <p>Saboda haka George ya yi adduʼa. Bai yi wata adduʼa mai ƙawatattun kalmomi ba. Ya roƙi Allah, a sauƙaƙe, ya aiko musu da burodi domin wannan maraice — ainihin burodi, domin teburinsu, a wannan rana.</p> <p>Ga abin da ya faru. <strong>Saʼad da George yake cikin yin adduʼa</strong> — tun kafin ma ya gama — sai aka ƙwanƙwasa ƙofa!</p> <p>Wata matalauciya ce tsaye a wurin. Ta kawo ɗan abincinta na rana domin ta raba da su, da ɗan kuɗi kaɗan daga wata ƙawarta matalauciya. Daga baya a wannan yammaci kuma, ta sāke dawowa, a wannan karo ɗauke da babban burodi.</p> <p>Allah ya ji. A gaskiya ma, Allah ya riga ya aiko matar a kan hanya da burodin kafin George ya gama roƙo. Amsar tana kan hanya tun yana durƙushe.</p> <p>Saʼad da Yesu ya koya mana yadda za mu yi adduʼa, ya ce mu roƙi “abincin da muke buƙata” — abubuwan da muke buƙata kowace rana. George ya ɗauki wannan da muhimmanci, Allah kuwa ya kula da shi. Kai ma za ka iya roƙon Allah abubuwan yau da kullum da kake buƙata. Yana damuwa da dukansu, har da burodin abincin dare.</p> <p><em>Ya Allah ƙaunatacce, na gode maka da kake damuwa har da ƙananan abubuwa na yau da kullum. Ina roƙonka ka ba ni abin da nake buƙata yau. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Wane abu mai sauƙi ne George ya roƙi Allah a wannan ranar Lahadi?",
+    "answer": "Ya roƙi Allah ya aiko musu da burodi domin wannan maraice, domin burodin da yake cikin gida da ƙyar ya isa na ranar, ba su kuma da kuɗin da za su sayi ƙari."
+   },
+   {
+    "question": "Me ya faru saʼad da George yake cikin yin adduʼa?",
+    "answer": "Aka ƙwanƙwasa ƙofa. Wata matalauciya ta kawo ɗan abincinta na rana da ɗan kuɗi kaɗan, daga baya kuma ta dawo da babban burodi."
+   },
+   {
+    "question": "Allah yana damuwa da abubuwan yau da kullum kamar abincinmu na dare? Me za ka iya roƙonsa?",
+    "answer": "Abin da babin yake nufi: Yesu ya koya mana mu roƙi “abincin da muke buƙata.” Allah yana damuwa da dukan wannan, har da burodin abincin dare, saboda haka za mu iya roƙonsa buƙatunmu na yau da kullum."
+   }
+  ],
+  "word_count": 267
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "ha"
+  ],
+  "order": 6,
+  "title": "Ku Buɗe Bakinku Iyakar Iyawarku",
+  "body_html": "<blockquote>“Ku buɗe bakinku iyakar iyawarku, zan kuwa cika shi.” — daga Zabura 81</blockquote> <p>Wata rana George ya karanta game da wani mutum na dā wanda ya gina gidan marayu — yaran da ba su da uwa ko uba — ta wurin dogara ga Allah kawai. Sai wani babban tunani ya fara girma a zuciyar George. Me zai hana <em>shi ma</em> ya buɗe gidan marayu?</p> <p>George ya yi ta yin adduʼa game da shi. Har ma ya roƙi Allah ya ɗauke tunanin idan ba daga wurinsa ba ne. Saʼan nan, saʼad da yake karanta Littafi Mai Tsarki, ya sami waɗannan kalmomi: “Ku buɗe bakinku iyakar iyawarku, zan kuwa cika shi.” Kamar dai Allah yana cewa, “Ka roƙe ni manyan abubuwa, George. Zan iya yin su.”</p> <p>Saboda haka George ya roƙi Allah manyan abubuwa uku: gida domin yaran, kuɗi masu yawa, da mutanen kirki da za su kula da su.</p> <p>Saʼan nan ya jira ya ga abin da Allah zai yi. Kyauta ta farko shilling guda ɗaya ce kawai — ƙaramar tsabar kuɗi guda. Kashegari, wani ya aiko da babban kabad na tufafi. Saʼan nan wata mace ta ce za ta zo ta taimaka. Saʼan nan wani miji da matarsa suka ce za su kula da yaran ba tare da an biya su kome ba.</p> <p>Kaɗan-kaɗan, Allah ya biya kowace buƙata. Wata rana a lokacin bazara kuma gidan marayun ya buɗe ƙofofinsa — yara goma sha bakwai suna zaune a cikinsa!</p> <p>George bai yi dukan wannan don a ga kamar shi mai wayo ne ba. Ya yi haka ne domin kowa ya gani da idanunsa cewa <strong>Allah gaskiya ne, kuma Allah har yanzu yana jin adduʼa.</strong></p> <p><em>Ya Allah ƙaunatacce, ka isa ga kowane abu. Ka taimake ni in kawo maka begena mafi girma, in kuma dogara gare ka da su. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Wane babban tunani ne ya fara girma a zuciyar George bayan ya karanta game da wani mutum na dā?",
+    "answer": "Ya buɗe gidan marayu, yaran da ba su da uwa ko uba, ta wurin dogara ga Allah kawai kamar yadda mutumin nan ya yi."
+   },
+   {
+    "question": "Waɗanne manyan abubuwa uku ne George ya roƙi Allah?",
+    "answer": "Gida domin yaran, kuɗi masu yawa, da mutanen kirki da za su kula da su. Kaɗan-kaɗan Allah ya biya kowace buƙata, sai yara goma sha bakwai suka shiga gidan."
+   },
+   {
+    "question": "Wane babban bege ne za ka iya kawo wa Allah?",
+    "answer": "Abin da babin yake nufi: “Ku buɗe bakinku iyakar iyawarku, zan kuwa cika shi” yana nufin Allah ya isa ga kowane abu, saboda haka za mu iya kawo masa begenmu mafi girma mu dogara gare shi."
+   }
+  ],
+  "word_count": 299
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "ha"
+  ],
+  "order": 7,
+  "title": "Yarinyar da Ta Ba da Kome",
+  "body_html": "<blockquote>“Allah yana ƙaunar wanda yake bayarwa da murna.” — daga 2 Korintiyawa 9</blockquote> <p>Ɗaya daga cikin kyautai mafi kyau da marayun suka taɓa samu ta fito ne daga wata budurwa matalauciya wadda take ɗinkin tufafi domin ta sami abinci. ʼYan kuɗi kaɗan kawai take samu a mako, kuma ba ta taɓa yin gunaguni ko sau ɗaya ba.</p> <p>Saʼan nan wata rana aka ba ta waɗansu kuɗi nata — masu yawa. To, me kai za ka yi da irin wannan kyautar ba zato? Ka sayi sababbin tufafi masu kyau? Ka ajiye dukansu lafiya domin kanka?</p> <p>Ga abin da ta yi. Da farko ta biya waɗansu tsofaffin basussuka. Saʼan nan ta ba mahaifiyarta wani kaso. Saʼan nan ta kawo babbar kyauta — fam ɗari ɗaya! — ga George, domin marayu.</p> <p>George ya yi mamaki ƙwarai har ya yi ta tambayarta sau da sau, don ya tabbata cewa da gaske tana so ta bayar da yawa haka. Ita kuwa ta amsa da kalmomin da ya kamata a tuna: “Ubangiji Yesu ya ba da ɗigon jininsa na ƙarshe domina. Ashe, ba zan ba shi wannan ba?”</p> <p>Ka sani kuwa — ta ɓoye duka abin. Ta ci gaba da sa tsofaffin tufafinta marasa ado, ta kuma koma kan ɗinkinta, tana aiki tuƙuru kamar dā, ko saʼad da take bayar da abu mai yawa haka a ɓoye.</p> <p>Tana ƙaunar Yesu, saboda haka bayarwa ta sa ta farin ciki, ba baƙin ciki ba. Ba sai ka zama mai arziki kafin ka zama mai bayarwa ba. Sai dai ka kasance da zuciya mai ƙauna. Me za ka iya bayarwa — a ɓoye, da murna — ga wanda yake buƙata?</p> <p><em>Ya Allah ƙaunatacce, na gode maka da ka ba ni Yesu. Ka mai da ni mai bayarwa da farin ciki a ɓoye, kamar wannan mace mai alheri. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me budurwar da take ɗinkin tufafi ta yi da kuɗin da aka ba ta?",
+    "answer": "Ta biya tsofaffin basussuka, ta ba mahaifiyarta wani kaso, ta kuma kawo wa George fam ɗari ɗaya domin marayu."
+   },
+   {
+    "question": "Me ya sa ta ce tana so ta bayar da yawa haka?",
+    "answer": "Ta ce, “Ubangiji Yesu ya ba da ɗigon jininsa na ƙarshe domina. Ashe, ba zan ba shi wannan ba?” Tana ƙaunar Yesu, saboda haka bayarwa ta sa ta farin ciki."
+   },
+   {
+    "question": "Me za ka iya bayarwa, a ɓoye kuma da murna, ga wanda yake buƙata?",
+    "answer": "Abin da babin yake nufi: ba sai ka zama mai arziki kafin ka zama mai bayarwa ba, sai dai ka kasance da zuciya mai ƙauna. Ta ɓoye bayarwarta, ta kuma bayar da murna."
+   }
+  ],
+  "word_count": 299
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "ha"
+  ],
+  "order": 8,
+  "title": "Kyautar Mai Gasa Burodi",
+  "body_html": "<blockquote>“Daga mazauninsa mai tsarki Allah ya zama uba ga marayu.” — daga Zabura 68</blockquote> <p>Yayin da marayu suke ƙara zuwa su zauna tare da George, bakunan da ake ciyarwa suna ƙara yawa. Wani lokaci kuma abinci ya kusa ƙarewa.</p> <p>Wata safiya ta yi tsanani kamar kowace. Abincin da yake akwai na wannan rana ɗaya ne kaɗai. Macen kirki mai dafa wa yaran abinci ƙananan tsabar kuɗi biyu kawai suka rage mata, ta tsaya tana tunani: ta kashe su a kan burodi, ko a kan nama? Ba su isa su sayi dukansu biyu ba.</p> <p>Nan take kuwa — ƙwan, ƙwan — mai gasa burodi ya zo bakin ƙofa. Amma bai zo don a biya shi ba. Ya zo ne don ya <em>bayar.</em> Ya bar manyan burodi uku sababbi a matsayin kyauta, haka kawai!</p> <p>George ya lura da wani abu, saʼad da yake waiwayen dukan waɗannan kwanaki. Ya rubuta shi don kada ya manta: <strong>taimako kullum yana zuwa kafin ainihin yunwa ta zo.</strong> Allah bai taɓa barin yaran su kwana da yunwa ko sau ɗaya ba. Bai taɓa makara ba.</p> <p>Littafi Mai Tsarki ya kira Allah “uba ga marayu” — wato Allah yana kama da baba nagari mai ƙauna ga yaran da ba su da baba. Waɗannan marayu ba su da ubanninsu. Amma suna da Uba mafi kyau duka, wanda yake lura da kowane abincinsu.</p> <p>Allah Uba nagari ne a gare ka kai ma. Yana ganin abin da kake buƙata, kuma ba ya taɓa makara.</p> <p><em>Ya Allah ƙaunatacce, na gode maka da kake Uba mai ƙauna wanda ba ya taɓa mantawa da ni. Ka taimake ni in dogara cewa kullum kana zuwa daidai lokaci. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me ya sa mai dafa abinci ta damu a wannan safiya?",
+    "answer": "Abincin da yake akwai na wannan rana ne kaɗai, kuma ƙananan tsabar kuɗi biyu kawai suka rage mata. Tana tunani ko ta sayi burodi ko nama, domin ba su isa su sayi dukansu biyu ba."
+   },
+   {
+    "question": "Me mai gasa burodin ya kawo, kuma me ya sa abin ya ba da mamaki?",
+    "answer": "Bai zo don a biya shi ba, sai don ya bayar. Ya bar manyan burodi uku sababbi a matsayin kyauta."
+   },
+   {
+    "question": "Me ake nufi da cewa Allah “uba ne ga marayu”? Ta yaya yake Uba a gare ka?",
+    "answer": "Abin da babin yake nufi: Allah yana kama da baba nagari mai ƙauna. Yana ganin abin da kake buƙata, ba ya taɓa mantawa da kai, kuma ba ya taɓa makara."
+   }
+  ],
+  "word_count": 273
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "ha"
+  ],
+  "order": 9,
+  "title": "Buhunan Dankali Uku",
+  "body_html": "<blockquote>“Zai kasance zan amsa musu kafin su yi kira.” — daga Ishaya 65</blockquote> <p>Wata safiya kuma ta zo da kusan babu kome a gida, ana kuma buƙatar kuɗi masu yawa domin a ciyar da dukan yaran. Saboda haka George ya yi abin da yake yi kullum. Ya tafi ya yi adduʼa.</p> <p>Saʼad da yake cikin yin adduʼa — wajen ƙarfe goma na safe ne — wani mutum ya zo bakin ƙofa da saƙo. Wata mace ta ba da umarni a aika <strong>buhunan dankali uku cur</strong> zuwa gidajen marayu!</p> <p>Manyan buhunan dankali uku, sun iso daidai lokacin da ya dace. George ya ce ba za su taɓa zuwa a lokacin da ya fi wannan kyau ba.</p> <p>Irin wannan abu ya yi ta faruwa sau da sau. Wani lokaci, George ya haɗu da wani mutum a titi wanda ya ba shi kuɗi domin marayu — sai George ya gane cewa da ya wuce ko da rabin minti daga baya, da bai same shi ko kaɗan ba! Amma bai makara da rabin minti ba. Allah ya tsara lokacin daidai wa daida.</p> <p>Ashe, ba abin alʼajabi ba ne? Allah ba kawai yana aiko da abin da muke buƙata ba. Yana aiko da shi daidai a minti da ya dace — wani lokaci saʼad da muke cikin yin adduʼa, wani lokaci kuma kafin mu wuce wani wuri. Ba ya taɓa gaggawa, kuma ba ya taɓa makara.</p> <p>Babu abin da ya yi ƙanƙanta har Allah ba zai tsara shi ba. Yana damuwa da ƙananan abubuwan ranarka, har zuwa minti.</p> <p><em>Ya Allah ƙaunatacce, na gode maka da ka san lokacin da ya dace da kowane abu. Ka taimake ni in jira ka, kada in damu. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me ya iso bakin ƙofa saʼad da George yake yin adduʼa wajen ƙarfe goma?",
+    "answer": "Saƙo cewa wata mace ta ba da umarni a aika buhunan dankali uku cur zuwa gidajen marayu, daidai lokacin da ya dace."
+   },
+   {
+    "question": "Me ya faru saʼad da George ya haɗu da wani mutum a titi?",
+    "answer": "Mutumin ya ba shi kuɗi domin marayu. Da George ya wuce ko da rabin minti daga baya, da bai same shi ba."
+   },
+   {
+    "question": "Akwai wani abin da ya yi ƙanƙanta har Allah ba zai kula da shi ba? Me za mu iya daina damuwa a kai?",
+    "answer": "Abin da babin yake nufi: Allah yakan aiko da abin da muke buƙata daidai a minti da ya dace. Babu abin da ya yi ƙanƙanta a gare shi, saboda haka za mu iya jiran sa ba tare da damuwa ba."
+   }
+  ],
+  "word_count": 279
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "ha"
+  ],
+  "order": 10,
+  "title": "Madara don Karin Kumallo",
+  "body_html": "<blockquote>“… amma waɗanda suke neman UBANGIJI ba za su taɓa rasa wani abu mai kyau ba.” — daga Zabura 34</blockquote> <p>Kowace safiya marayun sukan ci karin kumallo iri ɗaya mai daɗi: kunun oat mai ɗumi da madara. Amma madara tana buƙatar kuɗi — kuma wata maraice kusan babu ita ko kaɗan.</p> <p>Mai sayar da madara zai zo da sassafe kashegari, kafin ƙarfe takwas, kuma ba za a sami kuɗin da za a biya shi ba, ba kuma madara domin kunun yaran. Me za a yi?</p> <p>Saboda haka a wannan maraice, da ƙarfe shida, George da masu taimakonsa biyu suka durƙusa tare suka roƙi Allah ya aiko da abin da ake buƙata kafin safiya.</p> <p><strong>Ba su jima da tashi daga durƙushe ba</strong> sai wata wasiƙa ta iso. A cikinta akwai kyauta domin marayu! Mutumiyar kirki wadda ta aiko da ita ta rubuta wani abu mai ban alʼajabi tare da ita: “Ina son aiko da waɗannan ƙananan kyautai. Sau da yawa sukan iso daidai lokacin da ya dace.”</p> <p>Ba ta san kome ba game da madarar, ko safiyar, ko jakar kuɗin da babu kome a ciki. Amma Allah ya sani. Ya kuma riga ya aiko wasiƙarta a kan hanya, har ta iso a daidai maraicen da ake buƙatarta — a kan lokaci domin madara da safe.</p> <p>Allah yana son amsa adduʼoʼi irin wannan: adduʼar maraice, wadda aka amsa kafin rana ta fito. Saʼad da kake neman Allah kana kuma dogara gare shi, ba za ka rasa abubuwa masu kyau da kake buƙata da gaske ba.</p> <p><em>Ya Allah ƙaunatacce, na gode maka da kake amsa adduʼoʼi, har kafin safiya ta yi. Zan dogara gare ka da gobe. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me ya sa George da masu taimakonsa suka buƙaci su yi adduʼa a wannan maraice?",
+    "answer": "Kusan babu madara, kuma mai sayar da madara zai zo da sassafe kashegari, ba su kuma da kuɗin da za su biya shi domin kunun yaran."
+   },
+   {
+    "question": "Me ya iso jim kaɗan bayan sun tashi daga durƙushe?",
+    "answer": "Wasiƙa da kyauta a ciki domin marayu. Wadda ta aiko ta rubuta, “Ina son aiko da waɗannan ƙananan kyautai. Sau da yawa sukan iso daidai lokacin da ya dace.”"
+   },
+   {
+    "question": "Me za ka iya danƙa wa Allah a daren nan, kafin safiya ta yi?",
+    "answer": "Abin da babin yake nufi: Allah yana son amsa adduʼoʼi, har ma kafin rana ta fito. Waɗanda suke nemansa ba za su rasa abubuwa masu kyau da suke buƙata da gaske ba."
+   }
+  ],
+  "word_count": 275
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "ha"
+  ],
+  "order": 11,
+  "title": "Bankin da Ba Ya Karyewa",
+  "body_html": "<blockquote>“Ku tara wa kanku dukiya a sama, inda asu ko tsatsa ba za su iya lalata ta ba.” — daga Matiyu 6</blockquote> <p>Wata rana waɗansu baƙi suka zo su zagaya gidan marayu na yara maza. Suka yi mamakin yadda ake kula da yaran da kyau. Amma kuma suka ɗan ruɗe.</p> <p>Wata mace ta ce, “Tabbas, ba za ku iya gudanar da dukan wannan ba sai da tarin kuɗi mai yawa da aka ajiye a banki. Dole kuna da isasshen asusu.”</p> <p>Wani mutum kuma ya tambayi matar da take kula da gidan, “Kuna da isassun kuɗi da aka ajiye?”</p> <p>To, gaskiyar ita ce, a lokacin kusan babu kuɗi ko kaɗan. Amma ka saurari kyakkyawar amsar da ta bayar: “Ana ajiye kuɗinmu a bankin da ba ya karyewa.”</p> <p>Me take nufi? Tana nufin <strong>Allah shi kansa.</strong> Bankuna na yau da kullum sukan ƙare. Amma Allah ba ya taɓa ƙarewa, kuma Allah ba ya taɓa kasa wa mutanensa. Shi ne bankinsu — banki guda ɗaya a dukan duniya da ba zai taɓa, har abada, karyewa ba.</p> <p>Maganar ta taɓa zuciyar matar nan har hawaye suka zubo mata. Saʼad da baƙin suke tafiya kuma, mutumin ya ba da fam biyar — wanda ya iso daidai lokacin da George ba shi da ko sisi.</p> <p>Kai ma za ka iya ajiye dukiyarka a wannan wuri mai lafiya. Kuɗi za su iya ɓacewa ko a kashe su, amma abubuwa masu kyau da kake yi domin Allah, da dogararka gare shi, an ajiye su a wurin da babu abin da zai taɓa iya karyewa.</p> <p><em>Ya Allah ƙaunatacce, ba ka taɓa ƙarewa, ba kuma ka taɓa kasawa. Ka taimake ni in ajiye dukiyata lafiya a wurinka. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me baƙin suka ɗauka dole gidan marayun yana da shi?",
+    "answer": "Sun ɗauka dole yana da tarin kuɗi mai yawa da aka ajiye a banki, wato isasshen asusu."
+   },
+   {
+    "question": "Me matar take nufi da “bankin da ba ya karyewa”?",
+    "answer": "Tana nufin Allah shi kansa. Bankuna na yau da kullum sukan ƙare, amma Allah ba ya taɓa ƙarewa, ba kuma ya taɓa kasa wa mutanensa."
+   },
+   {
+    "question": "Waɗanne irin dukiya ne ba za su taɓa ɓacewa ba?",
+    "answer": "Abin da babin yake nufi: kuɗi za su iya ɓacewa ko a kashe su, amma abubuwa masu kyau da kake yi domin Allah, da dogararka gare shi, an ajiye su inda babu abin da zai iya karyewa."
+   }
+  ],
+  "word_count": 278
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "ha"
+  ],
+  "order": 12,
+  "title": "Gida a kan Tudu, wanda Adduʼa Ta Gina",
+  "body_html": "<blockquote>“Ku bar jimiri ya kammala aikinsa sosai.” — daga Yakubu 1</blockquote> <p>Gidajen marayun suka cika suka yi yawan hidima har George ya yanke shawara ya yi wani abu babba ƙwarai: ya gina babban gida guda a wajen gari, wanda zai isa yara <em>ɗari uku</em>. Kuma zai biya kuɗin dukansa kamar yadda ya saba — ta wurin adduʼa kaɗai.</p> <p>Babban gida yana buƙatar kuɗi masu yawan gaske. Saboda haka George ya fara yin adduʼa domin sa, kowace rana. A rana ta talatin da shida ta adduʼa kuwa, kyautar fam dubu ɗaya ta iso! Kuɗi ne masu ban alʼajabi — duk da haka George ya ji natsuwa kamar an miƙa masa ƙaramar tsabar kuɗi guda kawai, domin a yanzu yakan sa rai kawai cewa Allah zai amsa.</p> <p>Saʼan nan wani mutum mai zana tsarin gine-gine — wanda George bai ma taɓa haɗuwa da shi ba — ya ce zai zana dukan gidan, ya kuma lura da ginin kyauta!</p> <p>Na gaba, George yana buƙatar fili. Ya ji labarin wata gona mai kyau a kan wani tudu da ake kira Ashley Down. Amma a maraicen farko, ba a sami mai gonar a koʼina ba. George bai damu ba; ya ji cewa Allah yana da dalili. Kuma haka ne. A wannan dare, mai gonar ya farka da ƙarfe uku na dare, ya kasa sāke yin barci — zuciyarsa cike take da tunanin wannan gona. Ya yanke shawara cewa idan George yana so, zai sayar masa — kuma a kuɗi ƙasa da yadda ya shirya zai caji!</p> <p>Saboda haka George ya sayi babbar gonar, a kan lokaci kuma manyan gidaje suka tsaya a kan wannan tudu, cike da ɗaruruwan marayu masu farin ciki, masu ƙoshin abinci — kowane bulo nasa adduʼa ce ta gina shi.</p> <p>Allah zai iya yin abin da ya fi duk abin da muke mafarki. Ka ci gaba da yin adduʼa, ka ci gaba da jira, ka kuma ga abin da zai iya ginawa.</p> <p><em>Ya Allah ƙaunatacce, kana iya yin manyan abubuwa ƙwarai. Ka koya mini in ci gaba da yin adduʼa, in kuma jira ka da haƙuri. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ta yaya George ya shirya zai biya kuɗin babban gidan yara ɗari uku?",
+    "answer": "Kamar yadda ya saba, ta wurin adduʼa kaɗai. A rana ta talatin da shida ta adduʼa, kyautar fam dubu ɗaya ta iso."
+   },
+   {
+    "question": "Me ya sa mai gonar da take Ashley Down ya yanke shawara ya sayar da ita?",
+    "answer": "Ya farka da ƙarfe uku na dare, zuciyarsa cike da tunanin gonar, sai ya yanke shawara ya sayar wa George ita a kuɗi ƙasa da yadda ya shirya."
+   },
+   {
+    "question": "Wane abu ne za mu iya ci gaba da yin adduʼa a kai, ko da sai mun jira?",
+    "answer": "Abin da babin yake nufi: Allah zai iya yin abin da ya fi duk abin da muke mafarki. Ka ci gaba da yin adduʼa, ka jira da haƙuri, ka kuma ga abin da zai iya ginawa."
+   }
+  ],
+  "word_count": 347
+ }
+}
+]

@@ -1,0 +1,385 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "amanda-berry-smith"
+  ],
+  "slug": "amanda-smith-autobiography-children",
+  "language": "ha",
+  "title": "Labarin Amanda Smith (Na Yara)",
+  "subtitle": "",
+  "description": "Ku zo ku san Amanda Berry Smith, wadda aka haifa cikin bauta a Maryland tun da daɗewa ƙwarai, ta kuma girma ta dogara ga Allah a kan kowane abu — har ma da takalma guda biyu. A cikin labaranta na gaskiya, da aka sake bayarwa a sauƙaƙe domin yara, wani uba jarumi ya saye ʼyancin iyalinsa, an ɓoye wani mutum aka kiyaye shi, wata mai wanki kuma ta kai labari mai daɗi na Yesu har Ingila, Indiya da Afirka.",
+  "qa": [
+   {
+    "question": "Wace ce Amanda Berry Smith?",
+    "answer": "Ita Baƙar fata ce, wadda aka haifa cikin bauta a Maryland wajen shekara ta 1837, ta kuma girma ta zama sananniyar mai waʼazi wadda take yawo daga wuri zuwa wuri. Ta dogara ga Allah a kan kowane abu, ta kuma gaya wa mutane game da Yesu a Amurka, Ingila, Indiya da Afirka."
+   },
+   {
+    "question": "Da gaske an haifi Amanda a matsayin baiwa?",
+    "answer": "I, haka ne. Amma mahaifinta, Samuel Berry, ya yi aiki dare bayan dare domin ya sami kuɗi ya saye ʼyanci — da farko nasa ʼyancin, saʼan nan na matarsa da na ʼyaʼyansa. Amanda tana ƙarama ƙwarai saʼad da ya saye ʼyancinta, har ba ta iya tunawa da lokacin da take baiwa ba."
+   },
+   {
+    "question": "Wane aiki Amanda take yi kafin ta zama mai waʼazi?",
+    "answer": "Shekaru da yawa ta yi aikin wanki. Takan tsaya a bakin kwanon wankinta tana wanke tufafin wasu mutane, wani lokaci har dare ya ƙare, domin ta sami kuɗi ta kula da iyalinta. Aiki ne mai wuya, amma ta yi shi da aminci, tana kuma dogara ga Allah a kowace rana."
+   },
+   {
+    "question": "Alʼajiban da ke cikin waɗannan labarai ƙirƙira ne?",
+    "answer": "Aʼa. Kowane labari ya fito ne daga littafin da Amanda ta rubuta game da rayuwarta. Ba mu ƙara wani alʼajibi na ƙage ba — waɗannan abubuwa ne na gaske da ta ce Allah ya yi mata. An dai sake ba da su cikin kalmomi masu sauƙi domin yara su gane su."
+   },
+   {
+    "question": "Don me Amanda take gaya wa Allah ƙananan abubuwa, kamar takalma?",
+    "answer": "Amanda ta gaskata cewa Allah yana kula da kowane ɓangare na rayuwarta, babba ko ƙarami. Saʼad da takalmanta suka lalace, sai kawai ta roƙi Allah, ba da daɗewa ba kuwa wani abokinta ya miƙa mata daidai kuɗin da take buƙata. Ta koya mana cewa babu abin da ya yi wa Allah ƙanƙanta."
+   },
+   {
+    "question": "Amanda ta yi rayuwa mai farin ciki?",
+    "answer": "Ta san farin ciki mai girma a cikin Allah, amma ta kuma san baƙin ciki mai zurfi. Wasu daga cikin ƙananan ʼyaʼyanta sun mutu tun suna jarirai, mutane kuma sau da yawa ba sa yi mata alheri. Duk da haka kullum takan ce Allah ya yi mata taʼaziyya, bai kuwa taɓa barin ta ita kaɗai ba."
+   },
+   {
+    "question": "Wane ne ƙaramin Bob?",
+    "answer": "Bob ƙaramin yaro ne a Afirka, wanda mahaifinsa ya roƙi Amanda ta rene shi, ta kuma koya masa game da Allah. Amanda ba ta da ƙarfi sosai, kuma kuɗinta kaɗan ne ƙwarai, amma ta dogara ga Allah, ta karɓi Bob ya zama ɗanta na kanta, tana rene shi tana kuma ƙaunarsa."
+   },
+   {
+    "question": "Me yara za su iya koya daga rayuwar Amanda?",
+    "answer": "Za su iya koyon cewa ana iya dogara ga Allah cikin duhu kamar yadda ake dogara gare shi cikin haske, cewa gaskiya da kirki sun fi kuɗi daraja nesa ba kusa ba, kuma cewa Allah yana jin ko da ƙaramar adduʼa. Rayuwarta tana nuna mana cewa Allah yana tare da masu dogara gare shi."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. An Ochorus retelling for young readers of Amanda Berry Smith’s autobiography, which is in the public domain. The telling is our own, free to read and share.",
+  "cover_url": "/covers/art/amanda-smith-autobiography-children.jpg",
+  "pdf_url": "",
+  "cover_color": "",
+  "sort_order": 25,
+  "is_published": true,
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "ha"
+  ],
+  "order": 1,
+  "title": "Ranar da Baba Ya Saye ʼYancinmu",
+  "summary": "An haifi Amanda cikin bauta a Maryland. Mahaifinta Samuel Berry ya yi aiki dare da rana, yana ɗaure tsintsiya, yana saƙa tabarma, yana kuma aiki a gona bayan duhu ya yi, yana tara kuɗi kwabo-kwabo har ya saye ʼyancin iyalinsa — hoton yadda Allah Uba ya ʼyantar da mu ta wurin Yesu.",
+  "body_html": "<blockquote><p><em>“Almasihu ya ʼyantar da mu ne domin mu zama ʼyantattu. Saboda haka ku tsaya da ƙarfi.”</em> — Galatiyawa 5:1</p></blockquote> <p>Tun da daɗewa ƙwarai, a wani wuri da ake kira Maryland, aka haifi wata ƙaramar yarinya mai suna Amanda. A waɗannan kwanaki na baƙin ciki, Baƙaƙen iyalai kamar nata ba ʼyantattu ba ne. Ana iya saye su a kuma sayar da su, kamar doki ko buhun hatsi, ana kuma tilasta musu su yi aiki ba tare da an biya su ko sisi ba.</p> <p>Amma Amanda tana da mahaifi mai ban mamaki mai suna Samuel Berry. Mutum ne mai ƙarfi, mai haƙuri, yana kuma da babban buri guda ɗaya — ya sa iyalinsa duka su zama ʼyantattu.</p> <p>Saboda haka Samuel ya yi aiki. Dukan yini yakan yi wa matar da ta mallake shi aiki. Saʼan nan, saʼad da rana ta faɗi, sauran mutane kuma suka yi barci, sai ya ƙara yin aiki. Yakan ɗaure tsintsiya. Yakan saƙa tabarma da ganyen masara. Yakan ƙona farar ƙasa. A lokacin girbi yakan yi tafiyar mil uku ko huɗu bayan duhu ya yi domin ya yi aiki a gona har ƙarfe ɗaya ko biyu na dare, saʼan nan ya yi barcin saʼa ɗaya kawai kafin ya sake farawa.</p> <p>Kwabo-kwabo, shekara bayan shekara, ya tara kuɗi. Da farko ya saye ʼyancinsa. Saʼan nan ya saye matarsa. Saʼan nan, ɗaya bayan ɗaya, ya saye ʼyaʼyansa — har ƙarshe ƙaramar Amanda ma ta zama ʼyantacciya.</p> <p>Tana ƙarama ƙwarai har ba ta ma iya tunawa da lokacin da take baiwa ba. Amma dukan rayuwarta tana son ta ce Allah ne ya ʼyantar da ita.</p> <p>Ka ga irin aiki tuƙuru da mahaifin Amanda ya yi domin mutanen da yake ƙauna? Ubanka na sama ya yi abin da ya fi haka girma domin ya ʼyantar da kai — ya ba da Ɗansa, Yesu. Ba kai ne ka yi aiki ka same shi ba; kyauta ce daga gare shi zuwa gare ka.</p> <p>Ya Allah ƙaunatacce, na gode maka da ka ƙaunace ni ƙwarai har ka buɗe hanyar da za a ʼyantar da ni. Ka taimake ni in ƙaunaci wasu kamar yadda mahaifin Amanda ya ƙaunaci iyalinsa. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Me mahaifin Amanda, Samuel Berry, yake yi bayan ya gama doguwar wahalar aikinsa na yini?",
+    "answer": "Yakan ci gaba da aiki da dare — yana ɗaure tsintsiya, yana saƙa tabarma da ganyen masara, yana ƙona farar ƙasa, yana kuma tafiya mil da yawa zuwa gona domin ya yi aiki a can har ƙarfe ɗaya ko biyu na dare. Bayan haka sai ya ɗan yi barcin saʼa ɗaya kawai, saʼan nan ya sake farawa."
+   },
+   {
+    "question": "Don me Samuel ya tara kuɗinsa kwabo-kwabo har shekaru da yawa?",
+    "answer": "Yana so ya sa iyalinsa duka su zama ʼyantattu. Da farko ya saye ʼyancinsa, saʼan nan ya saye matarsa, saʼan nan ya saye ʼyaʼyansa ɗaya bayan ɗaya, har ƙarshe ƙaramar Amanda ma ta zama ʼyantacciya. Bai gaji ba, domin ƙaunar da yake yi wa iyalinsa ta fi gajiyarsa ƙarfi."
+   },
+   {
+    "question": "Mahaifin Amanda ya yi aiki tuƙuru ƙwarai domin ya ʼyantar da iyalinsa. Me Allah ya yi domin ya ʼyantar da kai?",
+    "answer": "Abin da babin yake nufi: Ubanka na sama ya ba da Ɗansa, Yesu, domin ya ʼyantar da kai. Ba kai ne ka yi aiki ka same shi ba; kyauta ce daga gare shi zuwa gare ka. Kamar yadda Samuel ya biya kuɗin ʼyancin ʼyaʼyansa, haka Allah ya biya mana tamanin ʼyancinmu cikin ƙauna."
+   }
+  ],
+  "word_count": 354
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "ha"
+  ],
+  "order": 2,
+  "title": "Adduʼoʼin Kaka a Bayan Ɗakin Madara",
+  "body_html": "<blockquote><p><em>“Saʼad da mai adalci ya yi adduʼa, adduʼar nan tana aiki, tana kuma iya yin abu mai yawa.”</em> — Yakubu 5:16</p></blockquote> <p>Kafin mahaifin Amanda ya iya saye iyalinsa, dole ne wani abu ya canja. Kuma ya canja ne saboda wata tsohuwa wadda ta san yadda ake yin adduʼa — kakar Amanda.</p> <p>Kaka tana ƙaunar Allah da dukan zuciyarta. Sau da sau takan roƙe shi ya buɗe hanya domin jikokinta su zama ʼyantattu. Saʼad da take da wani abin da ya fi ƙarfinta ɗauka, takan sulale ta shiga cikin daji, kuma kamar yadda Amanda ta faɗa, sai kawai ta “gaya wa Yesu” komai game da shi.</p> <p>Wata rana, wata budurwa mai suna Miss Celie ta je wani taron sansani domin kawai ta ga abin da ake yi. Amma a can ta ji labarin Yesu, ta kuwa ba shi zuciyarta. Iyalinta ba su ji daɗin haka ko kaɗan ba. Suka yi duk iyakar ƙoƙarinsu don su sa ta canja raʼayinta.</p> <p>Saʼan nan Miss Celie ta kamu da zazzaɓi mai tsanani. Saʼad da take kwance tana gab da mutuwa, ta tara iyalinta kusa da ita, ta roƙe su su yi mata alkawarin abu guda ɗaya: cewa za su bar Samuel ya saye matarsa da ʼyaʼyansa. Sau uku ta roƙa, ƙarshe kuwa suka yi alkawari.</p> <p>Kowane lokaci da Miss Celie ta yi magana, mamar Amanda takan ruga ta gaya wa Kaka, kowane lokaci kuma Kaka takan yi hanzari ta fita ta gode wa Allah. Adduʼoʼinta na shekaru masu yawa suna samun amsa.</p> <p>Saʼad da ka yi adduʼa domin wani abu, amsar kuma ba ta zo nan da nan ba, kada ka karaya. Kakar Amanda ta yi adduʼa har shekaru da yawa, Allah kuwa ya ji kowace kalma. Shi ma yana jin ka.</p> <p>Ya Allah ƙaunatacce, na gode maka da ba ka taɓa gajiya da sauraron ni ba. Ka koya mini in ci gaba da yin adduʼa, ko da amsar ta daɗe kafin ta zo. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Saʼad da Kaka take da wani abin da ya fi ƙarfinta ɗauka, me take yi?",
+    "answer": "Takan sulale ta shiga cikin daji, kuma kamar yadda Amanda ta faɗa, sai kawai ta “gaya wa Yesu” komai game da shi. Ta yi ta yin adduʼa sau da sau domin jikokinta su zama ʼyantattu, ba ta kuwa daina ba ko da amsar ta daɗe ba ta zo ba."
+   },
+   {
+    "question": "Me Miss Celie ta roƙi iyalinta su yi mata alkawari kafin ta mutu?",
+    "answer": "Ta roƙe su su bar Samuel ya saye matarsa da ʼyaʼyansa. Ta yi wannan roƙo sau uku, ƙarshe kuwa suka yi mata alkawari. Kowane lokaci da ta yi magana, mamar Amanda takan ruga ta gaya wa Kaka, Kaka kuma ta fita ta gode wa Allah."
+   },
+   {
+    "question": "Ka taɓa yin adduʼa domin wani abu da bai faru nan da nan ba? Me za ka iya yi yayin da kake jira?",
+    "answer": "Abin da babin yake nufi: kada ka daina yin adduʼa. Kaka ta yi adduʼa har shekaru da yawa, Allah kuwa ya ji kowace kalma da ta faɗa. Kai ma yana jin ka. Saboda haka ci gaba da gaya masa, ka kuma dogara cewa zai amsa a lokacinsa."
+   }
+  ],
+  "word_count": 321
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "ha"
+  ],
+  "order": 3,
+  "title": "Mutumin da Aka Ɓoye cikin Gado",
+  "body_html": "<blockquote><p><em>“Saʼad da nake baƙo, kun karɓe ni a gidajenku.”</em> — Matiyu 25:35</p></blockquote> <p>Bayan iyalin Amanda sun zama ʼyantattu, sun zauna a wata gona a Pennsylvania. Ƙaramin gidansu ya zama wurin ɓuya na asiri. Saʼad da mutane suka gudu daga bauta, a gajiye kuma cikin tsoro, sukan zo wurin Samuel Berry, shi kuwa ya taimake su su ci gaba da tafiya zuwa ʼyanci, sau da yawa cikin duhun dare.</p> <p>Wannan aiki ne mai haɗari, kuma mugayen mutane suna sa ido a kan gidan sosai, suna fatan su kama wani.</p> <p>Wata safiya, tun da sassafe, mahaifin Amanda yana waje yana ba aladu abinci. Da ya ɗaga kai, sai ya ga mutane huɗu a kan dawakai suna nufo gidan. Babu lokacin da zai ruga ciki. Saboda haka ya kira matarsa, ya ce, “Mama, ina ganin mutane huɗu suna zuwa; ki yi iyakar ƙoƙarinki.”</p> <p>Mamar Amanda mai saurin tunani ce, kuma jaruma. Wani mutumin da ya gudo yana ɓoye a bene. Nan da nan ta sauko da shi, ta ɓoye shi a cikin gado, ƙarƙashin katifa. Saʼan nan ta kwantar da ɗanta ƙarami ɗan shekara biyu a samansa, yana barci.</p> <p>Mutanen suka bincika koʼina. Suka duba bene da kuma ɗakin girki. Har ma suka leƙa yaron da yake barci a kan gadon — amma ba su taɓa samun mutumin da yake ɓoye a ƙarƙashinsa ba. Suka hau dawakansu suka tafi, ba da daɗewa ba kuwa mutumin ya kama hanyarsa zuwa arewa lafiya.</p> <p>Mamar Amanda ta yi amfani da ƙarfin zuciyarta da wayonta domin ta kāre wani wanda yake buƙatar taimako. Saʼad da Allah ya ba ka dama ka yi wa wani da yake cikin wahala alheri, kai ma za ka iya zama jarumi, mai taimako.</p> <p>Ya Allah ƙaunatacce, ka sa in zama jarumi kuma mai kirki kamar mamar Amanda. Ka taimake ni in kula da duk wanda yake buƙatar aboki mai aminci da tausayi. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Me iyalin Amanda suka yi domin su taimaki mutanen da suka gudu daga bauta?",
+    "answer": "Gidansu ya zama wurin ɓuya na asiri. Samuel Berry yakan taimaki mutanen da suka gaji, suke kuma cikin tsoro, su ci gaba da tafiya zuwa ʼyanci, sau da yawa cikin duhun dare. Aiki ne mai haɗari, domin mugayen mutane suna sa ido a kan gidan ƙwarai."
+   },
+   {
+    "question": "Saʼad da mutane huɗu suka zo a kan dawakai, ta yaya mamar Amanda ta kiyaye mutumin da aka ɓoye?",
+    "answer": "Ta ɓoye shi a cikin gado ƙarƙashin katifa, saʼan nan ta kwantar da ɗanta ɗan shekara biyu, wanda yake barci, a samansa. Mutanen suka bincika koʼina a cikin gidan, har suka leƙa gadon, amma ba su taɓa samun sa ba."
+   },
+   {
+    "question": "Za ka iya tuna wani wanda wataƙila yana buƙatar aboki mai kirki kuma jarumi? Ta yaya za ka taimake shi?",
+    "answer": "Abin da babin yake nufi: mamar Amanda ta yi amfani da ƙarfin zuciyarta da wayonta domin ta kāre wanda yake cikin buƙata. Saʼad da Allah ya ba mu dama mu yi wa wani da yake cikin wahala alheri, mu ma za mu iya zama jarumai, masu taimako."
+   }
+  ],
+  "word_count": 311
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "ha"
+  ],
+  "order": 4,
+  "title": "Koyon Karatu a Bakin Taga",
+  "body_html": "<blockquote><p><em>“Ga inda hikima take farawa: ka nemi hikima.”</em> — Karin Magana 4:7</p></blockquote> <p>Amanda tana marmarin zuwa makaranta ƙwarai. Amma a lokacin da take yarinya, da ƙyar ake barin Baƙaƙen yara su yi karatu. Makaranta mafi kusa tana da nisa, kuma ko a can ma ana sa ta ta jira a baya har sai an koya wa sauran yara duka tukuna. A dukan rayuwarta, Amanda ta je makaranta wajen wata uku kawai.</p> <p>Wata safiya a lokacin sanyi mai tsanani, ta roƙa a bar ta ta yi tafiyar mil biyu da rabi zuwa makarantar duk da haka. Dusar ƙanƙara tana da zurfi, sanyi kuwa ya kama ta har ba ta iya ko magana ba saʼad da ta kai ƙofar daga ƙarshe. Sai da wani yaro ya buɗe mata ƙofar, saʼan nan wasu hannaye masu kirki suka ji mata ɗumi a ciki.</p> <p>Amma Amanda ba ta yarda ta daina koyo ba. Mahaifinta yakan kawo jaridu gida, sai ta sami wata dabara mai kyau. Ta yanke manyan haruffa da almakashi. Saʼan nan ta jera su a bakin taga, ta roƙi mamarta ta taimake ta ta haɗa haruffan su zama kalmomi.</p> <p>Zuciyarta ta yi tsalle da murna a ranar da ta karanta jimlarta ta farko: “Gidan, itacen, karen, saniyar.” Ta yi alfahari ƙwarai! Ta tara sauran yara kewaye da ita domin ta nuna musu yadda take iya karatu.</p> <p>Amanda tana son ta koya, kuma ta yi aiki tuƙuru, ko saʼad da abin yake da wuya. Koyo kyauta ce daga Allah. Saʼad da wani abu ya yi maka wuya, ka ci gaba da ƙoƙari — zuciya mai haƙuri za ta iya yin abubuwa masu ban mamaki.</p> <p>Ya Allah ƙaunatacce, na gode maka saboda tunanina da kuma abubuwa masu kyau da nake samun damar koya. Ka taimake ni kada in karaya saʼad da koyo ya yi mini wuya. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Me ya faru da Amanda saʼad da ta yi tafiya zuwa makaranta a wannan safiya mai tsananin sanyi?",
+    "answer": "Sanyi ya kama ta ƙwarai a cikin dusar ƙanƙara mai zurfi, har ba ta iya magana ba saʼad da ta kai ƙofar makarantar. Wani yaro ya buɗe mata ƙofar, saʼan nan wasu hannaye masu kirki suka ji mata ɗumi a ciki har ta farfaɗo."
+   },
+   {
+    "question": "Ta yaya Amanda ta yi amfani da jaridun mahaifinta domin ta koyi karatu?",
+    "answer": "Ta yanke manyan haruffa daga cikin jaridun da almakashi, ta jera su a bakin taga, saʼan nan ta roƙi mamarta ta taimake ta ta haɗa su su zama kalmomi. Haka kuma ta yi ta koyo har ta iya karanta jimlarta ta farko."
+   },
+   {
+    "question": "Wane abu ne yake da wuya gare ka ka koya a yanzu? Me zai taimake ka ka ci gaba da ƙoƙari?",
+    "answer": "Abin da babin yake nufi: koyo kyauta ce daga Allah, kuma saʼad da wani abu ya yi maka wuya, ka ci gaba da ƙoƙari — zuciya mai haƙuri za ta iya yin abubuwa masu ban mamaki. Amanda ba ta karaya ba, kai ma kada ka karaya."
+   }
+  ],
+  "word_count": 302
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "ha"
+  ],
+  "order": 5,
+  "title": "Adduʼa a cikin Rumbun Ƙasa",
+  "body_html": "<blockquote><p><em>“… ba kuwa zan taɓa korar duk wanda ya zo wurina ba.”</em> — Yohanna 6:37</p></blockquote> <p>Saʼad da Amanda ta girma, abin da ta fi so fiye da kome shi ne ta zama ta Allah. Amma tana da taurin kai da girman kai, kuma na dogon lokaci tana so a cece ta ta hanyarta, a hankali, ba tare da wata hayaniya ba.</p> <p>Ta yi ta yin adduʼa. A cikin zuciyarta tana jin ba ta isa ba, wata murya kuma tana ta raɗa mata, “Allah ba zai ji ki ba.” Iyakar ƙoƙarin da take yi, iyakar nisan da Allah yake ganin kamar ya yi.</p> <p>Daga ƙarshe, wata yamma saʼad da take aiki a gidan wasu iyalin Quaker masu kirki, Amanda ta yanke shawara. Ta shirya teburin abinci, ta ɗora butar shayi a wuta, ta sauka cikin rumbun ƙasa domin ta yi adduʼa. Ta ce, “Dole ne in sami ceto a wannan yamma, ko kuwa in ci gaba da adduʼa har sai na same shi.”</p> <p>Ta zubo wa Allah dukan abin da ke cikin zuciyarta. Saʼan nan ta yi adduʼa da kalmomi mafi sauƙi duka: “Ya Ubangiji, idan za ka taimake ni, zan gaskata ka.” Kuma a daidai lokacin da ta ce za ta dogara gare shi — sai ta dogara gare shi.</p> <p>Farin ciki ya cika ranta kamar hasken rana. Nauyin nan mai nauyi ya gushe. Ta dubi hannayenta, ta ji ta zama sabuwa dukan jikinta. Ta ruga ta haura matakalar rumbun, daga baya kuma ta kalli kanta a babban madubi, tana da tabbaci cewa ko fuskarta ma dole ta canja.</p> <p>Amanda ta zaci sai ta mai da kanta nagari sosai domin Allah. Amma Yesu yana marabtar duk wanda ya zo wurinsa kawai ya dogara gare shi. Ba sai ka zama nagari sosai tukuna ba. Abin da kawai za ka yi shi ne ka zo.</p> <p>Ya Yesu ƙaunatacce, na gode maka da ba ka taɓa korar kowa ba. Ga ni nan — na zo wurinka, na kuma dogara gare ka. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Ina Amanda ta je ta yi adduʼa a yammar da ta yanke shawara?",
+    "answer": "Ta shirya teburin abinci, ta ɗora butar shayi a wuta, saʼan nan ta sauka cikin rumbun ƙasa domin ta yi adduʼa. Ta ce dole ne ta sami ceto a wannan yamma, ko kuma za ta ci gaba da yin adduʼa har sai ta same shi."
+   },
+   {
+    "question": "Waɗanne kalmomi masu sauƙi ne Amanda ta yi adduʼa da su, kuma me ya faru saʼad da ta yi haka?",
+    "answer": "Ta yi adduʼa ta ce, “Ya Ubangiji, idan za ka taimake ni, zan gaskata ka.” A daidai lokacin da ta dogara gare shi, farin ciki ya cika ranta kamar hasken rana, nauyin da take ɗauke da shi kuma ya gushe gaba ɗaya."
+   },
+   {
+    "question": "Kana tsammani sai ka zama nagari sosai tukuna kafin ka iya zuwa wurin Yesu? Don me ka ce haka?",
+    "answer": "Abin da babin yake nufi: Yesu yana marabtar duk wanda ya zo wurinsa kawai ya dogara gare shi. Ba sai ka zama nagari sosai tukuna ba — abin da kawai ake buƙata shi ne ka zo. Amanda ta zaci sai ta gyara kanta, amma Yesu ya karɓe ta kamar yadda take."
+   }
+  ],
+  "word_count": 329
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "ha"
+  ],
+  "order": 6,
+  "title": "Kuɗin da Ke Ƙasan Ɗakin Girki",
+  "body_html": "<blockquote><p><em>“Wanda ya yi aminci a ƙaramin alʼamari zai yi aminci a manyan alʼamura.”</em> — Luka 16:10</p></blockquote> <p>Amanda tana da wata ƙanwa mai suna Frances, kuma Amanda tana ƙaunarta ƙwarai. Domin a ʼyantar da ita, sai Amanda ta biya kuɗi masu yawan gaske — fiye da abin da take da shi. Saboda haka ta ranci dala hamsin, yanzu kuwa tana bin wannan bashi. Ya dame ta dare da rana.</p> <p>Wata yamma wani mutum mai kirki, mai arziki, mai suna Malam Robert, ya ziyarci iyalin. Bayan cin abincin dare ya yi wasa a ɗakin girki, kuma ba tare da ya sani ba, ya yar da wata ʼyar takarda naɗaɗɗiya a ƙasa. Ba ta yi kama da wani abu na musamman ba.</p> <p>Daga baya, saʼad da Amanda ta sunkuya ta ɗauke ta, idanunta suka buɗe sosai. Kuɗi ne — dala ɗari uku! Kuma babu kowa a cikin ɗakin sai ita.</p> <p>Wani tunani na makirci ya shigo mata: “Ki riƙe su. Yanzu za ki iya biyan bashinki, kuma babu wanda zai taɓa sani.” Amma Amanda ta mayar da amsa nan take, “Aʼa. Ba na so in jawo wa kaina wata matsala game da wannan kuɗi ko kaɗan.”</p> <p>Saʼad da Malam Robert ya dawo gida yana nema koʼina, Amanda ta sa hannu a aljihunta a hankali, ta miƙa masa kowace dala. Ya yi farin ciki ƙwarai, ya kuma yi godiya sosai, har ya ba ta dala hamsin a matsayin godiya — daidai kuɗin da take buƙata domin ta biya bashinta!</p> <p>Amanda ta yi abin da yake na gaskiya, ko da babu mai kallonta, kuma ko da tana buƙatar kuɗin ƙwarai. Allah ya gani, Allah kuma ya kula da ita. Saʼad da ka yi aminci a ƙananan abubuwa, za ka iya dogara gare shi ya kula da kai, kai ma.</p> <p>Ya Allah ƙaunatacce, ka taimake ni in yi gaskiya ko saʼad da yake da wuya, kuma ko saʼad da babu mai kallo. Na gode maka da kullum zan iya dogara gare ka. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Don me Amanda take bin bashin dala hamsin?",
+    "answer": "Ta ranci kuɗin ne domin ta taimaka a biya kuɗin da ake buƙata don a ʼyantar da ƙanwarta Frances. Bashin nan ya dame ta ƙwarai dare da rana, domin ba ta da kuɗin da za ta biya shi, ba ta kuma san inda za ta samo su ba."
+   },
+   {
+    "question": "Me Amanda ta yi da dala ɗari uku da ta tsinta a ƙasan ɗakin girki?",
+    "answer": "Ta ƙi ta riƙe su, ta mayar wa Malam Robert kowace dala. Ya yi godiya ƙwarai har ya ba ta dala hamsin — daidai abin da take buƙata domin ta biya bashinta. Ta haka Allah ya biya mata buƙatarta ta hanyar gaskiya."
+   },
+   {
+    "question": "Yana da wuya a yi gaskiya saʼad da babu mai gani? Me zai taimake ka ka yi abin da yake daidai?",
+    "answer": "Abin da babin yake nufi: Amanda ta yi gaskiya ko da babu mai kallonta, kuma ko da tana buƙatar kuɗin ƙwarai. Allah ya gani, Allah kuma ya kula da ita — mu ma za mu iya dogara gare shi, mu yi gaskiya a cikin ƙananan abubuwa."
+   }
+  ],
+  "word_count": 327
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "ha"
+  ],
+  "order": 7,
+  "title": "Dogara ga Allah da Jariri",
+  "body_html": "<blockquote><p><em>“A ranar da tsoro ya kama ni, zan dogara gare ka.”</em> — Zabura 56:3</p></blockquote> <p>Wata safiyar Lahadi, Amanda tana so ƙwarai ta je ta saurari wani mai waʼazi a can ƙarshen birni. Ta yi wa jaririnta, Will, wanka, ta kwantar da shi a hankali a cikin shimfiɗarsa. Saʼan nan ta roƙi babbar ʼyarta, Mazie, ta lura da shi. Ta ce, “Idan ya yi kuka, kada ki ɗauke shi; ki dai yi ta girgiza shi kawai.”</p> <p>Sai ta tafi coci. Amma yayin da mai waʼazin yake magana, wani irin tsoro ya rufe ta. Tana da tabbaci cewa tana jin jaririnta yana ihu can nesa. Wata murya ta raɗa, “Mazie ta yar da shi! Wani mugun abu ya faru! Ki ruga gida yanzu yanzu!”</p> <p>Zuciyar Amanda ta buga da ƙarfi. Ta kusa tashi tsaye ta ruga gida. Amma saʼan nan ta tuna — ita ce ta gaya wa wasu mutane su dogara ga Allah. Ashe ita ba za ta iya dogara gare shi ba?</p> <p>Ta ce a hankali, “Zan dogara ga Ubangiji, har ma da jaririna.” Tunanin masu ban tsoro suka sake zuwa, ta kuma sake amsawa, “Na ce zan dogara ga Ubangiji, kuma zan dogara gare shi.” Saboda haka ta zauna, ta saurara, Allah kuwa ya cika zuciyarta da salama mai ban mamaki.</p> <p>Saʼad da Amanda ta yi hanzari ta koma gida daga ƙarshe ta buɗe ƙofa, ta sami ƙaramin Will yana barci cikin natsuwa a cikin shimfiɗarsa. Bai ma farka ba ko kaɗan. Yana lafiya ƙalau.</p> <p>Wani lokaci tunaninmu yakan cika da “idan fa” masu ban tsoro. Saʼad da kake jin tsoro, za ka iya yin abin da Amanda ta yi: ka ba Allah damuwarka, ka kuma dogara gare shi. Yana ƙaunarka, kuma kullum yana kula da kai.</p> <p>Ya Allah ƙaunatacce, saʼad da nake jin tsoro, ka taimake ni in tuna cewa kana kusa. Na ba ka damuwoyina, domin na san kana kula da ni sosai. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Saʼad da Amanda take cikin coci, waɗanne tunani masu ban tsoro ne suka shigo zuciyarta?",
+    "answer": "Ta ji kamar tana da tabbaci cewa tana jin jaririnta yana ihu, wata murya kuma ta raɗa mata cewa Mazie ta yar da shi, don haka ta ruga gida nan da nan. Zuciyarta ta buga da ƙarfi, har ta kusa tashi ta gudu."
+   },
+   {
+    "question": "Me Amanda ta yanke shawarar yi maimakon ta ruga gida, kuma me ta samu daga baya?",
+    "answer": "Ta ce, “Zan dogara ga Ubangiji, har ma da jaririna,” ta kuwa zauna. Saʼad da ta isa gida, ta sami ƙaramin Will yana barci cikin natsuwa a cikin shimfiɗarsa, lafiya ƙalau. Bai ma farka ba ko sau ɗaya, Allah kuwa ya cika zuciyarta da salama."
+   },
+   {
+    "question": "Waɗanne “idan fa” ne wani lokaci suke sa ka ji tsoro? Me za ka iya yi da waɗannan damuwa?",
+    "answer": "Abin da babin yake nufi: saʼad da kake jin tsoro, ka ba Allah damuwarka, ka kuma dogara gare shi, kamar yadda Amanda ta yi. Yana ƙaunarka, kullum kuma yana kula da kai. Babu wani abin da yake faruwa da kai da ya ɓoye masa."
+   }
+  ],
+  "word_count": 317
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "ha"
+  ],
+  "order": 8,
+  "title": "Takalman da Ta Yi Adduʼa a Kansu",
+  "body_html": "<blockquote><p><em>“Duk abin da kuka roƙa saʼad da kuke adduʼa, ku gaskata cewa kun riga kun karɓa.”</em> — Markus 11:24</p></blockquote> <p>Wata rana Amanda ta ji da tabbaci cewa Allah yana so ta je ta gaya wa mutane game da Yesu a wani gari da ake kira Salem. Garin yana da nisa, kuma ba ta san ko mutum ɗaya a can ba. Amma ta dogara ga Allah, ta kuwa fara shiryawa domin ta tafi.</p> <p>Matsala guda ɗaya ce kawai. Takalmanta sun huje gaba ɗaya — akwai ramuka a ƙasansu. Idan ƙafafunta suka jiƙe a hanyar tafiya, ta san za ta kamu da rashin lafiya.</p> <p>Amanda ba ta da kuɗin sababbin takalma. Saboda haka ta yi abin da kullum take yi: ta gaya wa Allah game da shi. Ta yi adduʼa ta ce, “Ya Ubangiji, idan nufinka ne, ina roƙonka ka ba ni kuɗin takalma.” Kuma ta gaskata cewa zai ba ta.</p> <p>Bayan ʼyan kwanaki, a wani taro, wani tsoho ƙaunatacce mai suna Baba Brummell ya gaishe ta da hannu saʼad da yake yin sallama. Yayin da yake yin haka, ya sa wani abu a tafin hannunta a hankali. Amanda ta yi masa godiya, ta saka shi a aljihunta ba tare da ta duba ba.</p> <p>A wannan dare, a gefen wuta, sai ta tuna da shi. Ta fito da shi ta ƙirga — ɗaya, biyu, uku, huɗu, dala biyar! Daidai abin da zai isa a sayi sababbin takalma. Ta yi farin ciki ƙwarai har da ƙyar ta yi barci. Allah ya amsa adduʼarta.</p> <p>Allah ba ya taɓa shagala har ya kasa kula da ƙananan abubuwa a rayuwarka. Duk abin da kake buƙata da gaske, za ka iya gaya masa game da shi, ka kuma dogara gare shi ya taimake ka — ko da abu ne na yau da kullum kamar takalma guda biyu.</p> <p>Ya Allah ƙaunatacce, na gode maka da kake kula da ƙananan abubuwan da nake buƙata. Ka taimake ni in kawo maka kome, in kuma dogara gare ka domin amsar. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Don me Amanda take buƙatar sababbin takalma kafin ta tafi Salem?",
+    "answer": "Takalmanta sun huje har ƙasansu yana da ramuka, kuma ta san cewa idan ƙafafunta suka jiƙe a hanyar tafiya, za ta kamu da rashin lafiya. Ba ta da kuɗin sayen sababbi, saboda haka ta gaya wa Allah game da su."
+   },
+   {
+    "question": "Ta yaya Allah ya amsa adduʼar Amanda domin takalma?",
+    "answer": "A wani taro, Baba Brummell ya sa wani abu a tafin hannunta a hankali saʼad da yake yi mata sallama. A wannan dare ta ƙirga shi: dala biyar, daidai abin da zai isa a sayi sababbin takalma. Ta yi farin ciki har ba ta iya barci sosai ba."
+   },
+   {
+    "question": "Akwai wani ƙaramin abu da kake buƙata? Kana tsammani Allah yana kula da shi?",
+    "answer": "Abin da babin yake nufi: Allah ba ya taɓa shagala har ya kasa kula da ƙananan abubuwa. Duk abin da muke buƙata da gaske, za mu iya gaya masa game da shi, mu kuma dogara gare shi ya taimaka — ko da takalma guda biyu ne kawai."
+   }
+  ],
+  "word_count": 330
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "ha"
+  ],
+  "order": 9,
+  "title": "Tsoron Ruwa Mai Zurfi",
+  "body_html": "<blockquote><p><em>“Saʼad da kake bi ta cikin ruwaye, zan kasance tare da kai.”</em> — Ishaya 43:2</p></blockquote> <p>A wannan lokaci, kowa ya san Amanda a matsayin macen da take gaya wa wasu su dogara ga Allah, ko me zai faru. Saʼan nan, wata rana, wasu abokai suka ce, “Amanda, mun gaskata Allah yana so ki hau jirgin ruwa ki haye babban teku zuwa Ingila, domin ki gaya wa mutane game da Yesu a can.”</p> <p>Amma akwai wani asiri a cikin zuciyar Amanda. Tana tsoron babban teku mai zurfi da faɗi. Ta yi ta ba da hujjoji. Har ma ta rubuta wasiƙa cewa ba za ta tafi ba.</p> <p>A wannan yamma wani baƙin ciki mai nauyi ya sauko mata, ba ta kuwa gane dalilinsa ba. Ta durƙusa ta ce, “Ya Ubangiji, ba zan yi barci ba sai na san abin da yake damuna.”</p> <p>Kuma a hankali, Allah ya nuna mata gaskiya. Sai ka ce wata murya ta ce, “Kina yawo kina gaya wa wasu mutane su dogara ga Ubangiji cikin duhu. Amma kina gaya musu su yi abin da ke kanki ba za ki yi ba. Kina tsoron ki dogara gare ni ki haye teku.”</p> <p>Amanda ta ji kunya. Ta ce, “Ya Ubangiji, haka ne gaskiya. Ka gafarta mini, ka ba ni wata dama, zan kuwa tafi.” Kuma ta tafi — ta hau jirgin ruwa ta haye teku har zuwa Ingila, Allah kuwa yana tare da ita dukan hanya.</p> <p>Yana da sauƙi ka gaya wa wasu su yi ƙarfin hali. Amma ya fi wuya kai kanka ka yi ƙarfin hali! Saʼad da Allah ya ce ka dogara gare shi a kan wani abu mai ban tsoro, ka tuna cewa shi kansa yana bi ta cikin ruwa mai zurfin nan tare da kai.</p> <p>Ya Allah ƙaunatacce, saʼad da nake tsoron wani babban abu, ka taimake ni in dogara gare ka da kaina. Na gode maka da kullum kana nan kusa da ni. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Saʼad da abokan Amanda suka ce Allah yana so ta tafi Ingila, mene ne tsoronta na asiri?",
+    "answer": "Tana tsoron babban teku mai zurfi da faɗi. Ta yi ta ba da hujjoji iri-iri don kada ta tafi, har ma ta rubuta wasiƙa cewa ba za ta tafi ba. Amma a wannan yamma wani baƙin ciki mai nauyi ya sauko mata, ba ta kuwa san dalilinsa ba."
+   },
+   {
+    "question": "Me Allah ya nuna wa Amanda a hankali saʼad da ta durƙusa ta yi adduʼa a wannan dare?",
+    "answer": "Ya nuna mata cewa tana gaya wa wasu mutane su dogara ga Ubangiji cikin duhu, amma ita kanta ba ta yarda ta yi haka ba — tana tsoron ta dogara gare shi ta haye teku. Sai ta roƙi gafara, ta kuma yarda ta tafi."
+   },
+   {
+    "question": "Ka taɓa gaya wa wani ya yi ƙarfin hali game da abin da kai ma yake ba ka tsoro? Me zai taimake ka ka yi ƙarfin hali?",
+    "answer": "Abin da babin yake nufi: ya fi sauƙi a gaya wa wasu su yi ƙarfin hali fiye da kai kanka ka yi ƙarfin hali. Saʼad da Allah ya ce ka dogara gare shi a kan wani abu mai ban tsoro, shi kansa yana bi ta cikin ruwa mai zurfin nan tare da kai."
+   }
+  ],
+  "word_count": 319
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "ha"
+  ],
+  "order": 10,
+  "title": "Akwatin da Aka Sace",
+  "body_html": "<blockquote><p><em>“Haƙuri ya fi ƙarfin jarumi, kamun kai kuma ya fi cin birni da yaƙi.”</em> — Karin Magana 16:32</p></blockquote> <p>Allah ya bi da Amanda a wata doguwar tafiya — a wannan karo ta jirgin ruwa har zuwa Afirka. An shirya tufafinta da kayanta da kyau a cikin akwatinta a can ƙasan jirgin.</p> <p>Amma yayin da ake loda jirgin, wasu mutane suka karya makullin akwatinta suka saci kayanta da yawa — har ma da takalmanta. Saʼad da Amanda ta gane, ta yi baƙin ciki ƙwarai da rasa su. Wasu daga cikin kayan nan ba ta taɓa samun su ba ko kaɗan.</p> <p>To, kowa yana tsammani za ta yi ihu, ta buga ƙafa, ta hasala. Har kyaftin ɗin jirgin ya yi ta kallonta da mamaki, ya ce, “Malama Smith, ban gane yadda kike iya kame fushinki ba!”</p> <p>Amanda ta yi murmushi ta amsa, “Kyaftin, na yi baƙin cikin rasa kayana. Amma idan hasala da fushi za su dawo mini da su, to, da lallai ka gan ni ina ta hayaniya! Da yake ba za su dawo da su ba, don me zan yi haka?” Allah kuwa ya kiyaye zuciyarta cikin shiru da natsuwa.</p> <p>Saʼad da aka saci wani abu, ko aka karya shi, ko aka yi rashin adalci, yana da sauƙi a fashe da fushi. Amma fushi ba ya gyara abubuwa — sai dai ya ƙara sa mu ji mafi muni. Allah zai iya taimaka maka ka kasance cikin natsuwa da tawaliʼu, ko da wani abu ya lalace. Wannan shi ne ainihin ƙarfi.</p> <p>Ya Allah ƙaunatacce, saʼad da abubuwa suka lalace nake kuma jin fushi, ka taimake ni in natsu kamar Amanda. Ka mallaki zuciyata da salamarka. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Me ya faru da akwatin Amanda a cikin jirgin ruwan da ya nufi Afirka?",
+    "answer": "Wasu mutane suka karya makullin akwatinta, suka saci kayanta da yawa, har ma da takalmanta. Wasu daga cikin kayan nan ba ta taɓa samun su ba. Ta yi baƙin cikin rasa su, amma ba ta yi fushi ko hayaniya ba."
+   },
+   {
+    "question": "Don me Amanda ta gaya wa kyaftin ɗin jirgin cewa ba za ta yi fushi ba?",
+    "answer": "Ta ce idan fushi zai dawo mata da kayanta, da ya ga tana ta hayaniya lallai! Amma da yake fushi ba zai dawo da su ba, to, don me za ta yi fushi? Allah kuwa ya kiyaye zuciyarta cikin natsuwa da salama."
+   },
+   {
+    "question": "Me kake jin kamar ka yi saʼad da aka karya ko aka ɗauke wani abu naka? Me za ka iya yi maimakon haka?",
+    "answer": "Abin da babin yake nufi: fushi ba ya gyara abubuwa, sai dai ya ƙara sa mu ji mafi muni. Allah zai iya taimaka mana mu kasance cikin natsuwa da tawaliʼu saʼad da abubuwa suka lalace — wannan shi ne ainihin ƙarfi."
+   }
+  ],
+  "word_count": 275
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "ha"
+  ],
+  "order": 11,
+  "title": "Amalanken da Ya Ƙi Tafiya",
+  "body_html": "<blockquote><p><em>“Gama zai ba malaʼikunsa umarni game da kai, su tsare ka duk inda ka tafi.”</em> — Zabura 91:11</p></blockquote> <p>Amanda ta ƙara yin tafiya mai nisa, har zuwa ƙasar Indiya da take can nesa, domin ta gaya wa mutane game da Yesu. Wata rana da dare ita da abokiyarta Miss Frow suna tafiya a kan wata hanyar ƙauye mai kwazazzabai, a cikin amalanken da manyan shanu masu tafiyar hawainiya da ake kira bijimai suke ja.</p> <p>Duhu ya yi baƙi ƙirin. Babu fitilun titi, babu kuma wata da zai taimake su su ga hanyar gaba.</p> <p>Farat ɗaya, bijiman suka tsaya. Sun ƙi su ƙara ko taki ɗaya. Mai tuƙa su ya ce su ci gaba, amma dabbobin suka ƙi. Amanda da abokiyarta suka fara jin haushi. Suna tambayar kansu, “Don me wannan amalanke ya ƙi motsawa?”</p> <p>Daga ƙarshe suka sauka domin su gani da kansu. Suka yi ʼyan takawa kaɗan gaba cikin duhun — zukatansu kuwa suka kusa tsayawa. A daidai gabansu akwai wani rami mai zurfi, mai haɗari, wanda ya ratsa dukan hanyar! Da bijiman sun ci gaba da tafiya, da amalanken ya faɗa ciki, wataƙila kuma kowa ya ji mummunan rauni.</p> <p>Sun yabi Allah ƙwarai a lokacin! Waɗannan dabbobi masu taurin kai ba taurin kai suke yi ba ko kaɗan. Allah ne ya yi amfani da su ya tsayar da amalanken, domin ya kiyaye matafiyansa daga haɗarin da ba su iya gani ba.</p> <p>Wani lokaci Allah yakan kāre ka ta hanyoyin da ba ka lura da su ba, wani lokaci kuma “aʼa” ko jinkiri, ainihi shi ne yake kiyaye ka lafiya. Za ka iya dogara cewa yana lura da kowace hanyarka.</p> <p>Ya Allah ƙaunatacce, na gode maka da kake lura da ni, ko saʼad da ba na iya ganin haɗarin. Ka taimake ni in dogara cewa kullum kana kiyaye ni lafiya. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Me bijimai suka yi a kan hanya mai duhu a Indiya?",
+    "answer": "Farat ɗaya suka tsaya cik, suka ƙi ko da taki ɗaya gaba, ko da yake mai tuƙa su ya ce su ci gaba a wannan dare. Amanda da abokiyarta suka ji haushi, suna mamakin dalilin da ya sa amalanken ya ƙi motsawa."
+   },
+   {
+    "question": "Me Amanda da Miss Frow suka samu saʼad da suka yi tafiya gaba cikin duhu?",
+    "answer": "Sun sami wani rami mai zurfi, mai haɗari, wanda ya ratsa dukan hanyar. Da bijiman sun ci gaba da tafiya, da amalanken ya faɗa ciki, wataƙila kuma kowa ya ji mummunan rauni. Sai suka yabi Allah saboda ya kiyaye su."
+   },
+   {
+    "question": "Za ka iya tuna wani lokaci da jira, ko jin “aʼa,” ya zama alheri a gare ka?",
+    "answer": "Abin da babin yake nufi: wani lokaci Allah yakan kāre mu ta hanyoyin da ba mu lura da su ba, kuma “aʼa” ko jinkiri zai iya zama shi ne yake kiyaye mu lafiya. Yana lura da dukan hanyoyinmu, ko da ba ma ganin haɗarin."
+   }
+  ],
+  "word_count": 302
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "ha"
+  ],
+  "order": 12,
+  "title": "Yaron da Ke Bakin Ƙofa",
+  "body_html": "<blockquote><p><em>“Duk kuma wanda ya marabci yaro kamar wannan saboda ni, ni ne ya marabta.”</em> — Matiyu 18:5</p></blockquote> <p>Saʼad da Amanda take zaune a Afirka, wasu ƙananan yara maza biyu sukan zo su ziyarce ta. Ɗaya daga cikinsu sunansa Bob. Fatarsa tana da laushi, baƙa ce, kuma yana da murmushi mafi haske. Amanda takan ajiye wa yaran ʼyan guntun abinci, kullum kuwa sukan yi farin ciki ƙwarai. Ta zo tana ƙaunarsu sosai.</p> <p>Wata rana mahaifin Bob, Jack, ya zo wurin Amanda. Ya gaya mata, cikin baƙin ciki, cewa shi kansa bai taɓa koyon wani abu game da Allah ba. Ya ce, “Ba na so ɗana ƙarami ya girma bai san Allah ba, kamar yadda ni na girma. Don Allah, za ki karɓe shi ki koya masa?”</p> <p>Amanda tana so ta taimaka. Amma sau da yawa ba ta da ƙarfi, zazzaɓi yakan kama ta, kuɗinta kuma kaɗan ne ƙwarai. Tana tambayar kanta, “Ta yaya zan iya kula da yaro?” Saboda haka ta kai tambayar gaban Allah cikin adduʼa.</p> <p>Allah kuwa ya amsa a zuciyarta a hankali: “Ke ki yi abin da za ki iya, kuma inda kika tsaya, Allah zai tayar da wani dabam ya yi saura.”</p> <p>Amanda ta ce, “Wannan daidai ne. Zan dogara ga Ubangiji, in karɓi yaron, in kuma yi iyakar ƙoƙarina.” Ta haka ƙaramin Bob ya zama ɗanta na kanta, tana rene shi tana kuma ƙaunarsa.</p> <p>Allah ba ya ce ka yi kome kai kaɗai ba. Abin da kawai yake so shi ne ka yi abin da za ka iya, saʼan nan ka dogara gare shi domin sauran. Saʼad da ka marabci wani yaro ka taimake shi, Yesu ya ce kamar ka marabce shi ne kansa.</p> <p>Ya Allah ƙaunatacce, ka taimake ni in yi alherin da zan iya, in kuma dogara gare ka a kan abin da ban iya ba. Na gode maka da kake ƙaunar yara ƙwarai. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Me mahaifin Bob, Jack, ya roƙi Amanda ta yi?",
+    "answer": "Shi kansa bai taɓa koyon wani abu game da Allah ba, kuma ba ya so Bob ya girma haka nan. Saboda haka ya roƙi Amanda ta karɓi ɗansa ƙarami ta koya masa game da Allah, domin yaron ya san shi tun yana ƙarami."
+   },
+   {
+    "question": "Don me Amanda ba ta da tabbaci da farko, kuma me Allah ya gaya mata?",
+    "answer": "Sau da yawa tana rashin lafiya, kuma kuɗinta kaɗan ne. Allah ya amsa mata ya ce, “Ke ki yi abin da za ki iya, kuma inda kika tsaya, Allah zai tayar da wani dabam ya yi saura.” Sai ta dogara gare shi ta karɓi yaron."
+   },
+   {
+    "question": "Wane abu mai kyau guda ɗaya za ka iya yi domin ka taimaki wani a wannan mako, ko da ƙarami ne?",
+    "answer": "Abin da babin yake nufi: Allah ba ya ce mu yi kome da kanmu ba — sai dai mu yi abin da za mu iya, mu kuma dogara gare shi domin sauran. Marabtar yaro tamkar marabtar Yesu ne kansa, in ji shi."
+   }
+  ],
+  "word_count": 311
+ }
+}
+]
