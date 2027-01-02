@@ -702,7 +702,7 @@
 											<li class="border-t border-border py-2 first:border-t-0">
 												<div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
 													<span class="min-w-0 truncate text-body text-text">{q.query}</span>
-													<span class="flex shrink-0 flex-wrap items-baseline gap-2">
+													<span class="flex flex-wrap items-baseline gap-2">
 														<span class="text-small tabular-nums text-muted">{fmt(q.count)}×</span>
 														{#if !gap?.data}
 															<!-- Gone once answered: the answer replaces the question. -->

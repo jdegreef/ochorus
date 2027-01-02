@@ -11,14 +11,15 @@
 		getAdminStats,
 		getAdminTrends,
 		getAdminAttention,
-		getAdminTranslationJobs,
+		getJobsBoard,
 		countJobsByLanguageType,
-		type AttentionQueue,
 		type TranslationJobType
 	} from '#lib/library-admin.ts';
 	import { localeName } from '#lib/lang.svelte.ts';
 	import AddLanguageForm from '#lib/components/AddLanguageForm.svelte';
-	import DashboardTrends from '#lib/components/admin/DashboardTrends.svelte';
+	import { jobTiles, todoItems, type TodoItem } from '#lib/adminDashboard.ts';
+	import DashboardPulse from '#lib/components/admin/DashboardPulse.svelte';
+	import LevelProgress from '#lib/components/admin/LevelProgress.svelte';
 	import StartHere from '#lib/components/admin/StartHere.svelte';
 
 	let exporting = $state<'csv' | 'json' | null>(null);
@@ -58,7 +59,7 @@
 		undefined,
 		(r) => (loadedAt = r.computed_at ? new Date(r.computed_at) : new Date())
 	);
-	// How things are moving (pulse, Level 1 progress, review backlog): its own
+	// How things are moving (pulse, level progress): its own
 	// resource, so the time-based figures never wait on (or block) the stats.
 	const trendsRes = adminResource(
 		() => getAdminTrends(fresh),
@@ -81,71 +82,40 @@
 	const attentionRes = adminResource(getAdminAttention, 'Something went wrong loading attention.');
 	const att = $derived(attentionRes.data);
 
-	// The translation queue is GitHub issues, reached over a slow paginated API
-	// that can be unconfigured or unreachable. Kept as its own best-effort
-	// resource so it NEVER blocks the (DB-fast) By-language table: the counts
-	// paint immediately and the "+N queued" overlay (countJobsByLanguageType,
-	// unit-tested) fills in when jobs arrive — or stays silent if it can't.
+	// The job queue is GitHub issues, reached over a slow paginated API that can
+	// be unconfigured or unreachable. Kept as its own best-effort resource so it
+	// NEVER blocks the (DB-fast) By-language table: the counts paint immediately
+	// and the "+N queued" overlay (countJobsByLanguageType, unit-tested) fills in
+	// when jobs arrive — or stays silent if it can't.
 	const jobsRes = adminResource(
-		() => getAdminTranslationJobs(fresh),
+		() => getJobsBoard(fresh),
 		'Something went wrong loading the queue.'
 	);
-	const queued = $derived(countJobsByLanguageType(jobsRes.data?.jobs ?? []));
+	const board = $derived(jobsRes.data);
+	// A job already shipped (`done`, its issue left open) is not still to come.
+	const queued = $derived(
+		countJobsByLanguageType(
+			(board?.jobs ?? [])
+				.filter((j) => j.kind === 'translation' && j.status !== 'done')
+				.map((j) => ({ language: j.language, type: j.type as TranslationJobType }))
+		)
+	);
 
-	type HubTier = 'critical' | 'backlog' | 'demand';
-	interface HubRow { tier: HubTier; value: string; big: boolean; label: string; why: string; href: string; }
-	const dotClass: Record<HubTier, string> = {
+	const dotClass: Record<TodoItem['tone'], string> = {
 		critical: 'bg-danger',
-		backlog: 'bg-warning',
+		waiting: 'bg-warning',
 		demand: 'bg-accent'
 	};
-
-	// Actionable rows, in reader-impact order: integrity defects → the review
-	// backlog → unmet demand. Only rows with a real filtered destination are
-	// clickable rows; count-only signals with no page yet go in the "also" line.
-	const hubRows = $derived.by<HubRow[]>(() => {
-		if (!att) return [];
-		const rows: HubRow[] = [];
-		if (att.empty_chapters)
-			rows.push({ tier: 'critical', value: fmt(att.empty_chapters), big: true, label: 'Empty chapters', why: 'Published chapters with no body text.', href: '/content/audit' });
-		if (att.empty_books)
-			rows.push({ tier: 'critical', value: fmt(att.empty_books), big: true, label: 'Books with no chapters', why: 'A published book that opens to nothing.', href: '/content/audit' });
-		if (att.searches.zero_30d)
-			rows.push({ tier: 'demand', value: fmt(att.searches.zero_30d), big: true, label: 'Searches that found nothing · 30d', why: `Readers asked; the library had no answer — ${Math.round(att.searches.zero_rate * 100)}% of searches.`, href: '/crm/search' });
-		for (const l of att.languages_missing_books)
-			rows.push({ tier: 'demand', value: l.name, big: false, label: `${l.name} live with 0 books`, why: `${fmt(l.sermons)} sermon${l.sermons === 1 ? '' : 's'}, but nothing for a book reader to open.`, href: `/languages/${l.code}` });
-		return rows;
-	});
-	// Each queue, with how long its oldest item has waited: a count alone hides
-	// the item that has sat for a month. Tone comes from the server's cut-offs.
-	const queueTone: Record<AttentionQueue['tone'], string> = {
-		fresh: 'text-muted',
-		aging: 'text-warning',
-		stale: 'text-danger'
-	};
-	const queueAge = (q: AttentionQueue) =>
-		q.oldest_at === null
-			? ''
-			: q.oldest_days < 1
-				? 'oldest from today'
-				: `oldest waiting ${q.oldest_days} day${q.oldest_days === 1 ? '' : 's'}`;
-	const stripQueues = $derived(att?.queues ?? []);
+	const todos = $derived(att ? todoItems(att, board) : []);
 	const scopeLabel = $derived(
 		att?.scope ? `In your languages: ${att.scope.map((c) => localeName(c)).join(', ') || 'none'}` : ''
 	);
-
 	// Integrity is "clean" when neither structural count is set — shown as
 	// reassurance rather than an empty gap.
 	const integrityClean = $derived(!!att && att.empty_chapters === 0 && att.empty_books === 0);
-	// Real signals that have no dedicated page to open yet — surfaced as counts.
-	const alsoCounts = $derived.by<string[]>(() => {
-		if (!att) return [];
-		const a: string[] = [];
-		if (att.unpublished_books) a.push(`${fmt(att.unpublished_books)} unpublished book${att.unpublished_books === 1 ? '' : 's'}`);
-		if (att.unpublished_sermons) a.push(`${fmt(att.unpublished_sermons)} unpublished sermon${att.unpublished_sermons === 1 ? '' : 's'}`);
-		if (att.authors_without_bio) a.push(`${fmt(att.authors_without_bio)} author${att.authors_without_bio === 1 ? '' : 's'} without a bio`);
-		return a;
-	});
+
+	// The newest books readers can open; a draft hasn't shipped.
+	const shipped = $derived((stats?.recent_books ?? []).filter((b) => b.is_published));
 
 	const nf = new Intl.NumberFormat('en');
 	const fmt = (n: number | null | undefined) => nf.format(n ?? 0);
@@ -190,19 +160,6 @@
 				]
 			: []
 	);
-
-	// Content-health chips — only those with a non-zero count are shown.
-	const flags = $derived(
-		stats
-			? [
-					{ label: 'unpublished books', n: stats.attention.unpublished_books, href: '/content/unpublished' },
-					{ label: 'unpublished sermons', n: stats.attention.unpublished_sermons, href: '/content/unpublished' },
-					{ label: 'authors without a bio', n: stats.attention.authors_without_bio, href: '/content/authors-without-bio' },
-					// The audit lists the empty chapters themselves (integrity check).
-					{ label: 'empty chapters', n: stats.attention.empty_chapters, href: '/content/audit' }
-				].filter((f) => f.n > 0)
-			: []
-	);
 </script>
 
 <svelte:head><title>{auth.adminLabel} — Ochorus</title><meta name="robots" content="noindex" /></svelte:head>
@@ -211,8 +168,8 @@
 	<header class="mb-10 flex flex-wrap items-end justify-between gap-4">
 		<div>
 			<p class="eyebrow mb-2 text-accent">{auth.adminLabel}</p>
-			<h1 class="text-display">Content dashboard</h1>
-			<p class="mt-2 text-body text-muted">A snapshot of the library — quantities, languages and health.</p>
+			<h1 class="text-display">Dashboard</h1>
+			<p class="mt-2 text-body text-muted">Who is reading, what needs you, what is in progress and what shipped.</p>
 		</div>
 		{#if stats}
 			<div class="flex flex-wrap items-center gap-2">
@@ -237,75 +194,95 @@
 	<!-- A new admin's first steps (nothing for a super admin, or once done). -->
 	<StartHere />
 
-	<!-- Needs attention hub: what to act on, aggregated across the admin. Its own
-	     resource, so it paints before the heavier stats call and never blocks it. -->
-	{#if att && (hubRows.length || alsoCounts.length || integrityClean || stripQueues.length)}
-		<section class="mb-8 overflow-hidden rounded-card border border-border bg-surface">
-			<div class="flex flex-wrap items-baseline justify-between gap-3 border-b border-border px-5 py-3">
-				<div class="flex items-baseline gap-2">
-					<h2 class="text-h3">Needs attention</h2>
-					{#if hubRows.length}<span class="text-small text-muted">{hubRows.length} to act on</span>{/if}
-				</div>
-				<span class="text-small text-muted">{scopeLabel || 'Ranked by reader impact'}</span>
+	<!-- Who is reading. -->
+	{#if trendsRes.data}
+		<section class="mb-10" aria-labelledby="reading-h">
+			<div class="mb-3 flex flex-wrap items-baseline justify-between gap-2">
+				<h2 id="reading-h" class="text-h2">Who is reading</h2>
+				<a href="/crm/engagement" class="text-small font-semibold text-accent hover:underline">Engagement →</a>
 			</div>
-
-			{#if stripQueues.length}
-				<ul class="flex flex-wrap gap-x-6 gap-y-1 border-b border-border px-5 py-2.5 text-small" aria-label="Work queues">
-					{#each stripQueues as q (q.key)}
-						<li>
-							<a href={q.href} class="font-semibold text-text hover:text-accent">{fmt(q.count)} {q.label.toLowerCase()}</a>
-							{#if queueAge(q)}<span class="{queueTone[q.tone]}"> · {queueAge(q)}</span>{:else if q.tone === 'stale'}<span class="text-danger"> · needs a look</span>{/if}
-						</li>
-					{/each}
-				</ul>
-			{/if}
-
-			{#if integrityClean}
-				<p class="flex items-center gap-2 border-b border-border px-5 py-2 text-small text-muted">
-					<span class="text-accent">✓</span> Data integrity is clean — no empty chapters or bookless books.
-				</p>
-			{/if}
-
-			{#each hubRows as r (r.label)}
-				<a
-					href={r.href}
-					class="flex items-center gap-3 border-b border-border px-5 py-3 last:border-0 hover:bg-surface-2 hover:no-underline"
-				>
-					<span class="h-2 w-2 shrink-0 rounded-full {dotClass[r.tier]}"></span>
-					<span class="min-w-16 shrink-0 whitespace-nowrap text-right font-semibold tabular-nums text-text {r.big ? 'stat-number-sm' : 'text-body'}">{r.value}</span>
-					<span class="min-w-0 flex-1">
-						<span class="block font-semibold text-text">{r.label}</span>
-						<span class="block text-small text-muted">{r.why}</span>
-					</span>
-					<span class="shrink-0 text-small text-accent">→</span>
-				</a>
-			{/each}
-
-			{#if alsoCounts.length}
-				<p class="px-5 py-2.5 text-small text-muted">Also: {alsoCounts.join(' · ')}.</p>
-			{/if}
-
-			{#if !hubRows.length && !alsoCounts.length}
-				<p class="px-5 py-3 text-small text-muted">Nothing needs attention right now.</p>
-			{/if}
+			<DashboardPulse pulse={trendsRes.data.pulse} />
+			<p class="mt-2 text-small text-muted">Readers and reading time count signed-in readers only.</p>
 		</section>
+	{:else if trendsRes.error}
+		<p class="mb-8 text-small text-muted">Reader numbers unavailable: {trendsRes.error}</p>
 	{/if}
 
-	{#if trendsRes.data}
-		<DashboardTrends trends={trendsRes.data} />
-	{:else if trendsRes.error}
-		<p class="mb-8 text-small text-muted">Trends unavailable: {trendsRes.error}</p>
+	<!-- What needs you: each signal once (#lib/adminDashboard todoItems). Its own
+	     resource, so it paints before the heavier stats call and never blocks it. -->
+	{#if att}
+		<section class="mb-10" aria-labelledby="needs-h">
+			<div class="mb-3 flex flex-wrap items-baseline justify-between gap-2">
+				<h2 id="needs-h" class="text-h2">What needs you</h2>
+				{#if scopeLabel}<span class="text-small text-muted">{scopeLabel}</span>{/if}
+			</div>
+			<div class="overflow-hidden rounded-card border border-border bg-surface">
+				{#if todos.length}
+					<ul class="divide-y divide-border">
+						{#each todos as t (t.key)}
+							<li>
+								<a
+									href={t.href}
+									class="flex items-center gap-3 px-4 py-3 hover:bg-surface-2 hover:no-underline sm:px-5"
+								>
+									<span class="h-2 w-2 shrink-0 rounded-full {dotClass[t.tone]}"></span>
+									<span class="min-w-0 flex-1 sm:flex sm:items-baseline sm:gap-3">
+										<span class="block font-semibold text-text">
+											{#if t.count !== null}<span class="tabular-nums">{fmt(t.count)}</span>{' '}{/if}{t.label}
+										</span>
+										{#if t.detail}<span class="block text-small {t.late ? 'text-danger' : 'text-muted'}">{t.detail}</span>{/if}
+									</span>
+									<span class="shrink-0 text-small font-semibold text-accent">{t.action} →</span>
+								</a>
+							</li>
+						{/each}
+					</ul>
+				{:else}
+					<p class="px-5 py-4 text-body text-muted">Nothing needs you right now.</p>
+				{/if}
+				{#if integrityClean}
+					<p class="border-t border-border px-4 py-2.5 text-small text-muted sm:px-5">
+						<span class="text-accent" aria-hidden="true">✓</span> Every published book and chapter has its text.
+					</p>
+				{/if}
+			</div>
+		</section>
+	{:else if attentionRes.error}
+		<p class="mb-8 text-small text-muted">To-do list unavailable: {attentionRes.error}</p>
+	{/if}
+
+	<!-- What is in progress: the job queue, and each language's next level. -->
+	{#if board?.configured || trendsRes.data}
+		<section class="mb-10" aria-labelledby="progress-h">
+			<div class="mb-3 flex flex-wrap items-baseline justify-between gap-2">
+				<h2 id="progress-h" class="text-h2">What is in progress</h2>
+				{#if board?.configured}
+					<a href="/languages/jobs" class="text-small font-semibold text-accent hover:underline">Jobs →</a>
+				{/if}
+			</div>
+			{#if board?.configured}
+				{#if board.github === 'down'}
+					<p class="mb-4 text-small text-warning">GitHub couldn't be read, so the job counts are missing.</p>
+				{:else}
+					<div class="mb-4 grid grid-cols-3 gap-2 sm:gap-4">
+						{#each jobTiles(board) as t (t.label)}
+							<div class="min-w-0 rounded-card border border-border bg-surface p-3 sm:p-5">
+								<div class="stat-number-sm">{fmt(t.value)}</div>
+								<div class="mt-2 text-small font-semibold text-text">{t.label}</div>
+								<div class="hidden text-small text-muted sm:block">{t.sub}</div>
+							</div>
+						{/each}
+					</div>
+				{/if}
+			{/if}
+			{#if trendsRes.data}<LevelProgress languages={trendsRes.data.languages} />{/if}
+		</section>
 	{/if}
 
 	<AdminGate resource={dashboard} errorTitle="Couldn't load the dashboard">
 		{#snippet loading()}
-			<!-- Mirrors the real layout (attention chips + 8 stat tiles) so the first
+			<!-- Mirrors the real layout (8 stat tiles) so the first
 			     paint has shape instead of a bare "Loading…" on empty cream. -->
-			<div class="mb-10 flex flex-wrap gap-2" aria-hidden="true">
-				{#each Array(3) as _, i (i)}
-					<div class="h-7 w-40 animate-pulse rounded-full bg-surface-2"></div>
-				{/each}
-			</div>
 			<div class="grid grid-cols-2 gap-4 sm:grid-cols-4" aria-hidden="true">
 				{#each Array(8) as _, i (i)}
 					<div class="rounded-card border border-border bg-surface p-5">
@@ -318,32 +295,40 @@
 			<span class="sr-only">Loading the dashboard…</span>
 		{/snippet}
 		{#snippet children(s)}
-			<!-- Attention flags -->
-			{#if flags.length}
-				<div class="mb-10 flex flex-wrap gap-2">
-					{#each flags as f (f.label)}
-						{#if f.href}
-							<a
-								href={f.href}
-								class="inline-flex items-center gap-1.5 rounded-full border border-warning/40 bg-warning/10 px-3 py-1 text-small text-warning hover:bg-warning/20 hover:no-underline"
-							>
-								<strong class="font-semibold">{fmt(f.n)}</strong>
-								{f.label} →
-							</a>
-						{:else}
-							<span
-								class="inline-flex items-center gap-1.5 rounded-full border border-warning/40 bg-warning/10 px-3 py-1 text-small text-warning"
-							>
-								<strong class="font-semibold">{fmt(f.n)}</strong>
-								{f.label}
-							</span>
-						{/if}
-					{/each}
+			<!-- What shipped: the newest books that are live. -->
+			<section class="mb-10" aria-labelledby="shipped-h">
+				<div class="mb-3 flex flex-wrap items-baseline justify-between gap-2">
+					<h2 id="shipped-h" class="text-h2">What shipped</h2>
+					<a href="/content/books?view=editions&amp;sort=newest" class="text-small font-semibold text-accent hover:underline">Newest books →</a>
 				</div>
-			{/if}
+				<div class="rounded-card border border-border bg-surface p-5">
+				{#if shipped.length}
+					<ul class="grid gap-x-10 gap-y-3 md:grid-cols-2">
+						{#each shipped as b (`${b.slug}-${b.language}`)}
+							<li class="flex items-start justify-between gap-3">
+								<div class="min-w-0">
+									<a
+										href={adminBookHref(b.slug)}
+										class="block truncate font-semibold text-text hover:text-accent"
+										>{b.title}</a
+									>
+									<div class="text-small text-muted">
+										{b.author} · {b.language}
+									</div>
+								</div>
+								<span class="shrink-0 text-small text-muted">{dateFmt(b.created_at)}</span>
+							</li>
+						{/each}
+					</ul>
+				{:else}
+					<p class="text-body text-muted">No books went live lately.</p>
+				{/if}
+				</div>
+			</section>
 
+			<h2 class="mb-3 text-h2">The library</h2>
 			<!-- Headline totals -->
-			<section class="mb-10 grid grid-cols-2 gap-4 sm:grid-cols-4">
+			<section class="mb-10 grid grid-cols-2 gap-4 lg:grid-cols-4">
 				{#each cards as c, i (c.label)}
 					<div class="min-w-0 rounded-card border border-border bg-surface p-4 sm:p-5">
 						<!-- The first four (Works / Books / Chapters / Words) are the library's
@@ -359,12 +344,12 @@
 			<!-- By language -->
 			<section class="mb-10">
 				<div class="mb-1 flex flex-wrap items-center justify-between gap-2">
-					<h2 class="text-h2">By language</h2>
+					<h3 class="text-h3">By language</h3>
 					<a href="/languages/coverage" class="text-small font-semibold text-accent hover:underline">Coverage matrix →</a>
 				</div>
 				<p class="mb-3 text-small text-muted">
 					Select a language to see what's translated and what to work on next.
-					{#if jobsRes.data?.stale}<span class="text-warning">GitHub isn't answering — the queued counts are from its last answer{#if jobsRes.data.read_at} at {timeFmt(new Date(jobsRes.data.read_at))}{/if}.</span>{/if}
+					{#if board?.github === 'stale'}<span class="text-warning">GitHub isn't answering — the queued counts are from its last answer{#if board.read_at} at {timeFmt(new Date(board.read_at))}{/if}.</span>{/if}
 				</p>
 				<!-- The gold "+N" beside a count is items queued to translate into this
 				     language but not yet live — additive, so "25 +11" is 25 live and 11
@@ -377,7 +362,7 @@
 							title="Queued to translate">+{n}</span
 						>{/if}
 				{/snippet}
-				<div class="overflow-x-auto rounded-card border border-border bg-surface">
+				<div class="relative overflow-x-auto rounded-card border border-border bg-surface">
 					<table class="w-full min-w-[50rem] border-collapse text-body">
 						<thead>
 							<tr class="eyebrow border-b border-border text-muted">
@@ -445,10 +430,10 @@
 				{/if}
 			</section>
 
-			<div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+			<div class="max-w-xl">
 				<!-- Books by source type -->
 				<section class="rounded-card border border-border bg-surface p-5">
-					<h2 class="text-h3 mb-3">Books by source</h2>
+					<h3 class="text-h3 mb-3">Books by source</h3>
 					<ul class="space-y-2 text-body">
 						{#each Object.entries(SOURCE_LABELS) as [key, label] (key)}
 							<li class="flex items-center justify-between">
@@ -465,33 +450,6 @@
 							</span>
 						</li>
 					</ul>
-				</section>
-
-				<!-- Recently added -->
-				<section class="rounded-card border border-border bg-surface p-5">
-					<h2 class="text-h3 mb-3">Recently added books</h2>
-					{#if s.recent_books.length}
-						<ul class="space-y-3">
-							{#each s.recent_books as b (`${b.slug}-${b.language}`)}
-								<li class="flex items-start justify-between gap-3">
-									<div class="min-w-0">
-										<a
-											href={adminBookHref(b.slug)}
-											class="block truncate font-semibold text-text hover:text-accent"
-											>{b.title}</a
-										>
-										<div class="text-small text-muted">
-											{b.author} · {b.language}
-											{#if !b.is_published}· <span class="text-warning">unpublished</span>{/if}
-										</div>
-									</div>
-									<span class="shrink-0 text-small text-muted">{dateFmt(b.created_at)}</span>
-								</li>
-							{/each}
-						</ul>
-					{:else}
-						<p class="text-body text-muted">No books yet.</p>
-					{/if}
 				</section>
 			</div>
 		{/snippet}

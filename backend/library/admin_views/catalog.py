@@ -31,6 +31,7 @@ from rest_framework.views import APIView
 from accounts.models import AdminCapability, AdminVerb
 from accounts.permissions import requires
 
+from ..corrections import RETIRED_BOOKS
 from ..models import (
     Article,
     Author,
@@ -56,10 +57,25 @@ MAX_PAGE_SIZE = 200
 #: How much of a quote's text a row carries; the full text is on its page.
 QUOTE_EXCERPT = 240
 
+#: Fewer readers than this and a finish rate is noise (one reader, one finish:
+#: "100%"), so the row shows none and sorts last.
+MIN_READERS_FOR_RATE = 5
+
 _PUBLISHED = {
     "published": Q(is_published=True),
     "unpublished": Q(is_published=False),
 }
+#: A retired duplicate is unpublished for good, not a to-do: it is its own pill,
+#: so "Unpublished" counts what the dashboard and the worklist count.
+_RETIRED = Q(slug__in=list(RETIRED_BOOKS))
+_BOOK_STATUSES = {
+    "published": Q(is_published=True),
+    "unpublished": Q(is_published=False) & ~_RETIRED,
+    "retired": Q(is_published=False) & _RETIRED,
+}
+#: Sorts over the reading figures. They live in the reading app, keyed by slug
+#: (no FK to join), so the rows are ordered in Python.
+_READING_SORTS = ("readers", "finish_rate", "hearts")
 
 
 @dataclass(frozen=True)
@@ -83,6 +99,11 @@ class Kind:
     language: str | None = None
     #: Whether the kind carries ``source_type`` (public domain / AI).
     has_source: bool = False
+    #: The reading app's (work kind, favorite kind) for this kind, when its rows
+    #: carry reader figures.
+    reading: tuple[str, str] | None = None
+    #: Whether ``?group=work`` lists one row per slug instead of per edition.
+    groups: bool = False
 
 
 def _iso(dt) -> str | None:
@@ -108,6 +129,62 @@ def _per_row(model, fk: str, agg) -> Coalesce:
         .values("v")
     )
     return Coalesce(Subquery(sub, output_field=IntegerField()), 0)
+
+
+def _rate(readers: int, finishers: int) -> int | None:
+    if readers < MIN_READERS_FOR_RATE:
+        return None
+    return round(100 * finishers / readers)
+
+
+class _Reading:
+    """Readers, finishers and hearts per work, as the Engagement page counts
+    them: a reader is one progress row, a finisher one with ``finished_at``.
+    Signed-in readers only; a heart belongs to the work, not to an edition."""
+
+    def __init__(self, spec: Kind, slugs=None):
+        from reading.models import Favorite, ReadingProgress
+
+        work_kind, fav_kind = spec.reading
+        progress = ReadingProgress.objects.filter(kind=work_kind)
+        hearts = Favorite.objects.filter(kind=fav_kind)
+        if slugs is not None:
+            progress = progress.filter(book_slug__in=slugs)
+            hearts = hearts.filter(slug__in=slugs)
+        self._read = {
+            (r["book_slug"], r["language"]): (r["n"], r["done"])
+            for r in progress.order_by()
+            .values("book_slug", "language")
+            .annotate(
+                n=Count("pk"), done=Count("pk", filter=Q(finished_at__isnull=False))
+            )
+        }
+        self._hearts = {
+            r["slug"]: r["n"]
+            for r in hearts.order_by().values("slug").annotate(n=Count("pk"))
+        }
+
+    def readers(self, slug: str, language: str) -> int:
+        return self._read.get((slug, language), (0, 0))[0]
+
+    def of(self, slug: str, languages) -> dict:
+        """The figures for ``slug`` over these of its editions."""
+        pairs = [self._read.get((slug, code), (0, 0)) for code in languages]
+        readers = sum(n for n, _ in pairs)
+        return {
+            "readers": readers,
+            "finish_rate": _rate(readers, sum(done for _, done in pairs)),
+            "hearts": self._hearts.get(slug, 0),
+        }
+
+
+def _in_order(items: list, value: Callable, descending: bool) -> list:
+    """``items`` by ``value``, ties kept as they came and no-value rows last
+    whichever way it runs."""
+    known = [i for i in items if value(i) is not None]
+    return sorted(known, key=value, reverse=descending) + [
+        i for i in items if value(i) is None
+    ]
 
 
 # -- the kinds ---------------------------------------------------------------------
@@ -304,10 +381,13 @@ KINDS: dict[str, Kind] = {
             "updated": ("-updated_at", "slug"),
             "words": ("-words", "slug"),
             "author": ("author__name", "title"),
+            "chapters": ("-num_chapters", "slug"),
         },
-        statuses=_PUBLISHED,
+        statuses=_BOOK_STATUSES,
         language="language",
         has_source=True,
+        reading=("book", "book"),
+        groups=True,
     ),
     "sermons": Kind(
         Sermon.objects.all,
@@ -324,6 +404,7 @@ KINDS: dict[str, Kind] = {
         statuses=_PUBLISHED,
         language="language",
         has_source=True,
+        reading=("sermon", "sermon"),
     ),
     "authors": Kind(
         Author.objects.all,
@@ -334,6 +415,8 @@ KINDS: dict[str, Kind] = {
             "title": ("name",),
             "works": ("-num_books", "-num_sermons", "name"),
             "newest": ("-created_at", "name"),
+            "sermons": ("-num_sermons", "name"),
+            "translations": ("-num_translations", "name"),
         },
         statuses={
             # Imprints are bylines, not people: they never get a bio, so they
@@ -367,6 +450,9 @@ KINDS: dict[str, Kind] = {
             "title": ("title",),
             "works": ("-num_books", "-num_sermons", "title"),
             "newest": ("-created_at", "slug"),
+            "sermons": ("-num_sermons", "title"),
+            "articles": ("-num_articles", "title"),
+            "translations": ("-num_translations", "title"),
         },
         statuses=_PUBLISHED,
     ),
@@ -408,6 +494,8 @@ KINDS: dict[str, Kind] = {
             "title": ("title",),
             "books": ("-num_books", "title"),
             "newest": ("-created_at", "slug"),
+            "planned": ("-planned_count", "title"),
+            "translations": ("-num_translations", "title"),
         },
     ),
 }
@@ -423,6 +511,66 @@ def _derived(kind: str) -> frozenset[str]:
     )
 
 
+def _flip(order: tuple[str, ...]) -> tuple[str, ...]:
+    """The same ``order_by`` the other way round."""
+    return tuple(f[1:] if f.startswith("-") else f"-{f}" for f in order)
+
+
+def _works(
+    spec: Kind, qs: QuerySet, language: str, sort: str, flip: bool
+) -> list[dict]:
+    """The filtered editions folded into one entry per slug, in order.
+
+    Each work is drawn from ONE of its editions: the filtered language's, else
+    the English one, else the first. Only the editions that match the filters
+    count towards it, so what a row says is what the filters asked for."""
+    works: dict[str, dict] = {}
+    for pk, slug, code, title, author, created, updated in qs.order_by(
+        "title", "language", "pk"
+    ).values_list(
+        "pk", "slug", "language", "title", "author__name", "created_at", "updated_at"
+    ):
+        w = works.setdefault(
+            slug,
+            {
+                "slug": slug,
+                "pk": pk,
+                "title": title,
+                "author": author,
+                "editions": [],
+                "created_at": created,
+                "updated_at": updated,
+            },
+        )
+        if code == (language or "en"):
+            w.update(pk=pk, title=title, author=author)
+        w["editions"].append(code)
+        w["created_at"] = max(w["created_at"], created)
+        w["updated_at"] = max(w["updated_at"], updated)
+    out = sorted(works.values(), key=lambda w: (w["title"].casefold(), w["slug"]))
+
+    descending = True
+    if sort in _READING_SORTS:
+        reading = _Reading(spec)
+        figures = {w["slug"]: reading.of(w["slug"], w["editions"])[sort] for w in out}
+        value = lambda w: figures[w["slug"]]  # noqa: E731
+    elif sort in ("words", "chapters"):
+        name = {"words": "words", "chapters": "num_chapters"}[sort]
+        rows = spec.decorate(spec.queryset().filter(pk__in=[w["pk"] for w in out]))
+        by_pk = dict(rows.values_list("pk", name))
+        value = lambda w: by_pk[w["pk"]]  # noqa: E731
+    elif sort == "editions":
+        value = lambda w: len(w["editions"])  # noqa: E731
+    elif sort in ("newest", "updated"):
+        name = {"newest": "created_at", "updated": "updated_at"}[sort]
+        value = lambda w: w[name]  # noqa: E731
+    else:
+        name = "author" if sort == "author" else "title"
+        value = lambda w: w[name].casefold()  # noqa: E731
+        descending = False
+    return _in_order(out, value, descending != flip)
+
+
 def _int(raw, default: int, lo: int, hi: int) -> int:
     try:
         return max(lo, min(hi, int(raw)))
@@ -432,7 +580,11 @@ def _int(raw, default: int, lo: int, hi: int) -> int:
 
 @requires(AdminCapability.REPORTING, verb=AdminVerb.VIEW)
 class AdminCatalogView(APIView):
-    """One kind's inventory: ``?q=&language=&status=&source=&sort=&page=``.
+    """One kind's inventory: ``?q=&language=&status=&source=&sort=&dir=&page=``.
+
+    ``dir`` is ``asc`` or ``desc``; without it each sort runs its own usual way
+    (names A to Z, numbers and dates largest first). ``group=work`` lists one
+    row per work, with its editions, for the kinds that fold (books).
 
     Answers the page's rows plus the counts its filter controls show — per
     language and per status, each counted with the OTHER filters applied, so a
@@ -478,8 +630,16 @@ class AdminCatalogView(APIView):
                 qs = qs.filter(**{spec.language: language})
         # The total and every status pill's count in one query: each re-runs the
         # whole filter (a quote search is a LIKE over every quote's text).
+        grouped = spec.groups and params.get("group") == "work"
         counts = qs.aggregate(
-            total=Count("pk", filter=status_q) if status_q is not None else Count("pk"),
+            # The pills count editions in either view, as the dashboard does; the
+            # grouped view's total is works, beside how many editions they hold.
+            total=(
+                Count("slug", distinct=True, filter=status_q)
+                if grouped
+                else Count("pk", filter=status_q)
+            ),
+            editions=Count("pk", filter=status_q),
             **{
                 f"status_{key}": Count("pk", filter=cond)
                 for key, cond in spec.statuses.items()
@@ -489,11 +649,20 @@ class AdminCatalogView(APIView):
         if status_q is not None:
             qs = qs.filter(status_q)
 
-        sort = (
-            params.get("sort")
-            if params.get("sort") in spec.sorts
-            else next(iter(spec.sorts))
+        sorts = list(spec.sorts)
+        if spec.reading:
+            sorts += _READING_SORTS
+        if grouped:
+            sorts.append("editions")
+        sort = params.get("sort") if params.get("sort") in sorts else sorts[0]
+        # Which way the sort runs by itself: names up, numbers and dates down.
+        natural = (
+            "desc" if sort not in spec.sorts or spec.sorts[sort][0][0] == "-" else "asc"
         )
+        direction = (
+            params.get("dir") if params.get("dir") in ("asc", "desc") else natural
+        )
+        flip = direction != natural
         total = counts["total"]
         page_size = _int(params.get("page_size"), PAGE_SIZE, 1, MAX_PAGE_SIZE)
         pages = max(1, -(-total // page_size))
@@ -503,31 +672,58 @@ class AdminCatalogView(APIView):
         # are subqueries, and computing them for every row just to keep fifty
         # cost ~2 s on the books list. A sort BY one of them has to compute it
         # for every row to order them, so only that case orders the decorated set.
-        order = spec.sorts[sort]
-        derived = _derived(kind)
-        ordered = (
-            spec.decorate(qs) if any(f.lstrip("-") in derived for f in order) else qs
-        )
-        pks = list(
-            # ``pk`` last: LIMIT/OFFSET needs a total order, and plan translations
-            # tie on (days, slug) — without it a row can repeat or vanish across pages.
-            ordered.order_by(*order, "pk").values_list("pk", flat=True)[
-                start : start + page_size
-            ]
-        )
+        works: list[dict] = []
+        if grouped:
+            works = _works(spec, qs, language, sort, flip)[start : start + page_size]
+            pks = [w["pk"] for w in works]
+        elif sort in _READING_SORTS:
+            reading = _Reading(spec)
+            editions = list(
+                qs.order_by("title", "language", "pk").values_list(
+                    "pk", "slug", "language"
+                )
+            )
+            figures = {
+                pk: reading.of(slug, [code])[sort] for pk, slug, code in editions
+            }
+            ranked = _in_order([pk for pk, *_ in editions], figures.get, not flip)
+            pks = ranked[start : start + page_size]
+        else:
+            order = _flip(spec.sorts[sort]) if flip else spec.sorts[sort]
+            derived = _derived(kind)
+            ordered = (
+                spec.decorate(qs)
+                if any(f.lstrip("-") in derived for f in order)
+                else qs
+            )
+            pks = list(
+                # ``pk`` last: LIMIT/OFFSET needs a total order, and plan translations
+                # tie on (days, slug) — without it a row can repeat or vanish across pages.
+                ordered.order_by(*order, "pk").values_list("pk", flat=True)[
+                    start : start + page_size
+                ]
+            )
         by_pk = {r.pk: r for r in spec.decorate(spec.queryset().filter(pk__in=pks))}
-        rows = [by_pk[pk] for pk in pks]
+        rows = [spec.row(by_pk[pk]) for pk in pks]
+        if spec.reading:
+            reading = _Reading(spec, {r["slug"] for r in rows})
+            for r in rows:
+                r.update(reading.of(r["slug"], [r["language"]]))
+        if grouped:
+            self._fold(rows, works, reading, qs)
 
         return Response(
             {
                 "kind": kind,
                 "total": total,
+                "editions": counts["editions"] if grouped else None,
                 "page": page,
                 "pages": pages,
                 "page_size": page_size,
                 "sort": sort,
-                "sorts": list(spec.sorts),
-                "results": [spec.row(r) for r in rows],
+                "dir": direction,
+                "sorts": sorts,
+                "results": rows,
                 "facets": {
                     "languages": languages,
                     "statuses": statuses,
@@ -539,3 +735,32 @@ class AdminCatalogView(APIView):
                 },
             }
         )
+
+    @staticmethod
+    def _fold(
+        rows: list[dict], works: list[dict], reading: _Reading, qs: QuerySet
+    ) -> None:
+        """Turn each row (one edition's) into its work's: the reader figures
+        over every matching edition, the newest dates, and the editions."""
+        live = {
+            (slug, code): published
+            for slug, code, published in qs.filter(
+                slug__in=[w["slug"] for w in works]
+            ).values_list("slug", "language", "is_published")
+        }
+        for row, work in zip(rows, works, strict=True):
+            slug = work["slug"]
+            row.update(reading.of(slug, work["editions"]))
+            row["created_at"] = _iso(work["created_at"])
+            row["updated_at"] = _iso(work["updated_at"])
+            row["editions"] = sorted(
+                (
+                    {
+                        "language": code,
+                        "is_published": live[(slug, code)],
+                        "readers": reading.readers(slug, code),
+                    }
+                    for code in work["editions"]
+                ),
+                key=lambda e: (-e["readers"], e["language"]),
+            )

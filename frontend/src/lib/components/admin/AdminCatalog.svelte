@@ -1,10 +1,10 @@
 <!--
 	One admin inventory list — books, sermons, authors, plans, topics, articles,
 	quotes or series — over `GET /api/admin/catalog/<kind>/`. Each route under
-	/admin/<kind> is this component with its kind; the columns, labels and links
+	/content/<kind> is this component with its kind; the columns, labels and links
 	are `#lib/adminCatalog`'s.
 
-	The filters live in the URL (`?q=&language=&status=&source=&sort=&page=`), so
+	The filters live in the URL (`?q=&language=&status=&source=&sort=&dir=&view=&page=`), so
 	a filtered list is a link: bookmark it, send it, come back to it with Back.
 -->
 <script lang="ts">
@@ -17,6 +17,7 @@
 		CATALOG,
 		SOURCE_LABELS,
 		countLabel,
+		headerSort,
 		queryFromUrl,
 		urlSearch,
 		type CatalogKind,
@@ -24,7 +25,7 @@
 		type CatalogRow
 	} from '#lib/adminCatalog.ts';
 	import { auth } from '#lib/auth.svelte.ts';
-	import { getAdminCatalog, setBulkPublished } from '#lib/library-admin.ts';
+	import { adminEditionHref, getAdminCatalog, setBulkPublished } from '#lib/library-admin.ts';
 	import { hrefInLocale } from '#lib/editionHref.ts';
 	import { nameOfLanguage } from '#lib/languageNames.ts';
 
@@ -78,7 +79,8 @@
 	const filtered = $derived(!!(query.q || query.language || query.status || query.source));
 
 	const nf = new Intl.NumberFormat('en');
-	const fmt = (n: unknown) => (typeof n === 'number' ? nf.format(n) : '—');
+	const fmt = (n: unknown, suffix = '') =>
+		typeof n === 'number' ? `${nf.format(n)}${suffix}` : '—';
 	const langName = (code: string) => nameOfLanguage(code, 'en') ?? code;
 	const dayFmt = (iso: string | null | undefined) =>
 		iso
@@ -90,7 +92,10 @@
 	// ---- bulk publish (books and sermons) ----
 	// Shown to anyone with a publish grant in some language; the server checks
 	// each edition against the grant's languages and skips the rest with a reason.
-	const bulkKind = $derived(cfg.bulkPublish && auth.can('publish', 'act') ? cfg.bulkPublish : null);
+	// By edition only: a work's row stands for every language it is in.
+	const canBulk = $derived(!!cfg.bulkPublish && auth.can('publish', 'act'));
+	const byWork = $derived(!!cfg.groups && query.view !== 'editions');
+	const bulkKind = $derived(canBulk && !byWork ? cfg.bulkPublish : null);
 	const rowKey = (r: CatalogRow) => `${r.slug}:${r.language ?? ''}`;
 	// Tied to the URL it was made on: a new filter, sort or page is a new list,
 	// so the selection simply stops applying (no effect clearing it).
@@ -141,6 +146,16 @@
 		}
 	}
 
+	// A work's languages: the most read few, the rest on request. Keyed by URL like
+	// the selection, so a new list opens closed.
+	const SHOWN_EDITIONS = 4;
+	let open = $state<{ url: string; slugs: Record<string, boolean> }>({ url: '', slugs: {} });
+	const isOpen = (slug: string) => open.url === page.url.search && !!open.slugs[slug];
+	function toggleOpen(slug: string) {
+		const slugs = open.url === page.url.search ? open.slugs : {};
+		open = { url: page.url.search, slugs: { ...slugs, [slug]: !slugs[slug] } };
+	}
+
 	const pill = (on: boolean) =>
 		`rounded-full px-3 py-1 text-small ${on ? 'bg-accent-soft text-text' : 'text-muted hover:text-text'}`;
 </script>
@@ -161,9 +176,9 @@
 			<section class="rounded-card border border-border bg-surface p-5">
 				<div class="mb-4 flex flex-wrap items-center justify-between gap-3">
 					<h2 class="text-h3" aria-live="polite">
-						{countLabel(d.total, cfg.noun)}{#if filtered}{' '}<span class="text-muted">
-								match
-							</span>{/if}
+						{countLabel(d.total, cfg.noun)}{#if d.editions}{' '}<span class="text-muted">
+								· {countLabel(d.editions, 'edition')}
+							</span>{/if}{#if filtered}{' '}<span class="text-muted"> match </span>{/if}
 						{#if res.loading}<span class="btn-spinner ms-2 align-middle" aria-label="Updating"
 							></span>{/if}
 					</h2>
@@ -234,20 +249,47 @@
 					{:else}
 						<span></span>
 					{/if}
-					<div class="flex flex-wrap items-center gap-1" role="group" aria-label="Sort">
-						<span class="me-1 text-small text-muted">Sort</span>
-						{#each d.sorts as key (key)}
-							<button
-								type="button"
-								class={pill(d.sort === key)}
-								aria-pressed={d.sort === key}
-								onclick={() => setQuery({ sort: key })}
+					<div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-small">
+						{#if cfg.groups}
+							<div class="flex gap-1" role="group" aria-label="Rows">
+								<button
+									type="button"
+									class={pill(byWork)}
+									aria-pressed={byWork}
+									onclick={() => setQuery({ view: '', sort: '', dir: '' })}
+								>
+									One row per {cfg.noun}
+								</button>
+								<button
+									type="button"
+									class={pill(!byWork)}
+									aria-pressed={!byWork}
+									onclick={() => setQuery({ view: 'editions', sort: '', dir: '' })}
+								>
+									Every edition
+								</button>
+							</div>
+						{/if}
+						<!-- Every sort, including those no column heading runs. -->
+						<label class="flex items-center gap-2 text-muted">
+							Sort
+							<select
+								class="rounded-card border border-border bg-surface-2 px-2 py-1 text-text"
+								value={d.sort}
+								onchange={(e) => setQuery({ sort: e.currentTarget.value, dir: '' })}
 							>
-								{cfg.sortLabels[key] ?? key}
-							</button>
-						{/each}
+								{#each d.sorts as key (key)}
+									<option value={key}>{cfg.sortLabels[key] ?? key}</option>
+								{/each}
+							</select>
+						</label>
 					</div>
 				</div>
+				{#if canBulk && byWork}
+					<p class="mb-3 text-small text-muted">
+						To publish or unpublish several at once, switch to Every edition.
+					</p>
+				{/if}
 
 				{#if res.error}<p class="mb-3 text-body text-warning">{res.error}</p>{/if}
 
@@ -310,8 +352,33 @@
 					</div>
 				{/if}
 
+				{#snippet th(label: string, sort: string | undefined, cls: string, title?: string)}
+					{@const on = !!sort && d.sort === sort}
+					<th
+						class="py-2 font-semibold {cls}"
+						{title}
+						aria-sort={on ? (d.dir === 'asc' ? 'ascending' : 'descending') : undefined}
+					>
+						{#if sort && d.sorts.includes(sort)}
+							<button
+								type="button"
+								class="whitespace-nowrap font-semibold uppercase hover:text-text {on
+									? 'text-text'
+									: ''}"
+								onclick={() => setQuery(headerSort(sort, d))}
+							>
+								{label}<span aria-hidden="true" class="ms-1 {on ? '' : 'opacity-40'}">
+									{on ? (d.dir === 'asc' ? '↑' : '↓') : '↕'}
+								</span>
+							</button>
+						{:else}{label}{/if}
+					</th>
+				{/snippet}
+
 				{#if d.results.length}
-					<div class="overflow-x-auto">
+					<!-- relative: an sr-only label is positioned, and would otherwise escape
+					     this box and let the whole page scroll sideways on a phone. -->
+					<div class="relative overflow-x-auto">
 						<table class="w-full text-start text-small">
 							<thead class="text-micro uppercase text-muted">
 								<tr class="border-b border-border">
@@ -328,27 +395,25 @@
 									{/if}
 									<!-- min-w: on a phone the table scrolls in its box rather than
 									     squeezing titles to a word a line. -->
-									<th class="min-w-[11rem] py-2 pe-3 text-start font-semibold">
-										{cfg.titleLabel}
-									</th>
-									{#if d.facets.languages.length}<th class="py-2 pe-3 text-start font-semibold">
-											Lang
-										</th>{/if}
-									{#if d.facets.sources.length}<th
-											class="hidden py-2 pe-3 text-start font-semibold md:table-cell"
-										>
-											Source
-										</th>{/if}
-									{#each cfg.columns as c (c.field)}<th
-											class="whitespace-nowrap py-2 ps-3 text-end font-semibold"
-										>
-											{c.label}
-										</th>{/each}
-									<th
-										class="hidden whitespace-nowrap py-2 ps-3 text-end font-semibold sm:table-cell"
-									>
-										{d.sort === 'updated' ? 'Changed' : 'Added'}
-									</th>
+									{@render th(cfg.titleLabel, 'title', 'min-w-[11rem] pe-3 text-start')}
+									{#if d.facets.languages.length}
+										{@render th(
+											byWork ? 'Languages' : 'Lang',
+											byWork ? 'editions' : undefined,
+											`pe-3 text-start ${byWork ? 'hidden sm:table-cell' : ''}`
+										)}
+									{/if}
+									{#if d.facets.sources.length && !byWork}
+										{@render th('Source', undefined, 'hidden pe-3 text-start md:table-cell')}
+									{/if}
+									{#each cfg.columns as c (c.field)}
+										{@render th(c.label, c.sort, 'whitespace-nowrap ps-3 text-end', c.title)}
+									{/each}
+									{@render th(
+										d.sort === 'updated' ? 'Changed' : 'Added',
+										d.sort === 'updated' ? 'updated' : 'newest',
+										'hidden whitespace-nowrap ps-3 text-end sm:table-cell'
+									)}
 									<th class="py-2"><span class="sr-only">Links</span></th>
 								</tr>
 							</thead>
@@ -376,7 +441,7 @@
 											{:else}
 												<span class="font-semibold text-text">{r.title}</span>
 											{/if}
-											{#if r.is_published === false}<span
+											{#if r.is_published === false && !byWork}<span
 													class="ms-1 text-micro font-semibold uppercase text-warning"
 												>
 													unpublished
@@ -387,14 +452,53 @@
 													not reviewed
 												</span>{/if}
 											{#if cfg.meta(r)}<div class="text-micro text-muted">{cfg.meta(r)}</div>{/if}
+											<!-- A phone gives the room to the numbers: the count stands in
+											     for the Languages column. -->
+											{#if r.editions}<div class="text-micro text-muted sm:hidden">
+													{countLabel(r.editions.length, 'language')}
+												</div>{/if}
 										</td>
-										{#if d.facets.languages.length}<td
+										{#if byWork && r.editions}
+											{@const all = isOpen(r.slug)}
+											{@const shown = all ? r.editions : r.editions.slice(0, SHOWN_EDITIONS)}
+											<td class="hidden min-w-[9rem] max-w-[24rem] py-2 pe-3 sm:table-cell">
+												<div class="flex flex-wrap items-center gap-1">
+													{#each shown as e (e.language)}
+														<a
+															href={adminEditionHref(r.slug, e.language)}
+															class="rounded-sm border px-1.5 py-0.5 text-micro hover:border-accent hover:no-underline {e.is_published
+																? 'border-border text-text'
+																: 'border-dashed border-warning text-warning'}"
+															title="{langName(e.language)}: {countLabel(
+																e.readers,
+																'reader'
+															)}{e.is_published ? '' : ', not published'}"
+														>
+															{e.language}{#if all}<span class="ms-1 tabular-nums text-muted">
+																	{fmt(e.readers)}
+																</span>{/if}
+														</a>
+													{/each}
+													{#if r.editions.length > SHOWN_EDITIONS}
+														<button
+															type="button"
+															class="px-1 text-micro font-semibold text-accent hover:underline"
+															aria-expanded={all}
+															aria-label="{all ? 'Fewer' : 'All'} languages of {r.title}"
+															onclick={() => toggleOpen(r.slug)}
+														>
+															{all ? 'less' : `+${r.editions.length - SHOWN_EDITIONS}`}
+														</button>
+													{/if}
+												</div>
+											</td>
+										{:else if d.facets.languages.length}<td
 												class="py-2 pe-3 text-muted"
 												title={r.language ? langName(r.language) : ''}
 											>
 												{r.language || '—'}
 											</td>{/if}
-										{#if d.facets.sources.length}<td
+										{#if d.facets.sources.length && !byWork}<td
 												class="hidden py-2 pe-3 text-muted md:table-cell"
 											>
 												{r.source_type ? SOURCE_LABELS[r.source_type] : '—'}
@@ -402,9 +506,11 @@
 										{#each cfg.columns as c (c.field)}<td
 												class="py-2 ps-3 text-end tabular-nums text-text"
 											>
-												{fmt(r[c.field])}
+												{fmt(r[c.field], c.suffix)}
 											</td>{/each}
-										<td class="hidden py-2 ps-3 text-end tabular-nums text-muted sm:table-cell">
+										<td
+											class="whitespace-nowrap hidden py-2 ps-3 text-end tabular-nums text-muted sm:table-cell"
+										>
 											{dayFmt(d.sort === 'updated' ? r.updated_at : r.created_at)}
 										</td>
 										<td class="whitespace-nowrap py-2 ps-3 text-end">
