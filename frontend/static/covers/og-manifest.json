@@ -49537,6 +49537,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"pa/a-retrospect": {
+			"ground": "688dd92379ac3ea0fbe425614d2bcb58406c9f40cfc9a690ac13cb818a12be2a",
+			"style": "revival",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"pa/a-retrospect-children": {
 			"ground": "6f5283fd50e7eec5cff8267aed0a1ec2d4eea38e7297818104c61b288f342516",
 			"style": "young",
@@ -49677,6 +49692,40 @@
 			"bar": 0.025,
 			"caps": false,
 			"sitemark": null
+		},
+		"pa/at-the-masters-feet": {
+			"ground": "6710e2354944539702a9de7444922ad42da48723ba37d835fd7bd6e46a663d17",
+			"style": "revival",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[103, 102, 497, 131]
+				],
+				"title": [
+					[129, 315, 471, 391]
+				],
+				"subtitle": [
+					[165, 481, 435, 503],
+					[178, 514, 422, 536]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				253,
+				542
+			]
 		},
 		"pa/baptism-with-the-holy-spirit": {
 			"ground": "5f9da29024eb071bf388bbb907d610d0fd1da9c113d3a2c90f5bb54b658d175a",
@@ -49877,6 +49926,54 @@
 				391
 			]
 		},
+		"pa/grace-abounding": {
+			"ground": "b520ee85e60c995d06f9e428ec7d7760ffe19e51085ab79e2c160fa32d88c059",
+			"style": "press",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/teal",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/growing-in-wisdom": {
+			"ground": "12212f4e5933ede74042d48557ba93f50402ca21ea668be5fb6e0f47324a941a",
+			"style": "originals",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[119, 316, 481, 381]
+				],
+				"subtitle": [
+					[86, 458, 514, 480]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				308,
+				487
+			]
+		},
 		"pa/he-holds-my-tomorrows": {
 			"ground": "98e335b70ca85271d6c17101e3bf08a2201519fe358c9d92501ec0498a7869ea",
 			"style": "lettered",
@@ -49956,6 +50053,67 @@
 			"middle": [
 				308,
 				487
+			]
+		},
+		"pa/men-and-women-who-gave-everything-2": {
+			"ground": "cbc69ccd76d6fc4203a642a06e9545717ccef8cd0a8da5a5f1eba439094d9ca2",
+			"style": "originals",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[121, 305, 479, 370],
+					[150, 387, 450, 452]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				297,
+				498
+			]
+		},
+		"pa/men-of-prayer-2": {
+			"ground": "eaef4d3b096092b05b005e96a9194a1d9f16000e7488e79f72302c1a8d1f9f89",
+			"style": "originals",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.25,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[151, 346, 449, 411]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				338,
+				457
 			]
 		},
 		"pa/mortification-of-sin": {
@@ -50258,6 +50416,40 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"pa/religious-experience-and-journal": {
+			"ground": "9e4d901dbd6bbaa206aa2c7598ee9f9e195c6cf2a793c46b3282986b0037ddc5",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[195, 102, 405, 131]
+				],
+				"title": [
+					[100, 181, 500, 246],
+					[166, 263, 434, 328]
+				],
+				"subtitle": [
+					[89, 405, 511, 427]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				433
+			]
+		},
 		"pa/rooted-1": {
 			"ground": "83efddfd561cdfbc231490892ddfaa221aca02ef02286243ce2261aaef02ab70",
 			"style": "young",
@@ -50339,6 +50531,40 @@
 			"middle": [
 				311,
 				484
+			]
+		},
+		"pa/the-bruised-reed": {
+			"ground": "03b97ecc2cd6fd3019968d4d52fab23d9335c6fe8e28752225f408c76f4fe224",
+			"style": "press",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[153, 102, 447, 131]
+				],
+				"title": [
+					[192, 272, 408, 358],
+					[154, 377, 446, 463]
+				],
+				"subtitle": [
+					[241, 537, 359, 559]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				230,
+				565
 			]
 		},
 		"pa/the-christians-secret-of-a-happy-life-4": {
@@ -50671,6 +50897,39 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"pa/tukutendereza": {
+			"ground": "b8a888f1288361027eb4016963d13059154db3ec92f2b578e336bc53b86a1704",
+			"style": "originals",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[198, 316, 402, 381]
+				],
+				"subtitle": [
+					[111, 458, 489, 480]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				308,
+				487
+			]
+		},
 		"pa/waiting-on-god": {
 			"ground": "a7e7be0124c0229fbaf693757e19c85622057db0ba6fcad9f9f84ec341606b6a",
 			"style": "devotional",
@@ -50685,6 +50944,37 @@
 			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
+		},
+		"pa/women-who-moved-heaven-2": {
+			"ground": "9bb359e46a93c33d3fb6e62fea1763782f3fa97a68b80d6ba4a3078466636251",
+			"style": "originals",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[125, 305, 475, 370],
+					[166, 387, 434, 452]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				297,
+				498
+			]
 		},
 		"pandita-ramabai-a-life": {
 			"ground": "f529b736015efebaa85f936f36c7aeb29630bc99117bec96a20159d3335bf589",
