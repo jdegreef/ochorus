@@ -11,38 +11,38 @@
   "subtitle": "Isang Pag-aaral sa Aklat ng Efeso",
   "description": "Ang aklat na ito ay batay sa isang serye ng mga panayam na ibinigay ng may-akda sa Summer School sa Capernwray, Australia, noong 1995. Hinimok siyang palawakin ang kaniyang mga tala at gawing aklat na ito upang maging abot-kamay ng mas maraming mambabasa.",
   "qa": [
-   [
-    "Tungkol saan ang Kapistahan sa Hapag?",
-    "Ito ay isang aklat ni Gareth Evans, na binuo mula sa isang serye ng mga panayam na ibinigay niya sa Summer School sa Capernwray, Australia, noong 1995. Hinimok siyang palawakin ang kaniyang mga tala para sa mas maraming mambabasa, at humahango rito si Evans ng espirituwal na pagkain mula sa Kasulatan: isang paanyayang ‘magpista’ sa hapag ng Diyos at mapakain ng Kaniyang salita para sa buhay Cristiano."
-   ],
-   [
-    "Sino si Gareth Evans?",
-    "Si Gareth Evans ay isang guro ng Bibliya at mangangaral na ang ministeryo ay kinabibilangan ng pagtuturo, gawaing misyonero at pagsasalita sa mga kumperensiya sa loob ng maraming taon. Nagmula ang Kapistahan sa Hapag sa kaniyang pagtuturo sa isang Capernwray Summer School, at sinasalamin nito ang praktikal at nakasentro sa Kasulatan na istilo ng kaniyang mas malawak na ministeryo."
-   ],
-   [
-    "Saan nagmula ang aklat?",
-    "Mula sa isang serye ng mga panayam na ibinigay ni Evans sa Summer School sa Capernwray sa Australia noong 1995. Hinimok siya pagkatapos na palawakin ang kaniyang mga tala at gawing aklat upang makarating ang turo sa mas maraming tao bukod sa mga unang nakarinig nito, at ang aklat na ito ang bunga."
-   ],
-   [
-    "Ano ang kahulugan ng larawan ng ‘kapistahan sa hapag’?",
-    "Inilalarawan nito ang mananampalatayang saganang pinakakain ng Diyos, na lumalapit sa Kaniyang hapag upang tumanggap ng pagkain mula sa Kaniyang salita at presensiya. Inihaharap ng pamagat ang buhay Cristiano bilang kapistahan sa halip na taggutom, at layunin ng aklat na tulungan ang mga mambabasa na humango ng espirituwal na pagkaing iyon para sa kanilang sarili, na kumakain mula sa Kasulatan at sa paglalaan ng Diyos."
-   ],
-   [
-    "Ano ang Capernwray?",
-    "Ang Capernwray ay isang samahan ng mga paaralan ng Bibliya at mga sentro ng kumperensiya na kilala sa mga Summer School nito at sa pagbibigay-diin sa mas malalim na buhay Cristiano at kay Cristong nabubuhay sa mananampalataya. Nagsimula ang aklat ni Evans bilang mga panayam sa Capernwray Summer School sa Australia, kaya sinasalamin nito ang tradisyong iyon ng praktikal at nakasentro kay Cristong pagtuturo ng Bibliya."
-   ],
-   [
-    "Para kanino ang aklat na ito?",
-    "Para sa sinumang Cristianong nagnanais na lalong mapakain ng salita ng Diyos at lumago sa buhay Cristiano. Dahil nagmula sa pagtuturo sa kumperensiya, praktikal at madaling maunawaan ito, angkop sa mga karaniwang mananampalatayang naghahanap ng pagkain para sa kanilang pananampalataya sa halip na sa mga dalubhasa, at kapaki-pakinabang sa personal na pag-aaral o sa pagninilay ng pangkat."
-   ],
-   [
-    "Anong uri ng pagtuturo ang iniaalok ng aklat?",
-    "Praktikal na pagtuturong nakabatay sa Kasulatan na naglalayong pakainin ang kaluluwa ng mananampalataya, sa istilo ng mga panayam na pinagmulan nito. Sa halip na teolohiyang mahirap unawain, nag-aalok ito ng pagkain para sa buhay Cristiano, tulong tungo sa pagpipista sa salita ng Diyos at pamumuhay mula sa Kaniyang paglalaan, habang pinalalawak ni Evans ang kaniyang mga tala sa Summer School para sa mga mambabasa."
-   ],
-   [
-    "Saan dapat magsimula ang mambabasa?",
-    "Sa simula, na itinuturing ang aklat bilang pinalawak na serye ng pagtuturo, at binabasa ito nang sunud-sunod gaya ng pagsubaybay sa mga panayam. Dahil nagmula ito sa isang serye ng mga talumpati, nakabatay ang bawat kabanata sa nauna, kaya may gantimpala ang pagbabasa nito nang may pagninilay at ang pagsasabuhay nito sa sariling paglakad kasama ng Diyos."
-   ]
+   {
+    "question": "Tungkol saan ang Kapistahan sa Hapag?",
+    "answer": "Ito ay isang aklat ni Gareth Evans, na binuo mula sa isang serye ng mga panayam na ibinigay niya sa Summer School sa Capernwray, Australia, noong 1995. Hinimok siyang palawakin ang kaniyang mga tala para sa mas maraming mambabasa, at humahango rito si Evans ng espirituwal na pagkain mula sa Kasulatan: isang paanyayang ‘magpista’ sa hapag ng Diyos at mapakain ng Kaniyang salita para sa buhay Cristiano."
+   },
+   {
+    "question": "Sino si Gareth Evans?",
+    "answer": "Si Gareth Evans ay isang guro ng Bibliya at mangangaral na ang ministeryo ay kinabibilangan ng pagtuturo, gawaing misyonero at pagsasalita sa mga kumperensiya sa loob ng maraming taon. Nagmula ang Kapistahan sa Hapag sa kaniyang pagtuturo sa isang Capernwray Summer School, at sinasalamin nito ang praktikal at nakasentro sa Kasulatan na istilo ng kaniyang mas malawak na ministeryo."
+   },
+   {
+    "question": "Saan nagmula ang aklat?",
+    "answer": "Mula sa isang serye ng mga panayam na ibinigay ni Evans sa Summer School sa Capernwray sa Australia noong 1995. Hinimok siya pagkatapos na palawakin ang kaniyang mga tala at gawing aklat upang makarating ang turo sa mas maraming tao bukod sa mga unang nakarinig nito, at ang aklat na ito ang bunga."
+   },
+   {
+    "question": "Ano ang kahulugan ng larawan ng ‘kapistahan sa hapag’?",
+    "answer": "Inilalarawan nito ang mananampalatayang saganang pinakakain ng Diyos, na lumalapit sa Kaniyang hapag upang tumanggap ng pagkain mula sa Kaniyang salita at presensiya. Inihaharap ng pamagat ang buhay Cristiano bilang kapistahan sa halip na taggutom, at layunin ng aklat na tulungan ang mga mambabasa na humango ng espirituwal na pagkaing iyon para sa kanilang sarili, na kumakain mula sa Kasulatan at sa paglalaan ng Diyos."
+   },
+   {
+    "question": "Ano ang Capernwray?",
+    "answer": "Ang Capernwray ay isang samahan ng mga paaralan ng Bibliya at mga sentro ng kumperensiya na kilala sa mga Summer School nito at sa pagbibigay-diin sa mas malalim na buhay Cristiano at kay Cristong nabubuhay sa mananampalataya. Nagsimula ang aklat ni Evans bilang mga panayam sa Capernwray Summer School sa Australia, kaya sinasalamin nito ang tradisyong iyon ng praktikal at nakasentro kay Cristong pagtuturo ng Bibliya."
+   },
+   {
+    "question": "Para kanino ang aklat na ito?",
+    "answer": "Para sa sinumang Cristianong nagnanais na lalong mapakain ng salita ng Diyos at lumago sa buhay Cristiano. Dahil nagmula sa pagtuturo sa kumperensiya, praktikal at madaling maunawaan ito, angkop sa mga karaniwang mananampalatayang naghahanap ng pagkain para sa kanilang pananampalataya sa halip na sa mga dalubhasa, at kapaki-pakinabang sa personal na pag-aaral o sa pagninilay ng pangkat."
+   },
+   {
+    "question": "Anong uri ng pagtuturo ang iniaalok ng aklat?",
+    "answer": "Praktikal na pagtuturong nakabatay sa Kasulatan na naglalayong pakainin ang kaluluwa ng mananampalataya, sa istilo ng mga panayam na pinagmulan nito. Sa halip na teolohiyang mahirap unawain, nag-aalok ito ng pagkain para sa buhay Cristiano, tulong tungo sa pagpipista sa salita ng Diyos at pamumuhay mula sa Kaniyang paglalaan, habang pinalalawak ni Evans ang kaniyang mga tala sa Summer School para sa mga mambabasa."
+   },
+   {
+    "question": "Saan dapat magsimula ang mambabasa?",
+    "answer": "Sa simula, na itinuturing ang aklat bilang pinalawak na serye ng pagtuturo, at binabasa ito nang sunud-sunod gaya ng pagsubaybay sa mga panayam. Dahil nagmula ito sa isang serye ng mga talumpati, nakabatay ang bawat kabanata sa nauna, kaya may gantimpala ang pagbabasa nito nang may pagninilay at ang pagsasabuhay nito sa sariling paglakad kasama ng Diyos."
+   }
   ],
   "publication_year": null,
   "source_type": "ai_translation",

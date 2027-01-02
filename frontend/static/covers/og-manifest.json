@@ -67088,6 +67088,43 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/feasting-at-the-table": {
+			"ground": "d6358d05d7dfc5cadb7794198c036da99122a6b9b9eee5f58a19fe3d4ea9e02b",
+			"style": "lettered",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "92 52 22",
+			"matte": true,
+			"fade": 0.55,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[118, 157, 482, 297],
+					[164, 266, 436, 406]
+				],
+				"subtitle": [
+					[123, 404, 477, 442]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				441
+			]
+		},
 		"tl/galatians": {
 			"ground": "2cf6564164dc63ddc20966f0bd9bd596f543261eee0f8301e97e188aa46de9c5",
 			"style": "devotional",
@@ -67644,6 +67681,38 @@
 			"middle": [
 				313,
 				482
+			]
+		},
+		"tl/men-who-moved-heaven": {
+			"ground": "b340130fa9851274b29a2f506a1c18d5715d4ef10e838f16f2d91c3ac5ee7d95",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[97, 275, 503, 351],
+					[131, 341, 469, 417],
+					[163, 407, 437, 483]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				280,
+				515
 			]
 		},
 		"tl/micah": {
@@ -68306,6 +68375,21 @@
 			"lift": 1,
 			"medallion": null,
 			"layout": "teenposter/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"tl/tell-me-the-story-1": {
+			"ground": "4701f78dbc86c9e602411ff4f7b33d418d7b9a32e1198de69c2827b1df2b668d",
+			"style": "young",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "storybook/oxblood",
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
