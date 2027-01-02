@@ -27730,6 +27730,21 @@
 				504
 			]
 		},
+		"ha/amos": {
+			"ground": "2a6c911c479e8a3414d534661dd17ab2ec52c6ca2e24c263a2c51e08495869ec",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/answers-to-prayer": {
 			"ground": "3bfd4cbb8bfb0cc7a4dd0b3e3961d6941561c03b5842da9f3530cf74fbfb8d01",
 			"style": "revival",
@@ -28195,6 +28210,36 @@
 				509
 			]
 		},
+		"ha/habakkuk": {
+			"ground": "5a9e996cffaf6f4564dbda7c719a1a422f81484bbf660e9b05bb942db2997c83",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/haggai": {
+			"ground": "2f9ee9e6a814a5fe462c3c96ac40858365425f0e331d2ef262eef1fd0f4ef79c",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/he-holds-my-tomorrows": {
 			"ground": "08e8c97ff17eb797b861b23cdf29f3f9b0f2fa32275b3971849a33a34f8cc9f6",
 			"style": "lettered",
@@ -28294,6 +28339,21 @@
 		},
 		"ha/james": {
 			"ground": "ccbd3f0100a2cdbaf88414c5ab138f7b8c9dc44384fec733218360690880a0b9",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/jonah": {
+			"ground": "14ff733324ec49b5d4f28367e21135c003d4ae2855aaed1850af802fa1534c54",
 			"style": "devotional",
 			"volume": null,
 			"script": "latin",
@@ -28429,6 +28489,21 @@
 				449
 			]
 		},
+		"ha/micah": {
+			"ground": "711635ecd9a50e41db31c78306714cbc249cac73bcbb63e12b4d7536d5d482fa",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/mortification-of-sin": {
 			"ground": "5bdfe37ad1f283e58b1c26a35f1caebabda13798a6c8ee77fa226e83864097fe",
 			"style": "press",
@@ -28463,6 +28538,21 @@
 				513
 			]
 		},
+		"ha/nahum": {
+			"ground": "3bb79be19768795aee07ecc6688fc7eed69e0ce7d6415a234c6875e13bd5b570",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/necessity-of-prayer": {
 			"ground": "c58197b4a089f92270a0b3a1e90096c4432a6db5dca54bc61793aaba760ac212",
 			"style": "devotional",
@@ -28480,6 +28570,21 @@
 		},
 		"ha/numbers": {
 			"ground": "38514db8e0dccbf4e5ae643df1b0aa289faffd43c18e62d6f5d1ba13db3cdf79",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/obadiah": {
+			"ground": "de28da579bc8759ee6d32e4c4b92ece21d16ee714f8404d48b66c9c395a7f88e",
 			"style": "devotional",
 			"volume": null,
 			"script": "latin",
@@ -29417,6 +29522,21 @@
 				313,
 				482
 			]
+		},
+		"ha/zephaniah": {
+			"ground": "13b554d0b1cfb7d893736279a7de3c4ed647e6425c8b6bcbc8d5092ec8185f96",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"habakkuk": {
 			"ground": "cd023676dbc973fcd2c8763c4093ecaa895fa207d4924ad4a59729e4c15a05b1",
