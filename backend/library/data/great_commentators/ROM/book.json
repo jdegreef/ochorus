@@ -1,0 +1,172 @@
+{
+ "slug": "romans-with-the-great-commentators",
+ "title": "Romans with the Great Commentators",
+ "subtitle": "The whole letter, passage by passage, with the best of twenty-one teachers",
+ "cover_color": "#6b4a2f",
+ "cover_url": "/covers/art/romans-with-the-great-commentators.jpg",
+ "created": "2027-01-02T00:00:00Z",
+ "description": "Read the whole of Paul’s letter to the Romans with some of the finest Bible teachers of the last sixteen centuries sitting beside you. Every passage opens with a few plain words on what Paul is saying. Then comes the letter itself, in the Open Word Bible, and after it a handful of short comments: Chrysostom, Augustine, Luther, Calvin, Matthew Henry’s Commentary, Wesley, Hodge, Godet, Spurgeon and others, chosen for what they see and for how well they say it. Where they disagree, as they sometimes do over Romans, the book says so fairly. Each chapter ends with one thing to take to heart, a question to think over, and a prayer from the Church’s own store. The commentators can be read in their original words or in today’s English.",
+ "description_modern": "The Modern English edition of Romans with the Great Commentators. The whole of Paul’s letter is here in the Open Word Bible, passage by passage, with short comments from twenty-one teachers of the Church, from Chrysostom and Augustine to Hodge and Spurgeon. In this edition Ochorus has put their comments and prayers into today’s English. The original wording is always one tap away.",
+ "voices": [
+  {
+   "id": "chrysostom",
+   "name": "John Chrysostom",
+   "place": "preaching in Antioch, about 390",
+   "date": "about 390"
+  },
+  {
+   "id": "augustine",
+   "name": "Augustine",
+   "place": "Hippo, North Africa, about 400",
+   "date": "about 400"
+  },
+  {
+   "id": "luther",
+   "name": "Martin Luther",
+   "place": "Wittenberg, Germany, 1525",
+   "date": "1525"
+  },
+  {
+   "id": "calvin",
+   "name": "John Calvin",
+   "place": "Strasbourg and Geneva, 1540",
+   "date": "1540"
+  },
+  {
+   "id": "owen",
+   "name": "John Owen",
+   "place": "Oxford, England, 1656",
+   "date": "1656"
+  },
+  {
+   "id": "watson",
+   "name": "Thomas Watson",
+   "place": "London, 1663",
+   "date": "1663"
+  },
+  {
+   "id": "bunyan",
+   "name": "John Bunyan",
+   "place": "Bedford, England, 1666",
+   "date": "1666"
+  },
+  {
+   "id": "evans",
+   "name": "Matthew Henry’s Commentary",
+   "place": "completed by John Evans, London, about 1721",
+   "date": "about 1721"
+  },
+  {
+   "id": "bengel",
+   "name": "J. A. Bengel",
+   "place": "Denkendorf, Germany, 1742",
+   "date": "1742"
+  },
+  {
+   "id": "wesley",
+   "name": "John Wesley",
+   "place": "England, 1700s",
+   "date": "1700s"
+  },
+  {
+   "id": "cowper",
+   "name": "William Cowper",
+   "place": "English poet, 1700s",
+   "date": "1700s"
+  },
+  {
+   "id": "occom",
+   "name": "Samson Occom",
+   "place": "Mohegan preacher, New England, 1772",
+   "date": "1772"
+  },
+  {
+   "id": "haydock",
+   "name": "Haydock’s Catholic Bible",
+   "place": "notes by George Haydock, England, 1811–14",
+   "date": "1811–14"
+  },
+  {
+   "id": "chalmers",
+   "name": "Thomas Chalmers",
+   "place": "Scotland, early 1800s",
+   "date": "early 1800s"
+  },
+  {
+   "id": "hodge",
+   "name": "Charles Hodge",
+   "place": "Princeton, New Jersey, 1835",
+   "date": "1835"
+  },
+  {
+   "id": "caird",
+   "name": "John Caird",
+   "place": "Scotland, 1850s",
+   "date": "1850s"
+  },
+  {
+   "id": "spurgeon",
+   "name": "Charles Spurgeon",
+   "place": "London, 1850s",
+   "date": "1850s"
+  },
+  {
+   "id": "godet",
+   "name": "Frédéric Godet",
+   "place": "Neuchâtel, Switzerland, about 1880",
+   "date": "about 1880"
+  },
+  {
+   "id": "maclaren",
+   "name": "Alexander Maclaren",
+   "place": "Manchester, late 1800s",
+   "date": "late 1800s"
+  },
+  {
+   "id": "simpson",
+   "name": "A. B. Simpson",
+   "place": "New York, late 1800s",
+   "date": "late 1800s"
+  },
+  {
+   "id": "jowett",
+   "name": "J. H. Jowett",
+   "place": "England, about 1900",
+   "date": "about 1900"
+  }
+ ],
+ "qa": [
+  {
+   "question": "What is Romans with the Great Commentators?",
+   "answer": "It is the whole of Paul’s letter to the Romans with short comments from twenty-one Christian voices, from John Chrysostom and Augustine around the year 400 to J. H. Jowett around 1900. Each passage opens with a plain summary, then gives the Bible text, then lets the commentators speak. The comments were chosen and arranged, and the summaries written, for this book."
+  },
+  {
+   "question": "Which commentators are in this book?",
+   "answer": "The voices you will meet most are Matthew Henry’s Commentary, John Calvin, John Chrysostom, John Wesley, Charles Hodge and Frédéric Godet. The notes of Haydock’s Catholic Bible and the Lutheran scholar J. A. Bengel speak where they see something others miss. Martin Luther, Augustine, John Owen, Thomas Watson, John Bunyan, Charles Spurgeon and others join in from their books and sermons."
+  },
+  {
+   "question": "Did Matthew Henry write the commentary on Romans?",
+   "answer": "Not quite. Matthew Henry died in 1714, when his commentary had reached the end of Acts. Friends finished the rest. The part on Romans was completed by John Evans, a minister in London. That is why this book names it as Matthew Henry’s Commentary, completed by John Evans."
+  },
+  {
+   "question": "Can I read the commentators in modern English?",
+   "answer": "Yes. The book comes in two editions. The original edition gives every comment in the words of its published English edition. The Modern English edition puts the same comments into today’s English, paragraph for paragraph. A button at the top of the page switches between them."
+  },
+  {
+   "question": "Which Bible translation does the book use?",
+   "answer": "The text of Romans is the Open Word Bible, English, Balanced level, a new translation dedicated to the public domain. When the older writers quote Scripture themselves, they use the wording of their own day."
+  },
+  {
+   "question": "How is this different from A Catena on Romans?",
+   "answer": "A Catena on Romans gives fuller extracts from the commentators, in their original words, and suits slow study. Romans with the Great Commentators is shorter and simpler. The comments are only a few sentences long, there is a summary for every passage, and each chapter ends with a question and a prayer."
+  },
+  {
+   "question": "Do the commentators agree about predestination?",
+   "answer": "No. In chapters 8 and 9 Augustine, Calvin and Hodge say that God freely chose those he would save. Wesley says that God saves those who believe, and Chrysostom gives our own will a real part. A short note sets out each view fairly and leaves you to think it through. There are notes like it on justification, baptism, chapter 7 and the future of Israel."
+  },
+  {
+   "question": "How long does it take to read?",
+   "answer": "A chapter a day takes sixteen days, and there is a free reading plan that follows the book. You can also take one passage at a time. There are sixty-one of them, which makes about two months of daily reading."
+  }
+ ]
+}
