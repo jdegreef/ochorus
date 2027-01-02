@@ -3049,6 +3049,21 @@
   "series": [
    "they-were-young"
   ],
+  "language": "tl",
+  "title": "Bata Pa Sila Noon",
+  "description": "Mga tunay na kuwento para sa mga mambabasang 13 hanggang 17 taong gulang, tungkol sa mga taong nagsimula o sinubok ang pananampalataya bago pa sila lumaki; isinalaysay nang buo, sa sarili nilang mga salita kung mayroon, at may mga tanong na pag-iisipan.",
+  "verse_text": "Huwag mong hayaang maliitin ka ninuman dahil bata ka pa",
+  "verse_ref": "1 Timoteo 4:12",
+  "created_at": "2027-01-02T00:00:00Z",
+  "updated_at": "2027-01-02T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
   "language": "uk",
   "title": "Вони були молоді",
   "description": "Правдиві історії для читачів від 13 до 17 років про людей, чия віра почалася або була випробувана ще до того, як вони подорослішали, — розказані повністю, їхніми власними словами там, де вони збереглися, і з запитаннями для роздумів.",
