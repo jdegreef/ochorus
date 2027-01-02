@@ -1,0 +1,49 @@
+/* Urdu — linked ONLY on Urdu documents by the root layout (#lib/fontSheets.ts).
+
+   Urdu is written in the Arabic script but READ in Nastaliq: the sloping,
+   stacked hand of every Urdu newspaper, Bible and hymn-book. Set in Naskh
+   (Amiri) Urdu is legible but looks foreign, the way a Latin page in a
+   blackletter would. So the prose and the headings take Noto Nastaliq Urdu
+   (app.css, the `:lang(ur)` rules), and everything else keeps Arabic's faces:
+   the chrome is Noto Sans Arabic (a Naskh-style sans, as Urdu apps and sites
+   set their interface), and covers, cards and plates keep Amiri, whose fixed
+   boxes were measured against a Naskh's height — Nastaliq's descending
+   diagonal would overflow them. Both carry the Urdu letters (ٹ ڈ ڑ ں ے ھ ہ).
+
+   Nastaliq is declared here by hand, ARABIC RANGE ONLY. Fontsource's weight
+   entrypoints also declare Latin faces for the family, and the reading rule
+   puts Nastaliq FIRST in its stack (so it wins over Fraunces' fallbacks for
+   Urdu glyphs), which would set every Latin word on an Urdu page — a name, a
+   URL, "Ochorus" — in Nastaliq's Latin. With the Arabic range alone, Latin
+   falls through to the house stack as on every other page. The unicode-range
+   is Fontsource's own for the arabic subset; ~155 KB a weight, fetched only
+   when an Urdu glyph asks for it. The @imports come first, as CSS requires. */
+@import '@fontsource/amiri/400.css';
+@import '@fontsource/amiri/700.css';
+@import '@fontsource/noto-sans-arabic/400.css';
+@import '@fontsource/noto-sans-arabic/700.css';
+
+@font-face {
+	font-family: 'Noto Nastaliq Urdu';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 400;
+	src: url('@fontsource/noto-nastaliq-urdu/files/noto-nastaliq-urdu-arabic-400-normal.woff2')
+		format('woff2');
+	unicode-range:
+		U+600-604, U+609-615, U+61B-61C, U+61E-65B, U+65D-673, U+679-6A1, U+6A3-6A9, U+6AB-6D5,
+		U+6DD-6DE, U+6E0-6E1, U+6E9, U+6EE-6F9, U+6FF, U+750-77D, U+8A0-8B4, U+8B6-8C7, U+8E3-8FF,
+		U+FBB2-FBC1, U+FD3E-FD3F, U+FDF2, U+FDF4, U+FDFA-FDFD;
+}
+@font-face {
+	font-family: 'Noto Nastaliq Urdu';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 700;
+	src: url('@fontsource/noto-nastaliq-urdu/files/noto-nastaliq-urdu-arabic-700-normal.woff2')
+		format('woff2');
+	unicode-range:
+		U+600-604, U+609-615, U+61B-61C, U+61E-65B, U+65D-673, U+679-6A1, U+6A3-6A9, U+6AB-6D5,
+		U+6DD-6DE, U+6E0-6E1, U+6E9, U+6EE-6F9, U+6FF, U+750-77D, U+8A0-8B4, U+8B6-8C7, U+8E3-8FF,
+		U+FBB2-FBC1, U+FD3E-FD3F, U+FDF2, U+FDF4, U+FDFA-FDFD;
+}
