@@ -1508,6 +1508,7 @@ _HOLY_IN_CHRIST_COLOPHON: list[tuple[str, str]] = [
     ("決して破られません」</p>", "<p>終わり。</p>"),
     ("他自己的印。”</p>", "<p>完。</p>"),
     ("tidak akan pernah mematahkan meterai-Nya sendiri.”</p>", "<p>TAMAT.</p>"),  # id
+    ("هرگز مهر خود را نخواهد شکست.»</p>", "<p>پایان.</p>"),  # fa
 ]
 
 
@@ -8931,6 +8932,7 @@ BODY_CORRECTIONS["susanna-wesley-clarke"]["back_matter"] = [
     ("dòng giống ban đầu vốn còn lâu mới cạn kiệt.</p>", "<p>LONDON:"),  # vi
     ("来做事；正是在这些特点上，他们证明了自己的血统，也证明了那原始血脉的活力至今还远没有耗尽。</p>", "<p>伦敦："),  # zh
     ("kekuatan darah asli yang sampai sekarang masih jauh dari pudar.</p>", "<p>LONDON:"),  # id
+    ("که هنوز بسیار دور از فرسودن است، بر حق نشان می‌دهند.</p>", "<p>لندن:"),  # fa
 ]
 BODY_CORRECTIONS["how-to-bring-men-to-christ"]["back_matter"].append(
     ("прежде чем Бог сможет их использовать.</p>", "<p>“<i>Few books of recent years are better adapted to instruct"))  # ru
