@@ -27536,6 +27536,66 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/brave-for-god": {
+			"ground": "8fa0323ee17142d2bb5caa3a735a1eebc4ef6256d07614f23e1417cea5f9b675",
+			"style": "young",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ha/brave-for-god-2": {
+			"ground": "2c279b3854220dbe480faae10e31801318546872be03dcf4e7f347e559a491b5",
+			"style": "young",
+			"volume": "2",
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ha/brave-for-god-3": {
+			"ground": "1904d04b20ec34d00f2137536563190438fce92fbe445caa9df51a8f4f3369da",
+			"style": "young",
+			"volume": "3",
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/indigo",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ha/brave-for-god-4": {
+			"ground": "d2225704b1a05679d27873d4dde950d0fa7d93f0af4c36ac48504f08cd7822eb",
+			"style": "young",
+			"volume": "4",
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/slate",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ha/confessions": {
 			"ground": "c5621517f105c39dc62999acca901cadae5fa8ce9c9761c9fe97c11f41511a86",
 			"style": "inscriptional",
@@ -27967,6 +28027,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/pilgrims-progress-teens": {
+			"ground": "a942fd447bd612ba316f1945a690b027653077cb223304718df4682be81f0cce",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ha/power-through-prayer": {
 			"ground": "84b4b44c072f03e7bdf3c8770ede74ae0b8c3ce30a0f381dfc4464cd1c7b77e9",
 			"style": "devotional",
@@ -28075,6 +28150,41 @@
 			"middle": [
 				173,
 				389
+			]
+		},
+		"ha/rooted-1": {
+			"ground": "7e511eca4b35c9f961f335a6f23496fc86a851ce30e2ef5c33a14bd3d4ae0f5e",
+			"style": "young",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[292, 273, 308, 317],
+					[207, 348, 393, 423]
+				],
+				"subtitle": [
+					[155, 478, 445, 506],
+					[189, 506, 411, 534]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				261,
+				534
 			]
 		},
 		"ha/school-of-prayer": {

@@ -1,0 +1,137 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "ochorus-originals"
+  ],
+  "slug": "brave-for-god-4",
+  "language": "ha",
+  "title": "Jarumai Domin Allah: Littafi na Huɗu",
+  "subtitle": "Ƙarin mutum shida da suka bi Yesu zuwa cikin faɗin duniya",
+  "cover_title": "Jarumai Domin Allah",
+  "description": "Ƙarin labarai shida na gaskiya game da bangaskiya, waɗanda aka ba da su a sauƙaƙe domin ƙananan masu karatu: wani mutum da ya binne iyalinsa a wani tsibiri mai nisa, ya kuma zauna ya haƙa rijiya wadda ta juyo da tsibirin ga Allah; wata yarinya ʼyar Wales da ta yi tafiya ba takalmi a kan tuddai domin Littafi Mai Tsarki; wani bawan da aka ʼyanta wanda ya kai bishara Jamaica tun kafin Carey ya taɓa tashi; wani shahararren ɗan wasan kurket da ya ba da dukiya mai yawa domin dazuzzukan Afirka; wata mai zane da ta sayar da shahara domin hamada; da kuma wata likita da ta buɗe ƙofofin asibiti ga matan Indiya. Littafi na huɗu na Jarumai Domin Allah.",
+  "about_html": "",
+  "qa": [
+   {
+    "question": "Mene ne Jarumai Domin Allah: Littafi na Huɗu?",
+    "answer": "Shi ne littafi na huɗu na Jarumai Domin Allah, labaran gaskiya game da bangaskiya da aka ba da su a sauƙaƙe domin ƙananan masu karatu. Labaransa shida suna magana ne game da John Paton, Mary Jones, George Liele, C. T. Studd, Lilias Trotter da Ida Scudder, mutanen da suka bar jin daɗi, zaman lafiya ko shahara domin su bi Allah."
+   },
+   {
+    "question": "Ta yaya rijiya ta juyo da wani tsibiri ga Allah?",
+    "answer": "John Paton ya girma a gidan talakawa masu adduʼa a Scotland, ya tafi a 1858 zuwa New Hebrides, inda a wasu lokuta ake kashe baƙi. Bayan babban baƙin ciki ya zauna a Aniwa ya haƙa ƙasa neman ruwa, abin da mutanen suka ɗauka ba zai yiwu ba. Saʼad da ruwa ya ɓullo, suka ce idan ya yi gaskiya game da ɓoyayyen ruwa, wataƙila haka yake game da ɓoyayyen Allah."
+   },
+   {
+    "question": "Don me Mary Jones ta yi tafiya domin Littafi Mai Tsarki?",
+    "answer": "Mary Jones yarinya ce ʼyar Wales wadda ta yi shekaru tana tara kuɗi domin ta sayi Littafi Mai Tsarki nata. Mutum ɗaya tilo mai sayar da shi a harshen Wales, mai waʼazi Thomas Charles, yana Bala, mil ashirin da biyar a ƙetaren tuddai. Ta yi tafiya can, galibi ba takalmi. Ko da yake an riga an yi alkawarin dukan littattafan, tafiyarta ta taɓa Malam Charles har ya ba ta ɗaya."
+   },
+   {
+    "question": "Wane ne George Liele?",
+    "answer": "An haifi George Liele bawa a Amurka, ya fara waʼazi tun yana bauta. Maigidansa Kirista ya ʼyanta shi domin waʼazi. Daga baya, domin ya kiyaye ʼyancinsa, ya yi aiki ya biya kuɗin tafiyar jirgin ruwa ya tafi Jamaica, inda ya yi waʼazi ga bayi a gonakin rake. Ya yi haka shekaru kafin William Carey ya tafi Indiya, ya zama ɗaya daga cikin masu aikin bishara na farko daga Amurka."
+   },
+   {
+    "question": "Me C. T. Studd ya ba da?",
+    "answer": "C. T. Studd shahararren ɗan wasan kurket ne ɗan Ingila daga gidan masu arziki. Ya shiga ƙungiyar samarin da ake kira Mutum Bakwai na Cambridge waɗanda suka tafi China domin aikin bishara, saʼad da ya gaji babbar dukiyarsa ya ba da ita. Bayan shekaru, ko da an ce ya tsufa ya kuma yi rashin lafiya ƙwarai, ya shiga dazuzzukan Congo domin ya yi waʼazi inda babu wanda zai je."
+   },
+   {
+    "question": "Mene ne labaran Lilias Trotter da Ida Scudder?",
+    "answer": "Shahararren malamin zane John Ruskin ya gaya wa Lilias Trotter cewa za ta iya zama babbar mai zane, amma ta zaɓi Allah ta je Algeria domin ta zauna cikin mutanen da ba safai suke jin labarin Yesu ba. Ida Scudder ta gudu daga Indiya tana yarinya, amma ƙwanƙwasa uku da dare, daga mazajen da matansu suke cikin haɗarin haihuwa, suka dawo da ita ta zama likita ga matan Indiya."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. An Ochorus Original, written for young readers, free to read and share. The stories are true; the telling is our own.",
+  "cover_url": "/covers/art/brave-for-god-4.jpg",
+  "pdf_url": "",
+  "cover_color": "#2f5a8a",
+  "series": [
+   "brave-for-god"
+  ],
+  "series_position": 4,
+  "sort_order": 74,
+  "is_published": true,
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-4",
+   "ha"
+  ],
+  "order": 1,
+  "title": "John Paton: Mutumin da Ya Haƙa Ƙasa Domin Ruwa",
+  "summary": "John Paton ya bar Scotland ya tafi New Hebrides, inda a wasu lokuta ake kashe baƙi. Ya binne matarsa da jaririnsa a can, amma ya zauna. A Aniwa ya haƙa rijiya a lokacin da mutanen tsibirin suke tsammani ruwa mai daɗi ba zai taɓa fitowa daga ƙasa ba, da yawa kuma suka juyo ga Yesu.",
+  "body_html": "<p>John Paton ya girma a gidan talakawa a Scotland, a cikin wata ʼyar ƙaramar bukka inda mahaifinsa yakan yi adduʼa da babbar murya sau da yawa, da ƙauna sosai, har yaran suka kusan gaskata cewa sama tana nan daga wancan gefen bango. Saʼad da John ya zama babban mutum, ya ji labarin mutanen New Hebrides — tsibirai masu nisa a Tekun Kudu inda ba wanda ya taɓa gaya wa mutanen labarin Yesu, inda kuma a wasu lokuta ake kashe baƙi. John ya yanke shawara ya tafi. Saʼad da wani tsoho ya gargaɗe shi cewa masu cin mutane za su cinye shi, John ya amsa cewa da zarar ya mutu, ba wani bambanci sosai ko masu cin mutane ne suka cinye shi ko tsutsotsi — abin da yake da muhimmanci shi ne ya yi abin da Allah ya roƙe shi.</p><p>A 1858 John da matarsa matashiya Mary suka tafi tsibirin Tanna a jirgin ruwa, suka gina ƙaramin gida a bakin teku. Amma kusan nan da nan, babban baƙin ciki ya auko musu. Mary da ɗansu jariri duka suka yi rashin lafiya suka mutu, ʼyan watanni kaɗan bayan sun isa. John ya haƙa kabarinsu da hannunsa, ya binne su a can a wannan tsibiri na kaɗaici. Daga baya ya ce da ba don ya tabbata Yesu yana kusa da shi ba, yana tsammani baƙin cikin zai sa shi ya haukace.</p><p>Bai gudu ba. John ya zauna a Tanna shi kaɗai a cikin mutanen da sau da yawa suke barazanar kashe shi. Dare da yawa yakan kwanta ba barci yana sauraron motsin mutane suna labewa zuwa ƙofarsa, kuma sau da sau Allah ya kiyaye shi. Daga ƙarshe, saʼad da haɗarin ya yi tsanani ƙwarai, ya tsere zuwa wani tsibiri — amma bai gama ba tukuna.</p><p>A ƙaramin tsibirin Aniwa, John ya gwada wani abu da mutanen tsibirin suka ɗauka hauka ne: ya fara haƙa rami mai zurfi a ƙasa, yana neman ruwa mai daɗi. Mutanen ba su taɓa sanin ruwa ba sai wanda yake faɗowa daga sama kamar ruwan sama, sai suka yi wa baƙon mai aikin bishara dariya, domin yana haƙa ƙasa maimakon ya duba sama. Sai, can ƙasa, John ya sami ruwa mai sanyi, mai tsabta, yana ɓullowa daga cikin ƙasa. Mutanen tsibirin suka yi mamaki — ruwa daga ƙasa, kamar ruwan sama daga ƙasa! Idan mai aikin bishara ya yi gaskiya game da ɓoyayyen ruwa, suka fara cewa, wataƙila ya yi gaskiya game da ɓoyayyen Allah ma.</p><p>Kaɗan-kaɗan mutanen Aniwa suka juya daga tsoffin tsoronsu suka bi Yesu. John Paton ya ba su Littafi Mai Tsarki a harshensu, ya kuma zauna a cikinsu shekaru da yawa — mutumin da ya binne iyalinsa a wani bakin teku mai nisa, duk da haka ya zauna. Ya koyi cewa Allah ya cancanci a dogara gare shi ko a cikin baƙin ciki mafi zurfi, kuma zuciya guda mai jaruntaka, da aka shuka a wuri mai wuya, tana iya juyo da dukan tsibiri zuwa ga sama.</p>",
+  "word_count": 491
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-4",
+   "ha"
+  ],
+  "order": 2,
+  "title": "Mary Jones: Yarinyar da Ta Yi Tafiya Domin Littafi Mai Tsarki",
+  "body_html": "<p>Mary Jones ʼyar wani talaka mai saƙa ce, wadda ta girma a cikin ƙaramar bukka a tsakanin korayen tuddan Wales. Fiye da kome a duniya, Mary tana marmarin abu ɗaya — Littafi Mai Tsarki nata na kanta, da za ta karanta a harshenta, harshen Wales. Amma a wancan zamani Littafi Mai Tsarki ba a cika samunsa ba, yana kuma da tsada, ya fi ƙarfin yarinya talaka, kuma mafi kusa da za ta iya karantawa na wani manomi ne mai nisan mil biyu. Mary takan yi tafiya zuwa gidansa sau da sau, kawai domin ta buɗe shafukansa.</p><p>Saboda haka Mary ta fara tara kuɗi. Ta yi kiwon kaji tana sayar da ƙwayayensu; ta riƙa tattara itacen wuta; ta riƙa yi wa maƙwabtanta ʼyan ayyuka; kuma kowane ɗan kuɗi da ta samu tana ajiye shi a hankali. Ya ɗauke ta shekara shida cikakku. Ƙaramar yarinya ce saʼad da ta fara, ta kuma kusan zama budurwa a lokacin da tulun kuɗinta ya cika yadda ya isa daga ƙarshe.</p><p>Akwai sauran matsala guda ɗaya: mutum ɗaya tilo mai sayar da Littafi Mai Tsarki a harshen Wales yana zaune a garin Bala, mil ashirin da biyar a ƙetaren tuddai. Saboda haka wata safiya Mary ta kama hanya da ƙafa, galibi ba takalmi domin kada takalmanta su lalace, dukan waɗannan mil a cikin karkarar Wales, riƙe da kuɗin da ta sha wahalar samu. Saʼad da ta isa Bala ta sami mai waʼazin nan nagari, Thomas Charles, ta roƙe shi Littafi Mai Tsarki.</p><p>Da farko zuciyarta ta kusa karyewa, domin an riga an yi wa waɗansu mutane alkawarin dukan littattafan — kowane ɗaya. Amma saʼad da Malam Charles ya ga nisan da yarinyar ta yi tafiya, da yawan shekarun da ta yi tana tara kuɗi, da yadda ta yi kuka da tunanin komawa gida ba tare da Littafi Mai Tsarki ba, ya kasa jurewa. Ya ba ta ɗaya daga cikin littattafan da aka yi alkawarinsu duk da haka, Mary kuwa ta yi tafiya har gida, rungume da Maganar Allah a ƙirjinta daga ƙarshe.</p><p>Amma doguwar tafiyar Mary ta yi wani abu mafi girma fiye da yadda ta sani. Malam Charles ya kasa mantawa da ita. Ya ba wa waɗansu Kiristoci labarinta ya kuma tambaya: idan yarinya talaka guda a Wales tana son Littafi Mai Tsarki haka ƙwarai, dubban mutane nawa ne a dukan duniya suke marmarinsa su ma? Daga wannan tambaya aka haifi wani babban aiki — wata ƙungiya da za ta buga Littafi Mai Tsarki da araha ta kuma kai shi kowace ƙasa da kowane harshe a duniya. Miliyoyin mutane sun riƙe Littafi Mai Tsarki domin wata yarinya ʼyar Wales ta yi tafiya ba takalmi a kan tuddai domin nata. Mary Jones ta nuna wa dukan duniya yadda Maganar Allah take da daraja, da kuma nisan da zuciya mai jaruntaka za ta je domin ta riƙe ta.</p>",
+  "word_count": 471
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-4",
+   "ha"
+  ],
+  "order": 3,
+  "title": "George Liele: ʼYantaccen Bawan da Ya Riga Kowa Tafiya",
+  "body_html": "<p>An haifi George Liele bawa a Amurka, tun da daɗewa, kafin manyan ƙungiyoyin aikin bishara na shekarun baya su fara. Yana aiki a wata gona, ya kuma san baƙin ciki mai zurfi na zama mallakar wani mutum. Amma wata rana George ya ji labari mai daɗi cewa Yesu yana ƙaunarsa, ya kuma mutu domin ya ʼyanta shi — ʼyanci a cikin ransa, ko da waɗanne sarƙoƙi ne a jikinsa — dukan rayuwarsa kuwa ta canja. Ya zama mai waʼazi, kuma tun yana bawa ya fara gaya wa waɗansu, baƙaƙe da farare, bayi da ʼyantattu, game da Mai Ceton.</p><p>George ya yi waʼazi da kyau ƙwarai, da aminci kuma, har maigidansa, wanda Kirista ne, ya ʼyanta shi domin ya yi aikin. Sai maigidan ya rasu, waɗansu kuma suka yi ƙoƙarin su tilasta George ya koma bauta. Domin ya kiyaye ʼyancinsa da lafiyar iyalinsa, George ya yarda ya yi aiki ya biya kuɗin tafiyarsa a cikin jirgin ruwa, ta haka kuwa ya tafi can nesa zuwa tsibirin Jamaica, a cikin Tekun Caribbean mai ɗumi.</p><p>To, ga wani abu da mutane kaɗan ne suka lura da shi a lokacin. George Liele ya bar ƙasarsa domin ya kai bishara wata ƙasa shekaru kafin William Carey ya taɓa tashi zuwa Indiya. Mutumin da dā bawa ne ya zama ɗaya daga cikin mutane na farko-farko da suka taɓa fita daga Amurka a matsayin mai aikin bishara.</p><p>A Jamaica, George ya yi waʼazi ga bayi a gonakin rake, waɗanda suke shan wahala ƙwarai, kuma kusan babu wanda ya damu da su. Ya yi wa ɗaruruwansu baftisma, ya kuma gina ikkilisiyar Baptist ta farko a dukan tsibirin. Masu mulki ba su so baƙin mutum yana tara bayi domin bauta wa Allah ba, sai suka jefa George a kurkuku har ma suka ɗaure shi da sarƙoƙi. Amma bai daina ba, ƙananan ikkilisiyoyin da ya kafa kuwa suka yi ta girma.</p><p>George Liele bai taɓa yin suna kamar masu aikin bishara da suka zo bayansa ba. Bai rubuta manyan littattafai ba, ba shi kuma da wata ƙungiya a bayansa — sai dai zuciyarsa da aka ʼyanta da ƙaunarsa ga mutanen da duniya ta yar. Duk da haka aikin da ya fara a Jamaica ya ci gaba da ci gaba bayansa, kuma waɗansu daga cikin ikkilisiyoyin da ya kafa har yanzu suna nan. Ya nuna cewa babu wanda ya yi ƙasƙanci ƙwarai, babu kuma abin da ya wuce da ya yi tsanani ƙwarai, har Allah ba zai iya aikensa ba — kuma mutumin da dā bawa ne zai iya kai wa waɗansu ʼyanci mafi girma duka.</p>",
+  "word_count": 425
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-4",
+   "ha"
+  ],
+  "order": 4,
+  "title": "C.T. Studd: Ɗan Wasan Kurket da Ya Ba da Kome",
+  "body_html": "<p>Charles Studd — kowa yana kiransa C.T. — yana ɗaya daga cikin samarin da suka fi shahara a Ingila. Ƙwararren ɗan wasan kurket ne, ɗaya daga cikin mafiya kyau a dukan ƙasar, wanda ya yi wa Ingila wasa yayin da taron jamaʼa suke ta kiran sunansa da murna. Yana kuma da arziki, domin iyalinsa suna da dukiya mai yawa wadda wata rana za ta zama tasa. Yana da duk abin da duniya take cewa ya kamata saurayi ya so.</p><p>Amma C.T. ya ba da zuciyarsa ga Yesu, sai ya ga ba zai iya yin farin ciki da wasa da kashe kuɗi kawai ba alhali miliyoyin mutane ba su taɓa jin labarin Mai Cetonsa ko sau ɗaya ba. Tun yana saurayi ya yi wani zaɓi mai ban mamaki: zai tafi China a matsayin mai aikin bishara, tare da wata ƙungiyar samari ʼyan gidan manya waɗanda dukansu suka bar makoma mai haske tare, waɗanda mutane suka kira Mutum Bakwai na Cambridge.</p><p>Sai C.T. ya yi wani abu da ya sa jaridu suka yi mamaki. Saʼad da ya kai shekarun mallaka babbar dukiyarsa ta zama tasa, ya ba da kusan dukanta — dubban dubbai na fam — domin a ciyar da matalauta a kuma yaɗa bishara, ba tare da ya ajiye wa kansa kusan kome ba. Ya ce idan Yesu Almasihu Allah ne da gaske, ya kuma mutu dominsa, to, babu sadaukarwa da za ta taɓa yin girma da yawa har ba zai yi wa Yesu ita a maimakon haka ba.</p><p>C.T. ya yi hidima a China, daga baya kuma a Indiya, amma ko a lokacin da ya tsufa yana kuma yawan rashin lafiya, ya kasa hutawa alhali akwai sauran mutanen da ba su taɓa ji ba. Ya karanta cewa a can tsakiyar Afirka akwai alʼummai gaba ɗaya da ba su da mai aikin bishara ko ɗaya, abin kuwa ya ƙi fita daga zuciyarsa. Ko da yake kowa ya gaya masa ya tsufa ƙwarai, ya kuma yi rashin lafiya ƙwarai, ya tafi — cikin dazuzzukan Congo — domin ya yi waʼazi inda babu wani da zai je.</p><p>A can Afirka, C.T. Studd ya yi shekarunsa na ƙarshe, ya kafa wata ƙungiyar aikin bishara domin ta kai labari mai daɗi wuraren da waɗansu suka wuce su. Ya fara da shahara, da dukiya, da wasan da dukan ƙasar take ƙauna, ya kuma sayar da su duka domin bukka a cikin daji da farin cikin gaya wa ɓatattun mutane labarin Yesu. Ya yanke shawara, a taƙaice, cewa Almasihu ya fi kome daraja idan aka haɗa su duka — ya kuma yi rayuwa kamar yadda ya gaskata da gaske.</p>",
+  "word_count": 432
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-4",
+   "ha"
+  ],
+  "order": 5,
+  "title": "Lilias Trotter: Mai Zanen da Ta Zaɓi Hamada",
+  "body_html": "<p>Lilias Trotter wata budurwa ce a Ingila da take da baiwa mai ban alʼajabi: tana iya zane da fenti. Tana ganin launi da haske yadda mutane kaɗan ne suke gani, kuma ɗaya daga cikin manyan malaman zane a dukan Ingila, wani shahararren mutum mai suna John Ruskin, ya gaya mata cewa idan ta ba da kanta ga zane, za ta iya zama ɗaya daga cikin manyan masu zane da ƙasar ta taɓa gani. Alkawari ne mai ban shaʼawa, kuma gaskiya ne.</p><p>Amma Lilias ta fi ƙaunar Yesu fiye da zane. Ta riga ta fara taimakon mata da ʼyan mata matalauta a kan titunan London masu duhu waɗanda ba su da mai kula da su, kuma a hankali ta ji Allah yana jawo zuciyarta zuwa wata rayuwa mafi wuya, marar kyalkyali. Dole ta zaɓa tsakanin shaharar da malaminta ya yi mata alkawari da aikin shiru, mai tsada, da ta gaskata Allah yana roƙonta ta yi.</p><p>Lilias ta zaɓi Allah. Ta ajiye makoma mai haske a fannin zane da kowa yake cewa ya kamata ta samu, maimakon haka kuma ta tafi Arewacin Afirka a jirgin ruwa, zuwa ƙasar Algeria, domin ta zauna a cikin mutanen da suke bin wani addini dabam, waɗanda ba safai suke jin labarin Yesu ba. Ga mutane da yawa abin ya zama kamar mummunar ɓarnar babbar baiwa.</p><p>A Algeria, Lilias ta ga aikin yana tafiya a hankali, cikin kaɗaici. Mutane kaɗan ne za su saurara; waɗansu da suka ba da gaskiya an wulaƙanta su saboda haka; kuma sakamako yana zuwa kaɗan-kaɗan ne, kamar ruwa da yake jiƙa busasshiyar ƙasa. Duk da haka ba ta karaya ba. Ta koyi harshen, ta gina gidanta a cikin mutanen, ta ƙaunaci yaran, ta kuma zauna kusan shekara arbaʼin — kusan dukan rayuwarta ta girma.</p><p>Kuma baiwarta ba ta tafi a banza ba ko kaɗan. Lilias ta yi amfani da burushin fentinta ta yi ƙananan littattafai cike da kyawawan hotuna waɗanda suka ba da labarin Yesu ta hanyoyin da mutanen da suke kewaye da ita za su fahimta su kuma ɗauka da daraja. Ta bar zama shahararriya domin ta zama mai aminci, ta kuma koyi cewa rayuwa mafi ƙanƙanta, mafi wuya, wadda aka zubar domin Allah, ta fi daraja fiye da mafi girma wadda aka riƙe domin kanmu. Hamadar da ta zaɓa ta yi fure, daga ƙarshe, domin wata babbar mai zane ta yanke shawara cewa Yesu shi ne babban aikin hannunta.</p>",
+  "word_count": 399
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-4",
+   "ha"
+  ],
+  "order": 6,
+  "title": "Ida Scudder: Likitar da Ta Amsa Ƙwanƙwasa Uku",
+  "body_html": "<p>Ida Scudder ta girma a cikin iyalin masu aikin bishara a Indiya, kuma ta tabbata ba ta son irin wannan rayuwa wa kanta. Ta ga yadda take da wuya, kuma saʼad da ta zama budurwa ta koma Amurka, ta ƙudura ta yi rayuwa mafi sauƙi, mafi farin ciki, nesa da dukan waɗannan. Amma Allah yana da wani abin mamaki da yake jiranta a Indiya wanda zai canja kome.</p><p>Wata dare, saʼad da Ida ta je ziyarar iyayenta, wasu mutum uku suka zo suna ƙwanƙwasa ƙofa, ɗaya bayan ɗaya. Kowannensu yana da mata wadda take rashin lafiya ƙwarai, tana cikin mummunan haɗari, tana ƙoƙarin haihuwa. Ida ta ce za ta aika mahaifinta, wanda likita ne, nan da nan — amma kowanne daga cikin mutanen ya ƙi a firgice, domin a alʼadarsu babu wani namiji da ba ɗan gida ba, ko likita ma, da zai iya shiga ɗakin, kuma babu likitoci mata ko kaɗan. Mace sai mace ce kawai za ta iya taimakonta.</p><p>Ida ta aika a kirawo likita duk da haka, amma likitan namiji ne, saboda haka dukan iyalan nan uku suka ƙi shi. A wannan dare guda mai ban tsoro, dukan waɗannan mata matasa uku suka mutu — ba domin babu wanda zai iya cetonsu ba, amma domin babu wata mace da take da ƙwarewar ƙoƙarin yin haka. Ida ta kasa barci. Ta kwanta ba barci tana jin labarinsu yana maimaituwa a zuciyarta, kuma kafin safiya ta san cewa Allah yana kiranta, duk da komai, ta ba da rayuwarta ga Indiya — a wannan karo a matsayin likita.</p><p>Saboda haka Ida ta koma Amurka, ba domin ta tsere a yanzu ba, amma domin ta yi karatu, ta kuma sami horo a matsayin ɗaya daga cikin likitoci mata na farko a zamaninta. Sai ta koma Indiya da jakar maganinta da wata manufa mai ƙuna a zuciyarta: kada mata su ƙara mutuwa kawai domin babu wata mace da za ta iya taimakonsu.</p><p>Ida ta fara da ƙanƙanta, tana ganin ʼyan marasa lafiya a baranda ta gidanta, amma buƙatar ta yi yawa ƙwarai har aikin ya yi ta girma. Ta gina asibiti, saʼan nan kuma babbar makarantar koyon aikin likita domin a horar da matan Indiya su zama likitoci da maʼaikatan jinya da kansu, domin warkarwa ta bazu nesa fiye da duk abin da za ta iya yi ita kaɗai. Dubban dubbai na rayuka sun tsira ta wurin ƙofofin da Ida Scudder ta buɗe. Ta gudu daga Indiya tana yarinya, amma ƙwanƙwasa uku da dare sun dawo da ita — ta kuma koyi cewa Allah yana iya ɗaukar ainihin abin da muka fi son mu tsere masa ya mai da shi aiki mafi jaruntaka, mafi kyau, na rayuwarmu.</p>",
+  "word_count": 445
+ }
+}
+]

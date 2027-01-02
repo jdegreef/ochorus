@@ -1,0 +1,137 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "ochorus-originals"
+  ],
+  "slug": "brave-for-god-2",
+  "language": "ha",
+  "title": "Jarumai Domin Allah: Littafi na Biyu",
+  "subtitle": "Ƙarin mutum shida da suka bi Yesu zuwa cikin faɗin duniya",
+  "cover_title": "Jarumai Domin Allah",
+  "description": "Ƙarin labarai shida na gaskiya game da bangaskiya, waɗanda aka ba da su a sauƙaƙe domin ƙananan masu karatu: wani talaka mai gyaran takalma wanda ya ba Indiya Littafi Mai Tsarki; wani yaron masaƙa wanda ya ƙetare Afirka da ƙafa, ya kuma yaƙi cinikin bayi; wani bishop ɗan Uganda wanda ya ƙaunaci har wani mugun mai mulki; wata haziƙar masaniya ʼyar Indiya wadda ta ceci gwauraye da marayun da babu wanda zai taimake su; wata mai gyaran agogo wadda ta ɓoye waɗanda ake farauta; da kuma wani ɗan tsere wanda ya haƙura da tseren. Mutane talakawa waɗanda Allah ya ba su ƙarfin zuciya — littafi na biyu na Jarumai Domin Allah.",
+  "about_html": "",
+  "qa": [
+   {
+    "question": "Mene ne Jarumai Domin Allah: Littafi na Biyu?",
+    "answer": "Shi ne littafi na biyu na Jarumai Domin Allah, jerin labarai na gaskiya game da bangaskiya da aka ba da su a sauƙaƙe domin ƙananan masu karatu. Yana da labarai shida: William Carey, David Livingstone, Festo Kivengere, Pandita Ramabai, Corrie ten Boom da Eric Liddell, mutane talakawa waɗanda Allah ya ba su ƙarfin zuciya."
+   },
+   {
+    "question": "Wane ne William Carey?",
+    "answer": "William Carey matalaucin mai gyaran takalma ne a ƙauyen Ingila. Ya koya wa kansa harsuna daga littattafai a kan teburin aikinsa, da taswirar duniya da ya zana da hannunsa a bango. Ya gaya wa Kiristoci, “Ku sa zuciya ga manyan abubuwa daga wurin Allah; ku yi ƙoƙarin manyan abubuwa domin Allah,” saʼan nan shi kansa ya tafi Indiya, ya yi aiki domin mutanen su sami Littafi Mai Tsarki a harsunansu."
+   },
+   {
+    "question": "Me David Livingstone ya yi?",
+    "answer": "David Livingstone ya ƙetare Afirka da ƙafa, fiye da kusan kowane matafiyi kafin shi. Duk inda ya je yana ganin masu cinikin bayi suna sace mutane daga gidajensu suna tafiya da su cikin sarƙoƙi. Ya kira cinikin bayi “gyambon duniya da yake buɗe,” ya kuma mai da taimakawa a kawo ƙarshensa aikin rayuwarsa."
+   },
+   {
+    "question": "Ta yaya Festo Kivengere ya ƙaunaci maƙiyinsa?",
+    "answer": "Festo Kivengere mai waʼazi ne kuma bishop ɗan Uganda da ake ƙauna ƙwarai. Saʼad da mugun mai mulki Idi Amin ya ƙwace mulki ya kashe mutane da yawa, Festo ya gudu don ya tsira. Amma ya ƙi ƙiyayya, yana tunawa da adduʼar Yesu a kan gicciye, “Uba, ka gafarta musu.” Har ya rubuta littafin I Love Idi Amin, domin ya nuna cewa gafara ta fi ƙiyayya ƙarfi."
+   },
+   {
+    "question": "Wace ce Pandita Ramabai?",
+    "answer": "Pandita Ramabai haziƙar masaniya ce ʼyar Indiya wadda ta kula da gwauraye da marayun da babu wanda zai taimake su. A lokacin yunwa ta tattara ʼyan mata da marayu masu jin yunwa ɗaruruwa, ta gina musu gida kusa da birnin Pune. Ta sa masa suna Mukti, wato “Ceto,” kuma a can an ciyar, an koyar, an kuma ƙaunaci dubban mata da yaran da aka ceto."
+   },
+   {
+    "question": "Mene ne labaran Corrie ten Boom da Eric Liddell?",
+    "answer": "Corrie ten Boom ʼyar Holland ce mai gyaran agogo; iyalinta sun ɓoye Yahudawa daga masu farautarsu a ɗakin asiri bayan bangon ɗakin kwananta. Bayan an ci amanarsu, aka kai ta da ʼyarʼuwarta Betsie sansanin kurkuku, inda Betsie ta ce babu rami mai zurfi da ƙaunar Allah ba ta fi shi zurfi ba. Eric Liddell ɗan tsere ne wanda ya ƙi tseren mita ɗari na Olympics domin ranar Lahadi ne."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. An Ochorus Original, written for young readers, free to read and share. The stories are true; the telling is our own.",
+  "cover_url": "/covers/art/brave-for-god-2.jpg",
+  "pdf_url": "",
+  "cover_color": "#2f6b5c",
+  "series": [
+   "brave-for-god"
+  ],
+  "series_position": 2,
+  "sort_order": 72,
+  "is_published": true,
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-2",
+   "ha"
+  ],
+  "order": 1,
+  "title": "William Carey: Mai Gyaran Takalma da Bai Karaya Ba",
+  "summary": "William Carey, matalaucin mai gyaran takalma a Ingila, ya koya wa kansa harsuna a teburin aikinsa ƙarƙashin taswirar duniya da ya zana da hannunsa. Ya roƙi ikkilisiya ta aika da masu aikin bishara, saʼan nan shi kansa ya tafi Indiya, ya yi ta jan aiki a hankali har mutane da yawa suka iya karanta Littafi Mai Tsarki a harsunansu.",
+  "body_html": "<p>William Carey talaka ne mai gyaran takalma a wani ƙaramin ƙauye a Ingila. Ba shi da wayo irin na attajirai — ya bar makaranta da wuri domin ya yi aiki — amma yana da zuciya mai ƙishin ilimi. Yayin da hannayensa suke ɗinka fata, yakan koya wa kansa harsuna, kalma ɗaya bayan ɗaya, daga littattafan da ya tokare a kan teburin aikinsa.</p><p>A bangon wurin aikinsa William ya rataye taswirar dukan duniya, wadda ya zana da hannunsa, rubuce-rubuce kuma a koʼina a kanta. Yayin da yake aiki, yakan dubi manyan ƙasashe masu nisa — Indiya, China, Afirka, tsibiran teku — inda miliyoyin mutane ba su taɓa jin sunan Yesu ko sau ɗaya ba. Kuma abin ya karya masa zuciya.</p><p>A wancan zamani Kiristoci da yawa sun ɗauka cewa babu abin da za a iya yi game da haka. Idan Allah yana so waɗannan mutane masu nisa su ji, in ji su, Allah zai yi hakan ba tare da wani taimako daga gare mu ba. Amma William bai gaskata cewa haka Allah yake aiki ba. Ya tashi tsaye a cikin manya da masu daraja fiye da shi, ya faɗi wani abu da ya canja duniya: <em>Ku sa zuciya ga manyan abubuwa daga wurin Allah; ku yi ƙoƙarin manyan abubuwa domin Allah.</em></p><p>Saʼan nan ya yi abu mai wuya — ya tafi. William ya hau jirgin ruwa zuwa Indiya, a can kuwa ya zauna dukan sauran rayuwarsa, shekara arbaʼin, bai kuma taɓa komawa gida ba. Ya ɗauki babban aikin fassara Littafi Mai Tsarki zuwa harsunan Indiya, domin mutanen su iya karanta maganar Allah da kansu. Tare da abokansa ya fassara Littafi Mai Tsarki, duka ko wani sashi, zuwa harsunan Indiya da dama — fiye da yadda yawancin mutane za su iya koyon magana da su ma.</p><p>Ya yi fiye da fassara. Ya buɗe makarantu. Ya shuka lambuna, ya kuma yi nazarin tsire-tsiren Indiya. Ya kuma yi yaƙi sosai, har daga ƙarshe ya yi nasara, da wata mummunar alʼada ta ƙona gwauraye da rai.</p><p>Mutane suna tunawa da William Carey a matsayin uban aikin bishara na zamani — wanda ya farkar da ikkilisiya ta ga dukan faɗin duniya. Amma bai taɓa ɗaukar kansa wani na musamman ba. Idan wani zai tuna da shi, in ji shi wata rana, to, bari a tuna da shi kawai a matsayin mutumin da yake iya jan aiki a hankali — wanda ya yi ta ci gaba bai karaya ba. Kuma ya yi ta jan aiki a hankali kuwa, har ƙasashe masu nisa da suke kan taswirar da ya zana da hannunsa suka iya karanta labari mai daɗi a harsunansu.</p>",
+  "word_count": 432
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-2",
+   "ha"
+  ],
+  "order": 2,
+  "title": "David Livingstone: Mutumin da Ya Ƙetare Afirka da Ƙafa",
+  "body_html": "<p>Kamar Mary Slessor wadda ta zo bayansa, David Livingstone ya girma cikin talauci a Scotland, ya kuma fara aiki a masaƙar auduga tun yana ɗan shekara goma kacal. Yakan ɗaura littafi a buɗe a kan injin kaɗi ya riƙa karatu yana aiki, yana satar ilimi tsakanin rurin ƙafafun injin. Kaɗan-kaɗan, ya koya wa kansa abin da ya isa ya zama likita.</p><p>David ya tafi Afirka domin ya gaya wa mutane game da Yesu, amma ba da daɗewa ba ya gane ba zai iya zaune wuri ɗaya ba. Akwai wata babbar nahiya gaba ɗaya wadda taswirorin zamaninsa suka bar ta fanko, cike da alʼummai da babu baƙo da ya taɓa saduwa da su. Saboda haka David ya yi tafiya da ƙafa. Ya yi tafiyar dubban mil bayan dubban mil, ya ratsa hamada da dazuzzuka, ya haye duwatsu, ya bi gaɓar manyan koguna, fiye da kusan kowane matafiyi da ya riga shi.</p><p>Amma gwargwadon yadda yake tafiya, gwargwadon yadda yake ganin wani mummunan abu. Duk inda ya je, masu cinikin bayi suna sace mutane daga gidajensu — iyaye mata, da iyaye maza, da yara — suna tafiya da su cikin sarƙoƙi domin a sayar da su. David ya kira cinikin bayi “gyambon duniya da yake buɗe,” ya kuma mai da taimakawa a kawo ƙarshensa aikin rayuwarsa. Ya yi rubutu, ya yi jawabi, ya kuma yi tafiye-tafiye domin ya kunyata masu iko su daina shi.</p><p>David ya ƙulla zumunci mai zurfi da mutanen Afirka da yake zama da tafiya tare da su, kuma suka ƙaunace shi. Sau da yawa yakan yi rashin lafiya, sau da yawa yakan kasance shi kaɗai, nesa da gida har shekaru a lokaci guda. Ya rasu a Afirka, a durƙushe a gefen gadonsa, kamar barci ya ɗauke shi yana adduʼa.</p><p>Sai abokansa na Afirka suka yi wani abu mai ban mamaki. Ba su so gawarsa ta ɓace a jeji ba. Saboda haka suka ɗauke shi — da hannu, suna bi da bi — fiye da mil dubu zuwa bakin teku, tafiyar watanni da yawa, domin a aika da shi gida a binne shi da girma. Amma da farko, domin sun san yadda ya ƙaunaci ƙasarsu, suka binne zuciyarsa a ƙasar Afirka. A can kuwa ta zauna.</p>",
+  "word_count": 367
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-2",
+   "ha"
+  ],
+  "order": 3,
+  "title": "Festo Kivengere: Mutumin da Ya Ƙaunaci Maƙiyinsa",
+  "body_html": "<p>Festo Kivengere ya girma yana kiwon shanu a kan koren tuddan Uganda, a tsakiyar Afirka. Saʼad da yake saurayi ya sadu da Yesu a lokacin wata babbar farfaɗowa ta sabuwar bangaskiya da ta mamaye Gabashin Afirka, kuma farin ciki ya cika shi har ya kasa ɓoye shi a kansa. Ya zama ɗaya daga cikin masu waʼazi da aka fi ƙauna a ƙasarsa — waɗansu sun kira shi “Billy Graham na Afirka.”</p><p>Amma wani lokaci na duhu ya zo wa Uganda. Wani mugun mai mulki mai suna Idi Amin ya ƙwace mulki, kuma yana jin tsoron duk wanda ba zai rusuna masa ba ƙwarai. Sojojinsa suka kama suka kashe mutane da yawa, har da Kiristocin da suka faɗi gaskiya. Ɗaya daga cikinsu shi ne ƙaunataccen abokin Festo, Archbishop Janani Luwum, wanda aka kashe domin ya tsaya gaban mai kama-karyar.</p><p>Festo ya san cewa shi ne zai biyo baya. Sojoji suna nemansa. Saboda haka wani dare shi da matarsa suka gudu, suka hau manyan duwatsu masu tsauri na kan iyaka da ƙafa, cikin duhu, har suka tsallaka lafiya zuwa ƙasa ta gaba. Ya rasa gidansa, da abokinsa, kuma kaɗan ya rage ya rasa ransa.</p><p>To, da kowa zai gane idan Festo ya ƙi Idi Amin. Amma Festo ya koyi wani abu a gindin gicciyen Yesu, inda wani Mutum mai mutuwa ya yi adduʼa, <em>Uba, ka gafarta musu.</em> Maimakon ƙiyayya, Festo ya zaɓi ƙauna. Har ma ya rubuta wani littafi gaba ɗaya mai suna da ya ba mutane mamaki: <em>I Love Idi Amin</em> (Ina Ƙaunar Idi Amin). Ba yana nufin cewa mugayen abubuwan nan masu kyau ne ba — mugunta ce, kuma ya faɗi haka. Yana nufin ba zai bar ƙiyayya ta yi girma a zuciyarsa ba, domin Yesu ya gafarta masa, don haka shi ma zai iya gafartawa.</p><p>Festo Kivengere ya yi sauran rayuwarsa yana kai wannan saƙo koʼina a duniya: cewa ƙaunar Allah ta fi ƙarfin mafi munin abin da mugunta za ta iya yi, kuma ko maƙiyi ma ana iya ƙaunarsa.</p>",
+  "word_count": 331
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-2",
+   "ha"
+  ],
+  "order": 4,
+  "title": "Pandita Ramabai: Masaniya da Ta Ceci Waɗanda Aka Manta da Su",
+  "body_html": "<p>A Indiya can dā, ba a koya wa yawancin ʼyan mata karatu ko kaɗan. Amma mahaifin Ramabai ya gaskata cewa yarinya tana iya koyo, ya kuma koya wa ʼyarsa littattafai mafi tsufa da mafi wuya a ƙasar. Ta koyi abu mai yawa har saʼad da ta girma, masanan Indiya suka ba ta wani suna na musamman: <em>Pandita</em>, wato “masaniya.” Kusan ba a taɓa ba mace irin wannan girma ba.</p><p>Amma Ramabai ta ga yadda rayuwa take da wuya ga mata da ʼyan mata a ƙasarta. Saʼad da mijin wata yarinya ya mutu, sau da yawa akan ɗauke ta kamar ita ce sanadin baƙin cikin — waɗannan “gwauraye,” waɗansunsu yara ne kawai, ana sa su shan wahala, kuma da yawa ba su da kowa da zai kula da su. Saʼad da kuma yunwa ta zo, amfanin gona ya lalace, marayu da matalauta ne suke mutuwa da yunwa.</p><p>Ramabai ta zama mai bin Yesu, kuma ta gaskata cewa ya ba ta dukan ilimin nan domin manufa ɗaya: ta ceci mutanen da Indiya ta manta da su. To, abin da ta yi ke nan. Ta shiga cikin inda yunwa ta fi tsanani, ta tattara ʼyan mata da marayu masu jin yunwa ɗaruruwa, ta kawo su gida.</p><p>Ta gina musu wuri kusa da birnin Pune, ta kira shi <em>Mukti</em>, wato “Ceto.” Ya girma ya zama babban gida inda aka ciyar, aka koyar, aka kuma ƙaunaci dubban mata da yaran da aka ceto, suka kuma koyi sanaʼoʼi domin su iya tsayawa da ƙafafunsu. Kuma kamar William Carey, Ramabai ta ba mutanenta Nassosi a kalmominsu, ta fassara dukan Littafi Mai Tsarki zuwa harshenta na Marathi — aikin shekaru masu yawa wanda ta gama jim kaɗan kafin ta rasu.</p><p>Ramabai ta yi suna, har waɗanda ba su da bangaskiyarta ma suka girmama ta, saboda iliminta da ƙaunarta marar gajiya ga matalauta. Amma suna bai ɗaga mata kai ba. Takan sa tufafi marasa ado, ta ci abinci mai sauƙi, ta kuma yi aiki tare da matan da ta ceto, har suka zama, ba bayinta ba, amma iyalinta.</p><p>Pandita Ramabai ta ɗauki ilimin da ya kamata ya sa ta yi suna, ta kashe shi, duka-duka, a kan gwauraye da marayun da babu wani da zai taimake su.</p>",
+  "word_count": 370
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-2",
+   "ha"
+  ],
+  "order": 5,
+  "title": "Corrie ten Boom: Mai Gyaran Agogo da Ta Ɓoye Waɗanda Ake Farauta",
+  "body_html": "<p>Corrie ten Boom tana zaune a saman shagon agogo na iyalinsu a ƙasar Holland, inda mahaifinta yake gyaran agogo, ya kuma koya mata sanaʼar. Iyalin ten Boom mutane ne masu natsuwa, masu kirki, masu ƙaunar Allah da ƙaunar maƙwabtansu — kuma wata rana aka jarraba wannan ƙauna da wani mummunan gwaji.</p><p>Rundunonin soja sun shiga Holland, ƙarƙashin mulkin mutanen da suke farautar Yahudawa domin su ɗaure su su kashe su, kawai domin su Yahudawa ne. Saʼad da iyalan Yahudawa masu tsoro suka zo suna ƙwanƙwasa ƙofar shagon agogon, iyalin ten Boom ba su kore su ba. Suka karɓe su, suka ɓoye su.</p><p>Jarumai masu taimakon Corrie suka gina ɗaki na asiri bayan bangon ɗakin kwananta — da wayo har babu wanda zai iya gane yana nan. Saʼad da sojoji suka zo bincike, iyalan da aka ɓoye sukan shiga ta wata ƙaramar ƙofa, su tsaya shiru cikin wannan matsattsen wuri har haɗarin ya wuce. Ta haka iyalin ten Boom suka ceci rayuka da yawa.</p><p>Amma wata rana aka ci amanarsu. Sojoji suka kama dukan iyalin, suka kai Corrie da ʼyarʼuwarta Betsie wani mummunan sansanin kurkuku, wurin sanyi da yunwa da zalunci. Ko a can ʼyanʼuwan nan mata biyu suka gaya wa sauran ʼyan kurkuku game da ƙaunar Allah, kuma Betsie ta yi ta cewa babu rami mai zurfi da ƙaunar Allah ba ta fi shi zurfi ba. Betsie ta rasu a sansanin. Corrie ta rayu, aka kuma sake ta.</p><p>Bayan yaƙin, Corrie ta zagaya duniya tana ba da labarinta. Abu mafi wuya ya zo saʼad da ta haɗu, fuska da fuska, da ɗaya daga cikin mugayen masu gadin sansanin — yanzu yana nadamar abin da ya yi, yana miƙa mata hannunsa. Dukan abin da yake cikinta yana so ta juya baya. Amma ta tuna cewa Allah ya gafarta mata, ta kuma yi adduʼa domin ƙarfin gafarta masa — sai ta kama hannunsa. Corrie ten Boom ta yi sauran doguwar rayuwarta tana koya wa duniya cewa babu wanda Allah ba zai iya gafarta masa ba, babu kuma ciwon da ƙaunarsa ba za ta iya warkarwa ba.</p>",
+  "word_count": 344
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-2",
+   "ha"
+  ],
+  "order": 6,
+  "title": "Eric Liddell: Ɗan Tseren da Ya Ƙi Gudu a Ranar Lahadi",
+  "body_html": "<p>An haifi Eric Liddell a China, inda iyayensa suka je domin su gaya wa mutane game da Yesu, kuma ya girma ya zama ɗan tsere mafi sauri a dukan Scotland. Saʼad da yake tsere, in ji mutane, yakan gudu da kansa a karkace baya, fuskarsa ɗaga sama, kamar yana gudu ne don tsananin farin ciki kawai. Eric ya gaskata cewa saurinsa kyauta ce daga Allah, kuma yana son yin amfani da ita.</p><p>A shekara ta 1924 aka zaɓi Eric ya yi wa ƙasarsa tsere a wasannin Olympics, kuma kowa ya tabbata zai ci tseren mita ɗari. Saʼan nan aka fitar da jadawalin, sai zuciyar Eric ta karaya: za a yi tseren nasa ne a ranar Lahadi. Eric ya gaskata cewa Lahadi ranar Allah ce, ranar hutu da bauta, kuma ya ƙudura a zuciyarsa ba zai yi tsere a cikinta ba — ko da domin lambar zinariya ta Olympics ce.</p><p>Mutane suka yi fushi. Jaridu suka kira shi wawa. Dukan ƙasar ta matsa masa ya canja raʼayinsa. Amma Eric ya ƙi. Saboda haka ya yi shiri maimakon haka domin wani tsere dabam, mai tsawo, na mita ɗari huɗu, wanda ba shi ne ya fi ƙwarewa a kai ba, kuma babu wanda ya sa rai zai ci.</p><p>A ranar wannan tsere, wani ya saka wata takarda a hannun Eric. Ta ce Allah yana girmama waɗanda suke girmama shi. Eric ya gudu kamar ƙafafunsa suna da fikafikai — kuma ba lambar zinariya kaɗai ya ci ba, har ya kafa sabon tarihi na Olympics. Yaron da ya haƙura da tseren da ya fi ƙwarewa a kai an ba shi wanda ya fi shi kyau.</p><p>Amma abu mafi ban mamaki ya zo daga baya. A daidai ƙololuwar shahararsa, saʼad da zai iya samun kome, Eric ya bar shi duka ya koma China domin ya yi hidima a matsayin mai aikin bishara kuma malami. Bayan shekaru, a lokacin wani babban yaƙi, aka kulle shi a wani sansanin kurkuku cike maƙil. A can ya zama abokin kowa da mai taimakon kowa, yana koya wa yara wasanni da darussa, yana ɗaukar marasa lafiya, yana kuma ba da ɗan rabonsa na abinci. Ya rasu a sansanin, gajiyarsa ta kulawa da waɗansu ta gama da shi, kuma dukan sansanin suka yi makokinsa. Eric Liddell ya yi tserensa na ƙarshe kuma mafi kyau — ba domin lamba ba, amma domin ƙaunar Allah da ta kowa da yake kewaye da shi.</p>",
+  "word_count": 399
+ }
+}
+]
