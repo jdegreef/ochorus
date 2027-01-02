@@ -70131,6 +70131,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/gleanings-among-the-sheaves": {
+			"ground": "bb2a5848d606b8a96a2b2967cd19f91eb0b11baa57f79bdec0347f81741becf1",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/gospel-of-john": {
 			"ground": "79aefbb8a681eacfb2cd54a307161b700f01d11a76a914193c6d2f00b24df5bb",
 			"style": "devotional",
@@ -70864,6 +70879,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"tl/ministry-of-intercession": {
+			"ground": "7ffef8be3a6281ccb7e227394601c88c79e4e0482055bc05423231ca54730a7d",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
 		},
 		"tl/mortification-of-sin": {
 			"ground": "20398bc0e1c72e1563cb308beef597d6e976c59994d2d58c5d4beaba53546cb9",
@@ -71823,6 +71853,37 @@
 			"middle": [
 				290,
 				504
+			]
+		},
+		"tl/the-masters-indwelling": {
+			"ground": "76230dd55c2a54398b0ea90a19f48152651079ef3c1f4e6ef6b5b9695af1551f",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.35,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[148, 102, 452, 131]
+				],
+				"title": [
+					[102, 290, 498, 372],
+					[126, 362, 474, 444]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				295,
+				500
 			]
 		},
 		"tl/the-person-and-work-of-the-holy-spirit": {
