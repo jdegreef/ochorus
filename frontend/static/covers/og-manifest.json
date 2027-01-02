@@ -27353,7 +27353,7 @@
 			"style": "press",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -27368,7 +27368,7 @@
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -27383,7 +27383,7 @@
 			"style": "young",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 0.15,
 			"lift": 1,
@@ -27416,7 +27416,7 @@
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -27431,7 +27431,7 @@
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -27441,12 +27441,62 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/at-the-masters-feet": {
+			"ground": "589102effdb939520e7b30a548d3dfefef990374fb4c727b36a0cdff6614c788",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[103, 102, 497, 131]
+				],
+				"title": [
+					[159, 289, 441, 371],
+					[183, 360, 417, 442]
+				],
+				"subtitle": [
+					[81, 514, 519, 535],
+					[59, 535, 541, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
+		},
+		"ha/grace-abounding": {
+			"ground": "822cb45d5513b69f26ded0b13448f1fb747605c60963197eb8f3bba48e347e6c",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/teal",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
 		"ha/how-to-succeed-in-the-christian-life": {
 			"ground": "9e9577b01f411574cf435a57ecf8aa3e9673c3675dd879eeb64e89bed110b534",
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -27456,12 +27506,74 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/men-and-women-who-gave-everything-2": {
+			"ground": "11533bba6fedb15544273876ba499ef9683ca74aab9ac25e9163a71346b192ce",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[75, 275, 525, 351],
+					[135, 341, 465, 417],
+					[167, 407, 433, 483]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				280,
+				515
+			]
+		},
+		"ha/men-of-prayer-2": {
+			"ground": "18e5d2193ae31c87f6e211b52f8b28bd3a46a79e16e568de1ee5bb11ad0d5112",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.25,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[88, 341, 512, 417]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				346,
+				449
+			]
+		},
 		"ha/orthodoxy": {
 			"ground": "cb82e3f3adcadc31280a80697602de5bf7fc55832a6622ef8348751be9b9b37b",
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 0.4,
 			"lift": 1,
@@ -27487,12 +27599,46 @@
 				525
 			]
 		},
+		"ha/religious-experience-and-journal": {
+			"ground": "b1a285fcee6298cdf751a5c304feaf6323e84051fcd7a79142e2b5ac2eeaa81d",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[195, 102, 405, 131]
+				],
+				"title": [
+					[74, 172, 526, 235],
+					[55, 234, 545, 297]
+				],
+				"subtitle": [
+					[95, 361, 505, 389]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				389
+			]
+		},
 		"ha/the-way-to-god": {
 			"ground": "cb4d12f995c39b22d31c523a43e7c04b78f303bfc7696e75f0e34f7fe9ad0021",
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -27501,6 +27647,70 @@
 			"bar": 0.015,
 			"caps": false,
 			"sitemark": null
+		},
+		"ha/tukutendereza": {
+			"ground": "d763667118fabb629c20bdae152f3654398efe775736e869b5eda9a3be22e065",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[71, 314, 529, 390]
+				],
+				"subtitle": [
+					[84, 448, 516, 476]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				319,
+				476
+			]
+		},
+		"ha/women-who-moved-heaven-2": {
+			"ground": "126189ebbb3ec9fa503ef5b868f4f8bed9a2a699b6b49e522fbfdf4d7ea02007",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[79, 308, 521, 384],
+					[100, 374, 500, 450]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				313,
+				482
+			]
 		},
 		"habakkuk": {
 			"ground": "cd023676dbc973fcd2c8763c4093ecaa895fa207d4924ad4a59729e4c15a05b1",
