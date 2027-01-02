@@ -18,6 +18,9 @@ describe('longestWordEm', () => {
 	it('counts Devanagari by code point, ~0.36em each', () => {
 		expect(longestWordEm('स्वीकारोक्तियाँ')).toBe(5.4);
 	});
+	it('counts Gurmukhi by code point, ~0.45em each', () => {
+		expect(longestWordEm('ਪਰਮੇਸ਼ੁਰ ਦੀ ਉਡੀਕ')).toBe(3.7);
+	});
 	it('is 0 for scripts that wrap anywhere, and for no title', () => {
 		expect(longestWordEm('内室祷告')).toBe(0);
 		expect(longestWordEm('祈りの部屋')).toBe(0);

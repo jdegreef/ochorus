@@ -726,4 +726,45 @@ SEED_LANGUAGES: dict[str, dict] = {
             "surrender": "miƙa kai (ga Allah)",
         },
     },
+    "pa": {
+        "name": "Punjabi",
+        "native": "ਪੰਜਾਬੀ",
+        # The Open Word Bible, Punjabi Balanced (CC0), bundled as
+        # data/bible/owb-pa-b.json.gz (scripts/build_owb_bible.py --language
+        # pa) and served offline by translation.fetch_chapter. Punjabi quotes
+        # OWB from its first work, as Hausa and Tagalog did (the project rule:
+        # OWB only). OWB-pa is complete (66 books, 31,079 verses, built from
+        # OWB commit 3081ee2), uses English verse numbering and is CC0, so no
+        # credit line is owed and no bibleCredit.ts entry.
+        #
+        # OWB-pa is standard written Punjabi of Indian Punjab, in Gurmukhi
+        # (not Shahmukhi). It says ਪਰਮੇਸ਼ੁਰ for God, ਪ੍ਰਭੂ for the divine name
+        # and "the Lord" alike (never ਯਹੋਵਾਹ), ਯਿਸੂ ਮਸੀਹ and ਪਵਿੱਤਰ ਆਤਮਾ, and
+        # speaks of God and Jesus in the honorific plural (ਪਰਮੇਸ਼ੁਰ … ਹਨ).
+        # Sentences end in the danda (।), digits are Western. It sets speech in
+        # straight quotes; smartQuotes.ts curls them on the page.
+        "bible": "owb-pa",
+        # The NAME of the text, not a description: the translation prompt says
+        # "use the supplied {bible_label} wording", so this is what it quotes.
+        "bible_label": "Open Word Bible (OWB), Balanced",
+        # Each term follows OWB-pa's own Balanced wording: Romans 5:1 (ਧਰਮੀ
+        # ਠਹਿਰਾਏ ਗਏ), Hebrews 10:10 (ਪਵਿੱਤਰ ਕੀਤੇ ਗਏ), 1 John 2:2 (ਪ੍ਰਾਸਚਿਤ),
+        # Ephesians 2:8 (ਕਿਰਪਾ), Romans 8:9 and Galatians 5:16 (ਸਰੀਰ), John
+        # 15:4 (ਬਣੇ ਰਹੋ), 1 Timothy 4:7 (ਭਗਤੀ) and 2:1 (ਸਿਫ਼ਾਰਸ਼ਾਂ). Prose
+        # addresses the reader as ਤੁਸੀਂ and God in prayer as ਤੂੰ; a quoted
+        # verse keeps OWB's own wording.
+        "glossary": {
+            "justification": "ਧਰਮੀ ਠਹਿਰਾਇਆ ਜਾਣਾ",
+            "sanctification": "ਪਵਿੱਤਰੀਕਰਨ (ਪਵਿੱਤਰ ਕੀਤਾ ਜਾਣਾ)",
+            "atonement": "ਪ੍ਰਾਸਚਿਤ",
+            "grace": "ਕਿਰਪਾ",
+            "the flesh": "ਸਰੀਰ",
+            "abide": "ਬਣੇ ਰਹਿਣਾ (ਮਸੀਹ ਵਿੱਚ)",
+            "the Holy Spirit": "ਪਵਿੱਤਰ ਆਤਮਾ",
+            "the Lord": "ਪ੍ਰਭੂ",
+            "godliness": "ਭਗਤੀ",
+            "intercession": "ਦੂਜਿਆਂ ਲਈ ਪ੍ਰਾਰਥਨਾ (ਸਿਫ਼ਾਰਸ਼)",
+            "surrender": "ਸਮਰਪਣ (ਪਰਮੇਸ਼ੁਰ ਦੇ ਅੱਗੇ)",
+        },
+    },
 }

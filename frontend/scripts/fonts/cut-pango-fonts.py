@@ -38,6 +38,8 @@ FACES = [
     ('@fontsource/amiri', 'amiri-{s}-400-normal', ['arabic'], None, 'Amiri-Regular'),
     ('@fontsource/noto-sans-arabic', 'noto-sans-arabic-{s}-400-normal', ['arabic'], None, 'NotoSansArabic-Regular'),
     ('@fontsource/tiro-devanagari-hindi', 'tiro-devanagari-hindi-{s}-400-normal', ['devanagari'], None, 'TiroDevanagariHindi-Regular'),
+    ('@fontsource/tiro-gurmukhi', 'tiro-gurmukhi-{s}-400-normal', ['gurmukhi'], None, 'TiroGurmukhi-Regular'),
+    ('@fontsource/noto-sans-gurmukhi', 'noto-sans-gurmukhi-{s}-400-normal', ['gurmukhi'], None, 'NotoSansGurmukhi-Regular'),
     ('@fontsource/noto-sans-devanagari', 'noto-sans-devanagari-{s}-400-normal', ['devanagari'], None, 'NotoSansDevanagari-Regular'),
     ('@fontsource/noto-serif-ethiopic', 'noto-serif-ethiopic-{s}-700-normal', ['ethiopic'], None, 'NotoSerifEthiopic-Bold'),
     ('@fontsource/noto-serif-ethiopic', 'noto-serif-ethiopic-{s}-400-normal', ['ethiopic'], None, 'NotoSerifEthiopic-Regular'),

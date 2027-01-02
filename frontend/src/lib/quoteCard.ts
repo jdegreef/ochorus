@@ -47,7 +47,7 @@ export interface QuoteCardOptions {
  * device chose, on the one surface built to leave the site.
  */
 export const CARD_SERIF =
-	"'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif Ethiopic', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'PT Serif', Georgia, 'Times New Roman', serif";
+	"'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Tiro Gurmukhi', 'Noto Serif Ethiopic', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'PT Serif', Georgia, 'Times New Roman', serif";
 
 /**
  * How the quote itself is set, per script.
@@ -169,6 +169,7 @@ export function drawMark(ctx: CanvasRenderingContext2D, x: number, y: number, si
 export const SCRIPT_FACE: Record<string, string> = {
 	arabic: 'Amiri',
 	devanagari: 'Tiro Devanagari Hindi',
+	gurmukhi: 'Tiro Gurmukhi',
 	cyrillic: 'PT Serif',
 	ethiopic: 'Noto Serif Ethiopic',
 	korean: 'Noto Serif KR',

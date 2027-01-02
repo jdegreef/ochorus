@@ -95,9 +95,9 @@ jobs:
             echo "editions=$list" >> "$GITHUB_OUTPUT"
           fi
 
-      # Arabic, Devanagari, Ethiopic, Hangul and kana/kanji have no glyphs in EB Garamond;
+      # Arabic, Devanagari, Gurmukhi, Ethiopic, Hangul and kana/kanji have no glyphs in EB Garamond;
       # the print CSS falls back to the system's fonts, and the runner has none
-      # for them. fonts-noto-core carries Arabic, Devanagari and Ethiopic;
+      # for them. fonts-noto-core carries Arabic, Devanagari, Gurmukhi and Ethiopic;
       # Korean and Japanese (Noto Serif CJK KR / JP) are only in fonts-noto-cjk.
       - name: Fonts for Arabic, Hindi, Amharic, Korean and Japanese editions
         run: sudo apt-get install -y --no-install-recommends fonts-noto-core fonts-noto-cjk >/dev/null

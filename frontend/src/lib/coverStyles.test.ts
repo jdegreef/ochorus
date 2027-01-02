@@ -263,7 +263,7 @@ describe('cover scripts', () => {
 	 *  Matched against a known vocabulary rather than parsed positionally: a
 	 *  family name can itself contain the separator, and `im-fell-english-latin
 	 *  -400-normal.woff2` read positionally says its subset is "fell". */
-	const SUBSETS = ['latin', 'cyrillic', 'arabic', 'devanagari', 'greek', 'vietnamese', 'ethiopic'];
+	const SUBSETS = ['latin', 'cyrillic', 'arabic', 'devanagari', 'gurmukhi', 'greek', 'vietnamese', 'ethiopic'];
 	/** fontsource cuts CJK faces into numbered unicode-range slices rather than
 	 *  named subsets, so a Japanese or Korean family is known by its package. */
 	const CJK_PACKAGE: Record<string, string> = { jp: 'japanese', kr: 'korean', sc: 'chinese' };
@@ -393,7 +393,7 @@ describe('cover scripts', () => {
 				subsets.has('latin'),
 				`--cover-face-${style} leads with ${first}, which ships no latin subset`
 			).toBe(true);
-			for (const script of ['arabic', 'devanagari', 'japanese', 'korean', 'ethiopic', 'chinese']) {
+			for (const script of ['arabic', 'devanagari', 'gurmukhi', 'japanese', 'korean', 'ethiopic', 'chinese']) {
 				expect(
 					subsets.has(script),
 					`--cover-face-${style} leads with ${first}, a ${script} face — an English ` +
@@ -462,7 +462,7 @@ describe('cover scripts', () => {
 		// the browser obliges by slanting the upright, which is a synthesis
 		// nobody drew. Cyrillic is absent on purpose: both its faces ship a real
 		// italic.
-		for (const script of ['arabic', 'devanagari', 'japanese', 'korean', 'ethiopic', 'chinese']) {
+		for (const script of ['arabic', 'devanagari', 'gurmukhi', 'japanese', 'korean', 'ethiopic', 'chinese']) {
 			expect(
 				COVER_CSS,
 				`.script-${script} .subtitle still asks for an italic that does not exist`
@@ -499,6 +499,7 @@ describe('cover scripts', () => {
 			// shipped today
 			ar: 'arabic',
 			hi: 'devanagari',
+			pa: 'gurmukhi',
 			uk: 'cyrillic',
 			en: null,
 			es: null,

@@ -936,3 +936,23 @@ class HausaQuotesOwbTests(SimpleTestCase):
         from library import scripture
 
         self.assertTrue(scripture.owb_verse(19023001, "ha")[1].startswith("Zaburar Dawuda. UBANGIJI"))
+
+
+class PunjabiQuotesOwbTests(SimpleTestCase):
+    """Punjabi quotes OWB from its first work, offline from its bundle
+    (owb-pa-b.json.gz), with ਪਰਮੇਸ਼ੁਰ for God and ਪ੍ਰਭੂ for the divine name."""
+
+    def test_the_seed_points_at_the_bundle(self):
+        from library import translation as m
+        from library.language_seed import SEED_LANGUAGES
+
+        self.assertEqual(SEED_LANGUAGES["pa"]["bible"], "owb-pa")
+        with mock.patch.object(m.requests, "get", side_effect=AssertionError("network")):
+            self.assertTrue(
+                m.fetch_verse_text("owb-pa", "John 3:16").startswith("ਕਿਉਂਕਿ ਸੰਸਾਰ ਲਈ ਪਰਮੇਸ਼ੁਰ ਦਾ ਪਿਆਰ")
+            )
+
+    def test_the_divine_name(self):
+        from library import scripture
+
+        self.assertTrue(scripture.owb_verse(19023001, "pa")[1].startswith("ਦਾਊਦ ਦਾ ਭਜਨ। ਪ੍ਰਭੂ"))

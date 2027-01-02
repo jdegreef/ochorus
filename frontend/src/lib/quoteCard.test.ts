@@ -70,7 +70,7 @@ describe('quote card type', () => {
 		// all three for two things they have not got — a synthesised slant over a
 		// synthesised bold, baked into a shareable image.
 		expect(quoteStyle(null), 'Latin should keep its italic').toBe('italic 600');
-		for (const script of ['arabic', 'devanagari', 'cyrillic', 'ethiopic', 'korean']) {
+		for (const script of ['arabic', 'devanagari', 'gurmukhi', 'cyrillic', 'ethiopic', 'korean']) {
 			const style = quoteStyle(script);
 			expect(style, `${script} would get a faked italic`).not.toContain('italic');
 			expect(style, `${script} would get a synthesised weight`).toBe('400');

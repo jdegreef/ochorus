@@ -14,7 +14,7 @@ deterministic (fixed timestamps and member order), so equal content is equal
 bytes.
 
 PDF is NOT built on the API: that needs a browser engine for page layout and
-for Arabic/Devanagari shaping, and the API image has none. ``export_book``
+for Arabic/Devanagari/Gurmukhi shaping, and the API image has none. ``export_book``
 renders the print HTML below and prints it with headless Chrome off-server; the
 file ships as a static asset at ``/pdfs/<slug>.pdf`` via ``Book.pdf_url``.
 
@@ -912,7 +912,7 @@ PRINT_CSS = """
 @page { @bottom-center { content: counter(page); font: 9pt "EB Garamond", Georgia, serif; color: #666; } }
 @page :first { margin: 0; @bottom-center { content: none; } }
 @page front { @bottom-center { content: none; } }
-html { font-family: "EB Garamond", "Noto Naskh Arabic", "Noto Serif Devanagari", "Noto Serif Ethiopic", "Noto Serif CJK KR", Georgia, serif; font-size: 11.5pt; line-height: 1.45; color: #111; }
+html { font-family: "EB Garamond", "Noto Naskh Arabic", "Noto Serif Devanagari", "Noto Serif Gurmukhi", "Noto Serif Ethiopic", "Noto Serif CJK KR", Georgia, serif; font-size: 11.5pt; line-height: 1.45; color: #111; }
 /* Japanese takes the JP cut of Noto CJK: the KR cut above has kana and kanji
    too, but in Korean glyph forms (直, 骨, 写 differ), and it comes first. */
 html:lang(ja) { font-family: "EB Garamond", "Noto Serif CJK JP", Georgia, serif; }

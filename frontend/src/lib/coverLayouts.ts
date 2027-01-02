@@ -523,7 +523,7 @@ export function typeTopFor(bookSlug: string, layout: CoverLayout | null): boolea
 
 /** The scripts a title cannot be turned sideways in. Japanese and Korean
  *  stay on the rail, set upright down it (`cover-type.css`). */
-const SIDEWAYS_UNSAFE = new Set(['arabic', 'devanagari', 'ethiopic']);
+const SIDEWAYS_UNSAFE = new Set(['arabic', 'devanagari', 'gurmukhi', 'ethiopic']);
 
 /**
  * An elided article or particle — French « d’Antoine », « l’incarnation »,

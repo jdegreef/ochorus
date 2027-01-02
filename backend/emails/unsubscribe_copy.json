@@ -16,6 +16,7 @@
  "sw": {"title": "Mapendeleo ya barua pepe", "question": "Ungependa kujiondoa kwenye barua pepe zote za Ochorus?", "button": "Jiondoe", "done": "Umejiondoa. Hutapokea tena barua pepe kutoka Ochorus.", "invalid": "Kiungo hiki cha kujiondoa hakitumiki tena."},
  "tl": {"title": "Mga kagustuhan sa email", "question": "Mag-unsubscribe sa lahat ng email ng Ochorus?", "button": "Mag-unsubscribe", "done": "Naka-unsubscribe ka na. Hindi ka na makakatanggap ng email mula sa Ochorus.", "invalid": "Hindi na balido ang link na ito sa pag-unsubscribe."},
  "ha": {"title": "Zaɓin imel", "question": "A daina aiko maka da dukan imel na Ochorus?", "button": "Daina karɓa", "done": "An cire ka daga jerin. Ba za ka ƙara karɓar imel daga Ochorus ba.", "invalid": "Wannan mahaɗin daina karɓar imel ba ya aiki kuma."},
+ "pa": {"title": "ਈਮੇਲ ਤਰਜੀਹਾਂ", "question": "ਕੀ ਤੁਸੀਂ Ochorus ਦੀਆਂ ਸਾਰੀਆਂ ਈਮੇਲਾਂ ਬੰਦ ਕਰਨੀਆਂ ਚਾਹੁੰਦੇ ਹੋ?", "button": "ਈਮੇਲਾਂ ਬੰਦ ਕਰੋ", "done": "ਈਮੇਲਾਂ ਬੰਦ ਹੋ ਗਈਆਂ ਹਨ। ਹੁਣ ਤੁਹਾਨੂੰ Ochorus ਵੱਲੋਂ ਕੋਈ ਈਮੇਲ ਨਹੀਂ ਆਵੇਗੀ।", "invalid": "ਈਮੇਲਾਂ ਬੰਦ ਕਰਨ ਵਾਲਾ ਇਹ ਲਿੰਕ ਹੁਣ ਕੰਮ ਨਹੀਂ ਕਰਦਾ।"},
  "vi": {"title": "Tùy chọn email", "question": "Hủy đăng ký mọi email của Ochorus?", "button": "Hủy đăng ký", "done": "Bạn đã hủy đăng ký. Bạn sẽ không còn nhận email từ Ochorus.", "invalid": "Liên kết hủy đăng ký này không còn hiệu lực."},
  "zh": {"title": "邮件偏好", "question": "要退订 Ochorus 的所有邮件吗？", "button": "退订", "done": "你已退订，今后不会再收到 Ochorus 的邮件。", "invalid": "此退订链接已失效。"}
 }
