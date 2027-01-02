@@ -49386,6 +49386,132 @@
 				498
 			]
 		},
+		"pa/all-things-for-good": {
+			"ground": "7c6892e218136025bc7d3dcdd5733d4bcbeedad2fe5253df2cf7088d1babc2e4",
+			"style": "press",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fade/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/divine-healing": {
+			"ground": "f9296dfa701ffe017b034da40e624ba4d38255a6bfb356d393444b673d844fae",
+			"style": "devotional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/ever-increasing-faith": {
+			"ground": "9387cb5a90c7c949fa5c56f4c9d13fe2ce05d92d7448675cf214701a9727fb53",
+			"style": "revival",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[96, 102, 504, 131]
+				],
+				"title": [
+					[65, 236, 535, 326]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				391
+			]
+		},
+		"pa/he-holds-my-tomorrows": {
+			"ground": "98e335b70ca85271d6c17101e3bf08a2201519fe358c9d92501ec0498a7869ea",
+			"style": "lettered",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "16 70 118",
+			"matte": true,
+			"fade": 0.55,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[78, 180, 522, 247]
+				],
+				"subtitle": [
+					[158, 273, 442, 311]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				315
+			]
+		},
+		"pa/the-god-of-all-comfort": {
+			"ground": "febec61d22f0dce4fc98a0aa4c5924d728f0a6f095c522c85cac33a836f6870c",
+			"style": "devotional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[67, 330, 533, 404]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				323,
+				472
+			]
+		},
 		"pandita-ramabai-a-life": {
 			"ground": "f529b736015efebaa85f936f36c7aeb29630bc99117bec96a20159d3335bf589",
 			"style": "house",
