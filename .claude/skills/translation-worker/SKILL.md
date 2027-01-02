@@ -504,6 +504,18 @@ So when the English does not say what it should:
      straight quotes; the prose uses “ ” and ‘ ’. Names keep their English
      spelling (Spurgeon, Andrew Murray), except Bible names, which follow OWB
      (Bulus, Bitrus, Musa, Dawuda).
+   - **Urdu (`ur`) quotes `owb-ur` from its first work** (registered
+     2027-01-01; no other Bible is bundled for it). OWB-ur says خدا for God,
+     خداوند for the divine name and for "the Lord", یسوع مسیح (مسیح for
+     Christ) and روح القدس. Write standard modern Urdu prose (Pakistani church
+     usage, not Hindi vocabulary and not heavy Persianate diction); address
+     the reader as آپ, and keep the register warm and simple in children's
+     and teens' editions. Questions end with ؟, sentences with ۔, and the
+     comma is ،. Cite books by OWB's own Urdu names with Western digits
+     (یوحنا 3:16، رومیوں 8:28، زبور 23; the full list is `data/books.json` in
+     the open-word-bible repo). OWB-ur sets speech in straight quotes; the
+     prose uses “ ” and ‘ ’. Bible names follow OWB (پولس، پطرس، موسیٰ،
+     داؤد); other names are written in Urdu script (سپرجن، اینڈریو مرے).
    - **Japanese wording and register follow OWB**, which mixes である and
      です・ます by book; the translator's own prose stays です・ます. The bundle
      already drops the space OWB's exporter puts between poetic lines.
