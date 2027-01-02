@@ -1,0 +1,38 @@
+{
+ "kind": "sermon",
+ "slug": "every-mans-need-of-a-refuge",
+ "language": "ur",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Isaiah 32:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Isaiah 53:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Ephesians 6:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Ephesians 6:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "1 Peter 5:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Acts 17:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  }
+ ]
+}
