@@ -1,0 +1,138 @@
+{
+ "kind": "sermon",
+ "slug": "the-scripture-way-of-salvation",
+ "language": "pa",
+ "note": [
+  "Quotes the Open Word Bible, Balanced edition (owb-pa, CC0), as Punjabi does for every work from its launch (2027-01-01). A `mined` row is a quotation whose words are OWB-pa's own; a `self_rendered` row is a verse the author adapts, re-persons, paraphrases or argues from another wording, rendered by the translator. Rows are measured from the text by script."
+ ],
+ "references": [
+  {
+   "reference": "Galatians 2:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi"
+  },
+  {
+   "reference": "2 Corinthians 5:19",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Micah 6:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 8
+  },
+  {
+   "reference": "Romans 5:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 10
+  },
+  {
+   "reference": "1 Peter 1:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 10
+  },
+  {
+   "reference": "Romans 5:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 11
+  },
+  {
+   "reference": "2 Corinthians 13:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 11
+  },
+  {
+   "reference": "Romans 8:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 15
+  },
+  {
+   "reference": "1 Thessalonians 5:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 15
+  },
+  {
+   "reference": "2 Corinthians 4:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 18
+  },
+  {
+   "reference": "1 Corinthians 1:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 19
+  },
+  {
+   "reference": "2 Corinthians 5:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 19
+  },
+  {
+   "reference": "Galatians 4:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 20
+  },
+  {
+   "reference": "2 Peter 1:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 25
+  },
+  {
+   "reference": "Deuteronomy 30:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 35
+  },
+  {
+   "reference": "Matthew 22:37",
+   "status": "self_rendered",
+   "block_index": 35
+  },
+  {
+   "reference": "Job 14:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 36
+  },
+  {
+   "reference": "Matthew 19:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 36
+  },
+  {
+   "reference": "2 Corinthians 6:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 37
+  },
+  {
+   "reference": "Hebrews 3:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 37
+  },
+  {
+   "reference": "1 John 1:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 38
+  },
+  {
+   "reference": "1 Corinthians 15:52",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 39
+  }
+ ]
+}

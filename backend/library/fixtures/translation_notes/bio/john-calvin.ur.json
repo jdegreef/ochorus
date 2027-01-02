@@ -1,0 +1,13 @@
+{
+ "kind": "bio",
+ "slug": "john-calvin",
+ "language": "ur",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Psalm 13:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  }
+ ]
+}
