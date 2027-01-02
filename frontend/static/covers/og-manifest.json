@@ -70333,6 +70333,38 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/rise-up-men-of-god-2": {
+			"ground": "c2a6407feece53f491593d65c5209a25c72a8a72eae43907b937ebe75d86cd9d",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[134, 275, 466, 351],
+					[141, 341, 459, 417],
+					[70, 407, 530, 483]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				280,
+				515
+			]
+		},
 		"tl/romans": {
 			"ground": "8f03b93ac3c03e62e74998e5b4f82d7e5ee7311faacb576857b997ce0208a9f3",
 			"style": "devotional",
@@ -70851,6 +70883,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/they-were-young-1": {
+			"ground": "40048dfff9e7841c792f8a6bfe43fe5e6b67bcfdcb090e1ea8965e67b2f569d4",
+			"style": "originals",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/titus": {
 			"ground": "966ad3da8034d6a2339f3b0d33aeacbe98bbaab6233d2a8b50d14c22cadbdf64",
 			"style": "devotional",
@@ -70914,6 +70961,21 @@
 				305,
 				490
 			]
+		},
+		"tl/union-and-communion": {
+			"ground": "49193a4188c9ea2e36cacafe7b1764facbdb08e439da97593e714fe06cab2d0b",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/teal",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
 		},
 		"tl/waiting-on-god": {
 			"ground": "fda89cdbed9d5ac975280091a3ab1ba52bd5ef9b340ffbca664e77f6f756bec8",
