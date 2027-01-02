@@ -961,3 +961,23 @@ class PunjabiQuotesOwbTests(SimpleTestCase):
         verse = scripture.owb_verse(18042007, "pa")[1]
         self.assertNotIn("DN", verse)
         self.assertIn("ਪ੍ਰਭੂ", verse)
+
+
+class UrduQuotesOwbTests(SimpleTestCase):
+    """Urdu quotes OWB from its first work, offline from its bundle
+    (owb-ur-b.json.gz), with خدا for God and خداوند for the divine name."""
+
+    def test_the_seed_points_at_the_bundle(self):
+        from library import translation as m
+        from library.language_seed import SEED_LANGUAGES
+
+        self.assertEqual(SEED_LANGUAGES["ur"]["bible"], "owb-ur")
+        with mock.patch.object(m.requests, "get", side_effect=AssertionError("network")):
+            self.assertTrue(
+                m.fetch_verse_text("owb-ur", "John 3:16").startswith("کیونکہ خدا کو دنیا سے ایسی محبت تھی")
+            )
+
+    def test_the_divine_name(self):
+        from library import scripture
+
+        self.assertTrue(scripture.owb_verse(19023001, "ur")[1].startswith("داؤد کا زبور۔ خداوند"))
