@@ -1,0 +1,13 @@
+{
+ "kind": "bio",
+ "slug": "smith-wigglesworth",
+ "language": "ha",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Mark 5:36",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  }
+ ]
+}
