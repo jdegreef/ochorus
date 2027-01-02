@@ -27363,6 +27363,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ha/1-john": {
+			"ground": "ba9cce495d3d6a829baa004d2ae06313765526900f45be4813fd038882d4cb2b",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/1-peter": {
+			"ground": "f04fa61141e9110c6fd153cd190c2e702bbd0506cfc208a248a522b5bb60688d",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/1-thessalonians": {
 			"ground": "363fde4808825100491ae22983b5ffbb5d076c46a4ff6374485ca945b9e2485b",
 			"style": "devotional",
@@ -27395,6 +27425,36 @@
 		},
 		"ha/2-corinthians": {
 			"ground": "e78bd21559d75bbccea828cbb1c0c8e5b5ac391224c36b6e213b617ee6c94ecf",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/2-john": {
+			"ground": "62ee55011644c522d64ae5e94aa5b14ec1ceddce36868582d3a0cc7787f65cc2",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/2-peter": {
+			"ground": "e49fa8a61e042e85d98dd18b3351251cfb69daf9752141e3bf251a5d81951dec",
 			"style": "devotional",
 			"volume": null,
 			"script": "latin",
@@ -28052,6 +28112,21 @@
 				441
 			]
 		},
+		"ha/hebrews": {
+			"ground": "5ce4e6cb6d28a54be7fa942cc360b1fd46abf651b5be678b85eb4b2766da5120",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/how-to-succeed-in-the-christian-life": {
 			"ground": "9e9577b01f411574cf435a57ecf8aa3e9673c3675dd879eeb64e89bed110b534",
 			"style": "revival",
@@ -28096,6 +28171,21 @@
 				315,
 				480
 			]
+		},
+		"ha/james": {
+			"ground": "ccbd3f0100a2cdbaf88414c5ab138f7b8c9dc44384fec733218360690880a0b9",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ha/men-and-women-who-gave-everything-2": {
 			"ground": "11533bba6fedb15544273876ba499ef9683ca74aab9ac25e9163a71346b192ce",
@@ -28320,6 +28410,21 @@
 				298,
 				497
 			]
+		},
+		"ha/philemon": {
+			"ground": "5d34af1f0ddd5cbab91cd66d250d827fb5126589614abdc02d66847a5b54e3a4",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ha/philippians": {
 			"ground": "612616c6a8baa115ee64605fb97ca0d3e5ee416a19fb55a0432e6d981f5776a6",
@@ -28963,6 +29068,21 @@
 			"bar": 0.015,
 			"caps": false,
 			"sitemark": null
+		},
+		"ha/titus": {
+			"ground": "68abfcaf42adfc3aa48cfbcdda29f38f6312f04e4ec842a095bba5d8f812e8ab",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ha/true-vine": {
 			"ground": "90050eb92385a398f0e0169e224f34b1e166ee78b22b344d8fb285f4c8e825c5",
