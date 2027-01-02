@@ -70553,6 +70553,42 @@
 				460
 			]
 		},
+		"tl/key-teachings-of-watchman-nee": {
+			"ground": "b3df78111b0ca7bc8e81fb7991c9b6e19baf214a005ee9e387784b26e90ff355",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[161, 102, 439, 131]
+				],
+				"title": [
+					[188, 169, 412, 232],
+					[61, 225, 539, 288],
+					[78, 280, 522, 343]
+				],
+				"subtitle": [
+					[138, 404, 462, 432],
+					[166, 432, 434, 460]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				460
+			]
+		},
 		"tl/lamentations": {
 			"ground": "0c4faecf4545357a469512c4b6c8d3aa64f2cefbe9878a94c3f6e05729d65cb2",
 			"style": "devotional",
@@ -71041,6 +71077,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/prayer-and-praying-men": {
+			"ground": "77c252e7e80a344bdbd925219f3e50782ad69c89a4009505b6e44c67ff2a7102",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/prayer-the-pulse-of-life": {
 			"ground": "7fa383d091d984cbb39e26071ae65061f97ea111cea7d47791c09696885af18d",
 			"style": "house",
@@ -71325,6 +71376,43 @@
 			"bar": 0.04,
 			"caps": false,
 			"sitemark": null
+		},
+		"tl/soar-like-the-eagle-3": {
+			"ground": "ac6faed0e6167de44d0b12e8d5fdac853869a3f80d01ae985fa62342eca3bbff",
+			"style": "lettered",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "150 62 8",
+			"matte": true,
+			"fade": 0.8,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[78, 157, 522, 297],
+					[153, 266, 447, 406]
+				],
+				"subtitle": [
+					[89, 404, 511, 442]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				441
+			]
 		},
 		"tl/song-of-songs": {
 			"ground": "713fa09cda55c2ae80af37d8cfb03d4a71f734f4cea1f326218e6b8e3fc64d2f",
