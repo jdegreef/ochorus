@@ -2412,6 +2412,19 @@
   "series": [
    "tell-me-the-story"
   ],
+  "language": "tl",
+  "title": "Ikuwento Mo sa Akin",
+  "description": "Ang mga kuwento mismo ng Bibliya na muling isinalaysay para sa mga bata, sa tatlong bahagi: Mga Kuwento sa Lumang Tipan, Ang Buhay ni Jesus, at Mga Kuwento sa Bagong Tipan. Sapat ang ikli ng bawat kuwento para basahin nang malakas bago matulog, at nagtatapos ito sa isang panalangin at mga tanong na pag-uusapan nang magkasama.",
+  "created_at": "2027-01-02T00:00:00Z",
+  "updated_at": "2027-01-02T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "tell-me-the-story"
+  ],
   "language": "uk",
   "title": "Розкажи мені історію",
   "description": "Біблійні історії, переказані для дітей, у трьох частинах: старозавітні історії, життя Ісуса та новозавітні історії. Кожна історія досить коротка, щоб прочитати її вголос перед сном, і закінчується молитвою та запитаннями для спільної розмови.",
