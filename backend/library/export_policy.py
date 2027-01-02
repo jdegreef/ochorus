@@ -1387,6 +1387,8 @@ EXPORT_PILOT = frozenset({
     ("daniel", "ha"),
     ("hosea", "ha"),
     ("joel", "ha"),
+    ("zechariah", "ha"),
+    ("malachi", "ha"),
     # The Arabic Bible: OWB's Arabic Balanced text (build_owb_book --language ar).
     ("genesis", "ar"),
     ("psalms", "ar"),
