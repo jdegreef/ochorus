@@ -808,6 +808,37 @@ LANGUAGES = {
         ),
         defaults={"deity_pronoun": 1},
     ),
+    # OWB's own Hausa notes (`i18n/ha.json` disputed_note, disputed_note_mark),
+    # with the book left to {book}. Hausa psalm titles: "Domin shugaban
+    # mawaƙa.", "Zaburar Dawuda.", "Ta ʼyaʼyan Kora.", "Waƙar hawa zuwa
+    # Urushalima.", "Maskil na Asaf.": one sentence each. "Ta" takes only a
+    # psalmist's name and a full stop, so Psalm 34's "Ta Dawuda, lokacin da …"
+    # is peeled by nothing, as the English peels nothing there.
+    "ha": Language(
+        introduction="Gabatarwa",
+        conclusion="Kammalawa",
+        attribution=(
+            "Nassi daga Open Word Bible ({site}), Hausa, matakin Daidaitacce, "
+            "commit {commit}: an sadaukar da shi ga jamaʼa a ƙarƙashin CC0 1.0. "
+            "Ochorus ne ya rubuta gabatarwa da kammalawa."
+        ),
+        disputed_note=(
+            "Rubuce-rubucen hannu na {book} mafi daɗewa ba su da {ref}. Yawancin "
+            "Littattafai Masu Tsarki suna buga shi, kamar a nan, a ware cikin baka."
+        ),
+        own_notes={"MRK.16.8.s2": (
+            "Rubuce-rubucen hannu na Markus mafi daɗewa sun ƙare a 16:8. Ƙarshe biyu "
+            "da ke biye, gajere ɗaya da kuma mai tsawo a 16:9–20, an ƙara su daga "
+            "baya. Yawancin Littattafai Masu Tsarki suna buga su, kamar a nan, a "
+            "ware cikin baka."
+        )},
+        psalm_title=re.compile(
+            r"(?:Domin shugaban mawaƙa"
+            r"|(?:Zaburar?|Waƙar?|Adduʼar?|Maskil|Miktam|Shiggayon)\b[^.!?\n]*"
+            r"|Ta (?:ʼyaʼyan Kora|Dawuda|Sulemanu|Asaf|Musa|Heman|Etan))\.[ \n]*"
+        ),
+        defaults={"deity_pronoun": 1},
+    ),
 }
 
 

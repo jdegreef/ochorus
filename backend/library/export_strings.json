@@ -355,5 +355,26 @@
   "answers_young": "Mga tala para sa nakatatanda",
   "answers_teens": "Isang paraan ng pagsagot",
   "questions_reflect": "Mga tanong para pagnilayan"
+ },
+ "ha": {
+  "about": "Game da wannan aiki",
+  "author_title": "Game da Marubucin",
+  "chapter": "Sura ta {n}",
+  "contents": "Abubuwan da ke Ciki",
+  "edition": "Ochorus ne ya shirya wannan bugu, ɗakin karatu na kyauta na littattafan Kirista na gargajiya.",
+  "full_bio": "Karanta cikakken tarihin rayuwarsa a",
+  "more": "Ƙarin littattafan gargajiya kyauta a",
+  "ochorus_html": "<p class=\"vision\">Mu sanya manyan littattafan gargajiya na bangaskiyar Kirista su zama kyauta ga Ikkilisiya a dukan duniya — a harshensu, domin ɗaukakar Allah.</p><p>Ochorus hidimar Kirista ce da take a Victoria, Kanada, da kuma Kampala, Uganda. Tun shekara ta 2021 muna neman manyan littattafan Kirista na dā, muna gyara su da kulawa domin masu karatu na yau, muna kuma ba da su kyauta — kyauta a karanta, kyauta kuma a ajiye.</p><p>Ba shafin yanar gizo kaɗai muke ba. Ana sa littattafan da aka buga a Uganda kai tsaye a hannun mutane a dukan Gabashin Afirka — a taron fastoci, da kuma cikin ikkilisiyoyi, makarantu da gidajen yari da ake gayyatarmu mu yi wa hidima.</p><h2>Ci gaba da karatu a {site}</h2><ul><li>Ɗaruruwan littattafan gargajiya, waʼazozi da tarihin rayuwa — kyauta, babu talla, babu kuma buƙatar buɗe asusu.</li><li>Littattafai cikin harsuna da yawa, daga Turanci da Swahili zuwa Larabci da Hindi.</li><li>Tsare-tsaren karatu, alamomi da bayanan da suke bin ka daga wannan naʼura zuwa wata.</li><li>Saurara da murya, ko ka ajiye littafi domin ka karanta shi ba tare da intanet ba.</li><li>Saukewa kyauta kamar wannan. Ka raba su kyauta.</li></ul><p class=\"verse\">“Kun karɓa ba tare da biya ba, saboda haka ku bayar ba tare da karɓar kuɗi ba.” <span>Matiyu 10:8</span></p>",
+  "ochorus_title": "Game da Ochorus",
+  "public_domain": "Rubutun wannan littafi mallakar jamaʼa ne. Ochorus ne ya shirya wannan bugu, ɗakin karatu na kyauta na littattafan Kirista na gargajiya.",
+  "published": "An fara buga shi a shekara ta {year}.",
+  "read_online": "Karanta shi a yanar gizo, kyauta, a",
+  "translation_edition": "Ochorus ne ya shirya wannan fassara, ɗakin karatu na kyauta na littattafan Kirista na gargajiya.",
+  "translation_rights": "Asalin rubutun wannan littafi mallakar jamaʼa ne. Ochorus ne ya shirya wannan fassara, ɗakin karatu na kyauta na littattafan Kirista na gargajiya.",
+  "questions_young": "Ku tattauna tare",
+  "questions_teens": "Tambayoyin da za a yi tunani a kai",
+  "answers_young": "Bayani ga manya",
+  "answers_teens": "Hanya ɗaya ta amsawa",
+  "questions_reflect": "Tambayoyin tunani"
  }
 }

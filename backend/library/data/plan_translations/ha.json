@@ -131,5 +131,82 @@
     "note": [
       "Ships with book:the-practice-of-the-presence-of-god-children -> ha, this plan's single source. AI-written."
     ]
+  },
+  "advent-in-scripture": {
+    "title": "Zuwan Almasihu a cikin Nassi",
+    "description": "Kwana ashirin da biyar daga 1 ga Disamba zuwa Ranar Kirsimeti, sura ɗaya a kowace rana a cikin Open Word Bible. Alkawura ne suke zuwa da farko: macijin da za a ƙuje kansa, albarka ga Ibrahim, tauraron da zai fito daga Yakubu, gadon sarautar Dawuda na har abada, da ɗan, bawan da haske a cikin Ishaya, tare da Reshe a cikin Irmiya, Baitalami a cikin Mika da manzo a cikin Malakai. Saʼan nan Kalmar da ta zama mutum, Jibrilu da Maryamu, mafarkin Yusufu, haihuwa a Jajiberin Kirsimeti da masu hikima a Ranar Kirsimeti. Kamar mintuna uku a kowace rana.",
+    "note": [
+      "Hausa Bible reading plans (Open Word Bible, build_owb_book --language ha, 2027-01-02). AI-written."
+    ]
+  },
+  "bible-in-a-year": {
+    "title": "Littafi Mai Tsarki a Shekara Guda",
+    "description": "Dukan Littafi Mai Tsarki a cikin Open Word Bible, daga Farawa zuwa Ruʼuya ta Yohanna bisa ga jerinsa: dukan surori 1,189 cikin kwana 365. Yawancin kwanaki suna karanta surori biyu zuwa huɗu, kamar mintuna goma, an raba su domin kowace rana ta kusa zama daidai, ta kuma zauna cikin littafi guda; ana karanta Zabura da dama a lokaci guda, wasiƙu mafi gajarta kuma suna samun ranarsu. Ta cikin Attaura da tarihi, mawaƙa da annabawa, Bishara, wasiƙu da sabuwar halitta.",
+    "note": [
+      "Hausa Bible reading plans (Open Word Bible, build_owb_book --language ha, 2027-01-02). AI-written."
+    ]
+  },
+  "easter-the-risen-lord": {
+    "title": "Ista: Ubangiji Wanda Ya Tashi",
+    "description": "Kwana takwas daga Lahadin Ista zuwa Lahadi mai biye, sura ɗaya game da tashin matattu a kowace rana a cikin Open Word Bible: kabari marar kowa da Maryamu a cikin lambu, hanyar zuwa Emmaus, Babban Umarni, saurayin da ke cikin kabari, karin kumallo a bakin tafki, Bulus a kan ɗan fari na matattu, baftisma zuwa cikin sabuwar rayuwa, da Rayayyen nan a tsakanin wurin ajiye fitilu. Kamar mintuna huɗu a kowace rana.",
+    "note": [
+      "Hausa Bible reading plans (Open Word Bible, build_owb_book --language ha, 2027-01-02). AI-written."
+    ]
+  },
+  "holy-week-day-by-day": {
+    "title": "Mako Mai Tsarki, Rana bayan Rana",
+    "description": "Kwana bakwai daga Lahadin Ganyen Dabino zuwa Asabar Shiru, sura ɗaya ta Bishara a kowace rana a cikin Open Word Bible, kowace a ranar da abin ya faru: Sarki yana shiga Urushalima, tsarkake Haikali da itacen ɓaure da ya bushe, tambayoyi a farfajiyar Haikali, shafewa a Betani da farashin cin amana, wanke ƙafafun almajirai, gicciye, da dogon Asabar a cikin kabari. Fara a Lahadin Ganyen Dabino. Kamar mintuna biyar a kowace rana.",
+    "note": [
+      "Hausa Bible reading plans (Open Word Bible, build_owb_book --language ha, 2027-01-02). AI-written."
+    ]
+  },
+  "john-in-21-days": {
+    "title": "Bisharar Yohanna cikin Kwana 21",
+    "description": "Mako uku tare da Bishara ta huɗu a cikin Open Word Bible, sura ɗaya a kowace rana: Kalmar da ta zama mutum, alamu bakwai, maganganun nan na “Ni ne”, doguwar bankwana a ɗakin sama, gicciye a matsayin lokacin ɗaukaka, da karin kumallo a bakin tafki.",
+    "note": [
+      "Hausa Bible reading plans (Open Word Bible, build_owb_book --language ha, 2027-01-02). AI-written."
+    ]
+  },
+  "lent-the-road-to-the-cross": {
+    "title": "Azumin Lent: Hanyar zuwa Gicciye",
+    "description": "Karatu arbaʼin domin kwana arbaʼin na Azumin Lent a cikin Open Word Bible. Fara a Laraba ta Toka, ka karanta daga Litinin zuwa Asabar, ka huta a ranar Lahadi; Jumaʼa Mai Kyau da Asabar Shiru suna samun surarsu. Daga kiran komowa da dukan zuciya, ta cikin ɗan rago, Idin Ƙetarewa da bawan da yake shan wahala, zuwa lokacin da Yesu ya ƙudura zuwa Urushalima; labarin shan wahalarsa a cikin Matiyu, Markus da Luka; abin da gicciye ya cika, a cikin Ibraniyawa, Romawa, Filibiyawa da wasiƙar Bitrus; da Mako Mai Tsarki rana bayan rana a cikin Yohanna. Kamar mintuna biyar a kowace rana.",
+    "note": [
+      "Hausa Bible reading plans (Open Word Bible, build_owb_book --language ha, 2027-01-02). AI-written."
+    ]
+  },
+  "new-testament-gospels-woven": {
+    "title": "Sabon Alkawari a Shekara Guda: Bishara Cikin Dukan Shekarar",
+    "description": "Dukan Sabon Alkawari a cikin Open Word Bible, sura ɗaya a kowace rana, kwana biyar a mako: surori 260 sun cika shekara guda, suka kuma bar ƙarshen mako domin a cim ma abin da aka rasa. Kowace Bishara tana buɗe wani sashe na shekarar, wasiƙu kuma suna biye da ita, saboda haka labarin rayuwar Yesu ba ya yin nisa fiye da wasu ʼyan watanni. Kamar mintuna huɗu a kowace rana.",
+    "note": [
+      "Hausa Bible reading plans (Open Word Bible, build_owb_book --language ha, 2027-01-02). AI-written."
+    ]
+  },
+  "new-testament-in-90-days": {
+    "title": "Sabon Alkawari cikin Kwana 90",
+    "description": "Dukan Sabon Alkawari a cikin Open Word Bible, daga Matiyu zuwa Ruʼuya ta Yohanna bisa ga jerinsa: dukan surori 260 cikin kwana 90. Yawancin kwanaki suna karanta surori biyu zuwa huɗu, kamar mintuna goma, an raba su domin kowace rana ta kusa zama daidai, ta kuma zauna cikin littafi guda; wasiƙu mafi gajarta kowacce tana samun ranarta. Ta cikin Bishara huɗu, kwanakin farko na ikkilisiya a cikin Ayyukan Manzanni, wasiƙun Bulus da na sauran manzanni, zuwa sabuwar sama da sabuwar duniya.",
+    "note": [
+      "Hausa Bible reading plans (Open Word Bible, build_owb_book --language ha, 2027-01-02). AI-written."
+    ]
+  },
+  "proverbs-in-a-month": {
+    "title": "Karin Magana a Wata Guda",
+    "description": "Sura ɗaya ta Karin Magana domin kowace rana ta wata a cikin Open Word Bible: surori talatin da ɗaya na hikima domin rayuwar yau da kullum, daga tsoron UBANGIJI, inda sani yake farawa, zuwa mace mai nagarta.",
+    "note": [
+      "Hausa Bible reading plans (Open Word Bible, build_owb_book --language ha, 2027-01-02). AI-written."
+    ]
+  },
+  "psalms-in-150-days": {
+    "title": "Zabura cikin Kwana 150",
+    "description": "Zabura ɗaya a kowace rana har wata biyar a cikin Open Word Bible, an shirya ta layi bayan layi: littafin adduʼa na Littafi Mai Tsarki kansa, cike da yabo da makoki, dogara da godiya, daga “Mai albarka ne wanda ba ya bin shawarar mugaye” zuwa “Bari kowace halitta mai numfashi ta yabi UBANGIJI!”",
+    "note": [
+      "Hausa Bible reading plans (Open Word Bible, build_owb_book --language ha, 2027-01-02): the quotes of Psalm 1:1 and Psalm 150:6 are owb-ha's words. AI-written."
+    ]
+  },
+  "the-story-of-the-bible": {
+    "title": "Labarin Littafi Mai Tsarki",
+    "description": "Wata biyu ana bin labari guda da dukan Littafi Mai Tsarki yake bayarwa, sura ɗaya a kowace rana a cikin Open Word Bible: halitta da faɗuwa, alkawari ga Ibrahim, Idin Ƙetarewa da teku, Attaura da ƙasar, Dawuda da alkawarin sarki, annabawa, zaman bauta da komowa; saʼan nan Yesu wanda aka haifa, ya koyar, aka gicciye shi, ya kuma tashi, Ruhun da aka zubo a kan ikkilisiya, da sabuwar halitta inda Allah yake zama tare da mutanensa. Surori sittin masu muhimmanci, kowace kamar mintuna huɗu.",
+    "note": [
+      "Hausa Bible reading plans (Open Word Bible, build_owb_book --language ha, 2027-01-02). AI-written."
+    ]
   }
 }

@@ -27348,6 +27348,36 @@
 				509
 			]
 		},
+		"ha/1-corinthians": {
+			"ground": "61bc81e6fb7716bbbcf7e7a227ec208be2e2715cca70f328f66a30ff5ad07805",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/2-corinthians": {
+			"ground": "e78bd21559d75bbccea828cbb1c0c8e5b5ac391224c36b6e213b617ee6c94ecf",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/a-call-to-the-unconverted": {
 			"ground": "a8a2ee5ec261124939a81a55f53d7fd842f24c68b9318d98f36f897bcd8f2ecf",
 			"style": "press",
@@ -27425,6 +27455,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"ha/acts-of-the-apostles": {
+			"ground": "2405081717fe56d6ad70ae0d8887d27a8f08da4990a8e2593ccade5d8b577b89",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ha/all-of-grace": {
 			"ground": "867b71b3750c425df3930bf8827b99d6daf72bf408e3bca47c14cf55fc15add1",
@@ -27755,6 +27800,66 @@
 				173,
 				417
 			]
+		},
+		"ha/gospel-of-john": {
+			"ground": "ede87bf532611a5ab34a31a207520d72473abde735c2d4da9d3bee7a914caaa3",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/gospel-of-luke": {
+			"ground": "1a070e87ec614d67128e93aa862febdf056cea6b14146bd6eb1d460ff535e7c5",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/gospel-of-mark": {
+			"ground": "00c25c2eede156d1e492576c35ad54e52bb9f7553bc578a2376e0ea49894eafe",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/gospel-of-matthew": {
+			"ground": "076b9cc16e70c6c0431838ac540d2cf7cc8bc70fc4a40195b3fcae87961fa33f",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ha/grace-abounding": {
 			"ground": "822cb45d5513b69f26ded0b13448f1fb747605c60963197eb8f3bba48e347e6c",
@@ -28283,6 +28388,21 @@
 				173,
 				389
 			]
+		},
+		"ha/romans": {
+			"ground": "0d0fe66054621a9b13acc96c0f8d42b21eec38bd640cf46eeb8784cb55d2a276",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ha/rooted-1": {
 			"ground": "7e511eca4b35c9f961f335a6f23496fc86a851ce30e2ef5c33a14bd3d4ae0f5e",
