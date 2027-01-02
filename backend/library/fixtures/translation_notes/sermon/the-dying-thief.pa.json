@@ -1,0 +1,93 @@
+{
+ "kind": "sermon",
+ "slug": "the-dying-thief",
+ "language": "pa",
+ "note": [
+  "Quotes the Open Word Bible, Balanced edition (owb-pa, CC0), as Punjabi does for every work from its launch (2027-01-01). A `mined` row is a quotation whose words are OWB-pa's own; a `self_rendered` row is a verse the author adapts, re-persons, paraphrases or argues from another wording, rendered by the translator. Rows are measured from the text by script."
+ ],
+ "references": [
+  {
+   "reference": "Luke 23:34",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi"
+  },
+  {
+   "reference": "Luke 23:40",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 4
+  },
+  {
+   "reference": "Matthew 27:44",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 4
+  },
+  {
+   "reference": "Psalms 110:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 12
+  },
+  {
+   "reference": "Luke 23:35",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 16
+  },
+  {
+   "reference": "Luke 23:41",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 16
+  },
+  {
+   "reference": "Galatians 3:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 16
+  },
+  {
+   "reference": "Galatians 3:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 16
+  },
+  {
+   "reference": "Luke 23:42",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 18
+  },
+  {
+   "reference": "Luke 23:43",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 20
+  },
+  {
+   "reference": "Acts 10:41",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 20
+  },
+  {
+   "reference": "Revelation 5:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 20
+  },
+  {
+   "reference": "Luke 2:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 23
+  },
+  {
+   "reference": "Psalms 17:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 27
+  }
+ ]
+}

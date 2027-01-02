@@ -2261,6 +2261,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             ("<p>Deus queria que todo o seu povo usasse u", '<p>"FITA AZUL."</p>'),
             # es
             ("<p>DIOS quería que todo Su pueblo llevar", '<p>"CORDÓN DE AZUL."</p>'),
+            # ur
+            ("<p>خدا چاہتا تھا کہ اس کے سب لوگ ایک نشان پہن",
+             "<p>“نیلی ڈوری”</p>"),
         ],
     },
     # --- The rest of Gutenberg #23438, "A Ribband of Blue" --------------------
@@ -2582,6 +2585,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # ha
             ("<p>A cikin wannan labari mai ban shaʼawa muna",
              "<blockquote><em>“Na ji dukan labarin abin da kika yi … yadda kika bar mahaifinki da mahaifiyarki da ƙasar da aka haife ki, kika zo wurin mutanen da ba ki taɓa sani ba. Bari UBANGIJI ya saka miki abin da kika yi. Bari ki karɓi cikakken ladanki daga wurin UBANGIJI, Allahn Israʼila, wanda kika zo neman mafaka a ƙarƙashin fikafikansa” (Rut 2:11–12).</em></blockquote>"),
+            # ur
+            ("<p>اس دلچسپ سرگزشت میں ہمیں اس طریقے کی ایک ا",
+             "<blockquote><em>“میں نے وہ سب کچھ سنا ہے جو تم نے … کیا: کیسے تم اپنے ماں باپ اور اپنی پیدائش کے ملک کو چھوڑ کر ایسے لوگوں کے پاس آ گئیں جنہیں تم پہلے کبھی نہیں جانتی تھیں۔ جو کچھ تم نے کیا ہے خداوند تمہیں اس کا بدلہ دے۔ خداوند اسرائیل کے خدا کی طرف سے، جس کے پروں کے نیچے تم پناہ لینے آئی ہو، تمہیں پورا اجر ملے” (روت 2:11–12)۔</em></blockquote>"),
         ],
     },
     "self-denial-versus-self-assertion": {
@@ -6282,6 +6288,25 @@ BODY_CORRECTIONS: dict[str, dict] = {
              "<h3>JARRABOBI MASU ZURFI.</h3>"),
             ("<p>Albarkar da ALLAH ya ba bawansa kuma ba ƙa",
              "<h3>AMINTACCIYAR ƘAUNAR UBANGIJI.</h3>"),
+            # ur
+            ("<p>پہلے زبور پر اپنے غور و فکر میں ہم “بابرکت",
+             "<h3>تمہید</h3>"),
+            ("<p>پہلے باب کی آٹھویں آیت میں خدا خود اپنے خا",
+             "<h3>خدا کی گواہی اور للکار</h3>"),
+            ("<p>پہلے باب کی آٹھویں آیت میں خدا خود اپنے خا",
+             "<p><em>“خداوند نے دیا، اور خداوند نے لے لیا؛ خداوند کا نام مبارک ہو</em>۔” — ایوب 1:21</p>"),
+            ("<p>شیطان کا جواب قابلِ غور ہے۔ اسے یہ پوچھنے ",
+             "<h3>اندیکھی باڑ</h3>"),
+            ("<p>پھر ایوب کی سرگزشت کی طرف لوٹتے ہیں: وہ بڑ",
+             "<h3>ایوب کی آزمائش</h3>"),
+            ("<p>اور جلد ہی شیطان نے اس وقف شدہ بندے پر ایک",
+             "<h3>شیطان کی بدخواہی</h3>"),
+            ("<p>لیکن جس نے آزمائش بھیجی، اسی نے ضروری فضل ",
+             "<h3>کافی فضل</h3>"),
+            ("<p>لیکن جیسا ہم دیکھ چکے ہیں، جب ایوب کا مال ",
+             "<h3>گہری آزمائشیں</h3>"),
+            ("<p>اور جو برکت خدا نے اپنے خادم کو دی، وہ چھو",
+             "<h3>خداوند کی شفقت</h3>"),
         ],
     },
     # --- Drop caps that lost the space after them -----------------------------

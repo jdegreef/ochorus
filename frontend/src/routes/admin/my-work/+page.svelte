@@ -26,9 +26,8 @@
 				<p class="eyebrow mb-2 text-accent">Admin · Overview</p>
 				<h1 class="text-display">My work</h1>
 				<p class="mt-2 text-body text-muted">
-					What is waiting on you: feedback assigned to you, review decisions that need your
-					confirmation, and emails you started. Oldest first. The queues themselves hold everything
-					else.
+					What is waiting on you: feedback assigned to you and emails you started. Oldest first. The
+					queues themselves hold everything else.
 				</p>
 			</header>
 

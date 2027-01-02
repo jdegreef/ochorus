@@ -3,6 +3,7 @@ import {
 	CATALOG,
 	catalogPath,
 	countLabel,
+	headerSort,
 	queryFromUrl,
 	urlSearch,
 	type CatalogRow
@@ -17,13 +18,35 @@ const row = (extra: Partial<CatalogRow> = {}): CatalogRow => ({
 
 describe('catalogPath', () => {
 	it('leaves empty filters and page 1 off', () => {
-		expect(catalogPath('books', {})).toBe('/api/admin/catalog/books/');
-		expect(catalogPath('books', { q: '', page: 1, language: 'es' })).toBe(
-			'/api/admin/catalog/books/?language=es'
+		expect(catalogPath('sermons', {})).toBe('/api/admin/catalog/sermons/');
+		expect(catalogPath('sermons', { q: '', page: 1, language: 'es' })).toBe(
+			'/api/admin/catalog/sermons/?language=es'
 		);
 		expect(catalogPath('quotes', { q: 'a b', page: 3 })).toBe(
 			'/api/admin/catalog/quotes/?q=a+b&page=3'
 		);
+	});
+});
+
+describe('books, by work or by edition', () => {
+	it('asks for one row per work unless the view is every edition', () => {
+		expect(catalogPath('books', {})).toBe('/api/admin/catalog/books/?group=work');
+		expect(catalogPath('books', queryFromUrl(new URLSearchParams('view=editions')))).toBe(
+			'/api/admin/catalog/books/'
+		);
+	});
+});
+
+describe('headerSort', () => {
+	it('runs a new sort its usual way, then flips it on each click', () => {
+		expect(headerSort('words', { sort: 'title', dir: 'asc' })).toEqual({ sort: 'words', dir: '' });
+		expect(headerSort('words', { sort: 'words', dir: 'desc' }).dir).toBe('asc');
+		expect(headerSort('words', { sort: 'words', dir: 'asc' }).dir).toBe('desc');
+	});
+
+	it('names only sorts the list has a label for', () => {
+		for (const cfg of Object.values(CATALOG))
+			for (const c of cfg.columns) if (c.sort) expect(cfg.sortLabels).toHaveProperty(c.sort);
 	});
 });
 

@@ -152,6 +152,15 @@ def crop_recipe(art: Artwork) -> str:
 # now refuses an entry that disagrees with the live record, on every run.
 
 CURATED: dict[str, Artwork] = {
+    "romans-with-the-great-commentators": Artwork(
+        "cma", 152532, "Jean-Victor Bertin", "An Aqueduct Near a Fortress", "1807",
+        "The whole letter to the Romans with twenty-one of its teachers. An "
+        "aqueduct of the Roman kind strides behind tall trees in low evening "
+        "light: long arches built to carry living water from a far-off spring "
+        "to a city, which is what this letter did, and what its teachers have "
+        "done since.",
+        focus=0.35,
+    ),
     "john-with-the-great-commentators": Artwork(
         "cma", 95276, "Charles François Daubigny", "The Hillsides of Méry-sur-Oise, Opposite Auvers", "1873",
         "The whole Gospel of John with twenty-three of its teachers. A fisherman's "
