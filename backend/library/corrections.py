@@ -2880,6 +2880,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # tl
             ("<p>ANG pinakamabuting katibayan ng Cristianismo ",
              "<p>“Ang sinumang may ibig ay kumuha ng tubig ng buhay, nang walang bayad”<br/> (Pahayag 22:17)</p>"),
+            # ha
+            ("<p>MAFI kyawun shaidar gaskiyar addinin",
+             "<p>“… duk mai so, ya ɗibi ruwan rai ba tare da biya ba.”<br/> (Wahayin Yohanna 22:17)</p>"),
             # pa
             ("<p>ਮਸੀਹੀਅਤ ਦਾ ਸਭ ਤੋਂ ਚੰਗਾ ਸਬੂਤ ਮਸੀਹ ਵਰਗਾ ਜ",
              "<p>“ਜਿਹੜਾ ਚਾਹੇ, ਉਹ ਜੀਵਨ ਦਾ ਪਾਣੀ ਬਿਨਾਂ ਮੁੱਲ ਲੈ ਲਵੇ।”<br/> (ਪਰਕਾਸ਼ ਦੀ ਪੋਥੀ 22:17)</p>"),
