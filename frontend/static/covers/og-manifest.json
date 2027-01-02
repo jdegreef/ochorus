@@ -70229,6 +70229,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/cheque-book": {
+			"ground": "6c26451e3be2912fe9e3e8d52e2c572c2553acc3dacc538dd6c3a0b1fed745ef",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0.025,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/clothed-with-strength-and-dignity": {
 			"ground": "6c82b7b9d201f84605ef1c4fcd773b50b5832d31b68ea1c076dbe08ad18d597f",
 			"style": "originals",
