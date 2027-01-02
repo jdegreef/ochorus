@@ -44,11 +44,11 @@ import { LIVE_LOCALES } from '#lib/live-locales.generated.ts';
  * Indonesian is listed before it goes live, so that pressing "Go live" opens it
  * to readers without adding its pages to search (James, 2027-01-01). Hausa
  * likewise, from its launch (2027-01-01): out of search until at least
- * February, when a core set of about 50 works can go in. Punjabi the same, from
- * its launch (2027-01-01).
+ * February, when a core set of about 50 works can go in. Punjabi
+ * and Urdu the same, from their launch (2027-01-01).
  * Empty this list to put them back; review at the end-of-January checkpoint.
  */
-export const SEARCH_HOLD_LOCALES: readonly string[] = ['fa', 'id', 'tl', 'ha', 'pa'];
+export const SEARCH_HOLD_LOCALES: readonly string[] = ['fa', 'id', 'tl', 'ha', 'pa', 'ur'];
 
 export const ADVERTISED_LOCALES: readonly (typeof LIVE_LOCALES)[number][] = LIVE_LOCALES.filter(
 	(l) => !SEARCH_HOLD_LOCALES.includes(l)
