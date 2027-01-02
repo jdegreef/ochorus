@@ -49386,6 +49386,138 @@
 				498
 			]
 		},
+		"pa/confessions": {
+			"ground": "480a837d548cb6e256c45be93ca84a1554de64ef3d1cd7a6172b7cee38ce0c08",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/rust",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/epistles-of-ignatius": {
+			"ground": "ec5bc54f7524b9a8cc9d8d8356abcfb749ac278fdcd0f2af9a9274c9393efe3c",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[101, 102, 499, 131]
+				],
+				"title": [
+					[171, 279, 429, 356],
+					[150, 368, 450, 445]
+				],
+				"subtitle": [
+					[185, 492, 415, 514]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				274,
+				520
+			]
+		},
+		"pa/mortification-of-sin": {
+			"ground": "adf1dfbb6f7484fe9a0bbef256f5a0de72b34df8c8c975f052448e2711ff97c9",
+			"style": "press",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[196, 102, 404, 131]
+				],
+				"title": [
+					[147, 293, 453, 360],
+					[176, 375, 424, 442]
+				],
+				"subtitle": [
+					[181, 514, 419, 536]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				253,
+				542
+			]
+		},
+		"pa/on-loving-god": {
+			"ground": "6dd12c168bf0f2c60b99aabca15c0eaa4e369ff01c3df65feca0c8abbf7611f4",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[85, 102, 515, 131]
+				],
+				"title": [
+					[194, 285, 406, 357],
+					[128, 367, 472, 439]
+				],
+				"subtitle": [
+					[239, 486, 361, 508]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				281,
+				514
+			]
+		},
+		"pa/on-the-incarnation": {
+			"ground": "ea158c66a920f940388a933b93c321542020b6a4b57e91933505483f6e46e24a",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/indigo",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"pandita-ramabai-a-life": {
 			"ground": "f529b736015efebaa85f936f36c7aeb29630bc99117bec96a20159d3335bf589",
 			"style": "house",
