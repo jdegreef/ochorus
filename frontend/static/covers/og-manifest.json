@@ -20297,6 +20297,21 @@
 				418
 			]
 		},
+		"fa/the-reformed-pastor": {
+			"ground": "634eb97b2d92e506a9d790acbf59f895a05f7c0f95b4b274be88afe1e1a9ae4d",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "bc8303af0c583d18a6a5d67c3a8fe2449de039df506184fcc7772878457c7def",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/rust",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/the-secret-of-guidance": {
 			"ground": "b6978ce98c9f4fd765811e6c89615f8f5d40c4fa3b8e0fefbf11299bb853f56a",
 			"style": "devotional",
