@@ -1,0 +1,58 @@
+{
+ "kind": "sermon",
+ "slug": "the-worlds-need",
+ "language": "ha",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Matthew 21:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Acts 8:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Jeremiah 2:2-3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Psalms 69:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Ephesians 6:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Jude 1:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Colossians 1:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "John 10:34-35",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Isaiah 53:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Matthew 20:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  }
+ ]
+}
