@@ -69876,6 +69876,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/how-to-bring-men-to-christ": {
+			"ground": "ebc417898e6ddee2e60c89f6be2043ae370bba319d35a2e4ca1e5d768d8e687f",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.055,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/how-to-succeed-in-the-christian-life": {
 			"ground": "f9ca50448e615586707724320ba5cfffa46dd8506e811bff5d77cb799aef7861",
 			"style": "revival",
@@ -70087,6 +70102,42 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/key-teachings-of-a-b-simpson": {
+			"ground": "b60a020504bd700c467813f1576a7ee46157dd26f15216790a963126eaf77101",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[175, 102, 425, 131]
+				],
+				"title": [
+					[188, 169, 412, 232],
+					[61, 225, 539, 288],
+					[94, 280, 506, 343]
+				],
+				"subtitle": [
+					[138, 404, 462, 432],
+					[166, 432, 434, 460]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				460
+			]
+		},
 		"tl/key-teachings-of-gareth-evans": {
 			"ground": "1978080d5283e10f75638244fa46d3babc08c59a2e17feccd85361732f0a90da",
 			"style": "originals",
@@ -70109,6 +70160,42 @@
 					[188, 169, 412, 232],
 					[61, 225, 539, 288],
 					[99, 280, 501, 343]
+				],
+				"subtitle": [
+					[138, 404, 462, 432],
+					[166, 432, 434, 460]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				460
+			]
+		},
+		"tl/key-teachings-of-richard-baxter": {
+			"ground": "069af189854f4c8e81477e6aa062397ed8b15f11468f470feb2b30392bded8f9",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.5,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[146, 102, 454, 131]
+				],
+				"title": [
+					[188, 169, 412, 232],
+					[61, 225, 539, 288],
+					[76, 280, 524, 343]
 				],
 				"subtitle": [
 					[138, 404, 462, 432],
