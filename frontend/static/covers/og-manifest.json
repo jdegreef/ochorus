@@ -70610,6 +70610,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/holy-in-christ": {
+			"ground": "0f77f3665db0212a1b5e19c280d85d239accd7bfb98274e664b9855c14e256dd",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/hosea": {
 			"ground": "54bdd5ef43fcac063e6de9bb99a3bae393fd64f0c84d7884203ee64299b65802",
 			"style": "devotional",
@@ -71887,6 +71902,39 @@
 				441
 			]
 		},
+		"tl/susanna-wesley-clarke": {
+			"ground": "12c969479d7ec131490e39dea0d09bf2a526a27b461bd2c832ad8e71a9862171",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[145, 102, 455, 131]
+				],
+				"title": [
+					[62, 327, 538, 420]
+				],
+				"subtitle": [
+					[80, 471, 520, 492]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				303,
+				492
+			]
+		},
 		"tl/talks-to-the-farmer-children": {
 			"ground": "c73539b45f1904da69670d39722e5ff4cb313afa89790f3c34c476cf47b5b83c",
 			"style": "young",
@@ -72028,6 +72076,21 @@
 			"lift": 1,
 			"medallion": null,
 			"layout": "box/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"tl/the-fundamental-doctrines-of-the-christian-faith": {
+			"ground": "acfc6fa854fbb3b8bdc0e9c36e28bc170b1083d6ec27462aaf5f4a8634459f90",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
