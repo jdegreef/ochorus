@@ -2,11 +2,17 @@
 shared cache (``library.admin_cache``)."""
 
 from unittest.mock import patch
+from uuid import uuid4
 
 import requests
+from django.contrib.auth import get_user_model
 from django.core.cache import caches
 from django.test import SimpleTestCase, TestCase, override_settings
+from django.utils import timezone
 from rest_framework.test import APIClient
+
+from accounts.models import UserProfile
+from reading.models import Favorite, ReadingProgress
 
 from . import admin_cache
 from .invalidation import forget_cached, revision_cached
@@ -19,6 +25,7 @@ from .models import (
     Language,
     Plan,
     Quote,
+    Series,
     Sermon,
     Topic,
     TopicBook,
@@ -99,7 +106,9 @@ class AdminCatalogTests(TestCase):
             {f["code"]: f["count"] for f in d["facets"]["languages"]},
             {"en": 2, "es": 1},
         )
-        self.assertEqual(d["facets"]["statuses"], {"published": 2, "unpublished": 1})
+        self.assertEqual(
+            d["facets"]["statuses"], {"published": 2, "unpublished": 1, "retired": 0}
+        )
 
     def test_filters_combine_and_facets_ignore_their_own_filter(self):
         d = self.get("books", language="en", status="published")
@@ -110,7 +119,9 @@ class AdminCatalogTests(TestCase):
             {"en": 1, "es": 1},
         )
         # …and the status counts are within the chosen language.
-        self.assertEqual(d["facets"]["statuses"], {"published": 1, "unpublished": 1})
+        self.assertEqual(
+            d["facets"]["statuses"], {"published": 1, "unpublished": 1, "retired": 0}
+        )
 
     def test_search_matches_author_and_source_filter(self):
         self.assertEqual(self.get("books", q="ryle")["total"], 1)
@@ -154,6 +165,114 @@ class AdminCatalogTests(TestCase):
         quote = self.get("quotes", language="es")["results"][0]
         self.assertEqual(quote["source"]["title"], "Humildad")
         self.assertEqual(self.get("series")["total"], 0)
+
+    def test_a_retired_duplicate_is_not_counted_as_unpublished(self):
+        Book.objects.create(
+            author=self.murray,
+            slug="lord-teach-us-to-pray-2",
+            language="en",
+            title="Retired",
+            is_published=False,
+        )
+        statuses = self.get("books")["facets"]["statuses"]
+        self.assertEqual((statuses["unpublished"], statuses["retired"]), (1, 1))
+        self.assertEqual(
+            [r["title"] for r in self.get("books", status="retired")["results"]],
+            ["Retired"],
+        )
+
+    def _read(self, slug, language, readers, finished=0, kind="book"):
+        """``readers`` signed-in readers of one edition, ``finished`` of them done."""
+        for i in range(readers):
+            self._n = getattr(self, "_n", 0) + 1
+            ReadingProgress.objects.create(
+                profile=UserProfile.objects.create(
+                    user=get_user_model().objects.create(username=f"r{self._n}"),
+                    supabase_uid=uuid4(),
+                ),
+                kind=kind,
+                book_slug=slug,
+                language=language,
+                chapter_order=1,
+                finished_at=timezone.now() if i < finished else None,
+            )
+
+    def test_group_work_is_one_row_per_slug_with_its_editions(self):
+        self._read("humility", "es", 4, finished=3)
+        self._read("humility", "en", 2)
+        d = self.get("books", group="work")
+        self.assertEqual((d["total"], d["editions"]), (2, 3))
+        # The pills still count editions, so "Unpublished" is one number everywhere.
+        self.assertEqual(d["facets"]["statuses"]["published"], 2)
+        self.assertEqual([r["title"] for r in d["results"]], ["Holiness", "Humility"])
+        row = d["results"][1]
+        self.assertEqual(row["language"], "en")
+        self.assertEqual((row["readers"], row["finish_rate"]), (6, 50))
+        self.assertEqual(
+            [(e["language"], e["readers"]) for e in row["editions"]],
+            [("es", 4), ("en", 2)],
+        )
+
+    def test_group_work_counts_only_the_editions_the_filters_match(self):
+        self._read("humility", "es", 4)
+        self._read("humility", "en", 2)
+        row = self.get("books", group="work", language="es")["results"][0]
+        self.assertEqual((row["title"], row["readers"]), ("Humildad", 4))
+        self.assertEqual([e["language"] for e in row["editions"]], ["es"])
+
+    def test_group_work_search_keeps_every_edition_of_what_it_finds(self):
+        # "Humility" is only the English edition's title, and not the slug's match
+        # to rely on: rename the slug so the title alone finds it.
+        Book.objects.filter(slug="humility").update(slug="lowliness")
+        row = self.get("books", group="work", q="Humility")["results"][0]
+        self.assertEqual({e["language"] for e in row["editions"]}, {"en", "es"})
+        d = self.get("books", group="work", q="Humility", language="es")
+        self.assertEqual([r["title"] for r in d["results"]], ["Humildad"])
+
+    def test_series_without_a_planned_count_sort_last_both_ways(self):
+        for slug, planned in (("a", None), ("b", 3), ("c", 9)):
+            Series.objects.create(slug=slug, title=slug, planned_count=planned)
+        for way, want in (("desc", ["c", "b", "a"]), ("asc", ["b", "c", "a"])):
+            rows = self.get("series", sort="planned", dir=way)["results"]
+            self.assertEqual([r["slug"] for r in rows], want)
+
+    def test_reading_figures_are_per_edition_and_sort_both_ways(self):
+        self._read("humility", "es", 5, finished=5)
+        self._read("humility", "en", 6)
+        self._read("humility", "en", 9, kind="sermon")  # another kind's slug
+        Favorite.objects.create(
+            profile=UserProfile.objects.first(), kind="book", slug="humility"
+        )
+        d = self.get("books", sort="readers")
+        self.assertEqual(d["dir"], "desc")
+        self.assertEqual([r["readers"] for r in d["results"]], [6, 5, 0])
+        self.assertEqual(d["results"][0]["hearts"], 1)
+        up = self.get("books", sort="readers", dir="asc")
+        self.assertEqual([r["readers"] for r in up["results"]], [0, 5, 6])
+        # Too few readers for a rate: no figure, and last whichever way it runs.
+        for way in ("asc", "desc"):
+            rates = [
+                r["finish_rate"]
+                for r in self.get("books", sort="finish_rate", dir=way)["results"]
+            ]
+            self.assertEqual(rates[-1], None)
+            self.assertEqual(sorted(rates[:2]), [0, 100])
+
+    def test_every_offered_sort_runs_both_ways(self):
+        for kind in ("books", "sermons", "authors", "topics", "series", "plans"):
+            for sort in self.get(kind)["sorts"]:
+                natural = self.get(kind, sort=sort)
+                self.assertEqual(natural["sort"], sort)
+                other = "asc" if natural["dir"] == "desc" else "desc"
+                self.assertEqual(self.get(kind, sort=sort, dir=other)["dir"], other)
+        for sort in self.get("books", group="work")["sorts"]:
+            for way in ("asc", "desc"):
+                d = self.get("books", group="work", sort=sort, dir=way)
+                self.assertEqual((d["sort"], len(d["results"])), (sort, 2))
+        titles = [
+            r["title"] for r in self.get("books", sort="title", dir="desc")["results"]
+        ]
+        self.assertEqual(titles, ["Humility", "Humildad", "Holiness"])
 
     def test_unknown_kind_is_404_and_bad_sort_falls_back(self):
         self.assertEqual(self.client.get("/api/admin/catalog/nope/").status_code, 404)
