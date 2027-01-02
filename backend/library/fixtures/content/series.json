@@ -697,6 +697,20 @@
   "series": [
    "brave-for-god"
   ],
+  "language": "pa",
+  "title": "ਪਰਮੇਸ਼ੁਰ ਲਈ ਦਲੇਰ",
+  "description": "ਛੋਟੇ ਪਾਠਕਾਂ ਲਈ ਵਿਸ਼ਵਾਸ ਦੀਆਂ ਸੱਚੀਆਂ ਕਹਾਣੀਆਂ: ਦੁਨੀਆਂ ਦੇ ਹਰ ਹਿੱਸੇ ਦੇ ਆਮ ਲੋਕ ਜਿਨ੍ਹਾਂ ਨੇ ਪਰਮੇਸ਼ੁਰ ਉੱਤੇ ਭਰੋਸਾ ਕੀਤਾ ਅਤੇ ਦਲੇਰ ਬਣਾਏ ਗਏ।",
+  "tagline": "ਅਸਲੀ ਲੋਕ, ਅਸਲੀ ਖ਼ਤਰਾ, ਅਤੇ ਪਰਮੇਸ਼ੁਰ ਜਿਨ੍ਹਾਂ ਨੇ ਉਨ੍ਹਾਂ ਨੂੰ ਦਲੇਰ ਬਣਾਇਆ।",
+  "created_at": "2027-01-02T00:00:00Z",
+  "updated_at": "2027-01-02T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "brave-for-god"
+  ],
   "language": "pt",
   "title": "Corajosos por Deus",
   "description": "Histórias verdadeiras de fé para leitores jovens: gente comum de todas as partes do mundo que confiou em Deus e foi feita corajosa.",
@@ -1585,7 +1599,7 @@
  }
 },
 {
-"model": "library.seriestranslation",
+ "model": "library.seriestranslation",
  "fields": {
   "series": [
    "power-from-on-high"
@@ -1863,6 +1877,20 @@
   "series": [
    "rooted"
   ],
+  "language": "pa",
+  "title": "ਜੜ੍ਹ ਫੜੀ – ਨੌਜਵਾਨਾਂ ਲਈ ਪਰਮੇਸ਼ੁਰ ਨਾਲ 30 ਦਿਨ",
+  "description": "9 ਤੋਂ 12 ਸਾਲ ਦੇ ਪਾਠਕਾਂ ਲਈ ਤੀਹ ਦਿਨਾਂ ਦੀਆਂ ਭਗਤੀ ਦੀਆਂ ਕਿਤਾਬਾਂ, ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਕਿਤਾਬ: ਇੱਕ ਆਇਤ, ਉਸ ਦਾ ਅਰਥ, ਸੋਚਣ ਲਈ ਇੱਕ ਸਵਾਲ, ਕਰ ਕੇ ਵੇਖਣ ਲਈ ਇੱਕ ਕੰਮ, ਅਤੇ ਇੱਕ ਪ੍ਰਾਰਥਨਾ।",
+  "tagline": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਤੀਹ ਦਿਨ: ਜੜ੍ਹਾਂ ਜਿਹੜੀਆਂ ਪਰਮੇਸ਼ੁਰ ਦੇ ਬਚਨ ਵਿੱਚ ਡੂੰਘੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।",
+  "created_at": "2027-01-02T00:00:00Z",
+  "updated_at": "2027-01-02T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "rooted"
+  ],
   "language": "pt",
   "title": "Enraizados – 30 Dias com Deus para Jovens",
   "description": "Devocionais de trinta dias para leitores de 9 a 12 anos, um livro de cada vez: um versículo, o que ele significa, uma pergunta para pensar, uma coisa para experimentar e uma oração.",
@@ -2102,6 +2130,20 @@
   "description": "Ebitabo by'Ekikristaayo eby'edda n'obulamu obw'amazima ebiddamu okunyumizibwa eri abavubuka, mu bwesimbu ne mu bigambo ebyangu: omutambuze wa Bunyan ku kkubo erigenda mu Kibuga eky'omu Ggulu, ebigambo bya Spurgeon ebitereevu ebiva mu nnimiro, n'abasajja n'abakazi abaawaayo byonna eri Katonda.",
   "created_at": "2026-11-08T00:00:00Z",
   "updated_at": "2026-11-08T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "straight-talk"
+  ],
+  "language": "pa",
+  "title": "ਸਿੱਧੀ ਗੱਲ",
+  "description": "ਨੌਜਵਾਨ ਪਾਠਕਾਂ ਲਈ ਸੱਚਾਈ ਨਾਲ ਅਤੇ ਸਾਦੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਮੁੜ ਸੁਣਾਈਆਂ ਗਈਆਂ ਸਦਾਬਹਾਰ ਮਸੀਹੀ ਕਿਤਾਬਾਂ ਅਤੇ ਸੱਚੀਆਂ ਜੀਵਨੀਆਂ: ਸਵਰਗੀ ਸ਼ਹਿਰ ਦੇ ਰਾਹ ਉੱਤੇ ਬਨਯਨ ਦਾ ਮੁਸਾਫ਼ਰ, ਖੇਤਾਂ ਵਿੱਚੋਂ ਸਪਰਜਨ ਦੀ ਸਿੱਧੀ ਗੱਲ, ਅਤੇ ਉਹ ਮਰਦ ਅਤੇ ਔਰਤਾਂ ਜਿਨ੍ਹਾਂ ਨੇ ਪਰਮੇਸ਼ੁਰ ਲਈ ਸਭ ਕੁਝ ਦਾਅ ਉੱਤੇ ਲਾ ਦਿੱਤਾ।",
+  "tagline": "ਮਹਾਨ ਸਦਾਬਹਾਰ ਕਿਤਾਬਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਪਿੱਛੇ ਦੇ ਜੀਵਨ, ਸਿੱਧੇ ਸ਼ਬਦਾਂ ਵਿੱਚ।",
+  "created_at": "2027-01-02T00:00:00Z",
+  "updated_at": "2027-01-02T00:00:00Z"
  }
 },
 {

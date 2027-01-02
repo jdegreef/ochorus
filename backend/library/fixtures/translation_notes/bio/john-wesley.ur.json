@@ -1,0 +1,26 @@
+{
+ "kind": "bio",
+ "slug": "john-wesley",
+ "language": "ur",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Zechariah 3:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Romans 8:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Ephesians 6:10",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Romans 8:31",
+   "status": "self_rendered"
+  }
+ ]
+}

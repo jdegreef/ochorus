@@ -1,0 +1,18 @@
+{
+ "kind": "bio",
+ "slug": "john-chrysostom",
+ "language": "ur",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Psalm 24:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Job 1:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  }
+ ]
+}
