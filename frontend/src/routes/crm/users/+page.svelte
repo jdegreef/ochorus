@@ -451,7 +451,7 @@
 						{#if d.recent.length}
 							<!-- One row per account, one link per row: the name (or "Unnamed")
 							     opens the profile, the email under it is the reveal toggle. -->
-							<div class="overflow-x-auto">
+							<div class="relative overflow-x-auto">
 								<table class="w-full text-start text-small">
 									<thead class="text-micro uppercase text-muted">
 										<tr class="border-b border-border">
@@ -675,11 +675,13 @@
 						</ul>
 
 						<!-- Wider screens: the table. -->
-						<div class="hidden overflow-x-auto sm:block">
+						<div class="hidden relative overflow-x-auto sm:block">
 							<table class="w-full text-start text-small">
 								<thead class="text-micro uppercase text-muted">
 									<tr class="border-b border-border">
-										<th class="py-2 text-start font-semibold">Reader</th>
+										<!-- A width, not just a minimum: the cell below is max-w-0 so a long
+										     name truncates, which alone would let the column collapse. -->
+										<th class="w-1/4 min-w-[12rem] py-2 text-start font-semibold">Reader</th>
 										<th class="py-2 text-start font-semibold">Sign-in</th>
 										<th class="py-2 text-start font-semibold">Lang</th>
 										<th class="py-2 text-start font-semibold" title="From the browser timezone: the zone's city, not the reader's town">Place</th>

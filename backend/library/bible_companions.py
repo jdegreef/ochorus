@@ -54,7 +54,7 @@ COMPANIONS: dict[int, tuple[str, ...]] = {
     41: ("catena-aurea-mark",),
     42: ("catena-aurea-luke",),
     43: ("john-with-the-great-commentators", "catena-aurea-john", "catena-on-john", "true-vine"),
-    45: ("commentary-on-romans", "homilies-on-romans", "catena-on-romans"),
+    45: ("romans-with-the-great-commentators", "commentary-on-romans", "homilies-on-romans", "catena-on-romans"),
     58: ("way-into-holiest",),
     62: ("homilies-on-the-first-epistle-of-john",),
 }
