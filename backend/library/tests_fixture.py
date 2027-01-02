@@ -1274,6 +1274,8 @@ class BookQaShapeTests(SimpleTestCase):
 
 #: Languages written without spaces between words.
 UNSPACED_LANGUAGES = {"ja", "zh"}
+# Words per English word, where a language splits one into several.
+WORDY_LANGUAGES = {"ur": 1.3}
 
 
 class ArticleQaShapeTests(SimpleTestCase):
@@ -1301,6 +1303,11 @@ class ArticleQaShapeTests(SimpleTestCase):
                         # split above sees one; about three characters carry an
                         # English word's worth of sense.
                         words = round(len("".join(item["answer"].split())) / 3)
+                    elif path.name.split(".")[-2] in WORDY_LANGUAGES:
+                        # Urdu writes postpositions and auxiliaries as words of
+                        # their own (کے لیے, جا سکتا ہے): the same answer runs
+                        # about 1.3 times the English word count.
+                        words = round(words / WORDY_LANGUAGES[path.name.split(".")[-2]])
                     self.assertTrue(
                         25 <= words <= 80,
                         f"{path.name}[{i}]: answer is {words} words — keep it 40–60",
