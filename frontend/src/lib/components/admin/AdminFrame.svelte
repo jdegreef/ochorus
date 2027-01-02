@@ -99,7 +99,8 @@
 
 <div class="md:flex md:items-start">
 	<!-- Persistent admin navigation: a left rail on desktop, a scrollable pill row
-	     on mobile. Sits inside the site chrome (same as the admin pages already do). -->
+	     on mobile. Sits under the admin's own bar (the root
+	     layout's, without the public menu or footer). -->
 	<!-- Pinned below the app nav, not at viewport 0: the nav became sticky at
 	     z-40, so `top-0` slid the rail's "Admin" header and first link behind it
 	     — and `max-h-screen` with its own scroll meant no amount of scrolling
@@ -120,7 +121,12 @@
 		     Shown only when the viewer can open more than one. -->
 		{#if systems.length > 1}
 			<nav aria-label="Admin systems" class="px-3 pt-3">
-				<div class="grid gap-0.5 rounded-sm bg-surface-2 p-0.5" style:grid-template-columns="repeat({systems.length}, minmax(0, 1fr))">
+				<!-- Two by two in the rail, where four abreast cut "Content" and
+				     "Languages" short; one row on a phone. -->
+				<div
+					class="grid grid-cols-[repeat(var(--systems),minmax(0,1fr))] gap-0.5 rounded-sm bg-surface-2 p-0.5 md:grid-cols-2"
+					style:--systems={systems.length}
+				>
 					{#each systems as sys (sys.key)}
 						{@const on = sys.key === current?.key}
 						<a
@@ -166,13 +172,6 @@
 			{/each}
 		</nav>
 
-		<div class="hidden px-3 pb-4 md:block">
-			<a
-				href="/"
-				class="inline-block rounded-sm px-3 py-2 text-small text-muted transition-colors hover:text-accent"
-				>← View site</a
-			>
-		</div>
 	</aside>
 
 	<div class="min-w-0 flex-1">
