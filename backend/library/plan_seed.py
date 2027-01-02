@@ -984,6 +984,21 @@ CURATED_PLANS = [
         "day.",
         [chapters("john-with-the-great-commentators", 2, 22)],
     ),
+    # Its Romans sibling, built the same way: day N reads Romans N (1,500–3,300
+    # words). "romans-with-luther" stays beside it as the one-voice walk.
+    (
+        "romans-with-the-great-commentators",
+        "Romans with the Great Commentators",
+        "Sixteen days in Paul’s letter to the Romans, a chapter a day, with the "
+        "teachers of sixteen centuries. Each passage opens with a few plain words, "
+        "then gives the letter in the Open Word Bible, then a handful of short "
+        "comments from Chrysostom, Augustine, Luther, Calvin, Matthew Henry’s "
+        "Commentary, Wesley, Hodge, Spurgeon and others, from “I am not ashamed "
+        "of the gospel” to Paul’s last greetings. Where they differ, the day says "
+        "so fairly. Every day ends with a question and a prayer. About ten minutes "
+        "a day.",
+        [chapters("romans-with-the-great-commentators", 2, 17)],
+    ),
     (
         "psalms-in-150-days",
         "The Psalms in 150 Days",

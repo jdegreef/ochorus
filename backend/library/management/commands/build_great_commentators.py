@@ -1,8 +1,8 @@
-"""Build "John with the Great Commentators": a book of the Bible in the Open
-Word Bible, each passage opened with a plain summary and followed by a few short
-comments from the Church's teachers.
+"""Build a "… with the Great Commentators" book (John, Romans): a book of the
+Bible in the Open Word Bible, each passage opened with a plain summary and
+followed by a few short comments from the Church's teachers.
 
-    DJANGO_DEBUG=true uv run python manage.py build_great_commentators JHN
+    DJANGO_DEBUG=true uv run python manage.py build_great_commentators JHN   # or ROM
 
 Writes TWO editions of one work, from one data file, so they cannot drift:
 
@@ -15,14 +15,15 @@ It differs from ``build_catena`` in what it is for. A catena copies whole
 excerpts, oldest first, for study. This is a short, readable selection: the
 comments are cut to a few sentences and each has a modern rendering, so both
 wordings are kept in the data (``data/great_commentators/<CODE>/``) and a build
-needs no copy of Logia. The Gospel text, its passages and its layout are
+needs no copy of Logia. The Bible text, its passages and its layout are
 ``build_catena``'s, so ``library.catena`` can read a chapter of this book too.
 
 DATA. ``chapters.json`` holds, for each chapter, its passages (``summary``,
 ``excerpts`` in the order they are read, ``differ`` notes) and its ending. An
-excerpt's ``source`` is a Logia id, or ``sermon:<slug>`` for one taken from a
-sermon in this library; ``original`` is its wording, with obvious scanning slips
-mended; ``quoted_by`` is set when one commentator is quoted in another's book.
+excerpt's ``source`` is a Logia id, or ``sermon:<slug>`` / ``book:<slug>`` for one
+taken from a sermon or book in this library; ``original`` is its wording, with
+obvious scanning slips mended; ``quoted_by`` is set when one commentator is
+quoted in another's book.
 """
 
 from __future__ import annotations
@@ -120,7 +121,7 @@ class Command(build_catena.Command):
         return f"<p><strong>{escape(who['name'])}</strong> · <em>{escape(label)}</em></p>\n<p>{curl(text)}</p>"
 
     def passage(self, p: dict, modern: bool, met: set[str]) -> str:
-        """The summary, the Gospel in blocks each followed by the comments on
+        """The summary, the Bible text in blocks each followed by the comments on
         it, and any note on where the commentators differ."""
         verses = self.verses_of[verse_key_of(p["start"])]
 
@@ -184,8 +185,10 @@ class Command(build_catena.Command):
         return out
 
     def attribution(self) -> str:
+        sources = {e["source"].partition(":")[0] for c in self.data for p in c["passages"] for e in p["excerpts"]}
+        works = "sermons and books" if "book" in sources else "sermons"
         return (
-            f"Commentary excerpts from Logia ({LOGIA}, CC0) and from sermons in the Ochorus library, "
+            f"Commentary excerpts from Logia ({LOGIA}, CC0) and from {works} in the Ochorus library, "
             f"each from a public-domain edition; {self.scripture_credit()}"
         )
 

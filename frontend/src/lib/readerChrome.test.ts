@@ -73,7 +73,8 @@ describe('the layout publishes the nav height as a fact', () => {
 			/const siteChrome = \$derived\(!embedded && !\(inReader && !page\.error\) && !readerUi\.focus\)/
 		);
 		expect(src).toMatch(/\{#if siteChrome\}\s*<nav/);
-		expect(src).toMatch(/\{#if siteChrome\}\s*<SiteFooter \/>/);
+		// The admin keeps the bar but not the public footer.
+		expect(src).toMatch(/\{#if siteChrome && !adminFrame\}\s*<SiteFooter \/>/);
 	});
 });
 

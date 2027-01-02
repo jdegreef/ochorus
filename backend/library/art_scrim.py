@@ -174,6 +174,7 @@ ART_SCRIM: dict[str, float] = {
     "revelations-of-divine-love": 0.80,
     "revival-lectures": 0.80,
     "rise-up-men-of-god-2": 0.80,
+    "romans-with-the-great-commentators": 0.35,
     "rooted-1": 0.70,
     "rooted-2": 0.15,
     "rooted-3": 0.10,
