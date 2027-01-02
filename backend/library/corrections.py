@@ -8989,6 +8989,7 @@ BODY_CORRECTIONS["susanna-wesley-clarke"]["back_matter"] = [
     ("来做事；正是在这些特点上，他们证明了自己的血统，也证明了那原始血脉的活力至今还远没有耗尽。</p>", "<p>伦敦："),  # zh
     ("kekuatan darah asli yang sampai sekarang masih jauh dari pudar.</p>", "<p>LONDON:"),  # id
     ("که هنوز بسیار دور از فرسودن است، بر حق نشان می‌دهند.</p>", "<p>لندن:"),  # fa
+    ("na hanggang ngayon ay napakalayo pa sa pagkapudpod.</p>", "<p>LONDON:"),  # tl
 ]
 BODY_CORRECTIONS["how-to-bring-men-to-christ"]["back_matter"].append(
     ("прежде чем Бог сможет их использовать.</p>", "<p>“<i>Few books of recent years are better adapted to instruct"))  # ru
