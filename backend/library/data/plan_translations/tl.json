@@ -243,5 +243,12 @@
     "note": [
       "Tagalog Bible reading plan (Open Word Bible, build_owb_book --language tl, malachi.tl, 2026-12-17). No Scripture quoted. AI-written."
     ]
+  },
+  "deeper-life-in-christ": {
+    "title": "Ang Mas Malalim na Buhay: Si Cristo sa Inyo",
+    "description": "Hindi higit na pagsisikap, kundi isang Persona: ang lihim ng mas malalim na buhay ay si Cristo mismo na nabubuhay sa loob. Nagsisimula si Andrew Murray sa kababalaghan ni Jesus mismo, saka binubuksan ang buhay ng pananahan ng Panginoon, at nagtatapos si Hudson Taylor sa kapahingahan ng pakikipag-isa at pakikipag-ugnayan sa Minamahal.",
+    "note": [
+      "Ships with book:the-masters-indwelling -> tl, which completes this plan's three source books in tl. The card's motifs echo the tl title Ang Pananahan ng Panginoon. AI-written."
+    ]
   }
 }

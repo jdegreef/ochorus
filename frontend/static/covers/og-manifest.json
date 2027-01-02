@@ -27393,6 +27393,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ha/1-thessalonians": {
+			"ground": "363fde4808825100491ae22983b5ffbb5d076c46a4ff6374485ca945b9e2485b",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/1-timothy": {
+			"ground": "1233dc2354da52b193cd4384c0aceba3f0ec6b97da419f31f023067c89c1bd3f",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/2-corinthians": {
 			"ground": "e78bd21559d75bbccea828cbb1c0c8e5b5ac391224c36b6e213b617ee6c94ecf",
 			"style": "devotional",
@@ -27425,6 +27455,36 @@
 		},
 		"ha/2-peter": {
 			"ground": "e49fa8a61e042e85d98dd18b3351251cfb69daf9752141e3bf251a5d81951dec",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/2-thessalonians": {
+			"ground": "a6abfc7e17fd7dc8437363a5435b3be051a8062bb303adfbc64413ed54e7803a",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/2-timothy": {
+			"ground": "6fd2d70724d9978e33067e490379a41e4bc162757835f7af1c944bbaf1183e12",
 			"style": "devotional",
 			"volume": null,
 			"script": "latin",
@@ -27766,6 +27826,21 @@
 				482
 			]
 		},
+		"ha/colossians": {
+			"ground": "396f44b843d344acad55442d305ef13f630c7257596707ad920c513481a77927",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/confessions": {
 			"ground": "c5621517f105c39dc62999acca901cadae5fa8ce9c9761c9fe97c11f41511a86",
 			"style": "inscriptional",
@@ -27795,6 +27870,21 @@
 			"bar": 0.05,
 			"caps": false,
 			"sitemark": null
+		},
+		"ha/ephesians": {
+			"ground": "897b95ba2a505de697a61a71d1fdaca4db15241b39a50dd17cde1a1dcc23d2dd",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ha/epistles-of-ignatius": {
 			"ground": "3d2a66630215ff2d01d8d10322a3e8fcbea05cf922aa8ce1fd6040562a1fa30a",
@@ -27860,6 +27950,21 @@
 				173,
 				417
 			]
+		},
+		"ha/galatians": {
+			"ground": "b7d268f7afcbfa84ba19ea860acfd6e23cf893abb236b2cd372427ebceb920d7",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ha/gospel-of-john": {
 			"ground": "ede87bf532611a5ab34a31a207520d72473abde735c2d4da9d3bee7a914caaa3",
@@ -28308,6 +28413,21 @@
 		},
 		"ha/philemon": {
 			"ground": "5d34af1f0ddd5cbab91cd66d250d827fb5126589614abdc02d66847a5b54e3a4",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/philippians": {
+			"ground": "612616c6a8baa115ee64605fb97ca0d3e5ee416a19fb55a0432e6d981f5776a6",
 			"style": "devotional",
 			"volume": null,
 			"script": "latin",
@@ -70251,6 +70371,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/gleanings-among-the-sheaves": {
+			"ground": "bb2a5848d606b8a96a2b2967cd19f91eb0b11baa57f79bdec0347f81741becf1",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/gospel-of-john": {
 			"ground": "79aefbb8a681eacfb2cd54a307161b700f01d11a76a914193c6d2f00b24df5bb",
 			"style": "devotional",
@@ -70984,6 +71119,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"tl/ministry-of-intercession": {
+			"ground": "7ffef8be3a6281ccb7e227394601c88c79e4e0482055bc05423231ca54730a7d",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
 		},
 		"tl/mortification-of-sin": {
 			"ground": "20398bc0e1c72e1563cb308beef597d6e976c59994d2d58c5d4beaba53546cb9",
@@ -71943,6 +72093,37 @@
 			"middle": [
 				290,
 				504
+			]
+		},
+		"tl/the-masters-indwelling": {
+			"ground": "76230dd55c2a54398b0ea90a19f48152651079ef3c1f4e6ef6b5b9695af1551f",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.35,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[148, 102, 452, 131]
+				],
+				"title": [
+					[102, 290, 498, 372],
+					[126, 362, 474, 444]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				295,
+				500
 			]
 		},
 		"tl/the-person-and-work-of-the-holy-spirit": {
