@@ -69672,6 +69672,42 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/key-teachings-of-gareth-evans": {
+			"ground": "1978080d5283e10f75638244fa46d3babc08c59a2e17feccd85361732f0a90da",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[188, 169, 412, 232],
+					[61, 225, 539, 288],
+					[99, 280, 501, 343]
+				],
+				"subtitle": [
+					[138, 404, 462, 432],
+					[166, 432, 434, 460]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				460
+			]
+		},
 		"tl/lamentations": {
 			"ground": "0c4faecf4545357a469512c4b6c8d3aa64f2cefbe9878a94c3f6e05729d65cb2",
 			"style": "devotional",
@@ -70590,6 +70626,21 @@
 				536
 			]
 		},
+		"tl/the-fourfold-gospel": {
+			"ground": "dd03da60fa96d883d428250e8d2b7f4de8b57a1023caa07a740000ff51b1ed63",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/the-god-of-all-comfort": {
 			"ground": "ab96da0752c44139fbd6a410cc44cf91691d891e7a690630dea6fbcd37ee0517",
 			"style": "devotional",
@@ -70669,6 +70720,22 @@
 			"layout": "wash/sage",
 			"bar": 0,
 			"caps": false,
+			"sitemark": null
+		},
+		"tl/the-key-in-my-hand": {
+			"ground": "6518b958596c546a28f77843f43ade22457432a1506dd8003fe7e8a3169d8ef9",
+			"style": "lettered",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"matte": true,
 			"sitemark": null
 		},
 		"tl/the-life-of-trust-children": {
