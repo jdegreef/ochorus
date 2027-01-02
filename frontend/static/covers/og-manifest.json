@@ -27558,6 +27558,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ha/3-john": {
+			"ground": "9bf2984b866e39d6a995458d1f840c544acd716cd3a28675645ca11cdf18a482",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/a-call-to-the-unconverted": {
 			"ground": "a8a2ee5ec261124939a81a55f53d7fd842f24c68b9318d98f36f897bcd8f2ecf",
 			"style": "press",
@@ -27916,6 +27931,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/deuteronomy": {
+			"ground": "ee04679b21369260b054550a0079953f5c225efcee4a4917bcb867de3928b147",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/divine-healing": {
 			"ground": "95946e46e130daf048efc52554810e629be2ddf90b01bd1393f186de2364916d",
 			"style": "devotional",
@@ -28011,8 +28041,38 @@
 				417
 			]
 		},
+		"ha/exodus": {
+			"ground": "cff0a0ebbbf50bbfe586f5068da8d7314ef29d82ef6e64c7178c97e1ab0491eb",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/galatians": {
 			"ground": "b7d268f7afcbfa84ba19ea860acfd6e23cf893abb236b2cd372427ebceb920d7",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/genesis": {
+			"ground": "05ca1483fed6102dc8264d116623a2fb7491aa55472373ba0f5fa04753835078",
 			"style": "devotional",
 			"volume": null,
 			"script": "latin",
@@ -28262,8 +28322,38 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ha/jude": {
+			"ground": "b5e9dcaea43e7bd60f6d2234858fbdc953943dd9bb3c9f16eaa73de333e5d042",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/judges": {
 			"ground": "68e28851845d9c7c1ca20f81b101ed3794cb9b18ad9c413650a7363a663710a5",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/leviticus": {
+			"ground": "bd8c9607d55b62e0d165424f82215367e9b196581185990308d1ae90509e634f",
 			"style": "devotional",
 			"volume": null,
 			"script": "latin",
@@ -28387,6 +28477,21 @@
 			"bar": 0.05,
 			"caps": false,
 			"sitemark": null
+		},
+		"ha/numbers": {
+			"ground": "38514db8e0dccbf4e5ae643df1b0aa289faffd43c18e62d6f5d1ba13db3cdf79",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ha/on-loving-god": {
 			"ground": "2fbdb789b93066b6bb37de4b50b8956f13d435bf1ff944ebd875e6426ee2f3ac",
@@ -28718,6 +28823,21 @@
 				173,
 				389
 			]
+		},
+		"ha/revelation": {
+			"ground": "2f2360e645d05a47921c9d2135ab7ce9739df4159b99485db7a169b90280e241",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ha/romans": {
 			"ground": "0d0fe66054621a9b13acc96c0f8d42b21eec38bd640cf46eeb8784cb55d2a276",
