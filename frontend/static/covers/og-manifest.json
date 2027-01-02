@@ -69671,6 +69671,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/how-to-bring-men-to-christ": {
+			"ground": "ebc417898e6ddee2e60c89f6be2043ae370bba319d35a2e4ca1e5d768d8e687f",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.055,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/how-to-succeed-in-the-christian-life": {
 			"ground": "f9ca50448e615586707724320ba5cfffa46dd8506e811bff5d77cb799aef7861",
 			"style": "revival",
