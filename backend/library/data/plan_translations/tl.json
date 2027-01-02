@@ -250,5 +250,12 @@
     "note": [
       "Ships with book:the-masters-indwelling -> tl, which completes this plan's three source books in tl. The card's motifs echo the tl title Ang Pananahan ng Panginoon. AI-written."
     ]
+  },
+  "cheque-book-year": {
+    "title": "Isang Taon sa Ang Tseke ng Bangko ng Pananampalataya",
+    "description": "Ang mga pang-araw-araw na pangako ni Charles Spurgeon: isang pangako ng Diyos para sa bawat araw ng taon, na may maikling salita tungkol sa pagtanggap nito sa pananampalataya. Magsimula sa alinmang araw: ang unang araw ay ang pagbasa para sa Enero 1, at bawat araw pagkatapos ay kukuha ng susunod. Isa o dalawang minuto bawat araw.",
+    "note": [
+      "Ships with book:cheque-book -> tl, this plan's only source book. The title repeats the tl book title (Ang Tseke ng Bangko ng Pananampalataya). No Scripture quoted. AI-written."
+    ]
   }
 }
