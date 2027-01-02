@@ -1307,7 +1307,7 @@ class UnfailingSpringsDisplayLineTests(SimpleTestCase):
     `corrections.py`. Asserted per edition, for the same reason as above."""
 
     SLUG = "unfailing-springs"
-    LANGUAGES = {"am", "ar", "en", "es", "fa", "fr", "hi", "id", "ja", "ko", "lg", "pt", "ru", "sw", "tl", "uk", "vi", "zh"}
+    LANGUAGES = {"am", "ar", "en", "es", "fa", "fr", "hi", "id", "ja", "ko", "lg", "pa", "pt", "ru", "sw", "tl", "uk", "vi", "zh"}
 
     @classmethod
     def setUpClass(cls):

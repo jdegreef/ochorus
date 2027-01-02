@@ -2581,6 +2581,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # ha
             ("<p>A cikin wannan labari mai ban shaʼawa muna",
              "<blockquote><em>“Na ji dukan labarin abin da kika yi … yadda kika bar mahaifinki da mahaifiyarki da ƙasar da aka haife ki, kika zo wurin mutanen da ba ki taɓa sani ba. Bari UBANGIJI ya saka miki abin da kika yi. Bari ki karɓi cikakken ladanki daga wurin UBANGIJI, Allahn Israʼila, wanda kika zo neman mafaka a ƙarƙashin fikafikansa” (Rut 2:11–12).</em></blockquote>"),
+            # pa
+            ("<p>ਇਸ ਦਿਲਚਸਪ ਬਿਰਤਾਂਤ ਵਿੱਚ ਸਾਡੇ ਕੋਲ ਇੱਕ ਹੋਰ",
+             "<blockquote><em>“ਤੂੰ … ਜੋ ਕੁਝ ਕੀਤਾ ਹੈ, ਉਸ ਦਾ ਸਾਰਾ ਹਾਲ ਮੈਂ ਸੁਣ ਲਿਆ ਹੈ: ਕਿਵੇਂ ਤੂੰ ਆਪਣੇ ਪਿਤਾ ਅਤੇ ਮਾਤਾ ਅਤੇ ਆਪਣੀ ਜਨਮ-ਭੂਮੀ ਨੂੰ ਛੱਡ ਕੇ ਇੱਕ ਅਜਿਹੀ ਕੌਮ ਵਿੱਚ ਆਈ ਜਿਸ ਨੂੰ ਤੂੰ ਪਹਿਲਾਂ ਕਦੇ ਨਹੀਂ ਜਾਣਦੀ ਸੀ। ਪ੍ਰਭੂ ਤੈਨੂੰ ਤੇਰੇ ਕੀਤੇ ਦਾ ਬਦਲਾ ਦੇਣ। ਪ੍ਰਭੂ, ਇਸਰਾਏਲ ਦੇ ਪਰਮੇਸ਼ੁਰ, ਜਿਨ੍ਹਾਂ ਦੇ ਖੰਭਾਂ ਹੇਠ ਤੂੰ ਪਨਾਹ ਲੈਣ ਆਈ ਹੈਂ, ਤੈਨੂੰ ਪੂਰੀ ਮਜ਼ਦੂਰੀ ਦੇਣ” (ਰੂਥ 2:11, 12)।</em></blockquote>"),
         ],
     },
     "self-denial-versus-self-assertion": {
@@ -2877,6 +2880,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # tl
             ("<p>ANG pinakamabuting katibayan ng Cristianismo ",
              "<p>“Ang sinumang may ibig ay kumuha ng tubig ng buhay, nang walang bayad”<br/> (Pahayag 22:17)</p>"),
+            # pa
+            ("<p>ਮਸੀਹੀਅਤ ਦਾ ਸਭ ਤੋਂ ਚੰਗਾ ਸਬੂਤ ਮਸੀਹ ਵਰਗਾ ਜ",
+             "<p>“ਜਿਹੜਾ ਚਾਹੇ, ਉਹ ਜੀਵਨ ਦਾ ਪਾਣੀ ਬਿਨਾਂ ਮੁੱਲ ਲੈ ਲਵੇ।”<br/> (ਪਰਕਾਸ਼ ਦੀ ਪੋਥੀ 22:17)</p>"),
         ],
     },
     "essentials-of-prayer": {
@@ -6275,6 +6281,25 @@ BODY_CORRECTIONS: dict[str, dict] = {
              "<h3>JARRABOBI MASU ZURFI.</h3>"),
             ("<p>Albarkar da ALLAH ya ba bawansa kuma ba ƙa",
              "<h3>AMINTACCIYAR ƘAUNAR UBANGIJI.</h3>"),
+            # pa
+            ("<p>ਪਹਿਲੇ ਜ਼ਬੂਰ ਉੱਤੇ ਆਪਣੇ ਮਨਨ ਵਿੱਚ ਅਸੀਂ “ਮੁ",
+             "<h3>ਮੁੱਢਲੀ ਗੱਲ</h3>"),
+            ("<p>ਪਹਿਲੇ ਅਧਿਆਇ ਦੀ ਅੱਠਵੀਂ ਆਇਤ ਵਿੱਚ ਪਰਮੇਸ਼ੁਰ",
+             "<h3>ਪਰਮੇਸ਼ੁਰ ਦੀ ਗਵਾਹੀ ਅਤੇ ਵੰਗਾਰ</h3>"),
+            ("<p>ਪਹਿਲੇ ਅਧਿਆਇ ਦੀ ਅੱਠਵੀਂ ਆਇਤ ਵਿੱਚ ਪਰਮੇਸ਼ੁਰ",
+             "<p><em>“ਪ੍ਰਭੂ ਨੇ ਦਿੱਤਾ, ਅਤੇ ਪ੍ਰਭੂ ਨੇ ਹੀ ਵਾਪਸ ਲੈ ਲਿਆ; ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਧੰਨ ਹੋਵੇ</em>।” – ਅੱਯੂਬ 1:21</p>"),
+            ("<p>ਸ਼ੈਤਾਨ ਦਾ ਜਵਾਬ ਧਿਆਨ ਦੇਣ ਯੋਗ ਹੈ। ਉਸ ਨੂੰ ",
+             "<h3>ਅਣਦਿੱਸਦੀ ਵਾੜ</h3>"),
+            ("<p>ਅੱਯੂਬ ਦੇ ਇਤਿਹਾਸ ਵੱਲ ਮੁੜਦੇ ਹੋਏ: ਵੱਡਾ ਇਲਜ",
+             "<h3>ਅੱਯੂਬ ਦੀ ਪਰਖ</h3>"),
+            ("<p>ਅਤੇ ਛੇਤੀ ਹੀ ਸ਼ੈਤਾਨ ਨੇ ਇਸ ਭਗਤ ਮਨੁੱਖ ਉੱਤੇ",
+             "<h3>ਸ਼ੈਤਾਨ ਦਾ ਵੈਰ</h3>"),
+            ("<p>ਪਰ ਜਿਨ੍ਹਾਂ ਨੇ ਅਜ਼ਮਾਇਸ਼ ਭੇਜੀ, ਉਨ੍ਹਾਂ ਨੇ ",
+             "<h3>ਕਾਫ਼ੀ ਕਿਰਪਾ</h3>"),
+            ("<p>ਪਰ ਜਿਵੇਂ ਅਸੀਂ ਵੇਖਿਆ ਹੈ, ਅੱਯੂਬ ਦੀ ਅਜ਼ਮਾਇ",
+             "<h3>ਹੋਰ ਡੂੰਘੀਆਂ ਅਜ਼ਮਾਇਸ਼ਾਂ</h3>"),
+            ("<p>ਨਾ ਹੀ ਉਹ ਬਰਕਤ ਨਿੱਕੀ ਸੀ ਜਿਹੜੀ ਪਰਮੇਸ਼ੁਰ ਨ",
+             "<h3>ਪ੍ਰਭੂ ਦਾ ਅਟੱਲ ਪਿਆਰ</h3>"),
         ],
     },
     # --- Drop caps that lost the space after them -----------------------------
