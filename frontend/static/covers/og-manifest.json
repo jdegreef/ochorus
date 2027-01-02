@@ -70760,6 +70760,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/ministry-of-intercession": {
+			"ground": "7ffef8be3a6281ccb7e227394601c88c79e4e0482055bc05423231ca54730a7d",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/mortification-of-sin": {
 			"ground": "20398bc0e1c72e1563cb308beef597d6e976c59994d2d58c5d4beaba53546cb9",
 			"style": "press",
