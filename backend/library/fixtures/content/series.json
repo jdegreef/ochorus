@@ -1231,6 +1231,19 @@
   "series": [
    "key-teachings"
   ],
+  "language": "tl",
+  "title": "Mga Pangunahing Turo",
+  "description": "Maiikli at tapat na gabay mula sa Ochorus sa puso ng turo ng isang klasikong may-akda — bawat kabanata ay nagtatapos sa mga tanong at isang panalangin, at itinuturo ang mambabasa sa sariling mga aklat ng may-akda.",
+  "created_at": "2027-01-02T00:00:00Z",
+  "updated_at": "2027-01-02T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "key-teachings"
+  ],
   "language": "uk",
   "title": "Ключові вчення",
   "description": "Короткі й вірні путівники від Ochorus до серця вчення одного класичного автора — кожен розділ завершується запитаннями й молитвою та скеровує читача до власних книжок автора.",
