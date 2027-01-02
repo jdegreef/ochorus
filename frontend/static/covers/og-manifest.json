@@ -72105,6 +72105,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/spurgeon-on-prayer": {
+			"ground": "aa5ee75ecc266663ea0b4786893a6635758aeecdf0134500a29d8371b061528c",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/stepping-stones-2": {
 			"ground": "73201a0e60da9509329531111b9cb6c2cf0be544a88f3edc4774ffc58f13dea8",
 			"style": "lettered",
