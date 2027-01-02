@@ -70983,6 +70983,43 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/soar-like-the-eagle-3": {
+			"ground": "ac6faed0e6167de44d0b12e8d5fdac853869a3f80d01ae985fa62342eca3bbff",
+			"style": "lettered",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "150 62 8",
+			"matte": true,
+			"fade": 0.8,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[78, 157, 522, 297],
+					[153, 266, 447, 406]
+				],
+				"subtitle": [
+					[89, 404, 511, 442]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				441
+			]
+		},
 		"tl/song-of-songs": {
 			"ground": "713fa09cda55c2ae80af37d8cfb03d4a71f734f4cea1f326218e6b8e3fc64d2f",
 			"style": "devotional",
