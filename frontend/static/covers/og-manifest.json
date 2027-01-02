@@ -49537,6 +49537,69 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"pa/a-retrospect": {
+			"ground": "688dd92379ac3ea0fbe425614d2bcb58406c9f40cfc9a690ac13cb818a12be2a",
+			"style": "revival",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/a-retrospect-children": {
+			"ground": "6f5283fd50e7eec5cff8267aed0a1ec2d4eea38e7297818104c61b288f342516",
+			"style": "young",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.15,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[154, 102, 446, 131]
+				],
+				"title": [
+					[200, 317, 400, 386]
+				],
+				"edition": [
+					[223, 402, 377, 446]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				311,
+				484
+			]
+		},
+		"pa/absolute-surrender": {
+			"ground": "04c98a041fda998098f9a90b67bfd28a0eb16ac4e3ccc0d6c1b1a4af82f8616c",
+			"style": "devotional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"pa/all-of-grace": {
 			"ground": "4748ebeec6e6c01827401420d133365726f05ad4dd314decde707ce450b8038e",
 			"style": "revival",
@@ -49549,6 +49612,69 @@
 			"medallion": null,
 			"layout": "band/oxblood",
 			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/all-things-for-good": {
+			"ground": "7c6892e218136025bc7d3dcdd5733d4bcbeedad2fe5253df2cf7088d1babc2e4",
+			"style": "press",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fade/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/amanda-smith-autobiography-children": {
+			"ground": "d9e34f5985a51ec4c7babc877d17ac1b7018d3192e8b1d0c859dd0929a8163d3",
+			"style": "young",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[103, 102, 498, 131]
+				],
+				"title": [
+					[68, 317, 532, 386]
+				],
+				"edition": [
+					[223, 402, 377, 446]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				311,
+				484
+			]
+		},
+		"pa/answers-to-prayer": {
+			"ground": "3a90a8c4659d3bd7df1067706694750ebab2e2428043f15a80d6b811c012e07f",
+			"style": "revival",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/oxblood",
+			"bar": 0.105,
 			"caps": false,
 			"sitemark": null
 		},
@@ -49567,6 +49693,323 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"pa/at-the-masters-feet": {
+			"ground": "6710e2354944539702a9de7444922ad42da48723ba37d835fd7bd6e46a663d17",
+			"style": "revival",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[103, 102, 497, 131]
+				],
+				"title": [
+					[129, 315, 471, 391]
+				],
+				"subtitle": [
+					[165, 481, 435, 503],
+					[178, 514, 422, 536]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				253,
+				542
+			]
+		},
+		"pa/baptism-with-the-holy-spirit": {
+			"ground": "5f9da29024eb071bf388bbb907d610d0fd1da9c113d3a2c90f5bb54b658d175a",
+			"style": "revival",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.085,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/brave-for-god": {
+			"ground": "8e8a251129efa7c450aa6b1ddde2a14e10813f90f5bed9e496516d02434aac6d",
+			"style": "young",
+			"volume": "1",
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/brave-for-god-2": {
+			"ground": "79a7865934d3df47b19abc76c132ce2e4ed359f4918b2e8f47b220cb195ba3ac",
+			"style": "young",
+			"volume": "2",
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/brave-for-god-3": {
+			"ground": "2a7651ed07fbbfe694f5bc0b5477ecf078d8318c4bc8d990814f2cf1b6ee01f4",
+			"style": "young",
+			"volume": "3",
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/indigo",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/brave-for-god-4": {
+			"ground": "0832859a2298eb1d58d04774d0e7cb94df3e30d367d7b6be17ed91eb4550884a",
+			"style": "young",
+			"volume": "4",
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/slate",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/clothed-with-strength-and-dignity": {
+			"ground": "673a50339b8fac298e4522971d01cef59c3787aa2b176f735fe447d313b59e9e",
+			"style": "originals",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[69, 346, 531, 411]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				338,
+				457
+			]
+		},
+		"pa/confessions": {
+			"ground": "480a837d548cb6e256c45be93ca84a1554de64ef3d1cd7a6172b7cee38ce0c08",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/rust",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/divine-healing": {
+			"ground": "f9296dfa701ffe017b034da40e624ba4d38255a6bfb356d393444b673d844fae",
+			"style": "devotional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/epistles-of-ignatius": {
+			"ground": "ec5bc54f7524b9a8cc9d8d8356abcfb749ac278fdcd0f2af9a9274c9393efe3c",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[101, 102, 499, 131]
+				],
+				"title": [
+					[171, 279, 429, 356],
+					[150, 368, 450, 445]
+				],
+				"subtitle": [
+					[185, 492, 415, 514]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				274,
+				520
+			]
+		},
+		"pa/ever-increasing-faith": {
+			"ground": "9387cb5a90c7c949fa5c56f4c9d13fe2ce05d92d7448675cf214701a9727fb53",
+			"style": "revival",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[96, 102, 504, 131]
+				],
+				"title": [
+					[65, 236, 535, 326]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				391
+			]
+		},
+		"pa/grace-abounding": {
+			"ground": "b520ee85e60c995d06f9e428ec7d7760ffe19e51085ab79e2c160fa32d88c059",
+			"style": "press",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/teal",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/growing-in-wisdom": {
+			"ground": "12212f4e5933ede74042d48557ba93f50402ca21ea668be5fb6e0f47324a941a",
+			"style": "originals",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[119, 316, 481, 381]
+				],
+				"subtitle": [
+					[86, 458, 514, 480]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				308,
+				487
+			]
+		},
+		"pa/he-holds-my-tomorrows": {
+			"ground": "98e335b70ca85271d6c17101e3bf08a2201519fe358c9d92501ec0498a7869ea",
+			"style": "lettered",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "16 70 118",
+			"matte": true,
+			"fade": 0.55,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[78, 180, 522, 247]
+				],
+				"subtitle": [
+					[158, 273, 442, 311]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				315
+			]
+		},
 		"pa/how-to-succeed-in-the-christian-life": {
 			"ground": "8d205af1d0c2021173aaee1cf4f1c193bc7549c8b8c45c0515b5c179493f1a54",
 			"style": "revival",
@@ -49582,6 +50025,848 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"pa/humility-2": {
+			"ground": "3450d1684e578eee93efd1a04a0983ff734746cb744e79e0633dd50b34322eaa",
+			"style": "devotional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[148, 102, 452, 131]
+				],
+				"title": [
+					[191, 317, 409, 417]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				308,
+				487
+			]
+		},
+		"pa/men-and-women-who-gave-everything-2": {
+			"ground": "cbc69ccd76d6fc4203a642a06e9545717ccef8cd0a8da5a5f1eba439094d9ca2",
+			"style": "originals",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[121, 305, 479, 370],
+					[150, 387, 450, 452]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				297,
+				498
+			]
+		},
+		"pa/men-of-prayer-2": {
+			"ground": "eaef4d3b096092b05b005e96a9194a1d9f16000e7488e79f72302c1a8d1f9f89",
+			"style": "originals",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.25,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[151, 346, 449, 411]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				338,
+				457
+			]
+		},
+		"pa/mortification-of-sin": {
+			"ground": "adf1dfbb6f7484fe9a0bbef256f5a0de72b34df8c8c975f052448e2711ff97c9",
+			"style": "press",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[196, 102, 404, 131]
+				],
+				"title": [
+					[147, 293, 453, 360],
+					[176, 375, 424, 442]
+				],
+				"subtitle": [
+					[181, 514, 419, 536]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				253,
+				542
+			]
+		},
+		"pa/necessity-of-prayer": {
+			"ground": "0d07b0b2f49a97eaeca096d802dfaae94820dc4f3fe4d9bd24dcc819f98d5654",
+			"style": "devotional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/on-loving-god": {
+			"ground": "6dd12c168bf0f2c60b99aabca15c0eaa4e369ff01c3df65feca0c8abbf7611f4",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[85, 102, 515, 131]
+				],
+				"title": [
+					[194, 285, 406, 357],
+					[128, 367, 472, 439]
+				],
+				"subtitle": [
+					[239, 486, 361, 508]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				281,
+				514
+			]
+		},
+		"pa/on-the-incarnation": {
+			"ground": "ea158c66a920f940388a933b93c321542020b6a4b57e91933505483f6e46e24a",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/indigo",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/orthodoxy": {
+			"ground": "6c2ab87259f21d4aafac34db8572947eb265e8455eee2b3bf9de7cfb938b1fd9",
+			"style": "revival",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[136, 102, 464, 131]
+				],
+				"title": [
+					[145, 352, 455, 442]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				289,
+				506
+			]
+		},
+		"pa/pensees": {
+			"ground": "3915140737ad29e4d8f271bd81e8bb8f96fe272b3bacbe802d489cafbc1e1135",
+			"style": "press",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.25,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[166, 102, 434, 131]
+				],
+				"title": [
+					[92, 324, 508, 410]
+				],
+				"subtitle": [
+					[152, 484, 448, 506]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				282,
+				513
+			]
+		},
+		"pa/pilgrims-progress": {
+			"ground": "4f0157dc7fa086e5e5eeca4fda523fb59dd90ba78d082a43eb539145f12d23d5",
+			"style": "press",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/teal",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/pilgrims-progress-children": {
+			"ground": "4919fd30e4fdc21f51e092571252fbed736cfce264d54792636e99ca4d37c659",
+			"style": "young",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.15,
+			"lift": 1.1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[177, 102, 423, 131]
+				],
+				"title": [
+					[50, 317, 550, 386]
+				],
+				"edition": [
+					[223, 402, 377, 446]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				311,
+				484
+			]
+		},
+		"pa/pilgrims-progress-teens": {
+			"ground": "492d81ca6154967836e10411af32f1da98546dbd88c47ac75f5368473fa98a3d",
+			"style": "press",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/power-through-prayer": {
+			"ground": "07b8362062a5c04a1d087a8dec74b4e1d34ebce814b7480488e95a67f64e4164",
+			"style": "devotional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/prayer-the-pulse-of-life": {
+			"ground": "534f39ca2b590255310209f9468fcdc2b726981d0cfc0194cf5fe44b703cdd08",
+			"style": "house",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[143, 102, 457, 131]
+				],
+				"title": [
+					[200, 333, 400, 404],
+					[149, 421, 451, 492]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				294,
+				501
+			]
+		},
+		"pa/prevailing-prayer": {
+			"ground": "29cc21b00d448832747ad79c83d802e938550cee92831d493de4a5c203bb4185",
+			"style": "revival",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/purpose-in-prayer": {
+			"ground": "3c7101a5a274dffe3f06fbe8f29821590374739e3b3fff26c3533ddb4fe4fe74",
+			"style": "devotional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/religious-experience-and-journal": {
+			"ground": "9e4d901dbd6bbaa206aa2c7598ee9f9e195c6cf2a793c46b3282986b0037ddc5",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[195, 102, 405, 131]
+				],
+				"title": [
+					[100, 181, 500, 246],
+					[166, 263, 434, 328]
+				],
+				"subtitle": [
+					[89, 405, 511, 427]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				433
+			]
+		},
+		"pa/rooted-1": {
+			"ground": "83efddfd561cdfbc231490892ddfaa221aca02ef02286243ce2261aaef02ab70",
+			"style": "young",
+			"volume": "1",
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[292, 257, 308, 301],
+					[219, 346, 381, 415]
+				],
+				"subtitle": [
+					[141, 488, 459, 510],
+					[147, 521, 453, 543]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				245,
+				549
+			]
+		},
+		"pa/school-of-prayer": {
+			"ground": "8a37b0b3167b783b749708108be4506ccfb92fbe240d4ce5ae06566dfae56823",
+			"style": "devotional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/talks-to-the-farmer-children": {
+			"ground": "faf340c51aa118483e67a7237bc9e0d6c5e66a13dca64743eed765f1338ddb89",
+			"style": "young",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[97, 102, 503, 131]
+				],
+				"title": [
+					[128, 317, 472, 386]
+				],
+				"edition": [
+					[223, 402, 377, 446]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				311,
+				484
+			]
+		},
+		"pa/the-bruised-reed": {
+			"ground": "03b97ecc2cd6fd3019968d4d52fab23d9335c6fe8e28752225f408c76f4fe224",
+			"style": "press",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[153, 102, 447, 131]
+				],
+				"title": [
+					[192, 272, 408, 358],
+					[154, 377, 446, 463]
+				],
+				"subtitle": [
+					[241, 537, 359, 559]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				230,
+				565
+			]
+		},
+		"pa/the-christians-secret-of-a-happy-life-4": {
+			"ground": "f2327fb1b709d1f22b2d3bb4c206b77dfe8107bd4b4cfbdb302115790533dac0",
+			"style": "devotional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[60, 330, 540, 404]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				323,
+				472
+			]
+		},
+		"pa/the-god-of-all-comfort": {
+			"ground": "febec61d22f0dce4fc98a0aa4c5924d728f0a6f095c522c85cac33a836f6870c",
+			"style": "devotional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[67, 330, 533, 404]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				323,
+				472
+			]
+		},
+		"pa/the-imitation-of-christ": {
+			"ground": "84376838c3ee483e4b658a7f3aa6db9a8a8a91e797a2aac8c44f40e6636b3eb7",
+			"style": "devotional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[138, 102, 462, 131]
+				],
+				"title": [
+					[140, 296, 460, 384]
+				],
+				"subtitle": [
+					[125, 478, 475, 500]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				288,
+				507
+			]
+		},
+		"pa/the-inner-chamber": {
+			"ground": "c3a864802f216399e0f354d5071e7c9f643555e78cda41fdfd5ae1d6d921bc39",
+			"style": "devotional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/the-life-of-trust-children": {
+			"ground": "9404b2d3349283e648867aa8b295a03477666adab6309dcca00778e1638d6fe0",
+			"style": "young",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.35,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[155, 102, 445, 131]
+				],
+				"title": [
+					[153, 317, 447, 386]
+				],
+				"edition": [
+					[223, 402, 377, 446]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				311,
+				484
+			]
+		},
+		"pa/the-person-and-work-of-the-holy-spirit": {
+			"ground": "9ba903fda458bb87547b7d197491b7152ce8e113d65191bef7f857627cbbb172",
+			"style": "revival",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[183, 102, 417, 131]
+				],
+				"title": [
+					[155, 321, 445, 391],
+					[138, 402, 462, 472]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				259,
+				536
+			]
+		},
+		"pa/the-practice-of-the-presence-of-god": {
+			"ground": "006d0f3ceaf5daaab3694b72409a6d5ecae32b3189e34af98c1c3c1d03485455",
+			"style": "press",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[118, 102, 482, 131]
+				],
+				"title": [
+					[136, 293, 464, 360],
+					[188, 375, 412, 442]
+				],
+				"subtitle": [
+					[157, 514, 443, 536]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				253,
+				542
+			]
+		},
+		"pa/the-practice-of-the-presence-of-god-children": {
+			"ground": "c5ab86edf107fdfd7a953646bdb4279cc8e3056bddc8d72253c4262090151da5",
+			"style": "young",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[118, 102, 482, 131]
+				],
+				"title": [
+					[119, 276, 481, 345],
+					[178, 358, 422, 427]
+				],
+				"edition": [
+					[223, 443, 377, 487]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				270,
+				525
+			]
+		},
+		"pa/the-pursuit-of-god": {
+			"ground": "e7ac3afcf6535648b3ad0766973e27e1d8be3eb48ff351f108de916c8d7485e7",
+			"style": "revival",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[193, 102, 407, 131]
+				],
+				"title": [
+					[104, 236, 496, 326]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				391
+			]
+		},
+		"pa/the-secret-of-guidance": {
+			"ground": "08d174c34287b5fb7cf6a98be8a9a881df7af38bf790aa0dc7025e889fa662c9",
+			"style": "devotional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.45,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[197, 102, 403, 131]
+				],
+				"title": [
+					[111, 323, 489, 411]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				315,
+				480
+			]
+		},
 		"pa/the-way-to-god": {
 			"ground": "f68944931680ef056dbfaafdb1b8838bc7ba21061b6335573519d57fa49a7160",
 			"style": "revival",
@@ -49596,6 +50881,100 @@
 			"bar": 0.015,
 			"caps": false,
 			"sitemark": null
+		},
+		"pa/true-vine": {
+			"ground": "1bedf113448e415fee702a3b8baddbc7101f75d681909ade5e797c937537e572",
+			"style": "devotional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/tukutendereza": {
+			"ground": "b8a888f1288361027eb4016963d13059154db3ec92f2b578e336bc53b86a1704",
+			"style": "originals",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[198, 316, 402, 381]
+				],
+				"subtitle": [
+					[111, 458, 489, 480]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				308,
+				487
+			]
+		},
+		"pa/waiting-on-god": {
+			"ground": "a7e7be0124c0229fbaf693757e19c85622057db0ba6fcad9f9f84ec341606b6a",
+			"style": "devotional",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
+		"pa/women-who-moved-heaven-2": {
+			"ground": "9bb359e46a93c33d3fb6e62fea1763782f3fa97a68b80d6ba4a3078466636251",
+			"style": "originals",
+			"volume": null,
+			"script": "gurmukhi",
+			"fonts": "130d1a9cf30923cd071d935da6d6fbe3a0b738f7eabdf79c5a9b29ce75f6a8be",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[125, 305, 475, 370],
+					[166, 387, 434, 452]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				297,
+				498
+			]
 		},
 		"pandita-ramabai-a-life": {
 			"ground": "f529b736015efebaa85f936f36c7aeb29630bc99117bec96a20159d3335bf589",
@@ -73032,6 +74411,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ur/absolute-surrender": {
+			"ground": "cd170b7ca22c17b236eda8c4389da2441b4b114f63a3d6578b13b2ef5c34267d",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ur/all-of-grace": {
 			"ground": "61464517f8df0c6d448e883a32aba75d21835adf33fa607bc26c6fcbba503a24",
 			"style": "revival",
@@ -73062,6 +74456,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ur/answers-to-prayer": {
+			"ground": "c0140e5b1ac8e7e63619e713f712fdebd91f76399c459c526197a1ef8c9e8f1c",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/oxblood",
+			"bar": 0.105,
+			"caps": false,
+			"sitemark": null
+		},
 		"ur/around-the-wicket-gate": {
 			"ground": "411d8e54c34b32eb1c8523b2539725cdb890cf1bd4bccd8e6f7de27f06234217",
 			"style": "revival",
@@ -73076,6 +74485,39 @@
 			"bar": 0.025,
 			"caps": false,
 			"sitemark": null
+		},
+		"ur/at-the-masters-feet": {
+			"ground": "2c158e3c89997d9dde445948f11ba37999e885723500b9b9f4a629011ccb16a9",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[222, 105, 378, 134]
+				],
+				"title": [
+					[58, 330, 542, 420]
+				],
+				"subtitle": [
+					[119, 501, 481, 540]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				269,
+				538
+			]
 		},
 		"ur/baptism-with-the-holy-spirit": {
 			"ground": "f5a42005b134097ad53919865f3d39baca0c2a1296af01d9dae6604e66b6e8f9",
@@ -73151,6 +74593,51 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"ur/divine-healing": {
+			"ground": "e0a568993a304224f7b472635b3ff1038f6d18ad1a690ee8705cbf0186fe0057",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
+		},
+		"ur/ever-increasing-faith": {
+			"ground": "e845a45d99eed50e5a6605f00ff249e1f0ba3e9dd1fbdbcb50551bdf3ee12b1b",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[243, 105, 357, 134]
+				],
+				"title": [
+					[127, 247, 473, 353]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				185,
+				418
+			]
 		},
 		"ur/grace-abounding": {
 			"ground": "0daff1ad0d1eb7d706fd3b1f020738e6c9f93e9f84419255458f7e785b997840",
@@ -73612,6 +75099,37 @@
 				526
 			]
 		},
+		"ur/the-christians-secret-of-a-happy-life-4": {
+			"ground": "c7f43f785749c5c6299d36591570f2972938a936db716f19c6bce8b5be15ce06",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[244, 105, 356, 134]
+				],
+				"title": [
+					[120, 285, 480, 367],
+					[123, 378, 477, 460]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				280,
+				527
+			]
+		},
 		"ur/the-god-of-all-comfort": {
 			"ground": "c45c5f83bd2c81aa0f5baa507b33bd9e6a13c22597fc40dabd2128e7d0484458",
 			"style": "devotional",
@@ -73701,6 +75219,36 @@
 			"medallion": null,
 			"layout": "wash/ochre",
 			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"ur/true-vine": {
+			"ground": "1b8bd4cf73d9b22692ef802529cfbaf75bf1c83e992374f7d4895867002de684",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ur/waiting-on-god": {
+			"ground": "bc270635436f8c6f4d4eafac573a25b8bf53ea327db21e736eba6507552badc6",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
 		},
