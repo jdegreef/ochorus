@@ -1,0 +1,27 @@
+{
+ "kind": "bio",
+ "slug": "samson-occom",
+ "language": "ur",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Romans 6:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Matthew 24:44",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Genesis 2:23",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Hebrews 6:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  }
+ ]
+}
