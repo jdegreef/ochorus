@@ -72646,6 +72646,115 @@
 				559
 			]
 		},
+		"ur/a-retrospect": {
+			"ground": "b38d34bf930394977b2424e0b03b1516a6bc95fed1e26a64623eae5fddfbc5df",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ur/orthodoxy": {
+			"ground": "5d64a576c572d0708689cf9d44d8f2a2e33f49f723737da4027203c17531b913",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[229, 105, 371, 134]
+				],
+				"title": [
+					[99, 350, 501, 456]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				287,
+				520
+			]
+		},
+		"ur/religious-experience-and-journal": {
+			"ground": "42b1b4a0b2db31a62aec33cf968648ea46b89ae2eecafd447aaff8cdc1214e8b",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[266, 105, 334, 134]
+				],
+				"title": [
+					[165, 192, 435, 270],
+					[177, 286, 423, 364]
+				],
+				"subtitle": [
+					[111, 433, 489, 472]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				185,
+				469
+			]
+		},
+		"ur/the-secret-of-guidance": {
+			"ground": "3d2c68015354de75f41b9732ace418aa474a98f447996061d2c98238796d232d",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.45,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[249, 105, 351, 134]
+				],
+				"title": [
+					[112, 321, 488, 425]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				314,
+				493
+			]
+		},
 		"vi/1-chronicles": {
 			"ground": "6064c724d3a8f3d67c0ffe186b75bb0244d4bb158b10efd70c6fd85f26446556",
 			"style": "devotional",
