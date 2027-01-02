@@ -27378,8 +27378,38 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ha/1-kings": {
+			"ground": "4b153dc088032d1cc0411743b4683436675ff7eb107630331c7e7e7427d488a1",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/1-peter": {
 			"ground": "f04fa61141e9110c6fd153cd190c2e702bbd0506cfc208a248a522b5bb60688d",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/1-samuel": {
+			"ground": "4ca8c5c41ac6eeb2f21a1d8e19332991b2f0c01fc78dc23d021ea491c2ac3d30",
 			"style": "devotional",
 			"volume": null,
 			"script": "latin",
@@ -27453,8 +27483,38 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ha/2-kings": {
+			"ground": "165a7604439113d24555258292d05bf8fbe41f6774a7de6a6111205541d3a97f",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/2-peter": {
 			"ground": "e49fa8a61e042e85d98dd18b3351251cfb69daf9752141e3bf251a5d81951dec",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/2-samuel": {
+			"ground": "48d3b8dda53b48df1244dab47b50f6f3abaf70307bdd261f8f68b9e330d3f2ae",
 			"style": "devotional",
 			"volume": null,
 			"script": "latin",
@@ -28247,8 +28307,38 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ha/joshua": {
+			"ground": "1436fed788a7b6d3e0b7a9dd8f0c18d081bc8d7756f2f37d3a3ec8cc339ba074",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/jude": {
 			"ground": "b5e9dcaea43e7bd60f6d2234858fbdc953943dd9bb3c9f16eaa73de333e5d042",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/judges": {
+			"ground": "68e28851845d9c7c1ca20f81b101ed3794cb9b18ad9c413650a7363a663710a5",
 			"style": "devotional",
 			"volume": null,
 			"script": "latin",
@@ -28670,6 +28760,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/psalms": {
+			"ground": "71cb7a3d427492f3fba91d228801df12f5462b976196ee66efc0a30234105dba",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/purpose-in-prayer": {
 			"ground": "d6ff03655e9d945a413c9c717ce81121a5faa9c75d66f8897ac6e9b5561abc56",
 			"style": "devotional",
@@ -28783,6 +28888,21 @@
 				261,
 				534
 			]
+		},
+		"ha/ruth": {
+			"ground": "185ac13393ac1371a9362f6c7b5d2ed3c55e57fb62d54026032d77621495e5ae",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ha/school-of-prayer": {
 			"ground": "afd22362c2859a6fb8f07e3cb1bc74d22061d0bc8b7f98b3d06c272cc0f1c329",
@@ -70730,6 +70850,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/holy-in-christ": {
+			"ground": "0f77f3665db0212a1b5e19c280d85d239accd7bfb98274e664b9855c14e256dd",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/hosea": {
 			"ground": "54bdd5ef43fcac063e6de9bb99a3bae393fd64f0c84d7884203ee64299b65802",
 			"style": "devotional",
@@ -72007,6 +72142,39 @@
 				441
 			]
 		},
+		"tl/susanna-wesley-clarke": {
+			"ground": "12c969479d7ec131490e39dea0d09bf2a526a27b461bd2c832ad8e71a9862171",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[145, 102, 455, 131]
+				],
+				"title": [
+					[62, 327, 538, 420]
+				],
+				"subtitle": [
+					[80, 471, 520, 492]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				303,
+				492
+			]
+		},
 		"tl/talks-to-the-farmer-children": {
 			"ground": "c73539b45f1904da69670d39722e5ff4cb313afa89790f3c34c476cf47b5b83c",
 			"style": "young",
@@ -72148,6 +72316,21 @@
 			"lift": 1,
 			"medallion": null,
 			"layout": "box/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"tl/the-fundamental-doctrines-of-the-christian-faith": {
+			"ground": "acfc6fa854fbb3b8bdc0e9c36e28bc170b1083d6ec27462aaf5f4a8634459f90",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
