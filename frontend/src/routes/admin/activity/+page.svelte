@@ -446,7 +446,7 @@
 						{#if target}
 							Nothing has been changed here through the admin yet.
 						{:else}
-							Creating a language, publishing a document or deciding a review will show up here.
+							Creating a language, publishing a document or changing a book will show up here.
 						{/if}
 					</p>
 				</div>

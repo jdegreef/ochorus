@@ -76,6 +76,10 @@ class AdminAttentionTests(TestCase):
         self.assertNotIn("unreviewed_translations", d)
         self.assertEqual(d["unpublished_books"], 1)
         self.assertEqual(d["unpublished_sermons"], 0)
+        # Each backlog also says how long its oldest item has waited.
+        self.assertEqual(d["backlog"]["unpublished_books"]["count"], 1)
+        self.assertEqual(d["backlog"]["unpublished_books"]["oldest_days"], 0)
+        self.assertIsNone(d["backlog"]["unpublished_sermons"]["oldest_at"])
         # Two authors have no bio, but one of them is an imprint and is excluded.
         self.assertEqual(d["authors_without_bio"], 1)
         self.assertEqual(d["empty_chapters"], 1)
@@ -123,6 +127,18 @@ class AdminUnpublishedWorklistTests(TestCase):
             author=self.author, slug="mercy", language="en", title="Mercy",
             body_html="<p>x</p>", is_published=False,
         )
+
+    @override_settings(DEBUG=True)
+    def test_a_retired_duplicate_is_not_on_the_worklist(self):
+        Book.objects.create(
+            author=Author.objects.first(),
+            slug="lord-teach-us-to-pray-2",
+            language="en",
+            title="Retired",
+            is_published=False,
+        )
+        slugs = [b["slug"] for b in self.client.get("/api/admin/unpublished/").data["books"]]
+        self.assertNotIn("lord-teach-us-to-pray-2", slugs)
 
     @override_settings(DEBUG=True)
     def test_lists_only_unpublished_with_counts(self):

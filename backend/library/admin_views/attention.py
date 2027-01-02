@@ -21,7 +21,7 @@ from __future__ import annotations
 
 from datetime import timedelta
 
-from django.db.models import Count, Q, Sum
+from django.db.models import Count, Min, Q, Sum
 from django.utils import timezone
 from rest_framework.response import Response
 from rest_framework.views import APIView
@@ -49,8 +49,6 @@ def queue_ages(request) -> list[dict]:
     Only queues the viewer's grants open, each scoped to the grant's languages
     (the same rule as the queue's own page). Cheap: one count and one MIN each.
     """
-    from django.db.models import Min
-
     from emails.models import Broadcast, BroadcastStatus
     from feedback.models import Feedback, FeedbackStatus
 
@@ -92,22 +90,33 @@ class AdminAttentionView(APIView):
         def scoped(qs, field="language"):
             return qs if langs is None else qs.filter(**{f"{field}__in": langs})
 
+        now = timezone.now()
+
+        def waiting(qs) -> dict:
+            """How many items wait, and how long the oldest has."""
+            agg = qs.aggregate(n=Count("pk"), oldest=Min("created_at"))
+            return {"count": agg["n"], **_age(agg["oldest"], now)}
+
         books = scoped(Book.objects.exclude(slug__in=RETIRED_BOOKS))
+        backlog = {
+            # A retired duplicate is unpublished for good — not a to-do.
+            "unpublished_books": waiting(books.filter(is_published=False)),
+            "unpublished_sermons": waiting(
+                scoped(Sermon.objects.filter(is_published=False))
+            ),
+            # Imprints are bylines, not people — they never get a bio, so
+            # counting them would leave this to-do permanently unfinishable
+            # (mirrors AdminStatsView._attention). Authors aren't per
+            # language, so this one stays whole-library.
+            "authors_without_bio": waiting(
+                Author.objects.filter(bio="", is_imprint=False)
+            ),
+        }
         return Response(
             {
                 "scope": None if langs is None else sorted(langs),
-                # A retired duplicate is unpublished for good — not a to-do.
-                "unpublished_books": books.filter(is_published=False).count(),
-                "unpublished_sermons": scoped(
-                    Sermon.objects.filter(is_published=False)
-                ).count(),
-                # Imprints are bylines, not people — they never get a bio, so
-                # counting them would leave this to-do permanently unfinishable
-                # (mirrors AdminStatsView._attention). Authors aren't per
-                # language, so this one stays whole-library.
-                "authors_without_bio": Author.objects.filter(
-                    bio="", is_imprint=False
-                ).count(),
+                **{key: item["count"] for key, item in backlog.items()},
+                "backlog": backlog,
                 # Integrity — cheap structural defects readers hit directly. The
                 # fuller audit (broken plan days, chapter-order gaps) stays on
                 # /api/admin/audit/; these two are counts, so they belong here.
@@ -187,7 +196,10 @@ class AdminUnpublishedView(APIView):
                 "chapters": b.num_chapters,
                 "words": b.words or 0,
             }
+            # A retired duplicate is unpublished for good: not on the worklist,
+            # as it isn't in the dashboard's count.
             for b in Book.objects.filter(is_published=False)
+            .exclude(slug__in=RETIRED_BOOKS)
             .select_related("author")
             .annotate(num_chapters=Count("chapters"), words=Sum("chapters__word_count"))
             .order_by("author__name", "title", "language")
