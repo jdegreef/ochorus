@@ -27363,8 +27363,68 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ha/1-thessalonians": {
+			"ground": "363fde4808825100491ae22983b5ffbb5d076c46a4ff6374485ca945b9e2485b",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/1-timothy": {
+			"ground": "1233dc2354da52b193cd4384c0aceba3f0ec6b97da419f31f023067c89c1bd3f",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/2-corinthians": {
 			"ground": "e78bd21559d75bbccea828cbb1c0c8e5b5ac391224c36b6e213b617ee6c94ecf",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/2-thessalonians": {
+			"ground": "a6abfc7e17fd7dc8437363a5435b3be051a8062bb303adfbc64413ed54e7803a",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/2-timothy": {
+			"ground": "6fd2d70724d9978e33067e490379a41e4bc162757835f7af1c944bbaf1183e12",
 			"style": "devotional",
 			"volume": null,
 			"script": "latin",
@@ -27706,6 +27766,21 @@
 				482
 			]
 		},
+		"ha/colossians": {
+			"ground": "396f44b843d344acad55442d305ef13f630c7257596707ad920c513481a77927",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/confessions": {
 			"ground": "c5621517f105c39dc62999acca901cadae5fa8ce9c9761c9fe97c11f41511a86",
 			"style": "inscriptional",
@@ -27735,6 +27810,21 @@
 			"bar": 0.05,
 			"caps": false,
 			"sitemark": null
+		},
+		"ha/ephesians": {
+			"ground": "897b95ba2a505de697a61a71d1fdaca4db15241b39a50dd17cde1a1dcc23d2dd",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ha/epistles-of-ignatius": {
 			"ground": "3d2a66630215ff2d01d8d10322a3e8fcbea05cf922aa8ce1fd6040562a1fa30a",
@@ -27800,6 +27890,21 @@
 				173,
 				417
 			]
+		},
+		"ha/galatians": {
+			"ground": "b7d268f7afcbfa84ba19ea860acfd6e23cf893abb236b2cd372427ebceb920d7",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ha/gospel-of-john": {
 			"ground": "ede87bf532611a5ab34a31a207520d72473abde735c2d4da9d3bee7a914caaa3",
@@ -28215,6 +28320,21 @@
 				298,
 				497
 			]
+		},
+		"ha/philippians": {
+			"ground": "612616c6a8baa115ee64605fb97ca0d3e5ee416a19fb55a0432e6d981f5776a6",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ha/pilgrims-progress": {
 			"ground": "7487e3dfd3feecc0bb5c64d3d878e9192e0dce1d02e278baa48dd5420420c715",
