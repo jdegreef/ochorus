@@ -17945,6 +17945,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fa/cheque-book": {
+			"ground": "23704bd66ddaeb9bfff56b79dd40bbf26c0f2a92e9be6e787a313b33d2bcdcd7",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0.025,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/clothed-with-strength-and-dignity": {
 			"ground": "2b7c5c9211827085991cd73bc0dffacfbde7af524d3df1f655ffdedbef543f46",
 			"style": "originals",
@@ -19788,6 +19803,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/spurgeon-on-prayer": {
+			"ground": "4503b9d5dc056ec7badefc680f636e6210c65f23f2a6a0ad1dd387db4e1be84c",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/stepping-stones-2": {
 			"ground": "ae3ccc584ae77f66d043c3292e25be3bf05585cb73fcefae136f2cf1e680b3d1",
 			"style": "lettered",
@@ -20296,6 +20326,21 @@
 				185,
 				418
 			]
+		},
+		"fa/the-reformed-pastor": {
+			"ground": "634eb97b2d92e506a9d790acbf59f895a05f7c0f95b4b274be88afe1e1a9ae4d",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "bc8303af0c583d18a6a5d67c3a8fe2449de039df506184fcc7772878457c7def",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/rust",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
 		},
 		"fa/the-secret-of-guidance": {
 			"ground": "b6978ce98c9f4fd765811e6c89615f8f5d40c4fa3b8e0fefbf11299bb853f56a",
