@@ -27622,6 +27622,36 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/humility-2": {
+			"ground": "62130ce8bd932f6573cabf9a54b38bced50bb36e975c81dfb1f021999475d396",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[148, 102, 452, 131]
+				],
+				"title": [
+					[147, 307, 453, 426]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				315,
+				480
+			]
+		},
 		"ha/men-and-women-who-gave-everything-2": {
 			"ground": "11533bba6fedb15544273876ba499ef9683ca74aab9ac25e9163a71346b192ce",
 			"style": "originals",
@@ -27846,6 +27876,21 @@
 				497
 			]
 		},
+		"ha/pilgrims-progress": {
+			"ground": "7487e3dfd3feecc0bb5c64d3d878e9192e0dce1d02e278baa48dd5420420c715",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/teal",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
+		},
 		"ha/power-through-prayer": {
 			"ground": "84b4b44c072f03e7bdf3c8770ede74ae0b8c3ce30a0f381dfc4464cd1c7b77e9",
 			"style": "devotional",
@@ -27956,6 +28001,21 @@
 				389
 			]
 		},
+		"ha/school-of-prayer": {
+			"ground": "afd22362c2859a6fb8f07e3cb1bc74d22061d0bc8b7f98b3d06c272cc0f1c329",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"ha/the-bruised-reed": {
 			"ground": "a9af9e1a1f6daf161312b132983cca809c9ac21795796f72d944ed9df61799b3",
 			"style": "press",
@@ -27990,6 +28050,38 @@
 				519
 			]
 		},
+		"ha/the-christians-secret-of-a-happy-life-4": {
+			"ground": "3c00510d2a0ebb2700caa161615489da270e51f9436cae9ac85141c85a1cd8a9",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[130, 254, 470, 336],
+					[161, 326, 439, 408],
+					[116, 398, 484, 480]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				259,
+				536
+			]
+		},
 		"ha/the-inner-chamber": {
 			"ground": "a0c6d4f49dc6ddb99f024009526429a9cc1cf0761ef2c7ec5cac2bfdf7e5465a",
 			"style": "devotional",
@@ -28005,6 +28097,70 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/the-practice-of-the-presence-of-god": {
+			"ground": "85b2a5068247f97893adb00de756f3cf629b1dd2f936ac7ff7c74a1b23476648",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[118, 102, 482, 131]
+				],
+				"title": [
+					[131, 307, 469, 380],
+					[144, 366, 456, 439]
+				],
+				"subtitle": [
+					[43, 492, 557, 513]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				281,
+				514
+			]
+		},
+		"ha/the-pursuit-of-god": {
+			"ground": "7bc56cccc9ff1cccfd01618df774f0bbf20fce198228b1c62d06a10bb89305b3",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[193, 102, 407, 131]
+				],
+				"title": [
+					[89, 222, 511, 319]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				370
+			]
+		},
 		"ha/the-way-to-god": {
 			"ground": "cb4d12f995c39b22d31c523a43e7c04b78f303bfc7696e75f0e34f7fe9ad0021",
 			"style": "revival",
@@ -28017,6 +28173,21 @@
 			"medallion": null,
 			"layout": "wash/ochre",
 			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"ha/true-vine": {
+			"ground": "90050eb92385a398f0e0169e224f34b1e166ee78b22b344d8fb285f4c8e825c5",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
@@ -28052,6 +28223,21 @@
 				319,
 				476
 			]
+		},
+		"ha/waiting-on-god": {
+			"ground": "fb07894e73f0c64e87203d28dc0704ebb01813472282eb206e1ed9b54c332916",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
 		},
 		"ha/women-who-moved-heaven-2": {
 			"ground": "126189ebbb3ec9fa503ef5b868f4f8bed9a2a699b6b49e522fbfdf4d7ea02007",
@@ -75126,6 +75312,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ur/confessions": {
+			"ground": "6392d5129ece72faabd86c95b175575e1ae36bee6a93de6b59f6aa971a50bb3d",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/rust",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
 		"ur/divine-healing": {
 			"ground": "e0a568993a304224f7b472635b3ff1038f6d18ad1a690ee8705cbf0186fe0057",
 			"style": "devotional",
@@ -75140,6 +75341,40 @@
 			"bar": 0.05,
 			"caps": false,
 			"sitemark": null
+		},
+		"ur/epistles-of-ignatius": {
+			"ground": "30669c6b0b3b82494b4e1292dc78e667bfc58e1f58c021ddf149002de473d06c",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[208, 105, 392, 134]
+				],
+				"title": [
+					[174, 254, 426, 362],
+					[141, 374, 459, 482]
+				],
+				"subtitle": [
+					[147, 522, 453, 561]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				249,
+				558
+			]
 		},
 		"ur/ever-increasing-faith": {
 			"ground": "e845a45d99eed50e5a6605f00ff249e1f0ba3e9dd1fbdbcb50551bdf3ee12b1b",
@@ -75377,6 +75612,88 @@
 			"bar": 0.05,
 			"caps": false,
 			"sitemark": null
+		},
+		"ur/on-loving-god": {
+			"ground": "e930ba98f860f87580c9b5f249c053e292f8246f60b92b9adc40790ca04f542f",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[234, 105, 366, 134]
+				],
+				"title": [
+					[127, 273, 473, 364],
+					[124, 374, 476, 465]
+				],
+				"subtitle": [
+					[231, 503, 369, 542]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				268,
+				539
+			]
+		},
+		"ur/on-the-incarnation": {
+			"ground": "b85b80bbf6aab05f3bbf2c17bc7f02f81e00a035bb3cc0c851795f0124a15f2b",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/indigo",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ur/pensees": {
+			"ground": "743de0496ced721769f5716fd836764c72930d15ac8bfb630841a687b42346ca",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.25,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[258, 105, 342, 134]
+				],
+				"title": [
+					[178, 316, 422, 431]
+				],
+				"subtitle": [
+					[160, 498, 440, 537]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				273,
+				534
+			]
 		},
 		"ur/pilgrims-progress": {
 			"ground": "ef4b9eab09c3c55516000ff1e4c21cf7360edc03c4632a1dcf96064893e11af1",
@@ -75693,6 +76010,39 @@
 				534
 			]
 		},
+		"ur/the-imitation-of-christ": {
+			"ground": "7e593bdec31d8839c48186b6be40a4afbfcc5f8ffebbd83e2cf04d7e0cb89425",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[214, 105, 386, 134]
+				],
+				"title": [
+					[95, 294, 505, 398]
+				],
+				"subtitle": [
+					[139, 484, 461, 523]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				287,
+				520
+			]
+		},
 		"ur/the-inner-chamber": {
 			"ground": "c28e3c8eb4f45e9d3087db92fc580bde386075e98a2ca2c137b02c07f338c06b",
 			"style": "devotional",
@@ -75737,6 +76087,70 @@
 			"middle": [
 				246,
 				561
+			]
+		},
+		"ur/the-practice-of-the-presence-of-god": {
+			"ground": "5f23e064749a4c8c65b789b57b0f3eea564d5f3318ea9e55a6735c95f441fc97",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[250, 105, 350, 134]
+				],
+				"title": [
+					[111, 280, 489, 365],
+					[207, 382, 393, 467]
+				],
+				"subtitle": [
+					[199, 531, 401, 570]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				240,
+				567
+			]
+		},
+		"ur/the-pursuit-of-god": {
+			"ground": "8f0544c39d03c202d94e1792461dd5776f16b1d27768714ab2cbecfb65b32807",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[240, 105, 360, 134]
+				],
+				"title": [
+					[94, 247, 506, 353]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				185,
+				418
 			]
 		},
 		"ur/the-way-to-god": {
