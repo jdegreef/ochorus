@@ -71610,6 +71610,43 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/stepping-stones-2": {
+			"ground": "73201a0e60da9509329531111b9cb6c2cf0be544a88f3edc4774ffc58f13dea8",
+			"style": "lettered",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "22 74 88",
+			"matte": true,
+			"fade": 0.55,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[104, 157, 496, 297],
+					[106, 266, 494, 406]
+				],
+				"subtitle": [
+					[144, 404, 456, 442]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				441
+			]
+		},
 		"tl/talks-to-the-farmer-children": {
 			"ground": "c73539b45f1904da69670d39722e5ff4cb313afa89790f3c34c476cf47b5b83c",
 			"style": "young",
