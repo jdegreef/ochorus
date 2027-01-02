@@ -70266,6 +70266,37 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/godliness": {
+			"ground": "cede53be6a3b38e5e4cd8c166c74addf94a7ca74afb866aca7aeb4f26c132afe",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[133, 102, 467, 131]
+				],
+				"title": [
+					[129, 321, 471, 403],
+					[82, 391, 518, 473]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				270,
+				525
+			]
+		},
 		"tl/gospel-of-john": {
 			"ground": "79aefbb8a681eacfb2cd54a307161b700f01d11a76a914193c6d2f00b24df5bb",
 			"style": "devotional",
@@ -71699,6 +71730,43 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/stepping-stones-2": {
+			"ground": "73201a0e60da9509329531111b9cb6c2cf0be544a88f3edc4774ffc58f13dea8",
+			"style": "lettered",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "22 74 88",
+			"matte": true,
+			"fade": 0.55,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[104, 157, 496, 297],
+					[106, 266, 494, 406]
+				],
+				"subtitle": [
+					[144, 404, 456, 442]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				441
+			]
+		},
 		"tl/talks-to-the-farmer-children": {
 			"ground": "c73539b45f1904da69670d39722e5ff4cb313afa89790f3c34c476cf47b5b83c",
 			"style": "young",
@@ -72167,6 +72235,37 @@
 			"middle": [
 				290,
 				505
+			]
+		},
+		"tl/the-unselfishness-of-god": {
+			"ground": "b6585228095d52e4cab4f7e95b4f75c9e6dc1e78bf825937061c4bb5af702c92",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[198, 290, 402, 372],
+					[59, 362, 541, 444]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				295,
+				500
 			]
 		},
 		"tl/the-way-to-god": {
