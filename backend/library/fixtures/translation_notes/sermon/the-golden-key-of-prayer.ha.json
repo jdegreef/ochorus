@@ -1,0 +1,242 @@
+{
+ "kind": "sermon",
+ "slug": "the-golden-key-of-prayer",
+ "language": "ha",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Jeremiah 33:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Isaiah 25:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Jonah 1:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Luke 15:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "1 Thessalonians 5:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Psalms 55:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Exodus 20:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Exodus 20:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Psalms 50:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Psalms 62:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Isaiah 55:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Matthew 7:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Matthew 26:41",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Hebrews 4:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "James 4:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Colossians 4:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "2 Samuel 5:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Romans 8:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Mark 11:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Hebrews 11:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "James 1:6-7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "2 Corinthians 12:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Matthew 26:39",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Luke 22:42",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Luke 18:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Daniel 2:17-18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Revelation 5:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Proverbs 2:3-5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Matthew 11:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Hosea 12:3-4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "1 John 4:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Lamentations 3:57-58",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Psalms 118:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Psalms 118:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Psalms 107:6-7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "2 Kings 4:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "2 Kings 4:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "John 6:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Ephesians 3:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Isaiah 53:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Philippians 4:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Psalms 127:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Ruth 2:15-16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Ruth 2:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Job 42:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Job 42:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "Luke 7:47",
+   "status": "self_rendered"
+  }
+ ]
+}
