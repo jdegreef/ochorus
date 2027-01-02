@@ -221,16 +221,13 @@ export function todoItems(
 	return out;
 }
 
-/** The job counts under "What is in progress". Stalled jobs are a to-do, above. */
+/** The job counts under "What is in progress". Stalled jobs are a to-do, above.
+ *  No count of open PRs: the board lists open issues, and a worker closes its
+ *  issue once the PR is up, so such a count would read near zero. */
 export function jobTiles(board: JobsBoard): { label: string; value: number; sub: string }[] {
 	const count = (s: JobBoardStatus) => board.jobs.filter((j) => j.status === s).length;
 	return [
 		{ label: 'Being worked on', value: count('in_progress'), sub: 'a worker has it' },
-		{
-			label: 'Pull request open',
-			value: board.jobs.filter((j) => j.pr_url).length,
-			sub: 'waiting on checks or a merge'
-		},
 		{ label: 'Waiting to start', value: count('queued'), sub: 'in the queue' }
 	];
 }

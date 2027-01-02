@@ -151,10 +151,10 @@ describe('todoItems', () => {
 });
 
 describe('jobTiles', () => {
-	it('counts claimed, in review and queued jobs', () => {
+	it('counts claimed and queued jobs', () => {
 		const tiles = jobTiles(
 			board([job({}), job({ status: 'in_progress', pr_url: 'p' }), job({ status: 'stalled' })])
 		);
-		expect(tiles.map((t) => t.value)).toEqual([1, 1, 1]);
+		expect(tiles.map((t) => t.value)).toEqual([1, 1]);
 	});
 });

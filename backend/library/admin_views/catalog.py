@@ -22,7 +22,16 @@ from dataclasses import dataclass, field
 from functools import cache
 from typing import Any
 
-from django.db.models import Count, IntegerField, OuterRef, Q, QuerySet, Subquery, Sum
+from django.db.models import (
+    Count,
+    F,
+    IntegerField,
+    OuterRef,
+    Q,
+    QuerySet,
+    Subquery,
+    Sum,
+)
 from django.db.models.functions import Coalesce
 from django.http import Http404
 from rest_framework.response import Response
@@ -516,6 +525,23 @@ def _flip(order: tuple[str, ...]) -> tuple[str, ...]:
     return tuple(f[1:] if f.startswith("-") else f"-{f}" for f in order)
 
 
+#: Sort fields that can be empty. Postgres puts NULLs first when descending, which
+#: would lead the list with the rows that have nothing to show.
+_NULLABLE = frozenset({"planned_count"})
+
+
+def _nulls_last(order: tuple[str, ...]) -> list:
+    """``order`` with its nullable fields' empty rows last, whichever way it runs."""
+    return [
+        f
+        if (name := f.lstrip("-")) not in _NULLABLE
+        else F(name).desc(nulls_last=True)
+        if f.startswith("-")
+        else F(name).asc(nulls_last=True)
+        for f in order
+    ]
+
+
 def _works(
     spec: Kind, qs: QuerySet, language: str, sort: str, flip: bool
 ) -> list[dict]:
@@ -597,6 +623,7 @@ class AdminCatalogView(APIView):
             raise Http404(f"no such list: {kind}")
         params = request.query_params
 
+        grouped = spec.groups and params.get("group") == "work"
         qs = spec.queryset()
         q = (params.get("q") or "").strip()
         if q:
@@ -604,6 +631,10 @@ class AdminCatalogView(APIView):
             for f in spec.search:
                 match |= Q(**{f"{f}__icontains": q})
             qs = qs.filter(match)
+            if grouped:
+                # Each edition has its own title, so an English one finds only the
+                # English edition: search for the WORK, then keep all its editions.
+                qs = spec.queryset().filter(slug__in=qs.order_by().values("slug"))
 
         source = (params.get("source") or "").strip() if spec.has_source else ""
         if source:
@@ -630,7 +661,6 @@ class AdminCatalogView(APIView):
                 qs = qs.filter(**{spec.language: language})
         # The total and every status pill's count in one query: each re-runs the
         # whole filter (a quote search is a LIKE over every quote's text).
-        grouped = spec.groups and params.get("group") == "work"
         counts = qs.aggregate(
             # The pills count editions in either view, as the dashboard does; the
             # grouped view's total is works, beside how many editions they hold.
@@ -699,9 +729,9 @@ class AdminCatalogView(APIView):
             pks = list(
                 # ``pk`` last: LIMIT/OFFSET needs a total order, and plan translations
                 # tie on (days, slug) — without it a row can repeat or vanish across pages.
-                ordered.order_by(*order, "pk").values_list("pk", flat=True)[
-                    start : start + page_size
-                ]
+                ordered.order_by(*_nulls_last(order), "pk").values_list(
+                    "pk", flat=True
+                )[start : start + page_size]
             )
         by_pk = {r.pk: r for r in spec.decorate(spec.queryset().filter(pk__in=pks))}
         rows = [spec.row(by_pk[pk]) for pk in pks]

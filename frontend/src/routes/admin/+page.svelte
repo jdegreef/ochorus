@@ -106,6 +106,10 @@
 		waiting: 'bg-warning',
 		demand: 'bg-accent'
 	};
+	// Stalled jobs are a to-do, so "all clear" waits for a job list that was read.
+	const jobsUnread = $derived(
+		!!jobsRes.error || (!!board?.configured && board.github === 'down')
+	);
 	const todos = $derived(att ? todoItems(att, board) : []);
 	const scopeLabel = $derived(
 		att?.scope ? `In your languages: ${att.scope.map((c) => localeName(c)).join(', ') || 'none'}` : ''
@@ -114,8 +118,8 @@
 	// reassurance rather than an empty gap.
 	const integrityClean = $derived(!!att && att.empty_chapters === 0 && att.empty_books === 0);
 
-	// The newest books readers can open; a draft hasn't shipped.
-	const shipped = $derived((stats?.recent_books ?? []).filter((b) => b.is_published));
+	// The newest books readers can open (the API leaves drafts out).
+	const shipped = $derived(stats?.recent_books ?? []);
 
 	const nf = new Intl.NumberFormat('en');
 	const fmt = (n: number | null | undefined) => nf.format(n ?? 0);
@@ -238,7 +242,9 @@
 						{/each}
 					</ul>
 				{:else}
-					<p class="px-5 py-4 text-body text-muted">Nothing needs you right now.</p>
+					<p class="px-5 py-4 text-body text-muted">
+						{#if jobsUnread}Nothing else needs you, but the job list couldn't be read, so stalled jobs may be missing.{:else if !board}Checking the job list…{:else}Nothing needs you right now.{/if}
+					</p>
 				{/if}
 				{#if integrityClean}
 					<p class="border-t border-border px-4 py-2.5 text-small text-muted sm:px-5">
@@ -264,7 +270,7 @@
 				{#if board.github === 'down'}
 					<p class="mb-4 text-small text-warning">GitHub couldn't be read, so the job counts are missing.</p>
 				{:else}
-					<div class="mb-4 grid grid-cols-3 gap-2 sm:gap-4">
+					<div class="mb-4 grid grid-cols-2 gap-2 sm:gap-4">
 						{#each jobTiles(board) as t (t.label)}
 							<div class="min-w-0 rounded-card border border-border bg-surface p-3 sm:p-5">
 								<div class="stat-number-sm">{fmt(t.value)}</div>

@@ -419,6 +419,7 @@
 							</thead>
 							<tbody class="divide-y divide-border">
 								{#each d.results as r (`${r.slug}:${r.language ?? ''}`)}
+									{@const hidden = r.editions?.filter((e) => !e.is_published).length ?? 0}
 									<tr class="align-top hover:bg-surface-2">
 										{#if bulkKind}
 											<td class="py-2">
@@ -445,6 +446,11 @@
 													class="ms-1 text-micro font-semibold uppercase text-warning"
 												>
 													unpublished
+												</span>{/if}
+											{#if hidden}<span
+													class="ms-1 text-micro font-semibold uppercase text-warning"
+												>
+													{hidden === r.editions?.length ? '' : `${fmt(hidden)} `}unpublished
 												</span>{/if}
 											{#if r.reviewed === false}<span
 													class="ms-1 text-micro font-semibold uppercase text-warning"

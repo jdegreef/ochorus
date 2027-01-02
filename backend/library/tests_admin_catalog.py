@@ -25,6 +25,7 @@ from .models import (
     Language,
     Plan,
     Quote,
+    Series,
     Sermon,
     Topic,
     TopicBook,
@@ -218,6 +219,22 @@ class AdminCatalogTests(TestCase):
         row = self.get("books", group="work", language="es")["results"][0]
         self.assertEqual((row["title"], row["readers"]), ("Humildad", 4))
         self.assertEqual([e["language"] for e in row["editions"]], ["es"])
+
+    def test_group_work_search_keeps_every_edition_of_what_it_finds(self):
+        # "Humility" is only the English edition's title, and not the slug's match
+        # to rely on: rename the slug so the title alone finds it.
+        Book.objects.filter(slug="humility").update(slug="lowliness")
+        row = self.get("books", group="work", q="Humility")["results"][0]
+        self.assertEqual({e["language"] for e in row["editions"]}, {"en", "es"})
+        d = self.get("books", group="work", q="Humility", language="es")
+        self.assertEqual([r["title"] for r in d["results"]], ["Humildad"])
+
+    def test_series_without_a_planned_count_sort_last_both_ways(self):
+        for slug, planned in (("a", None), ("b", 3), ("c", 9)):
+            Series.objects.create(slug=slug, title=slug, planned_count=planned)
+        for way, want in (("desc", ["c", "b", "a"]), ("asc", ["b", "c", "a"])):
+            rows = self.get("series", sort="planned", dir=way)["results"]
+            self.assertEqual([r["slug"] for r in rows], want)
 
     def test_reading_figures_are_per_edition_and_sort_both_ways(self):
         self._read("humility", "es", 5, finished=5)
