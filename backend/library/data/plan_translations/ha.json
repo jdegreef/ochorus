@@ -26,5 +26,33 @@
     "note": [
       "Ships with book:the-inner-chamber -> ha. AI-written."
     ]
+  },
+  "growing-in-wisdom-18-days": {
+    "title": "Girma cikin Hikima cikin Kwana 18",
+    "description": "Jagorar James DeGreef domin ɗalibai: gajeren karatu ɗaya a rana har kwana goma sha takwas. Tun daga gano manufar rayuwarka har zuwa gina hangen nesa domin gaba, kowace rana tana haɗa shawara mai amfani da nassi, tunani da adduʼa.",
+    "note": [
+      "Ships with book:growing-in-wisdom -> ha, this plan's single source. AI-written."
+    ]
+  },
+  "family-devotions-pilgrims-journey": {
+    "title": "Ibadar Iyali: Tafiyar Matafiyi",
+    "description": "Ibadar iyali ta minti biyar domin yara da manyan da suke karanta musu, kusan dare na sati uku da rabi. Ku karanta gajeren babi ɗaya da murya: da farko matafiyin Bunyan a kan hanyar zuwa Birnin Sama, saʼan nan misalan Spurgeon daga gona. Kowane babi yana ƙarewa da adduʼa da tambayoyi uku da za ku tattauna tare.",
+    "note": [
+      "Ships with book:pilgrims-progress-children and book:talks-to-the-farmer-children -> ha. AI-written."
+    ]
+  },
+  "family-devotions-heroes-who-trusted-god": {
+    "title": "Ibadar Iyali: Jaruman da Suka Dogara ga Allah",
+    "description": "Sati biyar na ibadar iyali ta minti biyar: labaran gaskiya na mutane uku da suka dogara ga Allah a kan kome, ana karanta gajeren babi ɗaya da murya kowane dare. George Müller da marayunsa, Hudson Taylor a kan hanyarsa zuwa Sin, da Amanda Smith, wadda aka haifa cikin bauta, wadda ta yi adduʼa domin takalma. Kowane babi yana ƙarewa da adduʼa da tambayoyi uku da za ku tattauna tare.",
+    "note": [
+      "Ships with book:the-life-of-trust-children and book:amanda-smith-autobiography-children -> ha; a-retrospect-children.ha is already on main. AI-written."
+    ]
+  },
+  "family-devotions-talking-with-god": {
+    "title": "Ibadar Iyali: Magana da Allah Dukan Yini",
+    "description": "Dare goma sha biyu na ibadar iyali ta minti biyar tare da Ɗanʼuwa Lawrence, mataimakin kicin mai rashin ƙwarewa wanda ya koyi magana da Allah a tsakanin tukwane da kwanoni. Ku karanta gajeren babi ɗaya da murya: yadda wata bishiya marar ganye a lokacin sanyi ta juyar da shi ga Allah, yadda ya yi kowane aiki domin ƙaunar Allah, da abin da ya yi saʼad da ya yi kuskure. Kowane babi yana ƙarewa da adduʼa da tambayoyi uku da za ku tattauna tare.",
+    "note": [
+      "Ships with book:the-practice-of-the-presence-of-god-children -> ha, this plan's single source. AI-written."
+    ]
   }
 }

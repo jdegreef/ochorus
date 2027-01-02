@@ -27441,6 +27441,40 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/amanda-smith-autobiography-children": {
+			"ground": "39a9588fc4c554ff2153cfd3501fed3632cf7de8647932e326d019a02722f329",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[103, 102, 498, 131]
+				],
+				"title": [
+					[204, 283, 396, 358],
+					[114, 345, 486, 420]
+				],
+				"edition": [
+					[231, 423, 369, 467]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				290,
+				504
+			]
+		},
 		"ha/answers-to-prayer": {
 			"ground": "3bfd4cbb8bfb0cc7a4dd0b3e3961d6941561c03b5842da9f3530cf74fbfb8d01",
 			"style": "revival",
@@ -27470,6 +27504,71 @@
 			"bar": 0.025,
 			"caps": false,
 			"sitemark": null
+		},
+		"ha/clothed-with-strength-and-dignity": {
+			"ground": "fcaebe97c2d489c18be24946aeaa74221e129dd77e30f0f6bf7a258a68540f0e",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[101, 308, 499, 384],
+					[155, 374, 445, 450]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				313,
+				482
+			]
+		},
+		"ha/growing-in-wisdom": {
+			"ground": "3bf171c3a479210ef6846ad9fa4075ffdfd230bb1c592aef34c2e40aec916b4a",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[122, 281, 478, 357],
+					[187, 347, 413, 423]
+				],
+				"subtitle": [
+					[64, 481, 536, 509]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				286,
+				509
+			]
 		},
 		"ha/how-to-succeed-in-the-christian-life": {
 			"ground": "9e9577b01f411574cf435a57ecf8aa3e9673c3675dd879eeb64e89bed110b534",
@@ -27530,6 +27629,39 @@
 			"middle": [
 				270,
 				525
+			]
+		},
+		"ha/pilgrims-progress-children": {
+			"ground": "77a16b99fd61b67683e8ef0a087a74eefae4f39f37cf31a4c49cf33b80c0484f",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.15,
+			"lift": 1.1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[177, 102, 423, 131]
+				],
+				"title": [
+					[101, 314, 499, 389]
+				],
+				"edition": [
+					[231, 392, 369, 436]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				321,
+				474
 			]
 		},
 		"ha/power-through-prayer": {
@@ -27608,6 +27740,39 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/talks-to-the-farmer-children": {
+			"ground": "586e59e0da008566eac2a8c3b28d03080c5d9b4e037ca9ccfc3e6676c58281a6",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[97, 102, 503, 131]
+				],
+				"title": [
+					[98, 314, 502, 389]
+				],
+				"edition": [
+					[231, 392, 369, 436]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				321,
+				474
+			]
+		},
 		"ha/the-inner-chamber": {
 			"ground": "a0c6d4f49dc6ddb99f024009526429a9cc1cf0761ef2c7ec5cac2bfdf7e5465a",
 			"style": "devotional",
@@ -27622,6 +27787,74 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"ha/the-life-of-trust-children": {
+			"ground": "7fff98dd92fcf1ff6f355ccd491036525f78798a33110e0f182fd71d1ce0dff0",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.35,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[155, 102, 445, 131]
+				],
+				"title": [
+					[188, 283, 412, 358],
+					[98, 345, 502, 420]
+				],
+				"edition": [
+					[231, 423, 369, 467]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				290,
+				504
+			]
+		},
+		"ha/the-practice-of-the-presence-of-god-children": {
+			"ground": "e9213ef45bc6b93da84f6c399a13aba93c7793facd109521dcfcf58bb9c28a3d",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[118, 102, 482, 131]
+				],
+				"title": [
+					[115, 283, 485, 358],
+					[137, 345, 463, 420]
+				],
+				"edition": [
+					[231, 423, 369, 467]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				290,
+				504
+			]
 		},
 		"ha/the-way-to-god": {
 			"ground": "cb4d12f995c39b22d31c523a43e7c04b78f303bfc7696e75f0e34f7fe9ad0021",

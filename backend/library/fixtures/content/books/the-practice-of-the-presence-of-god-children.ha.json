@@ -1,0 +1,377 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "brother-lawrence"
+  ],
+  "slug": "the-practice-of-the-presence-of-god-children",
+  "language": "ha",
+  "title": "Zama a Gaban Allah Kullum (Na Yara)",
+  "subtitle": "",
+  "description": "Labarin gaskiya na Ɗanʼuwa Lawrence, wani matashin bara mai rashin iyawa wanda ya zama mai dafa abinci a ɗakin girki mai yawan hidima, ya kuma koyi yin magana da Allah dukan yini, ko a tsakanin tukwane da kwanoni. Wannan bugu na yara yana sake ba da labarin rayuwarsa da koyarwarsa mai sauƙi cikin gajerun babobi da aka yi domin a karanta su da babbar murya: aya daga Littafi Mai Tsarki, wani ɓangare na labarinsa, abu ɗaya da yake nufi gare ka, da gajeriyar adduʼa, tare da tambayoyin da za a tattauna tare.",
+  "qa": [
+   {
+    "question": "Mene ne labarin Zama a Gaban Allah Kullum (Na Yara)?",
+    "answer": "Bugu ne na yara na wani ƙaramin littafi da ake ƙauna ƙwarai game da Ɗanʼuwa Lawrence. Yana ba da labarin yadda wani matashi mai rashin iyawa ya zo yana ƙaunar Allah, ya yi aiki shekaru da yawa a ɗakin girkin da ba ya so, ya kuma koyi yin magana da Allah dukan yini: yayin da yake girki, yake tafiya, yake rashin lafiya, yake kuma tsufa."
+   },
+   {
+    "question": "Wane ne Ɗanʼuwa Lawrence?",
+    "answer": "Wani mutumin Faransa ne da ya rayu fiye da shekaru ɗari uku baya. Ya taɓa zama ɗan hidima da bara, ya kuma kira kansa mai rashin iyawa. Bayan Allah ya juyo da zuciyarsa yana ɗan shekara goma sha takwas, ya shiga wata ƙungiyar ʼyanʼuwa, ya yi aiki a matsayin mai dafa musu abinci. Mutane sun zo wurinsa, suka kuma rubuta masa, don su koyi yadda yake kusa da Allah."
+   },
+   {
+    "question": "Yaya aka tsara kowane babi?",
+    "answer": "Kowane babi gajere ne, an kuma yi shi domin a karanta shi da babbar murya. Yana farawa da aya daga Littafi Mai Tsarki, yana ba da wani ɓangare na labarin Ɗanʼuwa Lawrence ko koyarwarsa, yana nuna abu ɗaya mai sauƙi da yake nufi gare ka, yana kuma ƙarewa da gajeriyar adduʼa. Bayan haka akwai tambayoyi uku domin a tattauna a kansa tare."
+   },
+   {
+    "question": "Don su wane ne wannan littafi?",
+    "answer": "Don yara ne masu shekaru wajen takwas zuwa goma sha biyu, domin wani babba ya karanta musu da babbar murya, ko kuwa babban yaro ya karanta shi shi kaɗai. Cikakken littafin Zama a Gaban Allah Kullum, tare da tattaunawar da aka rubuta da kuma wasiƙunsa, akwai shi kuma domin manyan masu karatu."
+   },
+   {
+    "question": "Mece ce maʼanar “zama a gaban Allah kullum”?",
+    "answer": "Maʼanarta ita ce tunawa cewa kullum Allah yana tare da mu, da kuma yin magana da shi dukan yini, ba a lokutan adduʼa na musamman kaɗai ba. Ɗanʼuwa Lawrence ya yi haka da gajerun adduʼoʼi masu sauƙi a cikin zuciyarsa yayin da yake aiki, ko yana girki ko yana wanke kwanoni."
+   },
+   {
+    "question": "Sai mutum ya zauna a gidan zuhudu kafin ya iya yin adduʼa kamar Ɗanʼuwa Lawrence?",
+    "answer": "Aʼa. Ɗanʼuwa Lawrence shi kansa ya ce ba sai mutum yana cikin coci ba kafin ya kasance tare da Allah, kuma kowa zai iya yin magana da shi: a makaranta, a gida, a lokacin cin abinci, ko a tsakiyar yini mai yawan aiki. Allah yana nan kusa da kai a duk inda kake."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. An Ochorus retelling for young readers of Brother Lawrence’s The Practice of the Presence of God, which is in the public domain. The telling is our own, free to read and share.",
+  "cover_url": "/covers/art/the-practice-of-the-presence-of-god-children.jpg",
+  "pdf_url": "",
+  "cover_color": "",
+  "sort_order": 136,
+  "is_published": true,
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "ha"
+  ],
+  "order": 1,
+  "title": "Saurayin da Yake Fasa Abubuwa",
+  "summary": "Tun da daɗewa, akwai wani babban saurayi mai rashin iya kome, ɗan hidima mai suna Lawrence, wanda yake ta fasa abubuwa saʼad da yake yi wa wani babban mutum hidima. Babu wanda ya yi tsammani za a tuna da shi a dukan duniya, amma Allah yana duban zuciya. Babin yana gaya wa yara cewa rashin iya kome ko yin kuskure ba ya hana Allah ya ƙaunace su.",
+  "body_html": "<blockquote>“Mutum yana duban abin da yake a gaban idanu, amma UBANGIJI yana duban zuciya.” — daga 1 Samaʼila 16</blockquote> <p>Tun da daɗewa, fiye da shekaru ɗari uku kafin a haife ka, akwai wani mutum da yanzu muke kira Ɗanʼuwa Lawrence. Kafin a fara kiransa “Ɗanʼuwa,” shi saurayi ne mai yin hidima.</p> <p>Yana aiki a matsayin ɗan hidima a gidan wani babban mutum, maʼajin kuɗi mai suna Monsieur Fieubert. Aikin ɗan hidima shi ne ya yi wa maigidansa hidima, ya ɗauki abubuwa, ya kawo abubuwa, ya kuma kiyaye kome a tsabtace, a tsare.</p> <p>Amma akwai matsala. Lawrence babba ne, kuma ba ya iya riƙe abubuwa da kyau. Shi kansa ya faɗi haka. Ya kira kansa “wani babban gardi mai rashin iya kome, wanda yake fasa kome.” Ka yi tunaninsa yana ƙoƙarin ɗaukar tire cike da kyawawan kofuna, sai ya bugu da ƙofa. Kacal! Ka yi tunaninsa yana miƙa hannu ya ɗauki kwano, sai ya kayar da tulu. Cububu!</p> <p>Yawancin mutane ba za su yi tsammani cewa wata rana za a tuna da wannan saurayi mai rashin iya kome a dukan duniya ba. Ba za su yi tsammani cewa mutane za su ci gaba da karanta labarinsa bayan shekaru ɗaruruwa ba. Amma Allah ba ya duban hannayensa masu rashin iyawa. Allah yana duban zuciyarsa.</p> <p>Kuma wani abu yana gab da faruwa ga wannan zuciya.</p> <p>Kai ma kana jin kamar ba ka iya kome wani lokaci, ko kuwa ba ka gwanance a abubuwa ba? Wataƙila ka zubar da abin shanka, ko ƙwallo ya suɓuce maka, ko ka yi kuskure a amsa. Wannan ba ya hana Allah ya ƙaunace ka, ko ya yi amfani da kai. Yana duban zuciyarka.</p> <p><em>Ya Allah ƙaunatacce, na gode maka da ba don ina da wayo ko ina da hankali ne kake ƙaunata ba, sai dai domin ni naka ne. Ka kula da zuciyata. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Wane aiki ne Lawrence ya yi saʼad da yake saurayi?",
+    "answer": "Shi ɗan hidima ne, wato bawa mai yin hidima, a gidan wani babban mutum mai suna Monsieur Fieubert, maʼajin kuɗi."
+   },
+   {
+    "question": "Me Lawrence ya faɗa game da kansa?",
+    "answer": "Ya ce shi “wani babban gardi ne mai rashin iya kome, wanda yake fasa kome,” wato ba ya iya riƙe abubuwa da kyau sam."
+   },
+   {
+    "question": "Ka taɓa jin cewa ba ka iya kome, ko ba ka isa ba? Me Allah yake dubawa?",
+    "answer": "Darasin babin: Allah ba ya duban gwanintarmu ta waje. Yana duban zuciya, kuma yana iya amfani da kowa."
+   }
+  ],
+  "word_count": 306
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "ha"
+  ],
+  "order": 2,
+  "title": "Itace a Lokacin Sanyi",
+  "body_html": "<blockquote>“Tun da aka halicci duniya, abin da ba a iya gani game da Allah, wato madawwamin ikonsa da allahntakarsa, yana nan a fili, ana gane shi daga abubuwan da ya yi.” — daga Romawa 1</blockquote> <p>Saʼad da Lawrence yake ɗan shekara goma sha takwas, lokacin sanyi ne. Kome yana da sanyi, kome kuma ya yi furfura.</p> <p>Wata rana ya tsaya ya dubi wani itace. Dukan ganyensa sun zube. Rassansa a tsirara suke, ruwan ƙasa-ƙasa, kamar yatsu masu ƙashi da suke nuna sama. Kamar ya mutu.</p> <p>Amma Lawrence ya san wani abu game da itatuwa. Ya san cewa nan da ɗan lokaci, saʼad da damina ta zo, sababbin ganye koraye za su sake fitowa a kan waɗannan rassa tsirara. Bayan haka kuma furanni za su fito. Bayan furanni kuma, ʼyaʼya za su zo.</p> <p>Yana tsaye a nan yana tunani, sai wani babban tunani ya cika zuciyarsa. Wane ne yake sa ganye su dawo? Wane ne yake kawo furanni da ʼyaʼya, shekara bayan shekara? Allah ne! Nan da nan Lawrence ya ga yadda Allah yake da ƙarfi, da yadda yake kula da dukan abin da ya halitta da kyau.</p> <p>Wannan itace guda marar ganye ya canja rayuwarsa duka. Ya ce wannan tunani bai taɓa barin zuciyarsa ba. Ya sa ya ƙaunaci Allah ƙwarai har, bayan shekaru fiye da arbaʼin, ya kasa gane ko ƙaunarsa ta ƙaru, domin tun da farko ƙaunar ta riga ta yi girma sosai.</p> <p>Allah ne ya halicci kome da yake kewaye da kai: itatuwa, tsuntsaye, ruwan sama da taurari. Saʼad da ka sake duban itace, ka tuna da Lawrence. Allah ɗaya wanda yake dawo da ganye, shi ne yake kula da kai.</p> <p><em>Ya Allah ƙaunatacce, na gode maka saboda itatuwa da dukan abubuwan da ka halitta. Ka taimake ni in ga yadda kake da girma da kirki. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me Lawrence ya gani saʼad da yake ɗan shekara goma sha takwas?",
+    "answer": "A lokacin sanyi ya ga wani itace ba ganye ko ɗaya, sai ya yi tunanin yadda ganyensa, da furanninsa, da ʼyaʼyansa za su dawo."
+   },
+   {
+    "question": "Me itacen da ba shi da ganye ya koya masa game da Allah?",
+    "answer": "Ya nuna masa girman ikon Allah, da yadda Allah yake kula da dukan abin da ya halitta da aminci. Wannan ya sa ya ƙaunaci Allah dukan sauran kwanakinsa."
+   },
+   {
+    "question": "Me za ka iya dubawa a waje a wannan mako da zai tuna maka da Allah?",
+    "answer": "Darasin babin: dukan abin da Allah ya halitta yana iya tuna mana yadda yake da ƙarfi da kulawa, kamar yadda itace guda marar ganye ya yi wa Lawrence."
+   }
+  ],
+  "word_count": 300
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "ha"
+  ],
+  "order": 3,
+  "title": "Abin Mamaki Mai Faranta Rai",
+  "body_html": "<blockquote>“… a gabanka akwai cikakken farin ciki …” — daga Zabura 16</blockquote> <p>Bayan ya ga itacen nan, Lawrence ya so ya ba da dukan ransa ga Allah. Saboda haka ya roƙa a karɓe shi a gidan zuhudu. Gidan zuhudu wani babban gida ne inda maza suke zama tare domin su yi adduʼa da aiki. Ana kiran mazan da suke can “ʼyanʼuwa,” kuma ta haka ne ya zama Ɗanʼuwa Lawrence.</p> <p>Amma Lawrence yana da wani dalili mai ban dariya na zuwa can. Ya yi tsammani a gidan zuhudu za a riƙa hukunta shi saboda rashin iyawarsa. Ya sa rai za a riƙa tsawata masa a kan kowane kuskure da ya yi. Ya shirya ya bar dukan abubuwa masu daɗi na rayuwa saboda Allah, ko da hakan zai sa shi baƙin ciki.</p> <p>Sai Allah ya ba shi mamaki.</p> <p>Ɗanʼuwa Lawrence ya ce Allah ya “ɓata masa tsammani,” amma ta hanya mafi kyau! Maimakon ya yi baƙin ciki, bai sami kome a can ba sai farin ciki. Ya shirya wa rayuwa mai wuya, mai baƙin ciki. Amma Allah ya cika shi da farin ciki.</p> <p>Ɗanʼuwa Lawrence ya koyi cewa bin Allah ba rashin farin ciki ba ne. Zama kusa da Allah shi ne wuri mafi farin ciki da ake da shi.</p> <p>Waɗansu mutane suna tsammani ƙaunar Allah tana nufin barin dukan abubuwan nishaɗi. Amma Allah ba sarki mai fushi ba ne. Shi mai kirki ne, kuma gwargwadon yadda muke kusantar sa, gwargwadon yadda yake ƙara mana farin ciki.</p> <p><em>Ya Allah ƙaunatacce, na gode maka da zama kusa da kai shi ne wuri mafi kyau da farin ciki. Ka cika ni da farin cikinka. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Don me Ɗanʼuwa Lawrence ya yi tsammani ba zai yi farin ciki a gidan zuhudu ba?",
+    "answer": "Ya yi tsammani za a hukunta shi saboda rashin iyawarsa da kurakuransa, kuma zai bar dukan abubuwan jin daɗi na rayuwa."
+   },
+   {
+    "question": "Ta yaya Allah ya ba shi mamaki?",
+    "answer": "Maimakon ya yi baƙin ciki, Ɗanʼuwa Lawrence bai sami kome a can ba sai farin ciki. Ya yi raha cewa Allah ya “ɓata masa tsammani.”"
+   },
+   {
+    "question": "Kana ganin bin Allah yana sa mutane farin ciki ko baƙin ciki? Don me?",
+    "answer": "Darasin babin: Allah mai kirki ne, ba mai fushi ba. Kusantar sa yana kawo farin ciki na gaske, kamar yadda Ɗanʼuwa Lawrence ya gane."
+   }
+  ],
+  "word_count": 271
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "ha"
+  ],
+  "order": 4,
+  "title": "Littattafai Sun Yi Yawa",
+  "body_html": "<blockquote>“Ka ƙaunaci Ubangiji Allahnka da iyakar zuciyarka, da iyakar ranka, da iyakar tunaninka.” — daga Matiyu 22</blockquote> <p>Ɗanʼuwa Lawrence ya so ya san yadda zai zama kusa da Allah. Saboda haka ya karanta littattafai masu yawa a kan haka. Amma kowane littafi yana faɗin wani abu dabam. Ka yi wannan! Aʼa, ka yi wancan! Ka yi adduʼa haka! Aʼa, haka! Maimakon su taimake shi, dukan waɗannan raʼayoyi dabam-dabam sai suka rikitar da shi.</p> <p>Saboda haka ya yanke shawara ya bi hanya mai sauƙi. Ya ba da kansa duka ga Allah, ya kuma roƙi Allah ya kawar da zunubinsa. Saʼan nan ya fara rayuwa kamar mutum biyu ne kaɗai a dukan duniya: Allah da shi.</p> <p>Ya yi ƙoƙari ya riƙa tunanin Allah yadda zai iya, dukan yini. Wasu kwanaki yakan yi tunanin Allah a matsayin alƙali, sai ya ji nadama saboda kurakuran da ya yi. Wasu kwanaki kuma yakan yi tunanin Allah a matsayin Ubansa mai ƙauna, wanda yake zaune a cikin zuciyarsa.</p> <p>Ba abu mai sauƙi ba ne. Tunaninsa yakan yi ta yawo. Kuma shekaru da yawa yana damuwa cewa ba ya ƙaunar Allah yadda ya kamata, yana ta tuna kurakuran da ya yi. Sau da yawa yakan faɗi, ya sake tashi. Amma ya ci gaba da dogara ga Allah.</p> <p>Sai wata rana, farat ɗaya, wata zurfaffiyar salama mai shiru ta cika zuciyarsa, kuma ta zauna. Tun daga lokacin ya yi tafiya tare da Allah a sauƙaƙe, da dogara da kuma ƙauna.</p> <p>Ƙaunar Allah ba ta buƙatar zama abu mai wuyar ganewa. Ba sai ka san dokoki masu yawa na wayo ba. Kana iya farawa yau, ta wurin tunawa kawai cewa Allah yana tare da kai, da gaya masa cewa kana ƙaunarsa.</p> <p><em>Ya Allah ƙaunatacce, ina so in ƙaunace ka da dukan zuciyata. Ka taimake ni in tuna cewa kana tare da ni, yau da kowace rana. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Don me dukan littattafan suka rikitar da Ɗanʼuwa Lawrence?",
+    "answer": "Kowane littafi yana ba da wata hanya dabam ta kusantar Allah, kuma dukan waɗannan raʼayoyi dabam-dabam sun rikitar da shi maimakon su taimake shi."
+   },
+   {
+    "question": "Wane abu mai sauƙi ya yanke shawara ya yi maimakon haka?",
+    "answer": "Ya ba da kansa ga Allah ɗungum, ya kuma yi rayuwa kamar babu kowa a duniya sai Allah da shi, yana tunanin Allah sau da yawa yadda zai iya."
+   },
+   {
+    "question": "Yaushe za ka iya tunawa yau cewa Allah yana tare da kai?",
+    "answer": "Darasin babin: ƙaunar Allah ba dole ta zama abu mai wuyar ganewa ba. Za mu iya tuna kawai cewa yana tare da mu, mu gaya masa muna ƙaunarsa."
+   }
+  ],
+  "word_count": 308
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "ha"
+  ],
+  "order": 5,
+  "title": "Madafar da Ba Ya So",
+  "body_html": "<blockquote>“Duk abin da kuke yi, ku sa dukan ranku cikin aikin, kamar domin Ubangiji ne …” — daga Kolosiyawa 3</blockquote> <p>A gidan zuhudu, kowa yana da aikinsa. Kuma ka san wane aiki ne aka ba Ɗanʼuwa Lawrence, mai rashin iya kome? Suka mai da shi mai dafa abinci!</p> <p>Ɗanʼuwa Lawrence ba ya son aikin madafa. Ya ce aikin ya saɓa wa dukan abin da yake so a zuciyarsa. Ka yi tunanin babbar madafar: wuta mai zafi, manyan tukwane na ƙarfe masu nauyi, tururi koʼina, da ʼyanʼuwa masu yawa da suke jin yunwa suna jiran abincinsu.</p> <p>Amma Ɗanʼuwa Lawrence ya gano wani asiri. Kafin ya fara aiki, yakan yi tunanin abin da ya kamata a yi, da lokacin da za a yi shi, da yadda za a yi shi. Sai ya yi magana da Allah. Yakan ce kamar haka: “Ya Allahna, kana nan tare da ni. Yanzu dole in yi tunanin dukan waɗannan ayyuka. Ka taimake ni in zauna kusa da kai yayin da nake yin su. Ka taimake ni, ka kuma karɓi dukan aikina a matsayin kyauta gare ka.”</p> <p>Saʼan nan, yayin da yake dafa abinci, yakan ci gaba da magana da Allah a hankali a cikin zuciyarsa. Yakan roƙi Allah ya taimake shi ya yi aikinsa da kyau, kuma ya yi dukansa saboda ƙaunar Allah.</p> <p>Ga kuma abin mamaki. Aikin madafar da ba ya so ya zama masa da sauƙi! Ya yi aiki a can shekara goma sha biyar, kuma ya gano cewa yin sa domin Allah ya kawo babban bambanci.</p> <p>Akwai wani aiki da ba ka so, kamar gyara ɗakinka, ko aikin gida na makaranta, ko wanke kwanoni? Ka gwada yin sa domin Allah. Ka roƙe shi ya taimake ka, ka kuma yi shi a matsayin kyautar ƙauna gare shi.</p> <p><em>Ya Allah ƙaunatacce, saʼad da nake da aikin da ba na so, ka taimake ni in yi shi domin ka, in kuma tuna cewa kana nan kusa da ni. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Don me abin mamaki ne da Ɗanʼuwa Lawrence ya zama mai dafa abinci?",
+    "answer": "Ko kaɗan ba ya son aikin madafa. Aikin ya saɓa wa abin da yake so a zuciyarsa."
+   },
+   {
+    "question": "Mene ne asirinsa na yin aikin?",
+    "answer": "Ya roƙi Allah ya taimake shi, ya kuma yi kome saboda ƙaunar Allah, yana magana da Allah yayin da yake aiki. Sai aikin ya zama masa da sauƙi."
+   },
+   {
+    "question": "Wane aiki ne yake maka wuya? Ta yaya za ka iya yin sa domin Allah?",
+    "answer": "Darasin babin: kowane aiki, ko wanda ba mu so ne, yana iya zama kyautar ƙauna ga Allah idan muka roƙi taimakonsa, muka yi shi domin sa."
+   }
+  ],
+  "word_count": 322
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "ha"
+  ],
+  "order": 6,
+  "title": "Ɗan Ciyawa a Ƙasa",
+  "body_html": "<blockquote>“… saʼad da kuke ci, saʼad da kuke sha, ko mene ne kuke yi, ku yi kome saboda ɗaukakar Allah.” — daga 1 Korintiyawa 10</blockquote> <p>Waɗansu mutane suna tsammani manyan abubuwa masu muhimmanci ne kaɗai suke da daraja ga Allah, kamar yin waʼazi ga taron jamaʼa ko gina manyan coci-coci. Ɗanʼuwa Lawrence bai ɗauka haka ba.</p> <p>Ya ce yana farin ciki saʼad da zai iya ɗaukar ɗan ciyawa guda ɗaya daga ƙasa saboda ƙaunar Allah. Ɗan ciyawa guda ɗaya kawai! Kusan ba kome ba ne. Amma idan ya yi hakan domin yana ƙaunar Allah, ya zama kyauta ga Allah.</p> <p>Ɗanʼuwa Lawrence ya ce Allah ba ya duban girman aikin. Yana duban yawan ƙaunar da aka yi aikin da ita. Ƙaramin aiki da aka yi da ƙauna yana da daraja ƙwarai ga Allah.</p> <p>Saboda haka ya gaya wa mutane kada su gaji da yin ƙananan abubuwa saboda ƙaunar Allah. Ya ce zama kamar Allah ba yana nufin yin ayyuka dabam ba ne. Yana nufin yin ayyukan yau da kullum da muke yi dama, amma mu yi su domin Allah maimakon domin kanmu kawai.</p> <p>Wato ana iya juya miya a tukunya domin Allah. Ana iya share ƙasa domin Allah. Har ɗaukar ɗan ciyawa ma ana iya yin sa domin Allah.</p> <p>Ba sai ka jira har ka girma kafin ka yi wani abu domin Allah ba. Kana iya yin sa yau: saʼad da ka raba abin wasanka da wani, ko ka taimaka wajen shirya abinci, ko ka ɗauki abin da wani ya yar, ka yi shi domin sa.</p> <p><em>Ya Allah ƙaunatacce, ka taimake ni in yi ƙananan abubuwa yau domin ina ƙaunarka. Na gode maka da ko ƙananan abubuwa ma suna da daraja a gare ka. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Wane ƙaramin abu ne Ɗanʼuwa Lawrence yake farin cikin yi domin Allah?",
+    "answer": "Yana farin ciki ya ɗauki ɗan ciyawa guda ɗaya daga ƙasa saboda ƙaunar Allah."
+   },
+   {
+    "question": "Me Allah yake dubawa, in ji Ɗanʼuwa Lawrence?",
+    "answer": "Ba girman aikin ba, sai dai yawan ƙaunar da aka yi aikin da ita."
+   },
+   {
+    "question": "Wane ƙaramin abu ɗaya ne za ka iya yi wa Allah yau?",
+    "answer": "Darasin babin: ƙananan abubuwa na yau da kullum da aka yi saboda ƙaunar Allah suna da daraja a gare shi. Ba sai mun jira mu yi wani babban abu ba."
+   }
+  ],
+  "word_count": 284
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "ha"
+  ],
+  "order": 7,
+  "title": "Tukwane, Kaskoki da Adduʼa",
+  "body_html": "<blockquote>“Ku kasance masu farin ciki a kowane lokaci. Kada ku daina yin adduʼa. Kome ya faru, ku yi godiya …” — daga 1 Tasalonikawa 5</blockquote> <p>Kana iya tunanin yadda madafar gidan zuhudu take a lokacin cin abincin dare? Tukwane suna tafasa. Kaskoki suna ƙara. Cokula suna bugawa. Mutane da yawa suna ta gaggawa, kuma da dama daga cikinsu suna kiran abubuwa dabam-dabam gaba ɗaya.</p> <p>Yawancin mutane za su ruɗe a madafa irin wannan. Amma mutane sun lura da wani abu game da Ɗanʼuwa Lawrence. Ko a lokacin da aiki ya fi yawa, hayaniya kuma ta fi yawa, yakan kasance da natsuwa. Bai taɓa yin gaggawa ba, kuma bai taɓa yin ragwanci ba. Yakan yi kowane abu a lokacinsa, cikin salama da natsuwa.</p> <p>Ta yaya ya yi haka? Yana yin adduʼa a kowane lokaci, ba da kalmomi da ƙarfi ba, amma a cikin zuciyarsa. Ya ce lokacin da yake aiki bai bambanta da lokacin da yake adduʼa ba.</p> <p>A kalmominsa, a taƙaice: “A cikin hayaniya da ƙarar madafata, yayin da mutane da dama suke kiran abubuwa dabam-dabam a lokaci ɗaya, ina tare da Allah cikin salama kamar ina durƙushe ina adduʼa.”</p> <p>A wurin Ɗanʼuwa Lawrence, adduʼa ba don lokatai na musamman kaɗai ba ne. Yana iya zama kusa da Allah a koʼina, har ma hannayensa suna cikin ruwan wanke kwanoni.</p> <p>Kana iya magana da Allah a makaranta, a cikin mota, a filin wasa ko yayin da kake goge haƙoranka. Ba sai ka jira wuri mai shiru ba. Yana tare da kai a lokatai masu cunkoso da hayaniya ma.</p> <p><em>Ya Allah ƙaunatacce, na gode maka da zan iya magana da kai a koʼina. Ka taimake ni in zauna kusa da kai saʼad da abubuwa suka yi yawa, hayaniya kuma ta yi yawa. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Yaya madafar take a lokacin da aiki ya yi yawa?",
+    "answer": "Akwai hayaniya, tukwane da kaskoki suna ta ƙara, kuma mutane da dama suna kiran abubuwa dabam-dabam gaba ɗaya."
+   },
+   {
+    "question": "Ta yaya Ɗanʼuwa Lawrence ya kasance da natsuwa?",
+    "answer": "Yakan ci gaba da yin adduʼa a zuciyarsa yayin da yake aiki. Ya ce lokacin aikinsa bai bambanta da lokacin adduʼarsa ba."
+   },
+   {
+    "question": "Wane lokaci ne a yininka ya fi cunkoso da hayaniya? Za ka iya magana da Allah a lokacin?",
+    "answer": "Darasin babin: adduʼa ba don lokatai na shiru na musamman kaɗai ba ne. Za mu iya zama kusa da Allah a tsakiyar kwanaki masu cunkoso da hayaniya."
+   }
+  ],
+  "word_count": 291
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "ha"
+  ],
+  "order": 8,
+  "title": "Magana da Allah Kamar Aboki",
+  "body_html": "<blockquote>“Ku matsa kusa da Allah, shi ma zai matso kusa da ku.” — daga Yakubu 4</blockquote> <p>Ɗanʼuwa Lawrence yakan rubuta wasiƙu zuwa ga abokansa, kuma a cikinsu yakan gaya musu yadda za su yi magana da Allah. Ya ce ya fi sauƙi fiye da yadda mutane suke tsammani.</p> <p>“Ba sai ka yi ihu ba,” ya rubuta. “Allah yana kusa da mu fiye da yadda muke zato.” Ba sai kana cikin coci ba kafin ka yi magana da shi, ma. Ya ce kana iya mai da zuciyarka ƙaramin ɗakin adduʼa, ka shiga can ka yi magana da Allah a kowane lokaci.</p> <p>Adduʼoʼinsa sukan zama gajeru ƙwarai. Wani lokaci yakan ce kawai, “Ya Allahna, ga ni nan, naka ne ɗungum. Ya Ubangiji, ka sa zuciyata ta zama kamar taka.” Wani lokaci kuma yakan yi tunanin Allah da ƙauna kawai, ba tare da kalma ko ɗaya ba. Ya gaya wa wani abokinsa ya riƙa ɗaga zuciyarsa ga Allah har a lokacin cin abinci, ko saʼad da yake tare da waɗansu mutane. Ya ce ko ƙaramin tunanin Allah ma yana faranta masa rai.</p> <p>Ya kuma ba abokansa wani misali da za su tuna. Idan aboki ya zo ya ziyarce ka, ba za ka tashi ka tafi ka bar shi zaune shi kaɗai ba. Wannan rashin ladabi ne! To, Allah yana tare da mu kullum. Saboda haka kada ka bar shi shi kaɗai. Ka riƙa tunaninsa sau da yawa.</p> <p>Abin da zama a gaban Allah yake nufi ke nan: tunawa cewa yana nan, da yin magana da shi.</p> <p>Kana iya magana da Allah kamar yadda kake magana da aboki. Ka ce masa na gode. Ka gaya masa kana damuwa. Ka roƙi taimako. Adduʼarka tana iya zama gajeriya kamar jimla ɗaya, kuma yana son jin ta.</p> <p><em>Ya Allah ƙaunatacce, na gode maka da kake tare da ni kullum. Ka taimake ni kada in bar ka kai kaɗai, sai dai in yi magana da kai dukan yini. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ina ne Ɗanʼuwa Lawrence ya ce mutum zai iya zuwa ya yi magana da Allah?",
+    "answer": "Koʼina. Ya ce kana iya mai da zuciyarka ƙaramin ɗakin adduʼa ka yi magana da Allah a can, kuma ba sai ka yi ihu ba, domin Allah yana kusa ƙwarai."
+   },
+   {
+    "question": "Wane misali ya bayar game da aboki da ya kawo ziyara?",
+    "answer": "Rashin ladabi ne ka bar aboki shi kaɗai bayan ya zo ya ziyarce ka, saboda haka kada mu bar Allah shi kaɗai. Ya kamata mu riƙa tunaninsa sau da yawa."
+   },
+   {
+    "question": "Wace gajeriyar adduʼa ɗaya ce za ka iya yi wa Allah yau?",
+    "answer": "Darasin babin: magana da Allah tana iya zama mai sauƙi da gajarta, kamar magana da aboki wanda yake tare da mu kullum."
+   }
+  ],
+  "word_count": 321
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "ha"
+  ],
+  "order": 9,
+  "title": "Jirgin Ruwa Cike da Ganguna",
+  "body_html": "<blockquote>“… jefa masa kowace damuwa da kuke da ita, domin kuna da muhimmanci a gare shi.” — daga 1 Bitrus 5</blockquote> <p>Wata rana shugabannin gidan zuhudu suka ba Ɗanʼuwa Lawrence wani aiki da ba ya so ko kaɗan. Suka aike shi doguwar tafiya zuwa wani wuri da ake kira Burgundy, domin ya sayo ruwan inabin da ʼyanʼuwa za su buƙata.</p> <p>Ɗanʼuwa Lawrence bai ɗauka ya iya saye da sayarwa ba. Kuma akwai wata matsala kuma. Ƙafarsa tana da gurguntaka, saboda haka tafiya tana yi masa wuya. A cikin jirgin ruwa kuwa, kusan ba ya iya tafiya sam. Hanya ɗaya tak da yake iya zagayawa ita ce ya yi birgima a kan gangunan ruwan inabi!</p> <p>Kana iya hangen sa? Babban mutum mai ciwon ƙafa, yana ta birgima a kan ganga bayan ganga, gum, gum, gum.</p> <p>Amma Ɗanʼuwa Lawrence bai damu ba. Ya gaya wa Allah cewa aikin Allah ne yake yi. Ya dogara ga Allah ya kula da shi. Bayan haka kuma ya gane cewa aikin duka ya yi kyau ƙwarai.</p> <p>A shekarar da ta gabata, an aike shi irin wannan tafiya zuwa wani wuri dabam, da ake kira Auvergne. Ko shi kansa bai iya bayyana yadda abin ya yi nasara ba, amma a lokacin ma ya yi kyau.</p> <p>Wani lokaci dole mu yi abubuwan da suke kamar sun fi ƙarfinmu, kamar jarrabawa, ko sabuwar makaranta, ko wani abu mai ban tsoro. Kana iya yin abin da Ɗanʼuwa Lawrence ya yi: ka gaya wa Allah game da shi, ka kuma dogara gare shi ya taimake ka.</p> <p><em>Ya Allah ƙaunatacce, saʼad da dole in yi wani abu mai wuya, ka taimake ni in miƙa maka damuwoyina, in kuma dogara gare ka ka kula da ni. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Don me tafiya zuwa Burgundy ta yi wa Ɗanʼuwa Lawrence wuya?",
+    "answer": "Bai iya harkar kasuwanci ba, kuma shi gurgu ne, saboda haka a cikin jirgin ruwa yana iya motsawa ne kawai ta wurin birgima a kan ganguna na ruwan inabi."
+   },
+   {
+    "question": "Me ya yi maimakon ya damu?",
+    "answer": "Ya gaya wa Allah cewa aikin Allah ne yake yi, ya kuma danƙa masa shi, kuma aikin ya yi kyau ƙwarai."
+   },
+   {
+    "question": "Wane abu mai wuya ne za ka yi nan ba da daɗewa ba? Ta yaya za ka danƙa shi ga Allah?",
+    "answer": "Darasin babin: saʼad da aiki ya fi ƙarfinmu, za mu iya miƙa damuwoyinmu ga Allah, mu dogara gare shi ya taimake mu."
+   }
+  ],
+  "word_count": 284
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "ha"
+  ],
+  "order": 10,
+  "title": "Saʼad da Ya Yi Kuskure",
+  "body_html": "<blockquote>“Idan muka furta zunubanmu, shi mai aminci ne, mai adalci kuma: zai gafarta zunubanmu …” — daga 1 Yohanna 1</blockquote> <p>Ɗanʼuwa Lawrence yana ƙaunar Allah ƙwarai. Amma ba cikakke ba ne. Yakan yi kurakurai har yanzu. Wani lokaci yakan manta da Allah na dogon lokaci. Wani lokaci kuma yakan yi abubuwan da ya san ba daidai ba ne.</p> <p>To, me yakan yi saʼad da ya yi kuskure? Ba ya yin fushi ya ɓata fuska. Ba ya fid da zuciya. Kuma ba ya ba da hujjoji.</p> <p>Yakan gaya wa Allah kawai. Yakan ce kamar haka: “Ya Ubangiji, haka nake. Idan ka bar ni ni kaɗai, kullum haka zan yi. Dole kai ne za ka hana ni faɗuwa, ka gyara abin da na ɓata.” Saʼan nan sai ya daina damuwa a kai, ya koma ga ƙaunar Allah, kamar dā.</p> <p>Ɗanʼuwa Lawrence ya san cewa an gafarta zunubanmu saboda Yesu, wanda ya mutu dominmu, ba domin mu nagari ne isassu ba. Saboda haka ya dogara ga Yesu, kuma bai ɗauki kurakuransa yana yawo da su kamar jaka mai nauyi ba.</p> <p>Saʼad da kuma ya yi wani abu daidai, yakan gode wa Allah, domin ya san ƙarfin daga wurin Allah ya fito. Ya ce ta wurin tashi kowane lokaci bayan faɗuwa, kaɗan-kaɗan, ya koyi tunanin Allah a kowane lokaci.</p> <p>Kowa yakan yi kuskure, har manya ma, har ma mutanen da suke ƙaunar Allah ƙwarai. Saʼad da ka yi, kada ka ɓoye shi ko ka yi ta damuwa har kwanaki. Ka gaya wa Allah kana nadama, ka dogara ga Yesu ya gafarta maka, ka sake farawa.</p> <p><em>Ya Allah ƙaunatacce, ina nadama saboda abubuwan da ba daidai ba da na yi. Na gode maka da Yesu yana gafarta mini. Ka taimake ni in tashi in ci gaba tare da kai. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me Ɗanʼuwa Lawrence yakan yi saʼad da ya yi kuskure?",
+    "answer": "Yakan gaya wa Allah da gaskiya, ya roƙi Allah ya taimake shi, saʼan nan ya daina damuwa ya koma ga ƙaunar Allah."
+   },
+   {
+    "question": "Don me bai buƙaci ya ci gaba da damuwa game da zunubansa ba?",
+    "answer": "Domin ya dogara cewa an gafarta zunubansa ta wurin Yesu, ba domin shi nagari ne isasshe ba."
+   },
+   {
+    "question": "Me za ka iya yi a gaba saʼad da ka yi wani kuskure?",
+    "answer": "Darasin babin: saʼad da muka yi laifi, za mu iya gaya wa Allah, mu dogara ga Yesu ya gafarta mana, mu sake farawa ba tare da ɗaukar kurakuranmu a koʼina ba."
+   }
+  ],
+  "word_count": 295
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "ha"
+  ],
+  "order": 11,
+  "title": "Wasiƙu zuwa ga Abokai Masu Shan Wahala",
+  "body_html": "<blockquote>“Ko da hanyata ta gangara ta cikin kwari mai duhu baƙi ƙirin, ba zan ji tsoron wani mugun abu ba, domin kana nan tare da ni …” — daga Zabura 23</blockquote> <p>Saʼad da Ɗanʼuwa Lawrence ya ƙara tsufa, mutane da yawa sun riƙa rubuta masa wasiƙu, shi kuma yakan mayar da amsa. Waɗansu daga cikin abokansa suna cikin wahala ƙwarai.</p> <p>Wani aboki ya gaya masa labarin wani matashin soja da yake cikin haɗari. Ɗanʼuwa Lawrence ya rubuta masa cewa sojan ba ya buƙatar dogayen adduʼoʼi. Ko da yana tafiya, takobi a hannunsa, yana iya ɗaga zuciyarsa ga Allah na ɗan lokaci. Ya ce ɗan tunawa da Allah kaɗan ya isa, kuma waɗannan gajerun adduʼoʼi za su sa sojan ya ƙara ƙarfin zuciya, ba su raunana shi ba.</p> <p>Wani aboki kuma yana rashin lafiya mai tsanani, na dogon lokaci, kuma magani bai yi aiki ba. Ɗanʼuwa Lawrence ya ji tausayin wannan aboki. Ya gaya masa cewa sau da yawa Allah yana ma kusa da mu saʼad da muke rashin lafiya fiye da saʼad da muke da lafiya. Ya gaya masa ya ci gaba da magana da Allah, ya dogara gare shi, ya kuma miƙa masa zafin.</p> <p>Ɗanʼuwa Lawrence ya kuma rubuta wani abu na ƙarfin zuciya. Ya ce ba yana yin adduʼa kawai ne zafin ya tsaya ba, amma Allah ya ba abokinsa ƙarfi da haƙuri ya jure shi. Ya san cewa Allah Ubanmu ne mai ƙauna, kuma ana iya dogara gare shi ko saʼad da abubuwa suke yin zafi.</p> <p>Abokansa suna baƙin ciki, suna kuma shan zafi, amma wasiƙunsa sun nuna musu Allah wanda yake nan tare da su.</p> <p>Saʼad da kake rashin lafiya, ko baƙin ciki, ko tsoro, Allah bai tafi ba. Yana kusa. Kana iya yin gajeriyar adduʼa, ko da “Ka taimake ni, ya Allah” kawai, ka kuma dogara gare shi cewa yana tare da kai.</p> <p><em>Ya Allah ƙaunatacce, saʼad da nake rashin lafiya ko tsoro, na gode maka da kake kusa da ni. Ka ba ni ƙarfi, ka kuma taimake ni in dogara gare ka. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me Ɗanʼuwa Lawrence ya ce soja zai iya yi, ko da yana tafiya da takobinsa?",
+    "answer": "Yana iya ɗaga zuciyarsa ga Allah na ɗan lokaci. Gajerun adduʼoʼi irin waɗannan suna faranta wa Allah rai, kuma suna sa soja ya ƙara ƙarfin zuciya."
+   },
+   {
+    "question": "Me ya gaya wa abokinsa da yake rashin lafiya mai tsanani?",
+    "answer": "Cewa sau da yawa Allah yana kusa da mu a lokacin ciwo fiye da lokacin lafiya, kuma ya ci gaba da magana da Allah, ya dogara gare shi, ya kuma roƙi ƙarfin jure zafin."
+   },
+   {
+    "question": "Ka taɓa yin rashin lafiya, ko baƙin ciki, ko tsoro? Me za ka iya ce wa Allah a lokacin?",
+    "answer": "Darasin babin: Allah yana zama kusa a lokatai masu wuya. Ko gajeriyar adduʼa ƙwarai, kamar “Ka taimake ni, ya Allah,” yana jin ta."
+   }
+  ],
+  "word_count": 339
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "ha"
+  ],
+  "order": 12,
+  "title": "Komawa Gida ga Allah",
+  "body_html": "<blockquote>“… domin zan je in shirya muku wuri.” — daga Yohanna 14</blockquote> <p>Ɗanʼuwa Lawrence ya girma ya zama tsoho. A ɗaya daga cikin wasiƙunsa ya rubuta, “Na kusa shekara tamanin.” A lokacin ya riga ya yi tafiya tare da Allah fiye da shekaru arbaʼin, tun daga wannan ranar sanyi da ya ga itacen nan marar ganye.</p> <p>A tsufansa yakan yi rashin lafiya mai tsanani sau da yawa. Amma bai roƙi Allah ya kawar da zafin ba. Maimakon haka ya roƙi ƙarfin jure shi da ƙarfin zuciya da ƙauna. Ya ce kullum yana farin ciki, domin Allah yana tare da shi.</p> <p>A wasiƙunsa na ƙarshe-ƙarshe, ya rubuta cewa yana sa zuciya ya ga Allah nan ba da daɗewa ba. Kwana biyu kacal bayan ɗaya daga cikin waɗannan wasiƙu, ya kwanta da rashin lafiya, kuma kafin mako ya ƙare, ya rasu, ya koma gida ya kasance tare da Allah wanda yake ƙauna.</p> <p>Amma an adana wasiƙunsa da kalmominsa, domin mu karanta su. Kuma a cikinsu ya ci gaba da bayar da gayyata iri ɗaya. Ku riƙa tunanin Allah sau da yawa. Ku yi magana da shi. Ku dogara gare shi. “Bari mu fara,” ya rubuta. Saʼad da wani ya gaya masa cewa kullum abu ɗaya yake faɗa, ya yarda! Ita ce hanya mafi kyau da sauƙi da ya sani, saboda haka ya gaya wa kowa.</p> <p>Saurayin nan ɗan hidima mai rashin iya kome ya koyi yin kowace rana tare da Allah, kuma ya so kowa ya san yadda ake yi.</p> <p>Gayyatar Ɗanʼuwa Lawrence taka ce kai ma. Ba sai ka zama babba ba, ko mai wayo, ko mai hankali sosai. Kana iya farawa yau: ka tuna cewa Allah yana tare da kai, ka kuma yi magana da shi dukan yini.</p> <p><em>Ya Allah ƙaunatacce, na gode maka da kake tare da ni kullum. Ka taimake ni in fara yau in riƙa magana da kai, in kuma dogara gare ka, dukan kwanakin raina. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Shekarun Ɗanʼuwa Lawrence nawa ne kusa da ƙarshen rayuwarsa, kuma me yake sa zuciya?",
+    "answer": "Ya rubuta cewa ya kusa shekara tamanin, kuma a wasiƙunsa na ƙarshe ya ce yana sa zuciya ya ga Allah nan ba da daɗewa ba."
+   },
+   {
+    "question": "Wane gayyata ne Ɗanʼuwa Lawrence ya ci gaba da bayarwa a cikin wasiƙunsa?",
+    "answer": "Mu riƙa tunanin Allah sau da yawa, mu yi magana da shi, mu kuma dogara gare shi. “Bari mu fara,” ya rubuta, kuma ya ce wannan ita ce hanya mafi kyau da sauƙi da ya sani."
+   },
+   {
+    "question": "Ta yaya za ka fara koyon zama tare da Allah a wannan mako?",
+    "answer": "Darasin babin: gayyatar Ɗanʼuwa Lawrence ta yara ma ce. Kowa yana iya farawa yau ta wurin tunawa cewa Allah yana kusa, da yin magana da shi."
+   }
+  ],
+  "word_count": 320
+ }
+}
+]

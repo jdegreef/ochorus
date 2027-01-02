@@ -1,0 +1,377 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "charles-h-spurgeon"
+  ],
+  "slug": "talks-to-the-farmer-children",
+  "language": "ha",
+  "title": "Hira da Manomi (Na Yara)",
+  "subtitle": "",
+  "description": "Charles Spurgeon ya ga gaskiyar Allah a ɓoye a cikin gona irin ta kowace rana — gonar da ciyayi suka cika, irin da mai shuka yake watsawa, ɗan ƙaramin tsiron farko na bazara, tumaki a lokacin sausaya, da rumbu a lokacin girbi. Wannan bugu na yara yana sake ba da labaran gonarsa cikin gajerun babi masu sauƙi, waɗanda aka shirya domin a karanta da babbar murya: aya ɗaya, ɗan labari daga gona, abu ɗaya da yake nufi gare ka, da gajeriyar adduʼa a ƙarshe.",
+  "qa": [
+   {
+    "question": "Me littafin Hira da Manomi (Na Yara) yake magana a kai?",
+    "answer": "Bugu ne na yara na littafin Charles Spurgeon mai suna Hira da Manomi. Kowane gajeren babi yana ɗaukar hoto ɗaya daga rayuwar gona — katangar da ta rushe, mai shuka yana shuka iri, tsiron farko na bazara, tumakin da ake yi musu sausaya, girbi — yana kuma nuna a hankali abin da yake koya mana game da Allah, cikin kalmomi masu sauƙi domin ƙananan masu karatu."
+   },
+   {
+    "question": "Wane ne Charles Spurgeon?",
+    "answer": "Shahararren mai waʼazi ne wanda ya zauna a London tun da daɗewa. Yana son ya bayyana manyan gaskiya game da Allah ta amfani da abubuwan yau da kullum kamar gonaki, yanayi da girbi. Shi ya sa labaransa na gona suke da kyau ƙwarai ga yara, domin suna iya ganin abin da ake faɗa a idanunsu."
+   },
+   {
+    "question": "Yaya aka tsara kowane babi?",
+    "answer": "Kowane babi gajere ne, kuma an shirya shi domin a karanta shi da babbar murya. Yana farawa da aya daga Littafi Mai Tsarki, sai ya ba da ɗan labari daga gona, ya nuna abu ɗaya mai sauƙi da labarin yake nufi gare ka, saʼan nan ya ƙare da gajeriyar adduʼa da yaro zai iya yi tare da babba."
+   },
+   {
+    "question": "Su wane ne aka rubuta wannan littafi domin su?",
+    "answer": "An rubuta shi domin yara — babba ya karanta musu da babbar murya, ko kuma babban yaro ya karanta shi da kansa. Akwai kuma cikakken littafin Spurgeon, Hira da Manomi, wanda ba a rage kome a cikinsa ba, domin manyan masu karatu, tare da wani bugu da aka shirya musamman domin matasa."
+   },
+   {
+    "question": "Me ya sa littafin yake amfani da labaran gona don koyarwa game da Allah?",
+    "answer": "Domin Yesu ma ya yi haka — labarinsa na manomin da ya watsa iri yana cikin sanannun labarai na Littafi Mai Tsarki. Hoton da za ka iya gani, kamar iri ko tunkiya ko girbi, yana taimaka wa yaro ya tuna gaskiya fiye da dogon bayani, kuma yana sa darasin ya zauna a zuciyarsa."
+   },
+   {
+    "question": "Waɗanne labarai ne suke cikin littafin?",
+    "answer": "Yana bin shekarar noma. Akwai gonar da ciyayi suka cika wadda malalaci ya bari haka, manomi yana shuka irinsa, jaura tana narkewa har bazara ta zo, tsiron farko yana turo kansa daga ƙasa, tumaki a lokacin sausaya, Rut matalauciya tana yin kala, da girbin da aka kai lafiya cikin rumbu. Kowane ɗan labari yana koyar da abu ɗaya mai sauƙi game da Allah."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. An Ochorus retelling for young readers of Charles H. Spurgeon’s Talks to the Farmer, which is in the public domain. The telling is our own, free to read and share.",
+  "cover_url": "/covers/art/talks-to-the-farmer-children.jpg",
+  "pdf_url": "",
+  "cover_color": "",
+  "sort_order": 21,
+  "is_published": true,
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "ha"
+  ],
+  "order": 1,
+  "title": "Gonar Malalaci",
+  "summary": "Sarki Sulemanu mai hikima ya bi ta gefen gonar wani malalaci wadda ciyayi da ƙaya suka cika, ko da yake mai gonar bai taɓa shuka ko ciyawa ɗaya ba. Darasin Spurgeon, wanda aka sake ba da shi domin yara, shi ne cewa zukatanmu kamar wannan gona suke, kuma babin yana ƙarfafa su su shuka iri mai kyau yau — kalma mai alheri ko ʼyar adduʼa — maimakon su jira.",
+  "body_html": "<blockquote>“Na bi ta gefen gonar wani malalaci … sai na ga ƙaya ta tsiro koʼina, ciyayi sun rufe ƙasar.” — daga Karin Magana 24</blockquote> <p>Wata rana Sarki Sulemanu mai hikima ya fita yawo, sai ya tsaya yana kallon wata ƙaramar gona. Kai — wace irin rikici ce! Ciyayi masu ƙaya sun tsiro koʼina. Da ƙyar ake iya ganin ƙasa.</p> <p>To, mutumin da yake da gonar nan ba mugu ba ne. Bai taɓa shuka ko ciyawa ɗaya ba. To, yaya aka yi ta cika da su haka?</p> <p>Ga amsar, kuma tana da ɗan ban mamaki. Bai yi kome ba ko kaɗan! Malalaci ne. Bai taɓa cire ciyayi ba, bai kuma taɓa shuka iri mai kyau ba. Ka san me? Gona ba ta taɓa zama fanko. Idan ba ka shuka tsire-tsire masu kyau a cikinta ba, ciyayi za su tsiro da kansu. Ba sai wani ya shuka ciyayi ba — kawai suna zuwa.</p> <p>Zuciyarka tana ɗan kama da wannan gona. Abubuwa masu kyau da kake yi — yin adduʼarka, nuna alheri, faɗin gaskiya, yin biyayya — suna kama da tsire-tsire masu kyau da suke girma. Amma idan ka daina yin abubuwa masu kyau, ka zauna kawai ba ka yin kome, wasu abubuwa za su tsiro maimakon haka, da kansu. Fushi. Kalmomi marasa alheri. Mantawa da Allah.</p> <p>Don haka kada ka jira! Kada ka ce, “Gobe zan zama nagari.” Kullum malalacin yana cewa “gobe,” har dukan gonarsa ta zama ciyayi. Ka shuka iri mai kyau yau — kalma mai alheri, ʼyar adduʼa — ka bar shi ya yi girma.</p> <p><em>Ya Allah ƙaunatacce, ka taimake ni kada in zama malalaci. Ka taimake ni in shuka abubuwa masu kyau a zuciyata yau, kada in jira sai gobe. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me Sarki Sulemanu ya gani saʼad da ya bi ta gefen gonar malalacin?",
+    "answer": "Gona mai rikici, cike da ciyayi masu ƙaya, sun yi kauri har ba a iya ganin ƙasa."
+   },
+   {
+    "question": "Malalacin bai taɓa shuka ciyawa ko ɗaya ba. To, me ya sa gonarsa ta cika da su?",
+    "answer": "Domin bai yi kome ba ko kaɗan. Bai taɓa cire ciyayi ba, bai kuma shuka iri mai kyau ba, kuma gona ba ta taɓa zama fanko — ciyayi suna tsirowa da kansu."
+   },
+   {
+    "question": "Wane iri mai kyau ɗaya za ka iya shukawa a zuciyarka yau, maimakon ka jira sai gobe?",
+    "answer": "Abin da babin yake nufi: kada ka ce, “Gobe zan zama nagari.” Ka shuka iri mai kyau yau — kalma mai alheri ko ʼyar adduʼa — ka bar shi ya yi girma."
+   }
+  ],
+  "word_count": 283
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "ha"
+  ],
+  "order": 2,
+  "title": "Katangar da Ta Rushe",
+  "body_html": "<blockquote>“Na bi ta gefen gonar wani malalaci … ciyayi sun rufe ƙasar, katangarta ta duwatsu kuma ta zama kufai.” — daga Karin Magana 24</blockquote> <p>Wata rana, Sarki Sulemanu mai hikima ya fita yawo. Ya tsaya a gefen wata ƙaramar gona, ya daɗe yana kallonta.</p> <p>Rikici ne kawai! Ciyayi da ƙaya sun tsiro koʼina. Katangar duwatsu da take kewaye da gonar kuma ta rushe, tana da manyan giɓi.</p> <p>To, mutumin da yake da gonar nan ba mugu ba ne. Bai taɓa <em>rushe</em> katangar ba. Abin ban dariya ke nan. Malalaci ne kawai. Saʼad da dutse ya faɗi, yakan ce, “Gobe zan gyara ta.” Amma da gobe ta zo, sai ya sāke cewa, “Gobe zan gyara ta.” Saboda haka katangar ta kasance a rushe.</p> <p>Ka san abin da yake faruwa da gona saʼad da katangarta ta rushe? Kome yakan shiga! Tumaki da awaki suna shiga ta giɓin, su cinye dukan tsire-tsire masu kyau. Iska tana kawo ciyayi su mamaye gonar. Saʼad da ruwan sama ya sauko da ƙarfi kuma, babu katangar da za ta riƙe ƙasa mai kyau, sai ruwa ya kwashe ta.</p> <p>Wannan malalaci matalauci ya rasa dukan gonarsa — ba don ya yi wani mugun abu ba, sai dai don <em>bai yi kome ba ko kaɗan.</em></p> <p>Zuciyarka ma tana da katanga. An gina ta da abubuwa masu kyau da suke kiyaye ka: yin adduʼarka, sauraron mutanen da suke koya maka game da Allah, da kuma ƙarfin hali ka ce “aʼa” saʼad da wani abu ba daidai ba ne.</p> <p>Idan muka zama malalata muka bar waɗannan abubuwa masu kyau, katangar za ta sami giɓi. Saʼan nan kowane irin mugun abu zai iya shigowa.</p> <p>Don haka ka riƙe katangarka da ƙarfi! Idan kuma wani dutse ya faɗi, ba sai ka gyara kome yau ba. Kawai ka ɗauki dutse ɗaya ka mai da shi wurinsa.</p> <p><em>Ya Allah ƙaunatacce, ka taimake ni in kiyaye katanga mai kyau da take kewaye da zuciyata. Saʼad da dutse ya faɗi, ka taimake ni in mai da shi nan take. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me ya sami katangar da take kewaye da gonar malalacin?",
+    "answer": "Ta rushe, tana da manyan giɓi, domin duk lokacin da dutse ya faɗi, yakan ce, “Gobe zan gyara ta.”"
+   },
+   {
+    "question": "Me ya faru da gonar bayan katangar ta rushe?",
+    "answer": "Tumaki da awaki suka shiga suka cinye tsire-tsire masu kyau, iska ta kawo ciyayi, ruwan sama mai ƙarfi kuma ya kwashe ƙasa mai kyau."
+   },
+   {
+    "question": "Me yake taimaka wa “katangar” da take kewaye da zuciyarka ta kasance da ƙarfi?",
+    "answer": "Babin ya ambaci yin adduʼarka, sauraron mutanen da suke koya maka game da Allah, da kuma ƙarfin hali ka ce “aʼa” ga abin da ba daidai ba. Idan dutse ya faɗi, kawai ka mai da ɗaya."
+   }
+  ],
+  "word_count": 333
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "ha"
+  ],
+  "order": 3,
+  "title": "Jaura da Narkewarta",
+  "body_html": "<blockquote>“Yana aiko da dusar ƙanƙara … Yakan aika da maganarsa, ƙanƙarar kuwa ta narke.” — daga Zabura 147</blockquote> <p>Ka taɓa ganin duniya a safiyar lokacin sanyi mai jaura? Kome ya yi tauri, ya yi fari, ya daskare. Kududdufai sun zama ƙanƙara. Ƙasa ta yi tauri kamar dutse.</p> <p>Saʼan nan, bayan ɗan lokaci, iska mai ɗumi ta busa. Rana ta fito. Cikin ʼyan saʼoʼi kaɗan kuma, dukan ƙanƙara da jaura suka narke suka zama ruwa, kamar ba su taɓa kasancewa a wurin ba!</p> <p>Wane ne yake yin haka? Littafi Mai Tsarki ya ce Allah ne. Shi ne yake aiko da jaura, shi ne kuma yake aiko da iska mai ɗumi wadda take narkar da ita. Dukansu biyu daga wurinsa suke zuwa.</p> <p>Wani abu makamancin haka zai iya faruwa a cikinmu ma. Wani lokaci mukan yi wani abin da ba daidai ba, saʼan nan mu ji shi a ranmu. Zuciyarmu takan yi sanyi, ta yi baƙin ciki, ta cika da nadama. Wannan baƙin ciki da nadama suna ɗan kama da jaura.</p> <p>Amma labarin bai ƙare a nan ba! Saʼad da muka gaya wa Allah muna jin nadama, yakan aiko da ƙaunarsa kamar iska mai ɗumi ta bazara. Takan narkar da baƙin ciki mai sanyi, ya kuma gafarta mana, zuciyarmu kuma ta sāke yin farin ciki da ɗumi.</p> <p>Allah ne kaɗai zai iya narkar da zuciya haka. Ba za mu iya yin haka da kanmu ba. Don haka idan ka taɓa jin sanyi da nadama a ciki saboda wani abin da ka yi, kada ka zauna a daskare. Ka gaya wa Allah. Yana son ya aiko da iska mai ɗumi.</p> <p><em>Ya Allah ƙaunatacce, saʼad da zuciyata ta yi sanyi ta cika da nadama, ina roƙonka ka aiko da ƙaunarka mai ɗumi ta narkar da ita, ka kuma gafarta mini. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me yake faruwa da jaura saʼad da iska mai ɗumi ta busa, rana kuma ta fito?",
+    "answer": "Cikin ʼyan saʼoʼi kaɗan dukan ƙanƙara da jaura sukan narke su zama ruwa, kamar ba su taɓa kasancewa a wurin ba."
+   },
+   {
+    "question": "Wane ne yake aiko da jaura da kuma iska mai ɗumi wadda take narkar da ita?",
+    "answer": "Allah ne. Babin ya ce dukansu biyu daga wurinsa suke zuwa."
+   },
+   {
+    "question": "Saʼad da ka ji sanyi da baƙin ciki a ciki saboda wani abin da ka yi, me za ka iya yi?",
+    "answer": "Abin da babin yake nufi: kada ka zauna a daskare — ka gaya wa Allah kana jin nadama. Yana son ya aiko da ƙaunarsa mai ɗumi ta narkar da baƙin cikin, ya kuma gafarta maka."
+   }
+  ],
+  "word_count": 297
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "ha"
+  ],
+  "order": 4,
+  "title": "Ƙwayar da Take Girma",
+  "body_html": "<blockquote>“Idan ƙwayar alkama ba ta faɗa ƙasa ta mutu ba, za ta zauna ƙwaya guda kawai; amma idan ta mutu, tana yin ʼyaʼya da yawa.” — daga Yohanna 12</blockquote> <p>Ka yi tunanin kana riƙe da ɗan ƙaramin iri ɗaya a hannunka. Ɗaya kawai.</p> <p>To, idan ka ajiye shi lafiya a cikin tulu a kan shiryayye, don kada wani abu ya taɓa samunsa fa? Bayan shekara guda, iri nawa za ka samu? Har yanzu ɗaya kawai! Zai kasance ɗan ƙaramin iri ɗaya shi kaɗai har abada.</p> <p>Amma idan maimakon haka ka shuka shi a ƙasa fa? Wani abin alʼajabi yakan faru a ƙarƙashin ƙasa. Ɗan ƙaramin irin yakan tsage ya sāke kamanni — sai wani dogon tsiro ya fito, da sababbin iri masu yawan gaske a jikinsa! Iri ɗaya ya zama masu yawa, domin an shuka shi.</p> <p>Yesu ya ce shi kamar wannan iri yake. Ya yarda ya ba da ransa, kamar irin da yake shiga ƙasa — kuma saboda ya yi haka, mutane masu yawan gaske yanzu za su iya samun sabuwar rai tare da Allah. Bai ajiye ransa lafiya domin kansa kaɗai ba. Ya ba da shi, sai ya zama babban girbi na mutanen da suke ƙaunarsa.</p> <p>Yesu kuma ya ce mu ma za mu iya zama haka. Idan ka riƙe kome domin kanka kaɗai — kullum kana so ka zama na farko, ba ka taɓa raba wa wasu ba — za ka kasance ƙarami, kamar iri ɗaya a cikin tulu. Amma idan kana bayarwa, kana rabawa, kana kuma tunanin wasu, rayuwarka za ta yi girma ta zama wani abu babba mai kyau.</p> <p>Bayarwa ba hasara ba ce. Bayarwa ita ce hanyar da abubuwa masu kyau suke girma.</p> <p><em>Ya Allah ƙaunatacce, na gode maka saboda Yesu, wanda ya ba da ransa domina. Ka taimake ni in riƙa bayarwa da rabawa, domin abubuwa masu kyau su yi girma. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Idan ka ajiye iri ɗaya lafiya a cikin tulu, iri nawa za ka samu bayan shekara guda?",
+    "answer": "Har yanzu ɗaya kawai. Zai kasance ɗan ƙaramin iri ɗaya shi kaɗai har abada."
+   },
+   {
+    "question": "Me ya sa irin da aka shuka a ƙasa ya zama iri masu yawa?",
+    "answer": "Domin an shuka shi. Ya tsage ya sāke kamanni, sai wani dogon tsiro ya fito da sababbin iri masu yawa a jikinsa."
+   },
+   {
+    "question": "Wace hanya ɗaya za ka iya bayarwa ko ka raba da wasu a wannan mako?",
+    "answer": "Abin da babin yake nufi: riƙe kome domin kanka yakan sa ka zama ƙarami kamar iri a cikin tulu, amma bayarwa da rabawa suna taimaka wa abubuwa masu kyau su yi girma. “Bayarwa ba hasara ba ce.”"
+   }
+  ],
+  "word_count": 309
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "ha"
+  ],
+  "order": 5,
+  "title": "Mai Shuka",
+  "body_html": "<blockquote>“Wani manomi ya fita domin ya watsa irinsa.” — daga Luka 8</blockquote> <p>Akwai wani manomi da ya fita domin ya shuka iri. Ya sa hannu a cikin jakarsa, ya ɗebo ɗimbin iri, ya watsa su a gonarsa. Bari mu bi irin mu ga inda suka faɗi!</p> <p>Waɗansu iri suka faɗi a kan <strong>hanya mai tauri</strong>, inda kowa yake tafiya. Hanyar ta yi tauri ƙwarai har irin ba su iya shiga ƙasa ba. Sai tsuntsaye suka sauko — tsat, tsat — suka cinye su duka.</p> <p>Waɗansu iri suka faɗi a <strong>ƙasa mai duwatsu</strong>, inda ƙasar ba ta da zurfi. Waɗannan iri suka tsiro da sauri! Amma saiwoyinsu ba su iya zuwa can ƙasa ba. Saboda haka saʼad da rana mai zafi ta fito, ƙananan tsire-tsiren suka bushe suka mutu.</p> <p>Waɗansu iri suka faɗi inda <strong>ƙaya da ciyayi</strong> suke girma. Irin suka fara girma — amma ciyayin suka fi su saurin girma da tsayi, suka shaƙe su, har ƙananan tsire-tsiren suka rasa wuri suka rasa hasken rana.</p> <p>Amma waɗansu iri suka faɗi a <strong>ƙasa mai kyau, mai laushi.</strong> Waɗannan iri suka yi saiwa har can ƙasa, suka yi tsayi sama, suka ba da sabon hatsi mai yawan gaske. Kai, wane irin girbi!</p> <p>Yesu ne ya ba da wannan labari, saʼan nan ya gaya mana abin da yake nufi. Irin shi ne maganar Allah. Irin ƙasa dabam-dabam kuma suna kama da irin zukata dabam-dabam.</p> <p>Zuciyarka tana kama da hanya mai tauri, wadda take da yawan shagali har ba ta saurara? Ko kamar ƙasa mai duwatsu, wadda take murna na ɗan lokaci saʼan nan ta manta? Ko kamar ƙasa mai ciyayi, wadda ta cika da wasu abubuwa? Ko kuwa kamar ƙasa mai kyau ce, a shirye ta saurara ta yi girma?</p> <p>Ga asiri mai daɗi: ko ƙasa mai tauri ma za a iya tona ta a mai da ita mai laushi da kyau. Idan ka roƙe shi, Allah zai shirya zuciyarka, domin maganarsa ta yi girma ta yi ƙarfi a cikinka.</p> <p><em>Ya Allah ƙaunatacce, ina roƙonka ka mai da zuciyata kamar ƙasa mai kyau, a shirye ta saurare ka ta yi girma. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me ya faru da irin da ya faɗi a kan hanya mai tauri?",
+    "answer": "Hanyar ta yi tauri ƙwarai har irin ba su iya shiga ƙasa ba, saboda haka tsuntsaye suka sauko suka cinye su duka."
+   },
+   {
+    "question": "Me ya faru da irin da ya faɗi a ƙasa mai kyau, mai laushi?",
+    "answer": "Suka yi saiwa har can ƙasa, suka yi tsayi sama, suka ba da sabon hatsi mai yawan gaske — babban girbi."
+   },
+   {
+    "question": "Wane irin ƙasa kake so zuciyarka ta zama, kuma yaya za ta shirya?",
+    "answer": "Abin da babin yake nufi: irin shi ne maganar Allah, kuma ko ƙasa mai tauri ma za a iya mai da ita mai laushi. Idan muka roƙe shi, Allah zai shirya zukatanmu domin maganarsa ta yi girma."
+   }
+  ],
+  "word_count": 351
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "ha"
+  ],
+  "order": 6,
+  "title": "Bazara a cikin Zuciya",
+  "body_html": "<blockquote>“Kana ziyartar ƙasa kana jiƙa ta da ruwan sama … kana kuma sa wa duk abin da yake tsirowa daga gare ta albarka.” — daga Zabura 65</blockquote> <p>Lokacin sanyi yana da sanyi, ƙasa kuma takan zama launin ruwan ƙasa, fayau, babu kome a kanta. Kamar ba abin da yake faruwa ko kaɗan.</p> <p>Amma saʼan nan bazara takan zo. Wata rana kuma, idan ka duba da kyau sosai, za ka gan shi — ɗan ƙaramin tsiro kore, yana turo kansa ta cikin ƙasa mai sanyi da tauri. Ƙarami ne ƙwarai. Da ƙyar za ka taka shi ba tare da ka lura ba. Amma yana da rai! Wannan ɗan ƙaramin tsiro kore kuma shi ne farkon dukan gonar alkama.</p> <p>Saʼad da ka fara ƙaunar Allah, ƙaunar takan iya zama ƙarama haka. Watakila kana yin ʼyar adduʼa. Watakila kana so ka zama nagari. Watakila ka gaskata da Yesu kaɗan kawai. Za ka iya ji kamar ta yi ƙanƙanta har ba ta da muhimmanci.</p> <p>Amma tana da muhimmanci ƙwarai! Allah yana ganin wannan ɗan ƙaramin tsiro kore a cikin zuciyarka, kuma yana faranta masa rai sosai. Manomi ba ya tattake ɗan ƙaramin tsiro don bai riga ya zama babban shuka ba — yakan kula da shi, ya shayar da shi ruwa, ya taimake shi ya yi girma. Haka ne daidai Allah yake yi da kai.</p> <p>Don haka kada ka taɓa tunanin cewa ƙaunarka ga Allah ƙarama ce har ba ta da wani amfani. Alkama mafi girma da tsayi a dukan gonar ta fara ne a matsayin ɗan ƙaramin tsiro kore ɗaya. Ka ci gaba da juyawa zuwa ga Allah, kamar ɗan ƙaramin shuka da yake juyawa zuwa ga rana, shi kuma zai taimake ka ka yi girma.</p> <p><em>Ya Allah ƙaunatacce, na gode maka da cewa ko ƙaunata mafi ƙanƙanta gare ka tana da muhimmanci. Ina roƙonka ka taimake ta ta yi girma ta ƙara ƙarfi. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Wane ɗan ƙaramin abu ne za ka iya gani a gona saʼad da bazara ta zo?",
+    "answer": "Ɗan ƙaramin tsiro kore yana turo kansa ta cikin ƙasa mai sanyi da tauri — farkon dukan gonar alkama."
+   },
+   {
+    "question": "Me manomi nagari yake yi da ɗan ƙaramin tsiro wanda bai riga ya zama babban shuka ba?",
+    "answer": "Ba ya tattake shi. Yakan kula da shi, ya shayar da shi ruwa, ya taimake shi ya yi girma."
+   },
+   {
+    "question": "Ka taɓa jin cewa ƙaunarka ga Allah ƙarama ce har ba ta da wani amfani?",
+    "answer": "Abin da babin yake nufi: ko ʼyar adduʼa ko ʼyar ƙaramar bangaskiya ma tana da muhimmanci, kuma tana faranta wa Allah rai. Alkama mafi tsayi ta fara ne a matsayin ɗan ƙaramin tsiro ɗaya, kuma Allah yana taimaka masa ya yi girma."
+   }
+  ],
+  "word_count": 312
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "ha"
+  ],
+  "order": 7,
+  "title": "Tunkiya a Gaban Masu Sausaya",
+  "body_html": "<blockquote>“Kamar tunkiyar da ba ta ƙara a gaban masu yi mata sausaya, bai buɗe bakinsa ba.” — daga Ishaya 53</blockquote> <p>Ka taɓa ganin tunkiya da rigarta mai kauri ta ulu? Sau ɗaya a shekara, manomi yakan yi wa kowace tunkiya aski. Ana kiran wannan sausaya. Yakan yanke dukan nauyayyen ulun, domin tunkiyar ta ji sanyi da jin daɗi a lokacin zafi.</p> <p>To, tunkiya mai hikima takan yi wani abu mai wayo saʼad da ake yi mata sausaya. Takan kwanta <em>shiru</em> sosai. Kuma saboda ta yi shiru, almakashi mai kaifi ba ya taɓa yi mata rauni ko kaɗan. Amma idan tunkiya ta yi harbi, ta yi kaɗe-kaɗe, ta yi faɗa — wayyo! — a lokacin ne za a iya yanke ta. Kaɗe-kaɗen ne suke yin rauni, ba almakashin ba.</p> <p>Littafi Mai Tsarki ya ce wani lokaci Allah yana kama da wannan manomi mai tawaliʼu, mu kuma muna kama da tumakin. Wani lokaci Allah yakan ɗauke mana wani abin da muke ƙauna. Wannan yakan sa mu yi baƙin ciki ƙwarai, kamar rasa rigarmu mai ɗumi ta ulu.</p> <p>Amma ka saurara — ga abubuwa uku da za ka tuna.</p> <p>Allah yakan yi sausaya ne kawai a lokacin <em>ɗumi</em>, ba a lokacin sanyi mai tsanani ba. Wato, Allah ya san lokacin da ya dace, kuma ba zai taɓa ɗora maka abin da ya fi ƙarfinka ba.</p> <p>Ulun kullum yakan sāke <em>tsirowa.</em> Allah ba ya taɓa ɗauke wani abu ba tare da yana da wani abu mai kyau da zai bayar ba.</p> <p>Zafin kuma yakan fi sauƙi saʼad da ka yi <em>shiru</em> ka dogara gare shi, maimakon ka yi harbi ka yi faɗa.</p> <p>Ka san wane ne ya kwanta shiru ƙwarai, kamar ɗan tunkiya? Yesu ne. Saʼad da mutane suka yi masa mugunta, ya yi shiru, ya kasance mai tawaliʼu, duk saboda yana ƙaunarmu. Don haka saʼad da wani abu mai wuya ya zo, kai ma za ka iya yin ƙarfin hali ka yi shiru, kamar Yesu.</p> <p><em>Ya Allah ƙaunatacce, saʼad da wani abu ya sa ni baƙin ciki, ka taimake ni in yi shiru in dogara gare ka, domin na san kana ƙaunata. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me ya sa manomi yake yi wa tumaki sausayar ulu sau ɗaya a shekara?",
+    "answer": "Domin tunkiyar ta ji sanyi da jin daɗi a lokacin zafi ba tare da nauyayyar rigarta ba."
+   },
+   {
+    "question": "Me ya sa tunkiya mai hikima take kwanciya shiru saʼad da ake yi mata sausaya?",
+    "answer": "Domin idan ta yi shiru, almakashin ba zai taɓa yi mata rauni ba. Kaɗe-kaɗe da harbi ne suke yin rauni, ba almakashin ba."
+   },
+   {
+    "question": "Saʼad da wani abin baƙin ciki ya faru, ka rasa wani abin da kake ƙauna, me za ka iya tunawa?",
+    "answer": "Abin da babin yake nufi: Allah ya san lokacin da ya dace, ulun kullum yakan sāke tsirowa, kuma zafin yakan fi sauƙi saʼad da muka yi shiru muka dogara gare shi — kamar Yesu, wanda ya yi shiru, ya kasance mai tawaliʼu."
+   }
+  ],
+  "word_count": 351
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "ha"
+  ],
+  "order": 8,
+  "title": "A Gonar Ciyawa",
+  "body_html": "<blockquote>“Yana sa ciyawa ta tsiro domin garkuna.” — daga Zabura 104</blockquote> <p>Ka yi tunani game da ciyawa. Tana girma koʼina — a gonaki, a wuraren shaƙatawa, a gefen hanya. Kana takawa a kanta kowace rana, kuma watakila ba ka taɓa tunani game da ita ko kaɗan ba.</p> <p>Amma ga tambaya: wane ne yake sa ciyawa ta yi girma? Za mu iya cewa, “Ai, tana girma da kanta ne kawai.” Amma a zahiri ba haka ba ne. Allah ne yake sa kowane ganyen ciyawa ya yi girma. Yana kusa da duniya haka, kuma yana da yawan aiki haka wajen kula da ita.</p> <p>Don me kuma yake sa dukan wannan ciyawa ta yi girma? Littafi Mai Tsarki ya ce yana sa ta tsiro “domin garkuna” — domin shanu da tumaki, domin su sami isasshen abinci. Ka yi tunani game da wannan. Allah yana shuka abinci domin dabbobi, waɗanda ba su ma iya cewa na gode ba!</p> <p>Don haka ga wani abu mai ban alʼajabi da za ka tuna: idan Allah yana kula da ciyawa, da shanu, da tumaki haka da kyau, balle <em>kai?</em></p> <p>Ka san cewa kowane ɗan ƙaramin ganyen ciyawa yakan sami nasa ɗigon raɓa da safe? Ba babban ɗigo ɗaya domin dukan gonar ba — ɗan ƙaramin ɗigo domin kowane ɗaya. Haka Allah yake ba abubuwa abin da suke buƙata da kulawa. Ya kuma san daidai abin da kai ma kake buƙata.</p> <p>Ko saʼad da kake jin kai ƙarami ne, ko kana tsammani babu wanda yake lura da kai, Allah yana ganinka. Bai taɓa mantawa da kai ko sau ɗaya ba.</p> <p><em>Ya Allah ƙaunatacce, na gode maka da kake kula har da ciyawa. Na gode maka da kake kula da ni. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Wane ne yake sa ciyawa ta yi girma?",
+    "answer": "Allah ne. Babin ya ce ba ta girma da kanta a zahiri — Allah ne yake sa kowane ganyen ciyawa ya yi girma."
+   },
+   {
+    "question": "Domin su wane ne Allah yake sa ciyawa ta yi girma?",
+    "answer": "Domin dabbobi — shanu da tumaki — domin su sami isasshen abinci, ko da yake ba za su iya cewa na gode ba."
+   },
+   {
+    "question": "Idan Allah yana ba kowane ganyen ciyawa ɗigon raɓarsa, me wannan yake gaya maka game da yadda yake kula da kai?",
+    "answer": "Abin da babin yake nufi: idan Allah yana kula da ciyawa da dabbobi haka da kyau, balle kai. Yana ganinka, kuma bai taɓa mantawa da kai ba."
+   }
+  ],
+  "word_count": 282
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "ha"
+  ],
+  "order": 9,
+  "title": "Murnar Girbi",
+  "body_html": "<blockquote>“A gabanka suna murna irin murnar lokacin girbi.” — daga Ishaya 9</blockquote> <p>Dukan lokacin damina, manomi yakan yi aiki tuƙuru. Yakan shuka iri. Yakan cire ciyayi. Yakan jira, yana jira, hatsin ya yi girma. Yakan ɗauki lokaci mai tsawo ƙwarai.</p> <p>Saʼan nan, a ƙarshe, rana mafi kyau duka ta zo — girbi! Hatsin ya nuna, ya yi launin zinariya. Kowa yana taimakawa a tattara shi. Rumbu ya cika har baki. Saʼad da aikin ya ƙare kuma, akan yi babban bikin girbi na farin ciki, kowa yana murna tare.</p> <p>Littafi Mai Tsarki ya ce mutanen Allah suna da lokatan farin ciki kamar lokacin girbi. Ka san wanne ne mafi farin ciki duka? Shi ne saʼad da wani ya fara ƙaunar Allah.</p> <p>Mutumin da ya fara ba da waɗannan labaran gona, Spurgeon, ya ce rana mafi farin ciki a dukan rayuwarsa ita ce saʼad da ya taimaki mutum ɗaya kawai ya san Yesu. Ya ce ya yi farin ciki fiye da a ce wani ya ba shi dukan dukiyar duniya!</p> <p>Akwai kuma dokar manomi da ya kamata ka sani: <strong>abin da ka shuka, shi za ka girba.</strong> Idan manomi ya shuka iri mai kyau na alkama, zai sami alkama mai kyau. Don haka idan ka shuka abubuwa masu kyau a rayuwarka yanzu — alheri, adduʼoʼi, ƙaunar Allah — wata rana za ka sami girbi mai ban alʼajabi na farin ciki.</p> <p>Me za ka shuka yau?</p> <p><em>Ya Allah ƙaunatacce, ka taimake ni in riƙa shuka abubuwa masu kyau da alheri kowace rana, na kuma gode maka saboda girbin farin ciki da kake shukawa a cikina. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me yake faruwa a ranar girbi saʼad da aikin manomi ya ƙare?",
+    "answer": "Kowa yakan taimaka a tattara hatsi mai launin zinariya, rumbu ya cika, saʼan nan a yi babban bikin girbi na farin ciki."
+   },
+   {
+    "question": "Wace rana ce Spurgeon ya ce ita ce rana mafi farin ciki a dukan rayuwarsa?",
+    "answer": "Ranar da ya taimaki mutum ɗaya kawai ya san Yesu. Ya yi farin ciki fiye da a ce an ba shi dukan dukiyar duniya."
+   },
+   {
+    "question": "Waɗanne abubuwa masu kyau ne za ka iya shukawa a rayuwarka yau?",
+    "answer": "Abin da babin yake nufi: abin da ka shuka shi za ka girba. Shuka alheri, adduʼoʼi, da ƙaunar Allah yanzu yakan kai ga girbi mai ban alʼajabi na farin ciki."
+   }
+  ],
+  "word_count": 263
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "ha"
+  ],
+  "order": 10,
+  "title": "Kala",
+  "body_html": "<blockquote>“Ku bar ta ta yi kala har ma a tsakanin dammunan, kada kuma ku ba ta kunya.” — daga labarin Rut</blockquote> <p>Tun da daɗewa akwai wata budurwa mai suna Rut. Matalauciya ce, ba ta da abinci. Saboda haka ta yi abin da matalauta suke yi a wancan lokaci: ta tafi gonaki domin ta yi <em>kala.</em></p> <p>Kala tana nufin tafiya a bayan maʼaikatan gona, ana tsintar ʼyan ƙwayoyin hatsin da suke zubarwa saʼad da suke aiki. Ragowar. Aiki ne mai wuya, ana ta sunkuyawa sau da sau, duk don a tattara kaɗan.</p> <p>To, gonar da Rut ta je ta wani mutumin kirki ne, mai alheri, mai suna Bowaz. Saʼad da Bowaz ya ga Rut tana aiki tuƙuru haka, ya yi wani abu mafi kyau. A hankali ya gaya wa maʼaikatansa, “Ku zubar da ƙarin hatsi da gangan, daidai inda za ta same shi. Ku kuma yi mata alheri.” Ya tabbata za ta sami isasshe — kuma bai ma taɓa gaya mata cewa shi ne ya yi haka ba.</p> <p>Allah yana kama da Bowaz mai alheri. Watakila kana jin kai ƙarami ne, ko kana tsammani ba ka da abubuwa da yawa. Amma Allah yana da abubuwa masu kyau da yawan gaske domin ka, kuma yana so ka zo ka tattara su. Abin da kawai za ka yi shi ne ka sunkuya ka tsince su — wato, ka zo gare shi, ka saurare shi, ka kuma yi adduʼa.</p> <p>Ga kuma wani abu mai daɗi: saʼad da Rut ta tattara isasshe, ta kai wani sashi gida domin ta raba da wadda take jin yunwa. Saʼad da Allah ya cika zuciyarka da abubuwa masu kyau, kai ma za ka iya raba su da wasu.</p> <p><em>Ya Allah ƙaunatacce, na gode maka da kake mai alheri da karimci gare ni haka. Ka taimake ni in zo gare ka, in kuma raba kyautanka masu kyau da wasu. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me Rut ta yi a gonaki don ta sami abinci?",
+    "answer": "Ta yi kala — tana tafiya a bayan maʼaikata tana tsintar ʼyan ƙwayoyin hatsin da suke zubarwa."
+   },
+   {
+    "question": "Wane abin alheri ne Bowaz ya yi wa Rut?",
+    "answer": "Ya gaya wa maʼaikatansa su zubar da ƙarin hatsi da gangan inda za ta same shi, su kuma yi mata alheri — kuma bai taɓa gaya mata cewa shi ne ya yi haka ba."
+   },
+   {
+    "question": "Yaya za ka iya “tattara” kyautai masu kyau na Allah, kuma da wa za ka raba su?",
+    "answer": "Abin da babin yake nufi: Allah mai alheri ne kamar Bowaz. Mukan tattara ta wurin zuwa gare shi, sauraronsa da yin adduʼa — kuma kamar yadda Rut ta kai abinci gida, mu ma za mu iya raba kyautansa masu kyau da wasu."
+   }
+  ],
+  "word_count": 310
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "ha"
+  ],
+  "order": 11,
+  "title": "Sussuka",
+  "body_html": "<blockquote>“… amma ba mai yin ta sussukarsa ba iyaka.” — daga Ishaya 28</blockquote> <p>Saʼad da aka tattara alkama, akwai sauran aiki guda ɗaya, kuma yana da ɗan kamar tsauri. Ka ga, kowace ƙwayar alkama tana manne a cikin ɓawo mai tauri marar amfani, wanda ake kira dusa. Domin a fitar da hatsi mai kyau, dole manomi ya buge shi — tim, tim, tim — da sanda. Ana kiran wannan sussuka.</p> <p>Zai iya zama kamar manomi yana wulaƙanta alkamar. Amma ba haka ba ne! Yana ʼyantar da hatsi mai kyau daga ɓawon da yake manne a kansa. Dole ne ya yi haka, in ba haka ba hatsi mai kyau zai kasance a kulle a ciki.</p> <p>Wani lokaci abubuwa masu wuya ko na baƙin ciki sukan faru da mu, sai mu ji kamar ana yi mana sussuka. Amma ga abubuwa biyu da za ka tuna, kuma dukansu cike suke da taʼaziyya.</p> <p>Na farko: hatsi <em>mai kyau</em> kaɗai manomi yake damuwa ya yi wa sussuka. Ciyayi kuma yakan bar su. Don haka saʼad da lokaci mai wuya ya zo, ba ya nufin Allah ya manta da kai. Yana nufin kai mai daraja ne a gare shi, kamar alkama mai kyau.</p> <p>Na biyu: manomi ba ya taɓa, har abada, bugun hatsi ba iyaka. Kullum yakan tsaya! Lokatai masu wuya ma ba sa dawwama har abada. Allah mai tawaliʼu ne, mai kulawa kuma, ba zai taɓa ɗora maka abin da ya fi ƙarfinka ba. Ba da daɗewa ba bugun zai tsaya, hatsi mai kyau kuma zai kasance lafiya.</p> <p><em>Ya Allah ƙaunatacce, saʼad da abubuwa masu wuya suka faru, ka taimake ni in tuna cewa ba ka manta da ni ba, kuma ba zai dawwama har abada ba. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me ya sa manomi yake bugun alkama da sanda?",
+    "answer": "Domin ya ʼyantar da hatsi mai kyau daga ɓawo mai tauri marar amfani da yake manne a kansa (dusa). Ana kiran wannan sussuka."
+   },
+   {
+    "question": "Manomi yakan yi wa ciyayi sussuka su ma?",
+    "answer": "Aʼa. Hatsi mai kyau kaɗai yake damuwa ya yi wa sussuka, ciyayi kuma yakan bar su."
+   },
+   {
+    "question": "Saʼad da lokaci mai wuya ko na baƙin ciki ya zo, waɗanne abubuwa biyu ne za su taimake ka ka ji sauƙi?",
+    "answer": "Taʼaziyya biyu na babin: lokaci mai wuya ba ya nufin Allah ya manta da kai — kai mai daraja ne, kamar alkama mai kyau — kuma ba zai dawwama har abada ba, domin manomi kullum yakan tsaya."
+   }
+  ],
+  "word_count": 283
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "ha"
+  ],
+  "order": 12,
+  "title": "Alkama a cikin Rumbu",
+  "body_html": "<blockquote>“Amma ku kai alkamar cikin rumbuna.” — daga Matiyu 13</blockquote> <p>Ga ɓangaren ƙarshe na girbi, kuma shi ne ɓangare mafi farin ciki duka.</p> <p>Saʼad da alkama mai kyau ta isa a ƙarshe, manomi yakan tattara ta duka ya kai ta lafiya cikin rumbu. Da zarar ta shiga ciki kuma, babu abin da zai iya cutar da ita kuma. Ba ruwan sama. Ba jaura. Ba iska mai sanyi. Tana nan lafiya, a bushe, da ɗumi, daidai inda ya kamata ta kasance.</p> <p>Yesu ya ba da labari kamar wannan. Ya ce wata rana Allah zai tattara dukan mutanensa tare — mutane daga kowace ƙasa ta duniya, manya da ƙanana, yara da tsofaffi — ya kawo su lafiya gida su kasance tare da shi. Kamar alkamar da aka tattara cikin rumbu.</p> <p>Wannan gida mai lafiya, mai farin ciki, na har abada ana kiransa sama. Wuri ne da babu sauran kuka, babu sauran baƙin ciki — sai dai kasancewa tare da Allah, lafiya, har abada.</p> <p>Don haka ba ma buƙatar mu taɓa jin tsoron ƙarshe. Ga dukan wanda yake ƙaunar Allah, ƙarshe ba abin baƙin ciki ba ne ko kaɗan. Kamar alkama ce da take shiga rumbu a ƙarshe. Komawa gida ne.</p> <p>Za ka zama ɓangare na girbin Allah? Za ka iya! Kawai ka gaya masa kana so ka zama nasa. Saʼan nan, wata rana, za a tattara ka lafiya gida.</p> <p><em>Ya Allah ƙaunatacce, na gode maka da kake tattara mutanenka lafiya gida. Ina so in zama naka. Ina roƙonka ka riƙe ni kusa da kai, yau da kuma har abada. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ina manomi yake sa alkama mai kyau saʼad da ta isa?",
+    "answer": "Yakan kai ta lafiya cikin rumbu, inda ruwan sama, ko jaura, ko iska mai sanyi ba za su iya cutar da ita ba."
+   },
+   {
+    "question": "A cikin labarin Yesu, su wane ne Allah zai tattara tare kamar alkama cikin rumbu?",
+    "answer": "Dukan mutanensa, daga kowace ƙasa — manya da ƙanana, yara da tsofaffi — za a kawo su lafiya gida su kasance tare da shi."
+   },
+   {
+    "question": "Me ya sa mutanen da suke ƙaunar Allah ba sa buƙatar su ji tsoron ƙarshe?",
+    "answer": "Abin da babin yake nufi: ga dukan wanda yake ƙaunar Allah, ƙarshe kamar alkama ce da take shiga rumbu — komawa gida sama ne, lafiya har abada. Kowa zai iya gaya wa Allah cewa yana so ya zama nasa."
+   }
+  ],
+  "word_count": 258
+ }
+}
+]

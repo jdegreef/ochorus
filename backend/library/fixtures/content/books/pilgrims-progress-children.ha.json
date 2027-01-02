@@ -1,0 +1,377 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "john-bunyan"
+  ],
+  "slug": "pilgrims-progress-children",
+  "language": "ha",
+  "title": "Tafiyar Matafiyi (Na Yara)",
+  "subtitle": "",
+  "description": "Shahararren labarin John Bunyan game da wani matafiyi mai suna Kirista, wanda ya bar garinsu da nauyi mai girma a bayansa, ya kuma yi tafiya har zuwa Birnin Sama. Wannan bugu na yara yana ba da labarin kasadarsa cikin gajerun babobi da aka shirya domin a karanta su da babbar murya: aya daga Littafi Mai Tsarki, wani yanki ɗaya na tafiyar, abu ɗaya da yake nufi a gare ka, da gajeriyar adduʼa.",
+  "qa": [
+   {
+    "question": "Mene ne labarin Tafiyar Matafiyi (Na Yara)?",
+    "answer": "Bugu ne na yara na shahararren labarin John Bunyan. Wani mutum mai suna Kirista ya tashi daga gidansa da nauyi mai girma a bayansa, ya yi doguwar tafiya mai cike da kasada zuwa Birnin Sama. A kan hanya ya gamu da ƙattai, da dodanni, da abokai, da haɗari — kuma kowane ɓangare na tafiyar yana nuna mana a hankali yadda bin Allah yake."
+   },
+   {
+    "question": "Wane ne John Bunyan?",
+    "answer": "Shi mai waʼazi ne ɗan Ingila wanda ya rayu tun da daɗewa, ya kuma yi shekaru da yawa a kurkuku saboda bangaskiyarsa. Yayin da yake can ne ya rubuta Tafiyar Matafiyi, wanda ya zama ɗaya daga cikin labaran da aka fi ƙauna a duniya — labarin kasada da yake koyar da mu game da Allah ta wurin labarin wani matafiyi mai suna Kirista."
+   },
+   {
+    "question": "Yaya aka tsara kowane babi?",
+    "answer": "Kowane babi gajere ne, kuma an shirya shi domin a karanta shi da babbar murya. Yana farawa da aya daga Littafi Mai Tsarki, saʼan nan ya ba da labarin wani yanki ɗaya na tafiyar Kirista, ya nuna abu ɗaya mai sauƙi da wannan yanki yake nufi a gare ka, ya kuma ƙare da gajeriyar adduʼa da za ka iya yi."
+   },
+   {
+    "question": "Wa aka rubuta wannan littafi dominsa?",
+    "answer": "An rubuta shi ne domin yara — babba ya karanta musu da babbar murya, ko kuma yaro wanda ya ɗan girma ya karanta shi da kansa. Akwai kuma cikakken littafin Tafiyar Matafiyi na Bunyan domin masu karatu manya, tare da wani bugu da aka sake bayar da labarin da Turanci mai sauƙi."
+   },
+   {
+    "question": "Me ya sa labarin yake cike da dodanni da ƙattai?",
+    "answer": "Domin Bunyan ya mai da shi labarin hoto. Hanyar Kirista tana nufin rayuwar bin Allah, haɗarin da ke cikinta kuma — fadama, ƙato, kwari mai duhu — suna nufin ainihin wahalolin da jarabobin da muke fuskanta. Ba da shi a matsayin labarin kasada yana sa waɗannan darussa su zama masu sauƙin tunawa ga yaro."
+   },
+   {
+    "question": "Da gangan ne sunayen da ke cikin labarin suka zama baƙon abu?",
+    "answer": "Ƙwarai kuwa. Bunyan ya ba mutanensa da wuraren da ke cikin labarin sunaye da suke kwatanta su — Kirista, Mai Aminci, Mai Bege, Fadamar Fid da Zuciya, Tudun Wahala, Ƙaton Fid da Zuciya. Sunan yana gaya maka irin halin kowannensu, abin da yake taimaka wa ƙananan masu karatu su fahimci maʼanar labarin."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. An Ochorus retelling for young readers of John Bunyan’s The Pilgrim's Progress, which is in the public domain. The telling is our own, free to read and share.",
+  "cover_url": "/covers/art/pilgrims-progress-children.jpg",
+  "pdf_url": "",
+  "cover_color": "",
+  "sort_order": 23,
+  "is_published": true,
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "ha"
+  ],
+  "order": 1,
+  "title": "Mutumin da Ya Yi Kuka, “Me Zan Yi?”",
+  "summary": "A Birnin Hallaka, wani mutum mai suna Kirista ya karanta littafin da ya gaya masa cewa za a hallaka birninsu, sai ya ji nauyi mai girma a bayansa. Mai Bishara ya nuna masa ƙaramar ƙofa da haske mai walƙiya, shi kuwa ya ruga. Babin yana gaya wa yara cewa Yesu ne hasken da za su gudu zuwa gare shi.",
+  "body_html": "<blockquote>“Me zan yi in sami ceto?” — daga Ayyukan Manzanni 16</blockquote> <p>A wani wuri da ake kira Birnin Hallaka, akwai wani mutum mai suna Kirista. Wata rana yana karanta wani littafi, sai abin da ya karanta ya tsorata shi ƙwarai. Ya gane cewa za a hallaka birninsu — kuma mafi muni duka, yana jin wani babban nauyi mai nauyi a bayansa wanda ya kasa cire shi, ko yaya ya yi ƙoƙari.</p> <p>Sai ya fara kuka yana cewa, “Me zan yi? Me zan yi in sami ceto?” Iyalinsa suka ɗauka ya haukace. Amma Kirista ya kasa daina damuwa game da wannan kaya mai nauyi.</p> <p>Saʼan nan wani mutum mai suna Mai Bishara ya zo wurinsa ya tambaye shi dalilin da ya sa yake kuka. Kirista ya gaya masa game da nauyin da tsoronsa. Mai Bishara ya nuna can nesa a ƙetaren wani babban fili ya tambaya, “Kana ganin waccan ƙaramar ƙofa?” Kirista bai gan ta ba. “Kana ganin wancan haske mai walƙiya?” in ji Mai Bishara. “I, ina tsammani ina ganinsa,” in ji Kirista. “Ka sa idonka a kan hasken nan, ka tafi kai tsaye zuwa gare shi.”</p> <p>Sai Kirista ya fara gudu — ya ruga zuwa ƙaramar ƙofa da haske mai walƙiya — da yatsunsa a cikin kunnuwansa domin kada wani abu ya hana shi, yana kira, “Rai! Rai! Rai madawwami!”</p> <p>A nan ne kowace babbar tafiya tare da Allah take farawa: ganin cewa wani abu ba daidai ba ne, da kuma gudu zuwa ga haske. Idan kana jin nauyin aikata laifi, ba dole ka ɗauke shi kai kaɗai ba. Akwai hasken da za ka gudu zuwa gare shi. Sunansa Yesu.</p> <p><em>Ya Allah, saʼad da na ji nauyin laifin da na yi, ka taimake ni in gudu zuwa gare ka, Haske na gaskiya. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me ya sa Kirista ya yi kuka, “Me zan yi?”",
+    "answer": "Ya karanta a cikin wani littafi cewa za a hallaka birninsu, kuma ya ji wani babban nauyi mai nauyi a bayansa wanda ya kasa cire shi."
+   },
+   {
+    "question": "Me ya sa Kirista ya yi gudu da yatsunsa a cikin kunnuwansa?",
+    "answer": "Domin kada wani abu ya hana shi yayin da yake gudu zuwa ƙaramar ƙofa da haske mai walƙiya, yana kira, “Rai! Rai! Rai madawwami!”"
+   },
+   {
+    "question": "Ka taɓa jin nauyi a cikin zuciyarka saboda wani laifin da ka yi? Ina labarin ya ce mu gudu?",
+    "answer": "Abin da babin yake koyarwa: ba dole ka ɗauki nauyin aikata laifi kai kaɗai ba — akwai hasken da za ka gudu zuwa gare shi, kuma sunansa Yesu."
+   }
+  ],
+  "word_count": 294
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "ha"
+  ],
+  "order": 2,
+  "title": "Maƙale a Cikin Fadama",
+  "body_html": "<blockquote>“Ya jawo ni daga rami mai ruri, daga cikin taɓo mai danƙo; ya kafa ƙafafuna a kan dutse.” — daga Zabura 40</blockquote> <p>Kirista ya yi hanzari ya ƙetare filin zuwa ga haske mai walƙiya. Amma bai lura da inda yake takawa ba — kwatsam, <em>tsululu!</em> — sai ya faɗa kai tsaye cikin wata zurfaffiyar fadama mai taɓo.</p> <p>Wannan ba kududdufi na kullum ba ne. Yana da suna: Fadamar Fid da Zuciya, wato Fadamar Rashin Bege. Yayin da Kirista yake ƙara fama, haka yake ƙara nutsewa, domin nauyin nan da ke bayansa yana jan shi ƙasa cikin taɓo.</p> <p>Wani maƙwabci mai suna Mai Saurin Sauyi yana biye da shi. Amma saʼad da taɓo ya ɓata Mai Saurin Sauyi, sai ya yi gunaguni, ya rarrafo ya fita ta gefen da ke kusa, ya koma gida a fusace. Kirista talaka aka bar shi shi kaɗai, yana nutsewa, yana ta ƙoƙari ya kai ɗaya gefen.</p> <p>Saʼan nan wani mutum ya zo. Sunansa Taimako. “Me kake yi a can ƙasa?” ya tambaya. Sai ya miƙa hannu ya ce, “Ba ni hannunka.” Ya jawo Kirista daga cikin fadamar, ya kafa shi a kan ƙasa mai kyau, mai ƙarfi kuma.</p> <p>Wani lokaci, saʼad da muka fara bin Allah, mukan kai wani wuri inda kome yake jin kamar babu bege kuma yana da nauyi, sai mu fara nutsewa. Wannan ba baƙon abu ba ne. Ya faru har ga Kirista. Amma ba nufin Allah ba ne mu fita mu kaɗai.</p> <p>Saʼad da kake jin kamar kana nutsewa, ka yi abin da Kirista ya yi — ka kama hannun da ake miƙa maka. Allah yana aiko da taimako.</p> <p><em>Ya Allah, saʼad da na ji na maƙale kuma babu bege, na gode maka da kake miƙa hannunka. Ka taimake ni in kama shi. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me ya faru da Kirista a Fadamar Fid da Zuciya?",
+    "answer": "Ya faɗa cikin wata zurfaffiyar fadama mai taɓo, kuma nauyin da ke bayansa ya sa yana ƙara nutsewa yayin da yake ƙara fama."
+   },
+   {
+    "question": "Me Mai Saurin Sauyi ya yi, kuma wa ya zo ya taimaki Kirista?",
+    "answer": "Mai Saurin Sauyi ya yi gunaguni, ya rarrafo ya fita ta gefen da ke kusa, ya koma gida. Saʼan nan wani mutum mai suna Taimako ya miƙa hannunsa ya jawo Kirista zuwa ƙasa mai ƙarfi."
+   },
+   {
+    "question": "Yaushe ka taɓa jin ka maƙale ko ka fid da zuciya? Me za ka iya yi idan haka ya faru?",
+    "answer": "Abin da babin yake koyarwa: jin kamar ka maƙale yana faruwa har ga Kirista, kuma ba nufin Allah ba ne mu fita mu kaɗai — ka kama hannun da ake miƙa maka, domin Allah yana aiko da taimako."
+   }
+  ],
+  "word_count": 293
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "ha"
+  ],
+  "order": 3,
+  "title": "Ƙaramar Ƙofa da Take Buɗewa",
+  "body_html": "<blockquote>“Ku yi ta ƙwanƙwasawa, za a buɗe muku ƙofa.” — daga Matiyu 7</blockquote> <p>A ƙarshe Kirista ya isa ƙaramar ƙofar — wadda Mai Bishara ya nuna masa. A samanta an rubuta waɗannan kalmomi: “Ku yi ta ƙwanƙwasawa, za a buɗe muku ƙofa.”</p> <p>Sai Kirista ya ƙwanƙwasa. Ya sake ƙwanƙwasawa. Bai tabbata ko wani zai zo ba. Idan ƙofar ta kasance a rufe fa? Idan shi ba nagari ba ne da zai isa a bar shi ya shiga fa?</p> <p>Amma ƙofar ta buɗe! Wani mutum mai kirki mai suna Kyakkyawan Nufi ya tsaya a wurin. “Wane ne? Daga ina ka fito, kuma me kake so?” ya tambaya.</p> <p>“Ni matalauci ne mai zunubi da nauyi mai girma,” in ji Kirista. “Na zo har daga Birnin Hallaka, kuma ina so in tafi Birni mai ban mamaki da ke kan tudu.”</p> <p>“Da dukan zuciyata na yarda!” in ji Kyakkyawan Nufi — sai ya buɗe ƙofar sosai, ya jawo Kirista ciki lafiya. Kirista ya tambaya ko nauyinsa zai iya fita yanzu. “Ka yi haƙuri,” in ji Kyakkyawan Nufi. “Ka ci gaba da tafiya, kuma a wurin da ya dace zai faɗi da kansa.”</p> <p>Saʼan nan Kyakkyawan Nufi ya nuna masa ʼyar ƙunƙuntacciyar hanya ya sallame shi ya tafi.</p> <p>Ga wani abu mai ban mamaki game da Allah: ba ya taɓa korar duk wanda ya zo gare shi. Ba dole sai ka zama nagari tukuna ba. Ƙwanƙwasawa kawai za ka yi. Ka zo wurin Allah, shi kuwa zai buɗe ƙofa ya karɓe ka ciki da dukan zuciyarsa.</p> <p><em>Ya Allah, na gode maka da saʼad da na zo gare ka, ba ka taɓa kora ta ba. Ina ƙwanƙwasawa — don Allah ka bar ni in shiga. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Waɗanne kalmomi ne aka rubuta a saman ƙaramar ƙofar?",
+    "answer": "“Ku yi ta ƙwanƙwasawa, za a buɗe muku ƙofa.”"
+   },
+   {
+    "question": "Me Kyakkyawan Nufi ya ce saʼad da Kirista ya tambaya ko nauyinsa zai iya fita yanzu?",
+    "answer": "“Ka yi haƙuri” — ka ci gaba da tafiya, kuma a wurin da ya dace zai faɗi da kansa."
+   },
+   {
+    "question": "Kana tsammani dole sai ka zama nagari sosai tukuna kafin Allah ya bar ka ka shiga?",
+    "answer": "Abin da babin yake koyarwa: Allah ba ya taɓa korar duk wanda ya zo gare shi. Ba dole sai ka zama nagari tukuna ba — ƙwanƙwasawa kawai za ka yi, shi kuwa zai karɓe ka ciki da dukan zuciyarsa."
+   }
+  ],
+  "word_count": 280
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "ha"
+  ],
+  "order": 4,
+  "title": "Gida Mai Ɗakuna Masu Ban Mamaki",
+  "body_html": "<blockquote>“Ka kawar da abin da ya rufe idanuna, domin in ga abubuwan alʼajabi da suke cikin koyarwarka.” — daga Zabura 119</blockquote> <p>A kan hanya Kirista ya isa gidan wani mutum da ake kira Mai Fassara, wanda aikinsa shi ne ya taimaki mutane su fahimci muhimman abubuwa. Mai Fassara ya kunna fitila ya ce, “Zo, bari in nuna maka waɗansu abubuwan alʼajabi.” Sai ya bi da Kirista daga ɗaki zuwa ɗaki.</p> <p>A wani ɗaki akwai babban falo cike da ƙura har babu wanda zai iya numfashi. Wani mutum ya fara share shi — amma ƙurar ta tashi sama kamar gajimare mai kauri har ta sa Kirista ya yi tari ya shaƙe! Saʼan nan wata yarinya ta zo ta yayyafa ruwa a hankali a dukan ƙasa, nan da nan kuwa aka iya share ɗakin ya yi tsabta, ya yi kyau.</p> <p>“Ƙurar nan zunubi ne,” in ji Mai Fassara. “Gaya wa mutane dokoki kaɗai yana tayar da zunubin ne kawai, kamar share busasshiyar ƙura. Amma labari mai daɗi na Yesu kamar ruwan nan yake — yana kwantar da ƙurar ya kuma tsabtace zuciya da gaske.”</p> <p>A wani ɗaki kuma wuta tana ci a jikin bango. Wani mutum yana ta zuba mata ruwa don ya kashe ta — amma wutar sai ƙara hawa take yi tana ƙara zafi! Kirista ya ruɗe. Saʼan nan Mai Fassara ya kai shi bayan bangon, inda wani mutum yake zuba mai a kan wutar a asirce domin ta ci gaba da ci. “Wannan Yesu ne,” in ji shi, “yana sa wutar bangaskiya ta ci gaba da ci a zuciyarka, ko da abubuwa suna ƙoƙarin kashe ta.”</p> <p>Allah yana son ya koya mana yadda abubuwa suke aiki da gaske a ciki. Ka roƙe shi ya buɗe idanunka, shi kuwa zai nuna maka abubuwa masu ban mamaki.</p> <p><em>Ya Allah, don Allah ka buɗe idanuna domin in fahimce ka. Ka sa wutar ƙaunarka ta ci gaba da ci a cikina. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me ya faru saʼad da mutumin ya share ɗakin mai ƙura, kuma me ya sa ya zama da tsabta?",
+    "answer": "Ƙurar ta tashi sama har ta sa Kirista ya shaƙe. Saʼad da wata yarinya ta yayyafa ruwa a ƙasa, sai aka iya share ɗakin ya yi tsabta, ya yi kyau."
+   },
+   {
+    "question": "Me ya sa wutar ta ci gaba da ci ko da yake wani mutum yana zuba mata ruwa?",
+    "answer": "A bayan bangon wani mutum yana zuba mata mai a asirce. Mai Fassara ya ce wannan Yesu ne, yana sa wutar bangaskiya ta ci gaba da ci a zuciyarka."
+   },
+   {
+    "question": "Akwai wani abu game da Allah da kake so ka ƙara fahimta? Ta yaya za ka roƙe shi?",
+    "answer": "Abin da babin yake koyarwa: Allah yana son ya koya mana yadda abubuwa suke aiki da gaske a ciki — ka roƙe shi ya buɗe idanunka, shi kuwa zai nuna maka abubuwa masu ban mamaki."
+   }
+  ],
+  "word_count": 319
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "ha"
+  ],
+  "order": 5,
+  "title": "Nauyin Ya Gangara Ya Tafi",
+  "body_html": "<blockquote>“Ku zo wurina, dukanku da kuka gaji da aiki, kuka kuma tanƙwasa a ƙarƙashin kaya masu nauyi, zan ba ku hutu.” — daga Matiyu 11</blockquote> <p>Wannan shi ne ɓangare mafi kyau na dukan labarin.</p> <p>Kirista ya isa wani wuri inda wani Gicciye yake tsaye, ɗan nesa kaɗan a ƙasansa kuma akwai kabari a buɗe. Ka tuna da nauyin nan mai nauyi da ya ɗauka duk wannan tafiya — wanda bai taɓa iya cire shi ba, ko yaya ya yi ƙoƙari?</p> <p>A daidai lokacin da Kirista ya kai wurin Gicciyen, nauyinsa ya sako daga kafaɗunsa. Ya faɗi daga bayansa, ya yi ta gangarowa, ƙasa, ƙasa, ƙasa daga tudun — kai tsaye cikin kabarin da yake a buɗe — ya tafi. Ya tafi! Bai ƙara ganinsa ba har abada.</p> <p>Kirista ya yi farin ciki ƙwarai har bai san abin da zai yi ba. Hawayen farin ciki suka zubo a fuskarsa, ya ce, “Ya ba ni hutu ta wurin baƙin cikinsa, ya kuma ba ni rai ta wurin mutuwarsa.” Saʼan nan ya yi tsalle uku masu girma don murna!</p> <p>Sai Masu Haske su uku suka zo wurinsa. Na farko ya ce, “An gafarta maka zunubanka.” Na biyu ya cire masa tsofaffin tufafinsa yagaggu ya sa masa sababbi masu kyau. Na uku kuma ya sa alama a goshinsa ya ba shi takarda naɗaɗɗiya domin ya karanta a kan hanya, ya kuma miƙa ta a ƙofar babban Birnin.</p> <p>Nauyin nan mai nauyi zunubi ne, kuma Yesu ne kaɗai, wanda ya mutu a kan Gicciye, zai iya ɗauke shi. Ba za ka iya ɗauke nauyin laifofinka daga bayanka da kanka ba — amma Yesu yana iya, kuma yana yi. Wannan shi ne labari mafi daɗi da ake da shi.</p> <p><em>Ya Yesu, na gode maka da ka ɗauke nauyin zunubina mai nauyi a kan Gicciye. Na gode maka da ka ba ni hutu. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me ya faru da nauyin Kirista saʼad da ya isa wurin Gicciye?",
+    "answer": "Ya sako, ya gangara daga tudun zuwa cikin kabarin da yake a buɗe, ya tafi — bai ƙara ganinsa ba har abada."
+   },
+   {
+    "question": "Me Masu Haske su uku suka ba Kirista?",
+    "answer": "Ɗaya ya ce an gafarta masa zunubansa, ɗaya ya sa masa sababbin tufafi masu kyau, ɗaya kuma ya sa alama a goshinsa ya ba shi takarda naɗaɗɗiya."
+   },
+   {
+    "question": "Za mu iya kawar da laifofinmu ta wurin ƙoƙari sosai? Wa labarin ya ce zai iya?",
+    "answer": "Abin da babin yake koyarwa: nauyin nan zunubi ne, kuma ba za mu iya ɗauke shi daga kanmu ba — amma Yesu, wanda ya mutu a kan Gicciye, yana iya, kuma yana yi. Wannan shi ne labari mafi daɗi da ake da shi."
+   }
+  ],
+  "word_count": 307
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "ha"
+  ],
+  "order": 6,
+  "title": "Tudun Wahala da Fada Mai Kyau",
+  "body_html": "<blockquote>“Ku sa dukan sulken Allah.” — daga Afisawa 6</blockquote> <p>Ba da daɗewa ba hanyar ta kai wani tudu mai tsawo da ake kira Wahala. Tudun yana da tsawo har sai da Kirista ya hau shi da hannuwansa da gwiwoyinsa! A tsakiyar hawan akwai wata ƙaramar rumfa ta hutawa, sai Kirista ya zauna — amma ya gaji ƙwarai har ya yi barci mai nauyi, takardarsa mai daraja kuma ta zame daga hannunsa.</p> <p>Saʼad da ya farka ya yi hanzari ya ci gaba, nan da nan ya gane cewa takardar ta ɓace! Kai, ya yi baƙin ciki ƙwarai! Sai da ya koma har ƙasa don ya nemo ta. Ga ta nan kuwa, a daidai inda ya yi barci. Ya ɗauke ta, ya gode wa Allah, ya ci gaba da hawa.</p> <p>Kusa da saman tudun akwai zakoki biyu tsaye, suna ruri! Waɗansu matafiya biyu sun gudu yanzu-yanzu saboda tsoro. Amma wani mai tsaro ya yi kira, “Kada ka ji tsoron zakokin nan — an ɗaure su da sarƙa! Ka bi tsakiyar hanya kawai.” Sai Kirista ya wuce tsakaninsu da ƙarfin hali, ba su kuwa iya taɓa shi ba.</p> <p>A saman tudun akwai wani gida mai girma da ake kira Fada Mai Kyau, wanda aka gina domin a taimaki matafiya da suka gaji. Wasu mata masu kirki masu suna Hankali, da Basira, da Ibada, da Ƙauna suka marabce shi, suka ciyar da shi, suka bar shi ya huta. Kuma kafin ya tafi, suka sa masa sulke mai ƙarfi, mai walƙiya, daga kai har ƙafa — domin hanyar da ke gaba.</p> <p>Bin Allah yana iya zama hawa mai tsawo, mai gajiyarwa, kuma wani lokaci abubuwan da suke tsorata mu an ɗaure su da sarƙa, ba za su iya cutar da mu da gaske ba. Allah yana ba mu hutu, da abokai nagari, da sulke domin tafiyar. Ka ci gaba da hawa — ka kuma tsaya a kan hanya.</p> <p><em>Ya Allah, saʼad da hanya ta yi wuya ta yi tsawo, ka ba ni hutu, ka kuma sa mini sulkenka domin in ci gaba. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me ya sa Kirista ya sake sauka daga Tudun Wahala?",
+    "answer": "Ya yi barci a cikin rumfar hutawa, sai takardarsa mai daraja ta zame daga hannunsa, saboda haka ya koma don ya nemo ta."
+   },
+   {
+    "question": "Me ya sa zakoki masu ruri ba su iya cutar da Kirista ba?",
+    "answer": "Domin an ɗaure su da sarƙa. Mai tsaro ya gaya masa ya bi tsakiyar hanya, saboda haka ya wuce tsakaninsu da ƙarfin hali."
+   },
+   {
+    "question": "Me yake tsorata ka wanda wataƙila “zaki ne da aka ɗaure da sarƙa”? Wa yake taimakonka saʼad da abubuwa suke da wuya?",
+    "answer": "Abin da babin yake koyarwa: bin Allah yana iya zama kamar hawan tudu mai tsawo, kuma waɗansu abubuwan da suke tsorata mu ba za su iya cutar da mu da gaske ba. Allah yana ba da hutu, da abokai nagari, da sulke — ka ci gaba da hawa, ka kuma tsaya a kan hanya."
+   }
+  ],
+  "word_count": 338
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "ha"
+  ],
+  "order": 7,
+  "title": "Kirista Ya Yi Yaƙi da Dodo",
+  "body_html": "<blockquote>“Ku yi tsayin daka da Iblis, zai kuwa gudu ya bar ku.” — daga Yakubu 4</blockquote> <p>A can ƙasan wani kwari, wani mugun dodo ya zo yana taka ƙasa da ƙarfi don ya tare Kirista. Sunansa Apolliyon. Jikinsa duka ɓawo ne kamar na kifi, yana da fikafikai kamar na dodo, da ƙafafu kamar na beyar, wuta da hayaƙi kuma suna fita daga cikinsa. Abin tsoro ne ƙwarai!</p> <p>“Kai nawa ne,” Apolliyon ya yi ruri, “kuma ba zan bar ka ka tafi wancan Birnin ba.” Kirista ya ce aʼa — yanzu Sarkin yake bauta wa. Sai dodon ya jefa masa kibiya mai wuta, saʼan nan wata, da wata, kamar ƙanƙara. Kirista ya ɗaga garkuwarsa ya tare su, amma aka ji masa rauni a kansa, da hannunsa, da ƙafarsa.</p> <p>Yaƙin ya yi ta tafiya — har rabin yini! A ƙarshe Kirista ya raunana ƙwarai har takobinsa ya yi fatali daga hannunsa, Apolliyon kuwa ya rugo don ya gama da shi. Kamar dai ƙarshe ya zo.</p> <p>Amma Kirista ya miƙa hannu ya sake kama takobinsa, ya yi kira, “Kada ka yi murna tukuna, maƙiyina — na faɗi, amma zan tashi!” Ya soka da ƙarfi ƙwarai, ya kuma yi ihu, “Amma cikin dukan wannan muna nasara, nasara mai yawan gaske, ta wurin wanda ya ƙaunace mu!” Sai Apolliyon ya buɗe fikafikansa na dodo ya tashi sama ya gudu. Kirista ya yi nasara — ganyayen itacen rai kuma suka warkar da raunukansa.</p> <p>Iblis na gaske ne, amma ba dole sai da ƙarfinka za ka ci nasara a kansa ba. Kirista ya yi nasara ta wurin Maganar Allah da nasarar Yesu. Saʼad da ka ce aʼa ga abin da ba daidai ba, ka kuma riƙe Allah, maƙiyi zai gudu.</p> <p><em>Ya Allah, ka ba ni ƙarfin hali. Ka taimake ni in ce aʼa ga abin da ba daidai ba, in kuma yi nasara ta wurin dogara ga Yesu. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me Apolliyon yake so, kuma me Kirista ya gaya masa?",
+    "answer": "Apolliyon ya ce Kirista nasa ne, ba kuwa zai bar shi ya tafi Birnin ba. Kirista ya ce aʼa — yanzu Sarkin yake bauta wa."
+   },
+   {
+    "question": "Me Kirista ya yi saʼad da takobinsa ya yi fatali daga hannunsa?",
+    "answer": "Ya sake kama shi, ya ce, “Na faɗi, amma zan tashi!”, ya kuma soka da ƙarfi ƙwarai — sai Apolliyon ya tashi sama ya gudu."
+   },
+   {
+    "question": "Me yake taimaka maka ka ce aʼa ga abin da ka san ba daidai ba ne?",
+    "answer": "Abin da babin yake koyarwa: ba da ƙarfinmu muke cin nasara a kan maƙiyi ba. Kirista ya yi nasara ta wurin Maganar Allah da nasarar Yesu — ka ce aʼa ga abin da ba daidai ba, ka riƙe Allah, maƙiyi kuwa zai gudu."
+   }
+  ],
+  "word_count": 312
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "ha"
+  ],
+  "order": 8,
+  "title": "Ta Cikin Kwari Mai Duhu",
+  "body_html": "<blockquote>“Ko da hanyata ta gangara ta cikin kwari mai duhu baƙi ƙirin, ba zan ji tsoron wani mugun abu ba, domin kana nan tare da ni.” — daga Zabura 23</blockquote> <p>Sashe na gaba na tafiyar shi ne mafi ban tsoro duka: wani wuri da ake kira Kwarin Inuwar Mutuwa. Duhunsa ya yi yawa har sau da yawa Kirista bai san inda zai sa ƙafafunsa ba. A gefe ɗaya akwai rami mai zurfi, a ɗaya gefen kuma fadama mai haɗari, muryoyi masu ban tsoro kuma suna fitowa daga cikin baƙin duhun.</p> <p>Takobinsa bai yi amfani ba a kan wannan duhu. Saboda haka Kirista ya ɗauki wani makami dabam — mafi kyau duka. Ana kiransa Kowace-irin-Adduʼa. Ya yi kira kawai, “Ina roƙonka, ya UBANGIJI, ka ceci raina!”</p> <p>Ɗaya daga cikin miyagun halittu ya laɓe ya zo kusa a bayansa, ya yi ta raɗa masa munanan tunani a kunnensa, a hankali sosai har Kirista ya ji tsoron cewa munanan tunanin daga zuciyarsa ne suke fitowa. Wannan ya ƙara tsorata shi.</p> <p>Amma saʼan nan — ta cikin duhun — ya ji wata murya a gaba. Wani kuma yana tafiya a cikin kwarin, yana faɗa da babbar murya: “Ko da hanyata ta gangara ta cikin kwari mai duhu baƙi ƙirin, ba zan ji tsoron wani mugun abu ba, domin kana nan tare da ni.” Zuciyar Kirista ta yi farin ciki. Ashe, ba shi kaɗai ba ne! Kuma saʼad da safiya ta yi, ya fita lafiya ta ɗaya gefen.</p> <p>Wani lokaci rayuwa takan yi duhu ta kuma zama abin tsoro, ba ma iya ganin hanya. A lokacin ne abu mafi kyau da za a yi shi ne abu mafi sauƙi: yin adduʼa. Allah yana tare da kai a cikin duhu, ko da ba ka iya ganinsa ba, kuma safiya takan zo kullum.</p> <p><em>Ya Allah, saʼad da abubuwa suka yi duhu suka kuma zama abin tsoro, ka taimake ni in yi adduʼa. Na gode maka da kake tare da ni, ba kuwa sai na ji tsoro ba. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Wane makami Kirista ya yi amfani da shi a cikin kwari mai duhu, da yake takobinsa bai yi amfani ba?",
+    "answer": "Wani makami da ake kira Kowace-irin-Adduʼa. Ya yi kira kawai, “Ina roƙonka, ya UBANGIJI, ka ceci raina!”"
+   },
+   {
+    "question": "Me ya sa zuciyar Kirista ta yi farin ciki a cikin duhu?",
+    "answer": "Ya ji wani a gaba yana cewa, “Ba zan ji tsoron wani mugun abu ba, domin kana nan tare da ni,” sai ya san cewa ba shi kaɗai ba ne."
+   },
+   {
+    "question": "Me yake tsorata ka a cikin duhu ko a lokutan wahala? Me za ka iya yi a lokacin?",
+    "answer": "Abin da babin yake koyarwa: saʼad da abubuwa suka yi duhu, ba ma iya ganin hanya, abu mafi kyau shi ne mafi sauƙi — yin adduʼa. Allah yana tare da kai a cikin duhu, kuma safiya takan zo kullum."
+   }
+  ],
+  "word_count": 331
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "ha"
+  ],
+  "order": 9,
+  "title": "Kasuwar Banza da Aboki Mai Aminci",
+  "body_html": "<blockquote>“Ka tsaya da aminci ko da za ka mutu, zan kuma ba ka kambin rai.” — daga Wahayin Yohanna 2</blockquote> <p>A yanzu Kirista yana da abokin tafiya — wani aboki nagari, jarumi, mai suna Mai Aminci. Tare suka isa wani gari mai hada-hada da yake da wata babbar kasuwa da ake kira Kasuwar Banza, inda mutane suke sayar da kowane abu mai ƙyalƙyali da za ka iya tunani, ba su kuma damu da kome dabam ba.</p> <p>Matafiyan nan biyu ko kallon dukan kayan nan masu ƙyalƙyali ba su yi ba. “Me za ku saya?” masu sayarwa suka yi ihu. “Gaskiya muke saye,” suka amsa. Abin da kawai suke so ke nan.</p> <p>Wannan ya sa taron mutanen suka husata ƙwarai. Suka yi wa abokan nan biyu baʼa, suka watsa musu datti, suka kulle su a cikin keji. Saʼan nan suka kai jarumi Mai Aminci gaban shariʼa, da wani mugun alƙali da shaidun ƙarya, suka wulaƙanta shi ƙwarai — amma Mai Aminci bai taɓa daina dogara ga Allah ba.</p> <p>Kuma ga asiri mai ban mamaki da Bunyan yake so yara su sani: a daidai lokacin da rayuwar Mai Aminci a duniya ta ƙare, wani karusa da dawakai ya sauko ya ɗauke shi sama ta cikin gajimare, kai tsaye zuwa ƙofofin babban Birnin. Shi ne ya fara isa can fiye da kowa! Kirista ya tsere daga garin — kuma ba da daɗewa ba wani sabon aboki mai suna Mai Bege ya haɗu da shi, domin Mai Bege ya ga yadda Kirista da Mai Aminci suka ƙaunaci Allah da ƙarfin hali.</p> <p>Duniya ba kullum take son mutanen da suke ƙaunar Allah ba, kuma yin aminci yana iya jawo wahala. Amma Allah yana gani, Allah yana tunawa, ladan kuma ya fi duk abin da kasuwar za ta iya sayarwa.</p> <p><em>Ya Allah, ka taimake ni in ƙaunaci gaskiya fiye da abubuwa masu ƙyalƙyali, in kuma kasance da aminci gare ka ko me ya faru. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me Kirista da Mai Aminci suka ce saʼad da masu sayarwa suka yi ihu, “Me za ku saya?”",
+    "answer": "“Gaskiya muke saye.” Ko kallon abubuwan nan masu ƙyalƙyali ba su yi ba."
+   },
+   {
+    "question": "Me ya faru da Mai Aminci saʼad da rayuwarsa a duniya ta ƙare?",
+    "answer": "Wani karusa da dawakai ya sauko ya ɗauke shi sama ta cikin gajimare zuwa ƙofofin babban Birnin — shi ne ya fara isa can."
+   },
+   {
+    "question": "Yana taɓa yi maka wuya ka yi abin da yake daidai saʼad da waɗansu suke yi maka dariya ko suke son abubuwa masu ƙyalƙyali? Me yake taimakawa?",
+    "answer": "Abin da babin yake koyarwa: duniya ba kullum take son mutanen da suke ƙaunar Allah ba, kuma yin aminci yana iya jawo wahala — amma Allah yana gani, yana kuma tunawa, ladansa kuma ya fi duk abin da kasuwar za ta iya sayarwa."
+   }
+  ],
+  "word_count": 319
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "ha"
+  ],
+  "order": 10,
+  "title": "Tserewa daga Ƙaton Fid da Zuciya",
+  "body_html": "<blockquote>“Ya ba mu alkawuransa, masu daraja, waɗanda suka fi kowane alkawari girma.” — daga 2 Bitrus 1</blockquote> <p>Wata rana, domin tafiya ta yi sauƙi, Kirista da Mai Bege suka fita daga ƙunƙuntacciyar hanya suka shiga wata makiyaya da take kama da mafi kyau. Babban kuskure ke nan! Hadari ya zo, suka ɓata, suka kuma yi barci a gonar da ba tasu ba.</p> <p>Da asuba wani ƙato mai girma, mugu kuma, ya same su. Sunansa Ƙaton Fid da Zuciya, gonar kuwa ta gidansa ce, wato Gidan Sarautar Shakka. Ya ja abokan nan biyu ya jefa su cikin wani kurkuku mai duhu, mai wari, a ƙarƙashin ƙasa, babu abinci babu haske, kwanaki da kwanaki. Ƙaton ya yi musu mugunta ƙwarai ya kuma gaya musu su fid da dukan bege.</p> <p>Kirista da Mai Bege talakawa sun sha wahala ƙwarai. Amma Mai Bege ya yi ta cewa, “Ka ƙarfafa — ka riƙe — Allah zai taimake mu.” Kuma a ranar Asabar da tsakar dare, suka fara yin adduʼa.</p> <p>Saʼan nan, jim kaɗan kafin gari ya waye, Kirista ya yi kira kwatsam: “Kai, ni wawa ne! Ina kwance a cikin kurkukun nan alhali da na iya fita in tafi ʼyantacce! Ina da mabuɗi a aljihuna, mai suna Alkawari, wanda zai buɗe kowane kwaɗo a Gidan Sarautar Shakka!”</p> <p>Ya fito da mabuɗin. Ya buɗe ƙofar kurkukun. Ya buɗe ƙofar waje. Har ma ya buɗe babbar ƙofar ƙarfe mai nauyi. Sai abokan nan biyu suka fita ʼyantattu, suka koma kan babbar hanyar Sarki nagari.</p> <p>Saʼad da kake jin an kama ka kuma babu bege, ka tuna da mabuɗin Kirista. Alkawuran Allah — abubuwan da ya gaya mana a cikin Littafi Mai Tsarki — suna iya buɗe kowane kurkuku na fid da zuciya. Kada ka manta cewa mabuɗin yana hannunka.</p> <p><em>Ya Allah, saʼad da na ji an kama ni kuma ina baƙin ciki, ka taimake ni in tuna da alkawuranka. Na gode maka da suke ʼyantar da ni. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ta yaya Kirista da Mai Bege suka shiga Gidan Sarautar Shakka?",
+    "answer": "Sun bar ƙunƙuntacciyar hanya suka shiga wata makiyaya da take kama da mafi sauƙi, hadari ya ɓatar da su, suka kuma yi barci a gonar Ƙaton Fid da Zuciya."
+   },
+   {
+    "question": "Ta yaya suka fita daga kurkukun ƙarƙashin ƙasa a ƙarshe?",
+    "answer": "Bayan sun yi adduʼa, Kirista ya tuna da wani mabuɗi a aljihunsa mai suna Alkawari. Ya buɗe ƙofar kurkukun, da ƙofar waje, da ƙofar ƙarfe."
+   },
+   {
+    "question": "Saʼad da kake baƙin ciki ko kake jin an kama ka, wane “mabuɗi” za ka iya tunawa?",
+    "answer": "Abin da babin yake koyarwa: alkawuran Allah — abubuwan da ya gaya mana a cikin Littafi Mai Tsarki — suna iya buɗe kowane kurkuku na fid da zuciya. Kada ka manta cewa mabuɗin yana hannunka."
+   }
+  ],
+  "word_count": 321
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "ha"
+  ],
+  "order": 11,
+  "title": "Makiyayan da Suke Nuna Abubuwan Alʼajabi",
+  "body_html": "<blockquote>“UBANGIJI shi ne makiyayina; ba abin da zan rasa.” — daga Zabura 23</blockquote> <p>Bayan duk wannan, Kirista da Mai Bege suka isa wani wuri mai kyau: Duwatsu Masu Daɗi, waɗanda suke kusa da babban Birnin har kusan za ka iya ganinsa. Tuddai masu kore, da lambuna, da maɓuɓɓugai — da makiyaya huɗu masu kirki suna kiwon tumaki. Sunayensu Sani, da Gogewa, da Mai Faɗaka, da Mai Gaskiya.</p> <p>Makiyayan suka marabci matafiyan da suka gaji, suka ba su abinci, suka bar su suka huta. Saʼan nan suka ce, “Ku zo, bari mu nuna muku waɗansu abubuwa.” Suka kai su kan tuddai suka nuna musu abubuwan gani waɗanda rabinsu masu ban mamaki ne, rabinsu kuma gargaɗi ne — wuraren da matafiyan da suka bar hanya madaidaiciya suka gamu da lahani. Wannan ya sa Kirista da Mai Bege suka yi farin ciki ƙwarai da suka tsaya a kan hanya.</p> <p>Mafi kyau duka, makiyayan suka kai su kan wani dogon tudu da ake kira Sarari, suka ba su wani madubin hangen nesa na musamman. Hannuwan abokan nan biyu suka yi ta rawa saboda zumuɗi, amma ta cikinsa suka hangi — can nesa, nesa a gaba — ƙofar Birnin Sama kanta. Ƙarshen tafiyarsu ya bayyana a gabansu!</p> <p>Saʼad da matafiyan suka sake kama hanya, makiyayan suka yi musu gargaɗi da ƙauna: ku ci gaba da lura, kada kuma ku yi barci a kan hanya.</p> <p>Allah yana kama da waɗannan makiyaya nagari. Yana ciyar da mu, yana ba mu hutu, yana gargaɗe mu game da haɗari, yana kuma bar mu mu hangi gida mai ban mamaki da yake kawo mu zuwa gare shi. Ubangiji shi ne makiyayinka — kana iya dogara gare shi ya bi da kai har ƙarshe.</p> <p><em>Ya Allah, na gode maka da kake makiyayina, wanda yake ciyar da ni, yake bi da ni, yake kuma nuna mini hanyar gida. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me makiyayan suka yi wa Kirista da Mai Bege?",
+    "answer": "Sun marabce su, suka ba su abinci da hutu, suka nuna musu gargaɗi game da barin hanya, suka kuma bar su su leƙa ta madubin hangen nesa."
+   },
+   {
+    "question": "Me matafiyan suka gani ta madubin hangen nesa a kan tudun da ake kira Sarari?",
+    "answer": "Sun hangi, can nesa a gaba, ƙofar Birnin Sama — ƙarshen tafiyarsu ya bayyana a gabansu."
+   },
+   {
+    "question": "Ta yaya Allah yake kama da makiyaya nagari na wannan labari?",
+    "answer": "Abin da babin yake koyarwa: kamar makiyayan nan, Allah yana ciyar da mu, yana ba mu hutu, yana gargaɗe mu game da haɗari, yana kuma nuna mana gidan da yake kawo mu zuwa gare shi — kana iya dogara gare shi ya bi da kai har ƙarshe."
+   }
+  ],
+  "word_count": 307
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "ha"
+  ],
+  "order": 12,
+  "title": "Ƙetare Kogi zuwa Birnin Zinariya",
+  "body_html": "<blockquote>“Saʼad da kake bi ta cikin ruwaye, zan kasance tare da kai.” — daga Ishaya 43</blockquote> <p>A ƙarshe Kirista da Mai Bege suka kusa ƙarshen doguwar tafiyarsu. Suna iya ganin Birnin Sama yana haskakawa a kan tudunsa, ganuwarsa da ƙofarsa suna walƙiya kamar zinariya. Amma a tsakaninsu da ƙofar akwai abu na ƙarshe guda ɗaya: wani kogi mai zurfi, babu gada a kansa.</p> <p>“Dole ku bi ta cikin kogin,” aka gaya musu, “in ba haka ba ba za ku kai ƙofar ba.” Sai abokan nan biyu suka shiga — ruwan kuwa yana da zurfi. Kirista ya fara nutsewa, tsoro kuma ya cika shi. “Ina nutsewa!” ya yi kuka. “Raƙuman ruwa suna bi ta kaina!” Dukan tsofaffin damuwoyinsa suka dawo masa da gudu.</p> <p>Amma Mai Bege ya ɗaga kan Kirista sama ya yi kira, “Ka yi farin ciki, ɗanʼuwana — ina jin ƙasan kogin, kuma da ƙarfi yake!” Sai Kirista ya tuna da alkawarin Allah: “Saʼad da kake bi ta cikin ruwaye, zan kasance tare da kai.” Nan da nan ƙafafunsa suka taka ƙasa, tare kuwa suka ƙetare zuwa ɗaya gefen lafiya.</p> <p>A can, Masu Haske biyu suka tarye su suka kai su sama zuwa ƙofar zinariya. Suka miƙa takardunsu, ƙofar kuwa ta buɗe. Aka ba su riguna masu walƙiya, da molaye, da rawanin sarauta — kuma yayin da suke shiga, kowace ƙararrawa a cikin Birnin ta yi ta kaɗawa don farin ciki, wata murya kuma ta ce, “Shigo ka yi farin ciki tare da maigidanka!”</p> <p>A ƙarshe Kirista ya isa gida, lafiya, cike da farin ciki har abada. Kuma can ne hanyar bin Allah take kai kowane matafiyi wanda ya ci gaba da dogara gare shi — har zuwa gida.</p> <p><em>Ya Allah, na gode maka da kake tare da ni a dukan hanya, har zuwa ƙarshe, kuma Birninka gida ne. Ka taimake ni in ci gaba da tafiya tare da kai. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Mene ne abu na ƙarshe da ke tsakanin Kirista da Birnin Zinariya?",
+    "answer": "Wani kogi mai zurfi da babu gada a kansa. Dole sai sun bi ta cikinsa kafin su kai ƙofar."
+   },
+   {
+    "question": "Ta yaya Mai Bege ya taimaki Kirista a cikin kogin?",
+    "answer": "Ya ɗaga kan Kirista sama ya yi kira, “Ka yi farin ciki, ɗanʼuwana — ina jin ƙasan kogin, kuma da ƙarfi yake!”"
+   },
+   {
+    "question": "Saʼad da kake jin tsoro, wane alkawari daga wannan labari za ka iya tunawa?",
+    "answer": "Abin da babin yake koyarwa: Allah ya yi alkawari, “Saʼad da kake bi ta cikin ruwaye, zan kasance tare da kai.” Yana tare da mu har ƙarshe, kuma Birninsa gida ne ga duk wanda ya ci gaba da dogara gare shi."
+   }
+  ],
+  "word_count": 312
+ }
+}
+]
