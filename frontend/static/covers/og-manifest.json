@@ -72646,6 +72646,175 @@
 				559
 			]
 		},
+		"ur/absolute-surrender": {
+			"ground": "cd170b7ca22c17b236eda8c4389da2441b4b114f63a3d6578b13b2ef5c34267d",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ur/answers-to-prayer": {
+			"ground": "c0140e5b1ac8e7e63619e713f712fdebd91f76399c459c526197a1ef8c9e8f1c",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/oxblood",
+			"bar": 0.105,
+			"caps": false,
+			"sitemark": null
+		},
+		"ur/at-the-masters-feet": {
+			"ground": "2c158e3c89997d9dde445948f11ba37999e885723500b9b9f4a629011ccb16a9",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[222, 105, 378, 134]
+				],
+				"title": [
+					[58, 330, 542, 420]
+				],
+				"subtitle": [
+					[119, 501, 481, 540]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				269,
+				538
+			]
+		},
+		"ur/divine-healing": {
+			"ground": "e0a568993a304224f7b472635b3ff1038f6d18ad1a690ee8705cbf0186fe0057",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
+		},
+		"ur/ever-increasing-faith": {
+			"ground": "e845a45d99eed50e5a6605f00ff249e1f0ba3e9dd1fbdbcb50551bdf3ee12b1b",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[243, 105, 357, 134]
+				],
+				"title": [
+					[127, 247, 473, 353]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				185,
+				418
+			]
+		},
+		"ur/the-christians-secret-of-a-happy-life-4": {
+			"ground": "c7f43f785749c5c6299d36591570f2972938a936db716f19c6bce8b5be15ce06",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[244, 105, 356, 134]
+				],
+				"title": [
+					[120, 285, 480, 367],
+					[123, 378, 477, 460]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				280,
+				527
+			]
+		},
+		"ur/true-vine": {
+			"ground": "1b8bd4cf73d9b22692ef802529cfbaf75bf1c83e992374f7d4895867002de684",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ur/waiting-on-god": {
+			"ground": "bc270635436f8c6f4d4eafac573a25b8bf53ea327db21e736eba6507552badc6",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
 		"vi/1-chronicles": {
 			"ground": "6064c724d3a8f3d67c0ffe186b75bb0244d4bb158b10efd70c6fd85f26446556",
 			"style": "devotional",
