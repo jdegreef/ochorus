@@ -27570,6 +27570,66 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/brave-for-god": {
+			"ground": "8fa0323ee17142d2bb5caa3a735a1eebc4ef6256d07614f23e1417cea5f9b675",
+			"style": "young",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ha/brave-for-god-2": {
+			"ground": "2c279b3854220dbe480faae10e31801318546872be03dcf4e7f347e559a491b5",
+			"style": "young",
+			"volume": "2",
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ha/brave-for-god-3": {
+			"ground": "1904d04b20ec34d00f2137536563190438fce92fbe445caa9df51a8f4f3369da",
+			"style": "young",
+			"volume": "3",
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/indigo",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ha/brave-for-god-4": {
+			"ground": "d2225704b1a05679d27873d4dde950d0fa7d93f0af4c36ac48504f08cd7822eb",
+			"style": "young",
+			"volume": "4",
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/slate",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ha/clothed-with-strength-and-dignity": {
 			"ground": "fcaebe97c2d489c18be24946aeaa74221e129dd77e30f0f6bf7a258a68540f0e",
 			"style": "originals",
@@ -28099,6 +28159,21 @@
 				474
 			]
 		},
+		"ha/pilgrims-progress-teens": {
+			"ground": "a942fd447bd612ba316f1945a690b027653077cb223304718df4682be81f0cce",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ha/power-through-prayer": {
 			"ground": "84b4b44c072f03e7bdf3c8770ede74ae0b8c3ce30a0f381dfc4464cd1c7b77e9",
 			"style": "devotional",
@@ -28207,6 +28282,41 @@
 			"middle": [
 				173,
 				389
+			]
+		},
+		"ha/rooted-1": {
+			"ground": "7e511eca4b35c9f961f335a6f23496fc86a851ce30e2ef5c33a14bd3d4ae0f5e",
+			"style": "young",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[292, 273, 308, 317],
+					[207, 348, 393, 423]
+				],
+				"subtitle": [
+					[155, 478, 445, 506],
+					[189, 506, 411, 534]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				261,
+				534
 			]
 		},
 		"ha/school-of-prayer": {
@@ -70109,6 +70219,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/how-to-bring-men-to-christ": {
+			"ground": "ebc417898e6ddee2e60c89f6be2043ae370bba319d35a2e4ca1e5d768d8e687f",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.055,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/how-to-succeed-in-the-christian-life": {
 			"ground": "f9ca50448e615586707724320ba5cfffa46dd8506e811bff5d77cb799aef7861",
 			"style": "revival",
@@ -70320,6 +70445,42 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/key-teachings-of-a-b-simpson": {
+			"ground": "b60a020504bd700c467813f1576a7ee46157dd26f15216790a963126eaf77101",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[175, 102, 425, 131]
+				],
+				"title": [
+					[188, 169, 412, 232],
+					[61, 225, 539, 288],
+					[94, 280, 506, 343]
+				],
+				"subtitle": [
+					[138, 404, 462, 432],
+					[166, 432, 434, 460]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				460
+			]
+		},
 		"tl/key-teachings-of-gareth-evans": {
 			"ground": "1978080d5283e10f75638244fa46d3babc08c59a2e17feccd85361732f0a90da",
 			"style": "originals",
@@ -70342,6 +70503,42 @@
 					[188, 169, 412, 232],
 					[61, 225, 539, 288],
 					[99, 280, 501, 343]
+				],
+				"subtitle": [
+					[138, 404, 462, 432],
+					[166, 432, 434, 460]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				460
+			]
+		},
+		"tl/key-teachings-of-richard-baxter": {
+			"ground": "069af189854f4c8e81477e6aa062397ed8b15f11468f470feb2b30392bded8f9",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.5,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[146, 102, 454, 131]
+				],
+				"title": [
+					[188, 169, 412, 232],
+					[61, 225, 539, 288],
+					[76, 280, 524, 343]
 				],
 				"subtitle": [
 					[138, 404, 462, 432],
@@ -75696,6 +75893,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ur/a-retrospect": {
+			"ground": "b38d34bf930394977b2424e0b03b1516a6bc95fed1e26a64623eae5fddfbc5df",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ur/a-retrospect-children": {
 			"ground": "71cfe03bb59263bce09e2c50cde87ce20f603d589f99015f85538f73bf38a17e",
 			"style": "young",
@@ -76360,6 +76572,36 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ur/orthodoxy": {
+			"ground": "5d64a576c572d0708689cf9d44d8f2a2e33f49f723737da4027203c17531b913",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[229, 105, 371, 134]
+				],
+				"title": [
+					[99, 350, 501, 456]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				287,
+				520
+			]
+		},
 		"ur/pensees": {
 			"ground": "743de0496ced721769f5716fd836764c72930d15ac8bfb630841a687b42346ca",
 			"style": "press",
@@ -76530,6 +76772,40 @@
 			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
+		},
+		"ur/religious-experience-and-journal": {
+			"ground": "42b1b4a0b2db31a62aec33cf968648ea46b89ae2eecafd447aaff8cdc1214e8b",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[266, 105, 334, 134]
+				],
+				"title": [
+					[165, 192, 435, 270],
+					[177, 286, 423, 364]
+				],
+				"subtitle": [
+					[111, 433, 489, 472]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				185,
+				469
+			]
 		},
 		"ur/rooted-1": {
 			"ground": "8fc87da3161064f54abd6cd7f4c673cb29fb591f85b375eabbfd0da391b383a9",
@@ -76916,6 +77192,36 @@
 			"middle": [
 				185,
 				418
+			]
+		},
+		"ur/the-secret-of-guidance": {
+			"ground": "3d2c68015354de75f41b9732ace418aa474a98f447996061d2c98238796d232d",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.45,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[249, 105, 351, 134]
+				],
+				"title": [
+					[112, 321, 488, 425]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				314,
+				493
 			]
 		},
 		"ur/the-way-to-god": {
