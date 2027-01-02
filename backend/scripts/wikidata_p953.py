@@ -84,6 +84,7 @@ LANGUAGE_QIDS: dict[str, str] = {
     "fa": "Q9168",  # Persian
     "tl": "Q34057",  # Tagalog
     "ha": "Q56475",  # Hausa
+    "pa": "Q58635",  # Punjabi
     "ur": "Q1617",  # Urdu
 }
 

@@ -85,12 +85,13 @@ export const PLATE_FACES: Record<CoverStyleId, { family: string; weight: number 
  *  Canvas falls back per glyph through this list like the DOM does, so an
  *  Arabic name on an IM Fell plate lands on Amiri, not the device serif. */
 const SERIF_SCRIPTS =
-	"'Amiri', 'Tiro Devanagari Hindi', 'PT Serif', 'Noto Serif Ethiopic', 'Noto Serif KR', 'Noto Serif JP', 'Noto Serif SC', Georgia, 'Times New Roman', serif";
+	"'Amiri', 'Tiro Devanagari Hindi', 'Tiro Gurmukhi', 'PT Serif', 'Noto Serif Ethiopic', 'Noto Serif KR', 'Noto Serif JP', 'Noto Serif SC', Georgia, 'Times New Roman', serif";
 /** The young-reader plate's sans face for each script — named once, for its
  *  stack below and for the PNG, which has to load the face it draws in. */
 export const SANS_SCRIPT_FACE: Record<PlateScript, string> = {
 	arabic: 'Noto Sans Arabic',
 	devanagari: 'Noto Sans Devanagari',
+	gurmukhi: 'Noto Sans Gurmukhi',
 	cyrillic: 'PT Sans',
 	ethiopic: 'Noto Sans Ethiopic',
 	korean: 'Noto Sans KR',
@@ -109,6 +110,7 @@ export function plateFontStack(style: CoverStyleId): string {
 export type PlateScript =
 	| 'arabic'
 	| 'devanagari'
+	| 'gurmukhi'
 	| 'cyrillic'
 	| 'ethiopic'
 	| 'korean'
@@ -119,6 +121,7 @@ export type PlateScript =
 export const SCRIPT_SHEET: Record<PlateScript, string> = {
 	arabic: 'ar',
 	devanagari: 'hi',
+	gurmukhi: 'pa',
 	cyrillic: 'uk',
 	ethiopic: 'am',
 	korean: 'ko',
@@ -129,6 +132,7 @@ export const SCRIPT_SHEET: Record<PlateScript, string> = {
 const SCRIPT_TESTS: [PlateScript, RegExp][] = [
 	['arabic', /\p{Script=Arabic}/u],
 	['devanagari', /\p{Script=Devanagari}/u],
+	['gurmukhi', /\p{Script=Gurmukhi}/u],
 	['cyrillic', /\p{Script=Cyrillic}/u],
 	['ethiopic', /\p{Script=Ethiopic}/u],
 	['korean', /\p{Script=Hangul}/u],

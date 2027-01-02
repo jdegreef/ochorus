@@ -132,6 +132,7 @@ export const OG_LOCALES: Record<string, string> = {
 	fa: 'fa_IR',
 	tl: 'tl_PH',
 	ha: 'ha_NG',
+	pa: 'pa_IN',
 	ur: 'ur_PK'
 };
 

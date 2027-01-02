@@ -1,0 +1,13 @@
+/* Gurmukhi, for Punjabi — linked ONLY on Punjabi documents by the root layout
+   (and by the pages that draw every language's content: /for, admin; see
+   #lib/fontSheets.ts). Why not app.css, and why the weight entrypoints: see
+   fonts-ar.css.
+
+   * Tiro Gurmukhi is the sister of Hindi's Tiro: a book face drawn to sit
+     beside classical Latin. It is --font-display's Gurmukhi, so it sets Punjabi
+     prose and the covers, every recipe but the sans one.
+   * Noto Sans Gurmukhi is --font-sans's Gurmukhi (the chrome, and the
+     reader's "sans"). */
+@import '@fontsource/tiro-gurmukhi/400.css';
+@import '@fontsource/noto-sans-gurmukhi/400.css';
+@import '@fontsource/noto-sans-gurmukhi/700.css';

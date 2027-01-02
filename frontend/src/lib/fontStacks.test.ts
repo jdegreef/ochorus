@@ -81,6 +81,7 @@ describe('font stacks', () => {
 		cyrillic: 0x0411, // Б — base block, not the extension
 		arabic: 0x0627, // ا
 		devanagari: 0x0915, // क
+		gurmukhi: 0x0a15, // ਕ
 		ethiopic: 0x1200, // ሀ
 		// ế — Latin Extended Additional, the block Vietnamese's stacked tones live
 		// in. A face with `latin-ext` alone draws ơ and đ but not ế or ộ, so a
@@ -133,7 +134,7 @@ describe('font stacks', () => {
 		// from the files each package ships, so a family covering only an extension
 		// block cannot satisfy this by name.
 		const stack = stackOf('font-sans');
-		for (const script of ['arabic', 'devanagari', 'cyrillic', 'ethiopic', 'vietnamese', 'hangul']) {
+		for (const script of ['arabic', 'devanagari', 'gurmukhi', 'cyrillic', 'ethiopic', 'vietnamese', 'hangul']) {
 			const face = stack.find((f) => subsetsOf(f).has(script));
 			expect(
 				face,
@@ -155,7 +156,7 @@ describe('font stacks', () => {
 		// something reasonable — it degrades to Georgia, which has no Arabic
 		// either, and then to whatever the device picked.
 		const stack = stackOf('font-display');
-		for (const script of ['arabic', 'devanagari', 'cyrillic', 'ethiopic', 'vietnamese', 'hangul']) {
+		for (const script of ['arabic', 'devanagari', 'gurmukhi', 'cyrillic', 'ethiopic', 'vietnamese', 'hangul']) {
 			const face = stack.find((f) => subsetsOf(f).has(script));
 			expect(
 				face,
@@ -273,7 +274,7 @@ describe('font stacks', () => {
 				FONT_STACK[pref],
 				`the ${pref} preference names --font-display / --font-sans, which follow the site style`
 			).not.toMatch(/var\(--font-/);
-			for (const script of ['arabic', 'devanagari', 'cyrillic']) {
+			for (const script of ['arabic', 'devanagari', 'gurmukhi', 'cyrillic']) {
 				const face = resolved(FONT_STACK[pref]).find((f) => subsetsOf(f).has(script));
 				expect(
 					face,
@@ -394,7 +395,7 @@ describe('font stacks', () => {
 			for (const { sel, body } of styles) {
 				for (const [, token, value] of body.matchAll(/--(font-display|font-sans):([^;]+);/g)) {
 					const stack = resolved(value);
-					for (const script of ['latin', 'arabic', 'devanagari', 'cyrillic']) {
+					for (const script of ['latin', 'arabic', 'devanagari', 'gurmukhi', 'cyrillic']) {
 						expect(
 							stack.find((f) => subsetsOf(f).has(script)),
 							`${sel} sets --${token} with no ${script} face`

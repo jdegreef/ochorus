@@ -172,6 +172,9 @@ export const AUTHOR_STYLE: Record<string, CoverStyleId> = {
 export const COVER_SCRIPTS = [
 	'arabic',
 	'devanagari',
+	// Punjabi's script: a headstroke and hanging signs, so Devanagari's
+	// corrections (`fonts-pa.css` has its faces).
+	'gurmukhi',
 	'cyrillic',
 	// The three caseless scripts with no italic and no tracking tradition. They
 	// were left out on the grounds that they "need no correction", and the live
@@ -198,7 +201,7 @@ export const COVER_SCRIPTS = [
  * Cyrillic is absent and belongs absent: it is not cursive, and tracked
  * capitals are as right for it as for Latin.
  *
- * OTHER LISTS NAME THE SAME TWO SCRIPTS AND ARE NOT THIS ONE. They are
+ * OTHER LISTS NAME THE SAME SCRIPTS AND ARE NOT THIS ONE. They are
  * deliberately not consolidated, because they are four different properties
  * that merely coincide today: a face that must not LEAD a stack (`coverStyles
  * .test.ts`, where a Cyrillic face may lead and an Arabic one may not); a
@@ -208,7 +211,7 @@ export const COVER_SCRIPTS = [
  * damages. Folding them together would make a change to any one of them
  * silently move the other three.
  */
-export const CURSIVE_SCRIPTS: readonly CoverScript[] = ['arabic', 'devanagari'];
+export const CURSIVE_SCRIPTS: readonly CoverScript[] = ['arabic', 'devanagari', 'gurmukhi'];
 
 export type CoverScript = (typeof COVER_SCRIPTS)[number];
 
@@ -240,6 +243,7 @@ export type CoverScript = (typeof COVER_SCRIPTS)[number];
 const SCRIPT_SUBTAG: Record<string, CoverScript> = {
 	Arab: 'arabic',
 	Deva: 'devanagari',
+	Guru: 'gurmukhi',
 	Cyrl: 'cyrillic',
 	Jpan: 'japanese',
 	Kore: 'korean',

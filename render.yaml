@@ -543,6 +543,9 @@ services:
       - path: /ha/embed/*
         name: Content-Security-Policy
         value: "frame-ancestors *"
+      - path: /pa/embed/*
+        name: Content-Security-Policy
+        value: "frame-ancestors *"
       - path: /ur/embed/*
         name: Content-Security-Policy
         value: "frame-ancestors *"
@@ -1001,6 +1004,9 @@ services:
       - type: rewrite
         source: /ha
         destination: /ha.html
+      - type: rewrite
+        source: /pa
+        destination: /pa.html
       - type: rewrite
         source: /ur
         destination: /ur.html

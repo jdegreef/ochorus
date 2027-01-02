@@ -55,7 +55,7 @@ const FACE = {
 };
 const face = (lang) => `${FACE[lang] ?? "'Fraunces'"}, 'Noto Serif', serif`;
 /** Scripts without capitals keep their letters; the rest set the ring in capitals. */
-const CAPS = (lang) => !['am', 'ar', 'hi', 'ja', 'ko'].includes(lang);
+const CAPS = (lang) => !['am', 'ar', 'hi', 'pa', 'ja', 'ko'].includes(lang);
 const FONTS =
 	'https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,400' +
 	'&family=Noto+Serif:ital,wght@0,600;0,700;1,400&family=Noto+Serif+Ethiopic:wght@400;700' +

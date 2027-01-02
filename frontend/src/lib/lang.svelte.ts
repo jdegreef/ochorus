@@ -57,6 +57,7 @@ export const LOCALE_NAMES: Record<string, string> = {
 	fa: 'فارسی',
 	tl: 'Tagalog',
 	ha: 'Hausa',
+	pa: 'ਪੰਜਾਬੀ',
 	ur: 'اردو'
 };
 

@@ -683,7 +683,7 @@
 	/* These scripts' display faces have no italic, so the browser would fake
 	   a slant. (app.css keeps Korean upright site-wide, but this scoped italic
 	   outranks it, so Korean and Japanese are named here too.) */
-	.footer-blessing:is(:lang(ar), :lang(fa), :lang(ur), :lang(hi), :lang(am), :lang(ko), :lang(ja), :lang(zh)) .footer-blessing-text {
+	.footer-blessing:is(:lang(ar), :lang(fa), :lang(ur), :lang(hi), :lang(pa), :lang(am), :lang(ko), :lang(ja), :lang(zh)) .footer-blessing-text {
 		font-style: normal;
 	}
 
