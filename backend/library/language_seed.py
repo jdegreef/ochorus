@@ -767,4 +767,45 @@ SEED_LANGUAGES: dict[str, dict] = {
             "surrender": "ਸਮਰਪਣ (ਪਰਮੇਸ਼ੁਰ ਦੇ ਅੱਗੇ)",
         },
     },
+    "ur": {
+        "name": "Urdu",
+        "native": "اردو",
+        # The Open Word Bible, Urdu Balanced (CC0), bundled as
+        # data/bible/owb-ur-b.json.gz (scripts/build_owb_bible.py --language
+        # ur) and served offline by translation.fetch_chapter. Urdu quotes OWB
+        # from its first work, as Chinese, Indonesian, Persian, Tagalog and
+        # Hausa did (the project rule: OWB only). OWB-ur is complete (66 books,
+        # 31,079 verses, built from OWB commit 3081ee2), uses English verse
+        # numbering and is CC0, so no credit line is owed and no
+        # bibleCredit.ts entry.
+        #
+        # OWB-ur is standard written Urdu of Pakistan and India, right to left,
+        # in the Perso-Arabic script (Nastaliq in print; fonts-ur.css). It says
+        # خدا for God, خداوند for the divine name and "the Lord", یسوع مسیح,
+        # and روح القدس; it addresses God as تو. Its verse records keep ASCII
+        # digits and straight quotes.
+        "bible": "owb-ur",
+        # The NAME of the text, not a description: the translation prompt says
+        # "use the supplied {bible_label} wording", so this is what it quotes.
+        "bible_label": "Open Word Bible (OWB), Balanced",
+        # Each term follows OWB-ur's own Balanced wording: Romans 3:24 and 5:1
+        # (راستباز ٹھہرائے جاتے ہیں), Hebrews 10:10 (پاک کیے گئے), 1 John 2:2
+        # (کفارہ), Ephesians 2:8 (فضل), Romans 8:8 and Galatians 5:17 (جسم for
+        # the flesh as a power), John 15:4 (قائم رہو), 1 Timothy 4:7 (دین
+        # داری) and 2:1 (شفاعتیں). Prose addresses the reader as آپ; a quoted
+        # verse keeps OWB's own wording.
+        "glossary": {
+            "justification": "راستباز ٹھہرایا جانا",
+            "sanctification": "پاکیزگی (تقدیس)",
+            "atonement": "کفارہ",
+            "grace": "فضل",
+            "the flesh": "جسم (جسمانی فطرت)",
+            "abide": "قائم رہنا (مسیح میں)",
+            "the Holy Spirit": "روح القدس",
+            "the Lord": "خداوند",
+            "godliness": "دین داری",
+            "intercession": "شفاعت",
+            "surrender": "اپنے آپ کو خدا کے سپرد کرنا",
+        },
+    },
 }
