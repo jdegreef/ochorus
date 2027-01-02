@@ -1,0 +1,137 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "ochorus-originals"
+  ],
+  "slug": "brave-for-god-3",
+  "language": "ha",
+  "title": "Jarumai Domin Allah: Littafi na Uku",
+  "subtitle": "Ƙarin mutum shida da suka bi Yesu zuwa cikin faɗin duniya",
+  "cover_title": "Jarumai Domin Allah",
+  "description": "Ƙarin labarai shida na gaskiya game da bangaskiya, waɗanda aka ba da su a sauƙaƙe domin ƙananan masu karatu: wani mutum da ya ɓoye Littafi Mai Tsarki a cikin matashin kai don ya cece shi; wata mata da wata ʼyarʼuwa da suka je suka zauna a cikin ainihin mutanen da suka kashe mazan da suke ƙauna; wani mutum mai tsarki marar takalmi da ya haye tsaunukan Himalaya domin Yesu; wata uwargida da ta jawo yaran China da biskit; wata likita da ta dogara ga Allah cikin duhu; da kuma wani mutum da ya kunna wutar farfaɗowa a Gabashin Afirka. Littafi na uku na Jarumai Domin Allah.",
+  "about_html": "",
+  "qa": [
+   {
+    "question": "Mene ne Jarumai Domin Allah: Littafi na Uku?",
+    "answer": "Shi ne littafi na uku na Jarumai Domin Allah, labaran gaskiya game da bangaskiya da aka ba da su a sauƙaƙe domin ƙananan masu karatu. Labaransa shida suna magana ne game da Adoniram Judson, Jim da Elisabeth Elliot, Sundar Singh, Lottie Moon, Helen Roseveare da Simeon Nsibambi, mutanen da suka dogara ga Allah cikin haɗari, rashi da wahala."
+   },
+   {
+    "question": "Ta yaya matashin kai ya ceci Littafi Mai Tsarki?",
+    "answer": "Adoniram Judson ya tashi daga Amurka zuwa Burma a 1812, ya yi shekaru yana fassara Littafi Mai Tsarki zuwa harshen Burma. Saʼad da yaƙi ya tashi aka jefa shi a kurkuku, takardun suka shiga haɗari. Matarsa Ann ta ɗinka su cikin matashin kai mai tauri ta kai masa. Masu gadi ba su kula da mummunan matashin ba, don haka yakan kwana a kansa kowane dare, aka cece shi."
+   },
+   {
+    "question": "Me ya faru da Jim da Elisabeth Elliot?",
+    "answer": "Jim Elliot da abokansa huɗu sun so mutanen Waorani a dazuzzukan Ecuador su ji labarin Yesu. A 1956 aka kashe mutanen biyar da mashi a kan wani tudun yashi. Ga duniya kamar hasara ce mai ban tausayi, amma daga baya Elisabeth Elliot, da ʼyarʼuwar ɗaya daga cikin sauran mutanen, suka je suka zauna a cikin ainihin mutanen da suka kashe su, da yawa kuma suka zo suka bi Yesu."
+   },
+   {
+    "question": "Wane ne Sundar Singh?",
+    "answer": "Sundar Singh mutum ne mai tsarki ɗan Indiya wanda ya bi Yesu bayan Almasihu ya bayyana gare shi. Ya haye tsaunukan Himalaya ba takalmi zuwa Tibet, ƙasa mai haɗari ga Kirista, inda aka yi masa duka har aka bar shi a zaton ya mutu. Mutane suka kira shi manzo mai ƙafafu masu zub da jini. A 1929 ya sake kama hanya zuwa Tibet, ba a ƙara ganinsa ba."
+   },
+   {
+    "question": "Mene ne labaran Lottie Moon da Helen Roseveare?",
+    "answer": "Lottie Moon ta je China ta jawo zukatan yara da biskit, ta ba da dukan abin da take da shi domin mutanen da take ƙauna; Kiristoci suna tunawa da ita kowace Kirsimeti. Helen Roseveare likita ce mai basira daga Ingila wadda aka kama aka wulaƙanta a Congo lokacin wani tawaye, amma bayan ta huta ta zaɓi ta koma domin ta ci gaba da warkarwa da horar da likitocin Afirka."
+   },
+   {
+    "question": "Wane ne Simeon Nsibambi?",
+    "answer": "Simeon Nsibambi mutum ne ɗan Uganda wanda wutarsa domin Allah ta bazu zuwa ga waɗansu, suka kama ta daga gare shi suka kuma kai ta daga ƙauye zuwa ƙauye, daga ƙasa zuwa ƙasa. Ta zama babbar Farfaɗowar Gabashin Afirka, wadda ta mamaye Uganda, Rwanda, Kenya da Tanzania, ta kuma canja rayukan ɗaruruwan dubban mutane."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. An Ochorus Original, written for young readers, free to read and share. The stories are true; the telling is our own.",
+  "cover_url": "/covers/art/brave-for-god-3.jpg",
+  "pdf_url": "",
+  "cover_color": "#5a3f7a",
+  "series": [
+   "brave-for-god"
+  ],
+  "series_position": 3,
+  "sort_order": 73,
+  "is_published": true,
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-3",
+   "ha"
+  ],
+  "order": 1,
+  "title": "Adoniram Judson: Mutumin da Ya Ɓoye Littafi Mai Tsarki a Cikin Matashin Kai",
+  "summary": "Adoniram Judson ya tashi zuwa Burma a 1812, ya kuma jira shekara shida kafin mutumin Burma na farko ya ba da gaskiya. Saʼad da aka jefa shi a kurkuku lokacin yaƙi da Biritaniya, ya damu ƙwarai game da fassararsa ta Littafi Mai Tsarki, wadda aka ɓoye a cikin matashin kai, ya kuma gama ba wa Burma dukan Littafi Mai Tsarki.",
+  "body_html": "<p>Adoniram Judson yana ɗaya daga cikin mutane na farko-farko daga Amurka da suka taɓa ƙetare teku zuwa wani gefen duniya a matsayin masu aikin bishara. A 1812 shi da matarsa matashiya Ann suka kama hanya zuwa Burma, wata ƙasa mai nisa a Asiya inda kusan babu wanda ya taɓa jin labarin Yesu. Abu ne na jaruntaka kuma na kaɗaici; babu wanda ya taɓa nuna musu yadda ake yi.</p><p>Burma ta yi wuya. Harshen ya yi wuya, yanayin ƙasar ya yi wuya, kuma har shekara shida cikakku Adoniram yana waʼazi, yana koyarwa, yana jira, kafin ko mutumin Burma guda ɗaya ya ba da gaskiya. Amma Adoniram ya sa zuciyarsa a kan wani babban aiki guda ɗaya fiye da kome: ya fassara dukan Littafi Mai Tsarki zuwa harshen Burma, domin mutanen su iya karanta maganar Allah da kansu. Shekara bayan shekara yana aikin, shafi bayan shafi.</p><p>Sai yaƙi ya tashi tsakanin Burma da Biritaniya, kuma domin Adoniram baƙo ne, masu mulki da suka firgita suka jefa shi cikin wani mugun kurkuku. Aka ɗaure shi da sarƙoƙi aka ajiye shi cikin zafi da duhu kusan shekara biyu, bai san ko zai taɓa fitowa da rai ba.</p><p>A cikin dukan wannan wahala, wata damuwa guda ɗaya tana cinye shi fiye da kowace. Fassararsa ta Littafi Mai Tsarki — aikin shekaru masu yawa mai daraja — tana ɓoye a gida, kuma idan aka same ta aka hallaka ta, ba za a taɓa iya maye gurbinta ba. Matarsa Ann ta yi tunanin wata dabara mai wayo kuma ta jaruntaka. Ta ɗinka babban damin takardun a cikin wani matashin kai mai tauri, mai kulli-kulli, ta kai shi cikin kurkukun domin Adoniram ya ɗora kansa a kai. Masu gadi marasa tausayi, da suke son abu mai laushi da kyau, suka ƙyamaci mummunan matashin kan nan marar daɗin kwanciya, suka ƙyale shi — ta haka kuwa, dare bayan dare, Adoniram yana kwana a kan Littafi Mai Tsarki, aka kuma cece shi.</p><p>Daga ƙarshe yaƙin ya ƙare aka saki Adoniram. Ko da yake ya gaji tiƙis yana kuma cikin baƙin ciki — domin Ann mai aminci ba ta daɗe da rai bayan haka ba — duk da haka ya gama aikin. Ya ba wa mutanen Burma dukan Littafi Mai Tsarki a harshensu, kuma har yau ana karanta shi a can. Adoniram Judson ya koyi cewa aikin Allah ya cancanci a jira shi, ya cancanci a sha wahala saboda shi, ya kuma cancanci a kiyaye shi — ko a cikin mummunan matashin kai ma.</p>",
+  "word_count": 413
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-3",
+   "ha"
+  ],
+  "order": 2,
+  "title": "Jim da Elisabeth Elliot: Waɗanda Suka Koma",
+  "body_html": "<p>Can cikin dazuzzukan Ecuador, a Kudancin Amurka, akwai wata alʼumma da ake kira Waorani, waɗanda kusan ba su da hulɗa da sauran duniya, kuma sukan kashe baƙin da suka kusace su. Jim Elliot da abokansa huɗu sun gaskata cewa ko waɗannan mutane ma ya kamata su sami damar jin cewa Allah yana ƙaunarsu. Saboda haka samarin suka koyi duk abin da za su iya koya, suka riƙa jefa kyautai daga wani ƙaramin jirgin sama domin su yi abota da su, daga ƙarshe kuma suka sauka a kan wani bakin kogi mai yashi domin su sadu da su fuska da fuska.</p><p>ʼYan kwanaki alʼamura sun tafi lafiya. Sai wata rana da yamma a 1956, aka fāɗa wa mutanen nan biyar aka kashe su da mashi a kan wannan tudun yashi marar kowa. Ga duniya da take kallo, abin ya zama kamar cikakkiyar hasara ce mai ban tausayi — samari nagari biyar sun mutu, ba kuwa abin da aka samu. Jim ya taɓa rubuta wasu kalmomi da abokansa ba su taɓa mantawa ba: ba wawa ba ne wanda ya ba da abin da ba zai iya riƙewa ba domin ya sami abin da ba zai iya rasawa ba.</p><p>Sai kuma abin da babu wanda zai iya tsammani ya faru. Maimakon ta karaya cikin fushi da baƙin ciki, matar Jim, Elisabeth, tare da ʼyarʼuwar ɗaya daga cikin sauran mutanen, suka yanke shawara su je su zauna a cikin ainihin mutanen da suka kashe masoyansu.</p><p>Suka shiga daji suka gina gidansu a cikin Waorani. Suka koyi harshen nan mai wuya. Suka kula da marasa lafiya, suka riƙe jarirai, suka zauna kamar abokai da maƙwabta — suna zama kowace rana kusa da mutanen da suka jefa mashin. A hankali, yayin da Waorani suke kallon wannan alheri mai ban mamaki, suka fara tambayar dalili. Kuma da yawa daga cikinsu, har da waɗansu daga cikin masu kisan kansu, suka zama masu bin Yesu, suka kuma zama ʼyanʼuwa ga iyalan da suka yi wa rauni.</p><p>Mutanen da suka fi kamar ba za a taɓa kai musu bishara ba, an kai musu — ba da ƙarfi ba, ba kuma da ɗaukar fansa ba, amma domin mata biyu sun zaɓa su koma da gafara da ƙauna. Wannan shi ne ainihin abin da Jim ya gaskata cewa ya cancanci a mutu domin shi.</p>",
+  "word_count": 382
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-3",
+   "ha"
+  ],
+  "order": 3,
+  "title": "Sundar Singh: Mutum Mai Tsarki da Ya Bi Yesu",
+  "body_html": "<p>Sundar Singh ya girma a cikin gidan Sikh a arewacin Indiya, yaro mai natsuwa wanda ya yi ta neman Allah amma bai sami salama ba. Ya cika da fushi da ɓacin rai har wata rana ya yi wani abu mai ban tsoro — ya ƙone Littafi Mai Tsarki. Duk da haka, a can ƙasan zuciyarsa, har yanzu yana matuƙar son ya san Allah, har ya yanke shawara cewa idan Allah bai bayyana kansa ba, rayuwa ba ta da amfani.</p><p>Wata rana da sassafe, a tsakiyar fid da zuciyarsa, Sundar ya yi adduʼa a karo na ƙarshe — sai ya ga Yesu, da rai, cike da ƙauna, yana magana da shi. Tun daga wannan lokaci Sundar ya zama na Yesu, kuma babu abin da ya iya girgiza shi, ko da iyalinsa suka kore shi, kuma, yadda ya gaskata, suka yi ƙoƙarin sa masa guba saboda haka.</p><p>Sundar ya yanke shawara ya bauta wa Yesu ta hanyar da mutanensa za su fahimta. A Indiya, <em>sadhu</em> mutum ne mai tsarki wanda yake barin kuɗi da jin daɗi, yana yawo daga wuri zuwa wuri yana neman Allah. Saboda haka Sundar ya zama sadhu domin Yesu. Ya sa rigar ruwan ɗorawa mai sauƙi, kusan ba shi da kome, ya kuma yi tafiya ba takalmi a tsawon Indiya, yana gaya wa duk wanda ya sadu da shi game da Mai Ceton da ya gani.</p><p>Bai tsaya a Indiya ba. Sundar ya hau can sama cikin tsaunukan Himalaya masu tsananin sanyi, mafiya tsawo a duniya, ya haye zuwa Tibet, ƙasar da aka rufe, mai haɗari ga Kirista, inda aka yi masa duka, har aka taɓa barinsa a zaton ya mutu. Sau da yawa ƙafafunsa suna yanke suna zub da jini saboda hanyoyi masu duwatsu, har mutane suka fara kiransa “manzo mai ƙafafu masu zub da jini.”</p><p>A 1929, ko da yake ba shi da lafiya kuma ya gaji, Sundar ya sake kama hanya zuwa tsaunukan Tibet, domin ya kai labari mai daɗi ga mutanen da ba su taɓa jinsa ba. Ya haura zuwa cikin manyan mashigan tsaunuka — ba a ƙara ganinsa ba. Babu wanda ya san ainihin abin da ya same shi. Amma a koʼina cikin Indiya da tsaunukan, mutane sun tuna da mutum mai tsarki marar takalmi wanda ya bar kome domin ya bi Yesu, wanda kuma zai je koʼina, ko da yaya wuyar wurin, domin ya ba da labarinsa.</p>",
+  "word_count": 395
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-3",
+   "ha"
+  ],
+  "order": 4,
+  "title": "Lottie Moon: Uwargidan Biskit ta China",
+  "body_html": "<p>Lottie Moon ƙaramar mace ce — tsayinta bai wuce ƙafa huɗu da rabi ba — amma tana da ɗaya daga cikin zukata mafiya girma da hankali mafi kaifi a zamaninta. Tana ɗaya daga cikin mata na farko a Kudancin Amurka da suka sami cikakken digiri na jamiʼa, a lokacin da yawancin mutane suke tsammani ʼyan mata ba sa buƙatarsa. Da ta iya yin kowane abu. Ta zaɓi ta je China.</p><p>Saʼad da Lottie ta isa garinta a China, yara suna jin kunyar baƙuwar uwargidan nan mai ban mamaki, suna gudu daga gare ta. Sai Lottie ta yi tunanin wata dabara mai daɗi. Ta shiga ƙaramin ɗakin girkinta ta gasa tireloli na ƙananan kek masu zaƙi da biskit, ta ba wa yaran. Ba da daɗewa ba yaran sun daina gudu daga gare ta — suna gudu zuwa wurinta ne, iyayensu mata kuma suka zo, Lottie kuwa ta gaya musu dukansu, suna cin biskit, yadda Allah yake ƙaunarsu ƙwarai.</p><p>Lottie ta zauna a China kusan shekara arbaʼin. Ta koyi sa tufafi da magana da girki kamar mutanen da suke kewaye da ita, har ba ta ƙara jin kamar baƙuwa ba, sai dai kamar ɗaya daga cikinsu. Ta ƙaunaci mutanen China kamar iyalinta, su kuma suka ƙaunace ta.</p><p>Sai wata mummunar yunwa ta zo, mutanen da suke kewaye da Lottie suka fara mutuwa da yunwa. Lottie ta kasa jurewa. Ta ba da abincinta. Ta ba da kuɗinta. Ta yi ta bayarwa har kusan babu abin da ya rage mata, tana ƙara rama da rauni domin ba za ta ci abinci ba alhali maƙwabtanta ba su da kome.</p><p>A lokacin da waɗansu suka gane kaɗan ne abin da ta bar wa kanta, Lottie ta riga ta raunana ƙwarai. Ta rasu a 1912 a cikin jirgin ruwa da yake kai ta gida domin ta huta, bayan ta ba da, a zahiri, dukan abin da take da shi domin mutanen da take ƙauna. Har wa yau Kiristoci suna tunawa da Lottie Moon kowace Kirsimeti — ƙaramar matar nan mai farantin biskit wadda ta ba da kanta gaba ɗaya domin China.</p>",
+  "word_count": 344
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-3",
+   "ha"
+  ],
+  "order": 5,
+  "title": "Helen Roseveare: Likitar da Ta Dogara ga Allah Cikin Duhu",
+  "body_html": "<p>Helen Roseveare wata matashiyar likita ce mai basira daga Ingila wadda da ta iya yin rayuwa mai daɗi tana warkar da marasa lafiya a gida. Maimakon haka ta ɗauki jakar maganinta ta tafi Congo, can tsakiyar Afirka, inda kusan babu likitoci ko kaɗan.</p><p>A can Helen ta yi aiki fiye da yadda ta taɓa yi a rayuwarta. Ta gina asibiti kusan daga babu kome. Ta horar da samari da ʼyan mata na Afirka su zama maʼaikatan jinya da likitoci, domin aikin warkarwa ya ci gaba har bayan ba ta nan. Ta yi wa dubban marasa lafiya magani waɗanda ba su taɓa ganin likita ba. Aiki ne mai gajiyarwa, kuma mai ban alʼajabi.</p><p>Sai wani mugun tawaye ya bazu cikin ƙasar, sojoji kuma suka ƙwace cibiyar aikin bishara. Aka kama Helen, aka wulaƙanta ta ƙwarai, har watanni tana rayuwa cikin tsoro da azaba, ba ta san ko za ta rayu ko za ta mutu ba. Shi ne lokaci mafi duhu a rayuwarta.</p><p>Duk da haka, a cikin wannan duhu, Helen ta ce ta ji kamar Allah yana yi mata wata tambaya da ba ta taɓa mantawa ba. Ba <em>za ki iya jure wannan wahala?</em> ba, amma wani abu mafi ban mamaki kuma mafi taushi: <em>za ki iya gode mini domin na amince miki da wannan, ko da ban taɓa gaya miki dalili ba?</em> Wannan bai kawar da azabar ba. Amma ya mai da tsoronta wani irin ƙarfin hali na natsuwa, da sanin cewa ba ita kaɗai ba ce, ba a kuma manta da ita ba.</p><p>Saʼad da daga ƙarshe aka sake ta, kowa ya sa zuciya Helen za ta koma gida Ingila har abada, kuma da babu wanda zai ga laifinta. Amma bayan ta huta, ta koma — ta koma Congo, domin ta ci gaba da gini da warkarwa da koyarwa. A shekarun da suka biyo baya ta taimaka wajen horar da sabon zamani gaba ɗaya na likitoci da maʼaikatan jinya na Afirka, domin aikin warkarwa ya ci gaba har abada, kada kuma ya dogara gare ta ita kaɗai.</p><p>Helen Roseveare ta yi sauran tsawon rayuwarta tana gaya wa mutane abin da ta koya cikin duhu: cewa Allah yana tare da mu a cikin saʼoʼinmu mafiya wuya, kuma ba ya barin wahalarmu ta tafi a banza saʼad da muka sa ta a hannunsa.</p>",
+  "word_count": 382
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-3",
+   "ha"
+  ],
+  "order": 6,
+  "title": "Simeon Nsibambi: Mutumin da Ya Kunna Wuta",
+  "body_html": "<p>Simeon Nsibambi mutum ne mai arziki, wanda ake girmamawa a Uganda, a Gabashin Afirka. Yana da aiki mai kyau a gwamnati a matsayin jamiʼin kiwon lafiya, tufafi masu kyau, da gida mai daɗi. Dama kuma shi mai zuwa ikkilisiya ne. A kowace alama ta waje, yana da duk abin da mutum zai so.</p><p>Amma Simeon bai gamsu ba. Wani abu a cikinsa yana jin yunwar Allah fiye da yadda ya taɓa sani — bangaskiya ta gaske, mai rai, mai farin ciki, ba kawai ta mutunci ba. Ya kasa kawar da jin cewa akwai abu mai yawa fiye da haka a cikin sanin Yesu da bai riga ya samu ba.</p><p>Wata rana Simeon ya sadu da wani matashin likita ɗan Ingila mai suna Joe Church, wanda yake jin irin wannan yunwa daidai. Mutanen biyu suka kulle kansu har ƙarshen mako guda ba tare da kome ba sai Littafi Mai Tsarki, suna karatu, suna adduʼa, suna roƙon Allah ya cika su da Ruhunsa ya kuma sabunta su da gaske. Allah kuwa ya sadu da su. Wani abu ya kama wuta a zuciyar Simeon wanda bai taɓa mutuwa ba.</p><p>Ya kasa riƙe farin cikin a kansa shi kaɗai. Simeon ya bar aikinsa mai kyau ya shiga hanyoyin Uganda, yana tsayar da masu arziki da matalauta, baƙi da abokai, duk wanda zai saurare shi, domin ya gaya musu cewa su ma za su iya sanin Yesu, a wanke su tas, a kuma sabunta su. Mutane sun ga baƙon abu ne mutum ya bar matsayi mai kyau domin ya yi irin wannan abu — amma ba za su iya musun farin cikin da yake a fuskarsa ba.</p><p>Waɗansu suka kama wutar daga Simeon, sai kuma waɗansu suka kama ta daga gare su, harshen wutar kuma ya bazu daga ƙauye zuwa ƙauye, daga ƙasa zuwa ƙasa. Wannan ya zama babbar Farfaɗowar Gabashin Afirka, kamar igiyar ruwa ta sabuwar rayuwa wadda ta mamaye Uganda, Rwanda, Kenya da Tanzania, ta kuma canja rayukan ɗaruruwan dubban mutane — har yau kuma tana ci. Ana tunawa da Simeon Nsibambi, a taƙaice, a matsayin mutumin da ya kunna wutar.</p>",
+  "word_count": 348
+ }
+}
+]
