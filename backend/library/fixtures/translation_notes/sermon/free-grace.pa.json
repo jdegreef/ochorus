@@ -1,0 +1,113 @@
+{
+ "kind": "sermon",
+ "slug": "free-grace",
+ "language": "pa",
+ "note": [
+  "Quotes the Open Word Bible, Balanced edition (owb-pa, CC0), as Punjabi does for every work from its launch (2027-01-01). A `mined` row is a quotation whose words are OWB-pa's own; a `self_rendered` row is a verse the author adapts, re-persons, paraphrases or argues from another wording, rendered by the translator. Rows are measured from the text by script."
+ ],
+ "references": [
+  {
+   "reference": "Psalms 115:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi"
+  },
+  {
+   "reference": "Luke 18:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi"
+  },
+  {
+   "reference": "Ezekiel 36:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 0
+  },
+  {
+   "reference": "Genesis 21:10",
+   "status": "self_rendered",
+   "block_index": 1
+  },
+  {
+   "reference": "Ezekiel 36:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 1
+  },
+  {
+   "reference": "Ezekiel 36:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 1
+  },
+  {
+   "reference": "Ezekiel 36:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 1
+  },
+  {
+   "reference": "Galatians 4:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 1
+  },
+  {
+   "reference": "1 Peter 1:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 13
+  },
+  {
+   "reference": "John 1:13",
+   "status": "self_rendered",
+   "block_index": 20
+  },
+  {
+   "reference": "Isaiah 1:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 22
+  },
+  {
+   "reference": "Ezekiel 18:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 22
+  },
+  {
+   "reference": "Acts 16:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 22
+  },
+  {
+   "reference": "Romans 13:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 22
+  },
+  {
+   "reference": "Song of Songs 5:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 26
+  },
+  {
+   "reference": "Matthew 9:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 29
+  },
+  {
+   "reference": "Matthew 9:13",
+   "status": "self_rendered",
+   "block_index": 29
+  },
+  {
+   "reference": "Revelation 1:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 34
+  }
+ ]
+}

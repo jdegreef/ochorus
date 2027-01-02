@@ -1,0 +1,57 @@
+{
+ "kind": "sermon",
+ "slug": "i-keep-a-quiet-heart",
+ "language": "ur",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Psalm 19:14",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Mark 4:35-41",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Philippians 4:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Hebrews 13:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Jeremiah 31:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Deuteronomy 33:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Psalms 16:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Genesis 50:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Luke 11:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  },
+  {
+   "reference": "Matthew 6:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  }
+ ]
+}
