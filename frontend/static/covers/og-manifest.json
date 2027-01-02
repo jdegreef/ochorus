@@ -27501,6 +27501,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/confessions": {
+			"ground": "c5621517f105c39dc62999acca901cadae5fa8ce9c9761c9fe97c11f41511a86",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/rust",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
 		"ha/divine-healing": {
 			"ground": "95946e46e130daf048efc52554810e629be2ddf90b01bd1393f186de2364916d",
 			"style": "devotional",
@@ -27515,6 +27530,40 @@
 			"bar": 0.05,
 			"caps": false,
 			"sitemark": null
+		},
+		"ha/epistles-of-ignatius": {
+			"ground": "3d2a66630215ff2d01d8d10322a3e8fcbea05cf922aa8ce1fd6040562a1fa30a",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[101, 102, 499, 131]
+				],
+				"title": [
+					[144, 299, 456, 378],
+					[140, 357, 460, 436]
+				],
+				"subtitle": [
+					[59, 463, 541, 484]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				310,
+				485
+			]
 		},
 		"ha/ever-increasing-faith": {
 			"ground": "d3c3e25bc7e9f418d057bea28a24d9d232c0f356cc5940fa432c7e7c2440c99a",
@@ -27547,6 +27596,43 @@
 				417
 			]
 		},
+		"ha/he-holds-my-tomorrows": {
+			"ground": "08e8c97ff17eb797b861b23cdf29f3f9b0f2fa32275b3971849a33a34f8cc9f6",
+			"style": "lettered",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "16 70 118",
+			"matte": true,
+			"fade": 0.55,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[89, 157, 511, 297],
+					[126, 266, 474, 406]
+				],
+				"subtitle": [
+					[171, 404, 429, 442]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				441
+			]
+		},
 		"ha/how-to-succeed-in-the-christian-life": {
 			"ground": "9e9577b01f411574cf435a57ecf8aa3e9673c3675dd879eeb64e89bed110b534",
 			"style": "revival",
@@ -27562,6 +27648,40 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/mortification-of-sin": {
+			"ground": "5bdfe37ad1f283e58b1c26a35f1caebabda13798a6c8ee77fa226e83864097fe",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[196, 102, 404, 131]
+				],
+				"title": [
+					[116, 307, 484, 380],
+					[131, 367, 469, 440]
+				],
+				"subtitle": [
+					[116, 492, 484, 513]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				281,
+				513
+			]
+		},
 		"ha/necessity-of-prayer": {
 			"ground": "c58197b4a089f92270a0b3a1e90096c4432a6db5dca54bc61793aaba760ac212",
 			"style": "devotional",
@@ -27574,6 +27694,55 @@
 			"medallion": null,
 			"layout": "split/navy",
 			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
+		},
+		"ha/on-loving-god": {
+			"ground": "2fbdb789b93066b6bb37de4b50b8956f13d435bf1ff944ebd875e6426ee2f3ac",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[85, 102, 515, 131]
+				],
+				"title": [
+					[157, 300, 443, 379],
+					[190, 358, 410, 437]
+				],
+				"subtitle": [
+					[188, 463, 412, 484]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				311,
+				484
+			]
+		},
+		"ha/on-the-incarnation": {
+			"ground": "aa75ea81bfa046ed4e45adc4effd79594ca6c2e48d831fa9c92e59bd2d3ef215",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/indigo",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
@@ -27606,6 +27775,39 @@
 			"middle": [
 				270,
 				525
+			]
+		},
+		"ha/pensees": {
+			"ground": "76a896b234880da0ef3288eca1c21521ebbdf0fcd4404ae5ede025ad7cab15f4",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.25,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[166, 102, 434, 131]
+				],
+				"title": [
+					[168, 321, 432, 426]
+				],
+				"subtitle": [
+					[154, 476, 446, 497]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				298,
+				497
 			]
 		},
 		"ha/power-through-prayer": {
@@ -27683,6 +27885,40 @@
 			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
+		},
+		"ha/the-bruised-reed": {
+			"ground": "a9af9e1a1f6daf161312b132983cca809c9ac21795796f72d944ed9df61799b3",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[153, 102, 447, 131]
+				],
+				"title": [
+					[153, 302, 447, 380],
+					[182, 366, 418, 444]
+				],
+				"subtitle": [
+					[95, 497, 505, 518]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				276,
+				519
+			]
 		},
 		"ha/the-god-of-all-comfort": {
 			"ground": "4cabf0e557be7eea073be42ad4bda33ee0b0cea65e9bbcd3fc1f0bc1250d8fd6",
@@ -68370,6 +68606,41 @@
 				474
 			]
 		},
+		"tl/a-short-and-easy-method-of-prayer": {
+			"ground": "d1c2f5074901e49fa4fca0e88b9926e98d1985dac9a0845734c7364ea9394a0c",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.3,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[167, 102, 433, 131]
+				],
+				"title": [
+					[114, 230, 486, 312],
+					[90, 302, 510, 384],
+					[93, 374, 507, 456]
+				],
+				"subtitle": [
+					[96, 532, 504, 560]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				235,
+				560
+			]
+		},
 		"tl/absolute-surrender": {
 			"ground": "dde9e1f7bdd7080ef5569f98b85267ea3d6a9e64fc7a0244eaef50bba3e1498b",
 			"style": "devotional",
@@ -68696,6 +68967,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/daughters-of-the-king-1": {
+			"ground": "b79c5d4572f76450ee9400738223993d55c992ce01ecaefc2ebee24d2c2775ce",
+			"style": "young",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/deuteronomy": {
 			"ground": "8850a27d48049535ad2fb420cbc0be3512b9832c86b07011970ba16663844266",
 			"style": "devotional",
@@ -68918,6 +69204,42 @@
 			"middle": [
 				173,
 				441
+			]
+		},
+		"tl/first-epistle-of-clement": {
+			"ground": "dd5b3077e534cdf28893d46082a72407678684f1172a4047e83900f7d81b7a6d",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[135, 102, 465, 131]
+				],
+				"title": [
+					[131, 281, 469, 343],
+					[177, 327, 423, 389],
+					[160, 372, 440, 434]
+				],
+				"subtitle": [
+					[171, 463, 429, 484],
+					[161, 484, 439, 505]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				290,
+				505
 			]
 		},
 		"tl/galatians": {
@@ -74972,6 +75294,36 @@
 				510
 			]
 		},
+		"ur/men-of-prayer-2": {
+			"ground": "747e33fe1602944459e07d7927edacf40408f027866577782c4eef6138a1b549",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.25,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[178, 340, 422, 417]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				332,
+				463
+			]
+		},
 		"ur/mortification-of-sin": {
 			"ground": "f3339bf1d1f2f88f621e37a1d5a77607a4e6b242e3ebbb24ca11f94dfd88df68",
 			"style": "press",
@@ -75005,6 +75357,21 @@
 				247,
 				560
 			]
+		},
+		"ur/necessity-of-prayer": {
+			"ground": "a6bcd15d77760e5728452531eaf083b03a51f062c23b1845c39e29de53ed08d4",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
 		},
 		"ur/pilgrims-progress": {
 			"ground": "ef4b9eab09c3c55516000ff1e4c21cf7360edc03c4632a1dcf96064893e11af1",
@@ -75069,6 +75436,81 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ur/power-through-prayer": {
+			"ground": "6f65442b1c43197bb4efbf24b5f42fd199c85173ce844e93b6a2585bb3f89fb7",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
+		"ur/prayer-the-pulse-of-life": {
+			"ground": "7d60fef72619694df8cca0f2f9dc0024f91df6a887860c99f8cab810fa7a9964",
+			"style": "house",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[264, 105, 336, 134]
+				],
+				"title": [
+					[57, 377, 543, 460]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				337,
+				469
+			]
+		},
+		"ur/prevailing-prayer": {
+			"ground": "8c6c40ce957551768bbf4db5a41a62d3eaa5da3a19c6d662e40d663a2e5d0b47",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ur/purpose-in-prayer": {
+			"ground": "e5f146793d243fcc6a55e1a1010ccf2a45393c21956ab3edc33025c63ff3044e",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
 		"ur/rooted-1": {
 			"ground": "8fc87da3161064f54abd6cd7f4c673cb29fb591f85b375eabbfd0da391b383a9",
 			"style": "young",
@@ -75102,6 +75544,21 @@
 				256,
 				539
 			]
+		},
+		"ur/school-of-prayer": {
+			"ground": "0f1083a2bad9b31e24aa4d8def06283248f4943b451e621af60d3f0d53e328e5",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
 		},
 		"ur/talks-to-the-farmer-children": {
 			"ground": "a2bd2ee0432db36b490fe9bb027e27efb22810879327fffb03e76265eb0c6571",
@@ -75230,6 +75687,21 @@
 				272,
 				534
 			]
+		},
+		"ur/the-inner-chamber": {
+			"ground": "c28e3c8eb4f45e9d3087db92fc580bde386075e98a2ca2c137b02c07f338c06b",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"ur/the-person-and-work-of-the-holy-spirit": {
 			"ground": "249d289832b9d3296eb769e16f518ee5798902c95ea287bf36ae3468b1e0f7c1",

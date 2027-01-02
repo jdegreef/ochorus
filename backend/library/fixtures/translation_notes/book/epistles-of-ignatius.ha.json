@@ -1,0 +1,18 @@
+{
+ "kind": "book",
+ "slug": "epistles-of-ignatius",
+ "language": "ha",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "James 4:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  },
+  {
+   "reference": "1 Corinthians 1:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hausa"
+  }
+ ]
+}
