@@ -85,6 +85,7 @@ LANGUAGE_QIDS: dict[str, str] = {
     "tl": "Q34057",  # Tagalog
     "ha": "Q56475",  # Hausa
     "pa": "Q58635",  # Punjabi
+    "ur": "Q1617",  # Urdu
 }
 
 #: Slug suffixes of the house's young-reader retellings (CLAUDE.md: the slug
