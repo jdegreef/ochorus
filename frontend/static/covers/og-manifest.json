@@ -69897,6 +69897,42 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/key-teachings-of-a-b-simpson": {
+			"ground": "b60a020504bd700c467813f1576a7ee46157dd26f15216790a963126eaf77101",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[175, 102, 425, 131]
+				],
+				"title": [
+					[188, 169, 412, 232],
+					[61, 225, 539, 288],
+					[94, 280, 506, 343]
+				],
+				"subtitle": [
+					[138, 404, 462, 432],
+					[166, 432, 434, 460]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				460
+			]
+		},
 		"tl/key-teachings-of-gareth-evans": {
 			"ground": "1978080d5283e10f75638244fa46d3babc08c59a2e17feccd85361732f0a90da",
 			"style": "originals",
