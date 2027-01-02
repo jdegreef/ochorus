@@ -1330,6 +1330,15 @@ EXPORT_PILOT = frozenset({
     ("haggai", "tl"),
     ("zechariah", "tl"),
     ("malachi", "tl"),
+    # The Hausa Bible: OWB's Hausa Balanced text (build_owb_book --language ha).
+    ("gospel-of-matthew", "ha"),
+    ("gospel-of-mark", "ha"),
+    ("gospel-of-luke", "ha"),
+    ("gospel-of-john", "ha"),
+    ("acts-of-the-apostles", "ha"),
+    ("romans", "ha"),
+    ("1-corinthians", "ha"),
+    ("2-corinthians", "ha"),
     # The Arabic Bible: OWB's Arabic Balanced text (build_owb_book --language ar).
     ("genesis", "ar"),
     ("psalms", "ar"),
