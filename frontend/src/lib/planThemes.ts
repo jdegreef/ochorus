@@ -20,6 +20,7 @@ export const PLAN_THEME_LABEL: Record<PlanTheme, string> = {
  *  read beside a commentator. */
 const MORE_BIBLE: readonly string[] = [
 	'john-with-the-great-commentators',
+	'romans-with-the-great-commentators',
 	'romans-with-luther',
 	'advent-in-scripture',
 	'lent-the-road-to-the-cross',
