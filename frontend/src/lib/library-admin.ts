@@ -145,19 +145,24 @@ export interface AdminAttentionSignals {
 	searches: { total_30d: number; zero_30d: number; zero_rate: number };
 	/** The viewer's language scope for these counts; null = every language. */
 	scope: string[] | null;
+	/** The three counts above with how long each one's oldest item has waited.
+	 *  Absent from an API from before the dashboard showed it (a deploy window). */
+	backlog?: Record<'unpublished_books' | 'unpublished_sermons' | 'authors_without_bio', Waiting>;
 	/** The work queues the viewer can open, with how long the oldest has waited. */
 	queues: AttentionQueue[];
 }
 
 /** `fresh` under a week, `aging` from 7 days, `stale` from 14 (or paused sends). */
-export interface AttentionQueue {
-	key: 'feedback' | 'scheduled' | 'paused';
-	label: string;
-	href: string;
+export interface Waiting {
 	count: number;
 	oldest_at: string | null;
 	oldest_days: number;
 	tone: 'fresh' | 'aging' | 'stale';
+}
+export interface AttentionQueue extends Waiting {
+	key: 'feedback' | 'scheduled' | 'paused';
+	label: string;
+	href: string;
 }
 
 // The team / access console — super admin only. Grant/revoke scoped admin
@@ -1031,7 +1036,7 @@ export const getAdminTranslationJobs = (refresh = false) =>
  * never looked up. English never appears — the queue rejects it as a target.
  */
 export const countJobsByLanguageType = (
-	jobs: readonly AdminTranslationJob[]
+	jobs: readonly Pick<AdminTranslationJob, 'language' | 'type'>[]
 ): Record<string, Partial<Record<TranslationJobType, number>>> => {
 	const counts: Record<string, Partial<Record<TranslationJobType, number>>> = {};
 	for (const j of jobs) {

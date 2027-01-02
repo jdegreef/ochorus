@@ -1,10 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import {
+	jobTiles,
 	levelProgress,
 	pulseTiles,
 	shortDate,
+	todoItems,
 	weekLabel
 } from './adminDashboard';
+import type { AdminAttentionSignals, JobBoardRow, JobsBoard } from './library-admin';
 
 const series = (d7: number, d7_prev: number, weekly = [1, 2]) => ({
 	d7,
@@ -57,5 +60,101 @@ describe('shortDate', () => {
 	it('formats a date or a moment as "Mon D"', () => {
 		expect(shortDate('2026-11-23')).toBe('Nov 23');
 		expect(shortDate('2026-11-23T15:00:00')).toBe('Nov 23');
+	});
+});
+
+const signals = (extra: Partial<AdminAttentionSignals> = {}): AdminAttentionSignals => ({
+	unpublished_books: 0,
+	unpublished_sermons: 0,
+	authors_without_bio: 0,
+	empty_chapters: 0,
+	empty_books: 0,
+	languages_missing_books: [],
+	searches: { total_30d: 0, zero_30d: 0, zero_rate: 0 },
+	scope: null,
+	queues: [],
+	...extra
+});
+const job = (extra: Partial<JobBoardRow>): JobBoardRow => ({
+	kind: 'translation',
+	type: 'book',
+	slug: 'humility',
+	language: 'sw',
+	title: 'Humility',
+	number: 1,
+	url: 'u',
+	status: 'queued',
+	pr_url: null,
+	created_at: '2026-12-01T00:00:00Z',
+	updated_at: '2026-12-01T00:00:00Z',
+	...extra
+});
+const board = (jobs: JobBoardRow[]): JobsBoard => ({ configured: true, github: 'ok', jobs });
+
+describe('todoItems', () => {
+	it('is empty when nothing waits', () => {
+		expect(todoItems(signals())).toEqual([]);
+	});
+
+	it('lists each signal once, what readers hit first', () => {
+		const items = todoItems(
+			signals({
+				empty_books: 1,
+				unpublished_books: 9,
+				backlog: {
+					unpublished_books: { count: 9, oldest_at: 'x', oldest_days: 5, tone: 'fresh' },
+					unpublished_sermons: { count: 0, oldest_at: null, oldest_days: 0, tone: 'fresh' },
+					authors_without_bio: { count: 0, oldest_at: null, oldest_days: 0, tone: 'fresh' }
+				},
+				searches: { total_30d: 100, zero_30d: 26, zero_rate: 0.26 },
+				languages_missing_books: [{ code: 'fr', name: 'French', sermons: 1 }],
+				queues: [
+					{
+						key: 'feedback',
+						label: 'Feedback waiting for triage',
+						href: '/crm/feedback',
+						count: 1,
+						oldest_at: 'x',
+						oldest_days: 38,
+						tone: 'stale'
+					}
+				]
+			}),
+			board([job({ status: 'stalled', updated_at: '2026-12-25T00:00:00Z' }), job({})]),
+			Date.parse('2026-12-27T01:00:00Z')
+		);
+		expect(items.map((i) => i.key)).toEqual([
+			'empty_books',
+			'feedback',
+			'stalled',
+			'unpublished_books',
+			'searches',
+			'missing:fr'
+		]);
+		expect(items[1]).toMatchObject({
+			label: 'message from a reader',
+			detail: 'oldest 38 days',
+			late: true
+		});
+		expect(items[2]).toMatchObject({ count: 1, label: 'job stalled', detail: 'oldest 2 days' });
+		expect(items[3]).toMatchObject({ label: 'unpublished books', detail: 'oldest 5 days' });
+		expect(items[5]).toMatchObject({ count: null, detail: '1 sermon so far' });
+	});
+
+	it('still lists the backlog from an API that sends no ages', () => {
+		expect(todoItems(signals({ authors_without_bio: 2 }))[0]).toMatchObject({
+			count: 2,
+			label: 'authors without a bio',
+			detail: ''
+		});
+	});
+});
+
+describe('jobTiles', () => {
+	it('counts claimed and queued jobs', () => {
+		const tiles = jobTiles(
+			board([job({}), job({ status: 'in_progress', pr_url: 'p' }), job({ status: 'stalled' })])
+		);
+		expect(tiles.map((t) => t.value)).toEqual([1, 1]);
 	});
 });
