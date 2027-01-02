@@ -27308,7 +27308,7 @@
 			"style": "press",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -27323,7 +27323,7 @@
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -27338,7 +27338,7 @@
 			"style": "young",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 0.15,
 			"lift": 1,
@@ -27371,7 +27371,7 @@
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -27381,12 +27381,27 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/all-things-for-good": {
+			"ground": "f939a253c9f5207bf25ee8cb0869939122313739571f00688ca16edb24e82401",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fade/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ha/around-the-wicket-gate": {
 			"ground": "f669eacb0e5010c89a16fc7e3b7a38796fa54ea84ba48ea9f9ba133157813608",
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -27396,12 +27411,73 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/baptism-with-the-holy-spirit": {
+			"ground": "5642a8b30936abe2bafd4a5d384997f24f23de70d03757b4cff9bbd587143a78",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.085,
+			"caps": false,
+			"sitemark": null
+		},
+		"ha/divine-healing": {
+			"ground": "95946e46e130daf048efc52554810e629be2ddf90b01bd1393f186de2364916d",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
+		},
+		"ha/ever-increasing-faith": {
+			"ground": "d3c3e25bc7e9f418d057bea28a24d9d232c0f356cc5940fa432c7e7c2440c99a",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[96, 102, 504, 131]
+				],
+				"title": [
+					[97, 223, 503, 299],
+					[93, 289, 507, 365]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				417
+			]
+		},
 		"ha/how-to-succeed-in-the-christian-life": {
 			"ground": "9e9577b01f411574cf435a57ecf8aa3e9673c3675dd879eeb64e89bed110b534",
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -27416,7 +27492,7 @@
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 0.4,
 			"lift": 1,
@@ -27442,12 +27518,141 @@
 				525
 			]
 		},
+		"ha/the-god-of-all-comfort": {
+			"ground": "4cabf0e557be7eea073be42ad4bda33ee0b0cea65e9bbcd3fc1f0bc1250d8fd6",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[175, 290, 425, 372],
+					[94, 362, 506, 444]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				295,
+				500
+			]
+		},
+		"ha/the-imitation-of-christ": {
+			"ground": "c24eeea15bdf8f4c788c484b611c9bda486f1267ab17a8f42de88b9ded76a692",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[138, 102, 462, 131]
+				],
+				"title": [
+					[176, 230, 424, 335],
+					[145, 322, 455, 427]
+				],
+				"subtitle": [
+					[154, 502, 446, 530],
+					[186, 530, 414, 558]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				237,
+				558
+			]
+		},
+		"ha/the-person-and-work-of-the-holy-spirit": {
+			"ground": "bd72e5bc900f7a525fdfb79477d5966393acbfb3c213093b107895481c0bb0d2",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[183, 102, 417, 131]
+				],
+				"title": [
+					[76, 293, 524, 369],
+					[141, 359, 459, 435],
+					[119, 424, 481, 500]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				243,
+				552
+			]
+		},
+		"ha/the-secret-of-guidance": {
+			"ground": "4e4ebd23a40e9e31b414853d4bc56814ba3cab180c16da9bdca06b0f3c448b77",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.45,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[197, 102, 403, 131]
+				],
+				"title": [
+					[215, 284, 385, 372],
+					[71, 361, 529, 449]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				290,
+				505
+			]
+		},
 		"ha/the-way-to-god": {
 			"ground": "cb4d12f995c39b22d31c523a43e7c04b78f303bfc7696e75f0e34f7fe9ad0021",
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
-			"fonts": "6ccc498faf471cf31e1dc60cba4225bb7ffcd55f5aae59011ea4689ffbbbd8ec",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
