@@ -73107,6 +73107,66 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ur/brave-for-god": {
+			"ground": "ea5cd16fee592ce2010991383bbcab85a378314a8acc5359844f4cccc6789336",
+			"style": "young",
+			"volume": "1",
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ur/brave-for-god-2": {
+			"ground": "3a111386e192ec36d055fff3ee438403aeec649315a79a33d958442f9aa76224",
+			"style": "young",
+			"volume": "2",
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ur/brave-for-god-3": {
+			"ground": "56d01507240e6cf4771ddb70bd14edccaa47994e26e2b2aeff6e5e88f6ebbe4e",
+			"style": "young",
+			"volume": "3",
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/indigo",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ur/brave-for-god-4": {
+			"ground": "c19c1dccc84b054847383a0dc4af1562b32c00c86f10281920297ad1f013aeb4",
+			"style": "young",
+			"volume": "4",
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/slate",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ur/grace-abounding": {
 			"ground": "0daff1ad0d1eb7d706fd3b1f020738e6c9f93e9f84419255458f7e785b997840",
 			"style": "press",
@@ -73314,6 +73374,54 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ur/pilgrims-progress-children": {
+			"ground": "1efd9caabb16bd638075147279bec15d6c68d7ca7333fabb35e18c3f88d76600",
+			"style": "young",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.15,
+			"lift": 1.1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[260, 105, 340, 134]
+				],
+				"title": [
+					[94, 317, 506, 398]
+				],
+				"edition": [
+					[222, 414, 378, 458]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				311,
+				496
+			]
+		},
+		"ur/pilgrims-progress-teens": {
+			"ground": "c2df788b595b6655418ab968229f2266cee02eb95a16f4213d0529015fb27db8",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ur/religious-experience-and-journal": {
 			"ground": "42b1b4a0b2db31a62aec33cf968648ea46b89ae2eecafd447aaff8cdc1214e8b",
 			"style": "enlightenment",
@@ -73346,6 +73454,73 @@
 			"middle": [
 				185,
 				469
+			]
+		},
+		"ur/rooted-1": {
+			"ground": "8fc87da3161064f54abd6cd7f4c673cb29fb591f85b375eabbfd0da391b383a9",
+			"style": "young",
+			"volume": "1",
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[292, 268, 308, 312],
+					[126, 357, 474, 438]
+				],
+				"subtitle": [
+					[69, 502, 531, 541]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				256,
+				539
+			]
+		},
+		"ur/talks-to-the-farmer-children": {
+			"ground": "a2bd2ee0432db36b490fe9bb027e27efb22810879327fffb03e76265eb0c6571",
+			"style": "young",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[221, 105, 379, 134]
+				],
+				"title": [
+					[89, 317, 511, 398]
+				],
+				"edition": [
+					[222, 414, 378, 458]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				311,
+				496
 			]
 		},
 		"ur/the-bruised-reed": {
