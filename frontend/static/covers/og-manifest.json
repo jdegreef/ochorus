@@ -72610,6 +72610,232 @@
 				559
 			]
 		},
+		"ur/all-things-for-good": {
+			"ground": "3f9cee9ea4d9f874a9d5b2788078e381f575b6a6e7fbfdbce91b8d5e9fefe098",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fade/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ur/baptism-with-the-holy-spirit": {
+			"ground": "f5a42005b134097ad53919865f3d39baca0c2a1296af01d9dae6604e66b6e8f9",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.085,
+			"caps": false,
+			"sitemark": null
+		},
+		"ur/he-holds-my-tomorrows": {
+			"ground": "ad7ac3e3a716a5e7deb03797c67dba9df8a5cd19f3ae343cfded54d05743128c",
+			"style": "lettered",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "16 70 118",
+			"matte": true,
+			"fade": 0.55,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[256, 105, 344, 134]
+				],
+				"title": [
+					[136, 192, 464, 270],
+					[173, 286, 427, 364]
+				],
+				"subtitle": [
+					[205, 391, 395, 429]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				185,
+				433
+			]
+		},
+		"ur/humility-2": {
+			"ground": "c4e0e4658bd5163bfa5068e74064de37458b8e78c2c5a54798e85132d0a58a18",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[245, 105, 355, 134]
+				],
+				"title": [
+					[207, 314, 393, 432]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				306,
+				501
+			]
+		},
+		"ur/mortification-of-sin": {
+			"ground": "f3339bf1d1f2f88f621e37a1d5a77607a4e6b242e3ebbb24ca11f94dfd88df68",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[259, 105, 341, 134]
+				],
+				"title": [
+					[142, 287, 458, 366],
+					[139, 381, 461, 460]
+				],
+				"subtitle": [
+					[111, 524, 489, 563]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				247,
+				560
+			]
+		},
+		"ur/the-bruised-reed": {
+			"ground": "25f6e09fcb844e81fc9544458d834176f052540e1f4407a5d375751e1373c8c6",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[261, 105, 339, 134]
+				],
+				"title": [
+					[91, 323, 509, 424]
+				],
+				"subtitle": [
+					[229, 490, 371, 529]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				281,
+				526
+			]
+		},
+		"ur/the-god-of-all-comfort": {
+			"ground": "c45c5f83bd2c81aa0f5baa507b33bd9e6a13c22597fc40dabd2128e7d0484458",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[244, 105, 356, 134]
+				],
+				"title": [
+					[174, 278, 426, 366],
+					[171, 379, 429, 467]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				272,
+				534
+			]
+		},
+		"ur/the-person-and-work-of-the-holy-spirit": {
+			"ground": "249d289832b9d3296eb769e16f518ee5798902c95ea287bf36ae3468b1e0f7c1",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[245, 105, 355, 134]
+				],
+				"title": [
+					[127, 307, 473, 397],
+					[155, 408, 445, 498]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				246,
+				561
+			]
+		},
 		"vi/1-chronicles": {
 			"ground": "6064c724d3a8f3d67c0ffe186b75bb0244d4bb158b10efd70c6fd85f26446556",
 			"style": "devotional",
