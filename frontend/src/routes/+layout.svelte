@@ -452,6 +452,10 @@
 	// Not in the admin either: it's a working console, where the bar and its
 	// floating + only cover the tables (the top bar's menu comes back without it).
 	const inAdmin = $derived(isAdminRoute(page.route.id ?? ''));
+	// …and without the public menu and footer, which belong to the reader's site:
+	// the bar keeps the logo, search, settings and account, plus "View site". A
+	// page that failed to load has no admin menu, so it keeps the site's.
+	const adminFrame = $derived(inAdmin && !page.error);
 	const withTabBar = $derived(siteChrome && listen.status === 'idle' && !inAdmin);
 
 	// Publish the bar's RENDERED height so the handful of pages with their own
@@ -542,6 +546,7 @@
 			<!-- No separate wordmark: the logo carries "Ochorus" in the artwork. -->
 			<a class="brand" href={localizeHref('/')}><BrandMark height="calc(42px * var(--brand-k, 1))" />{#if logoMarks.component}<logoMarks.component />{/if}</a>
 			</div>
+			{#if !adminFrame}
 			<button
 				class="navtoggle"
 				aria-label={t('a11y.menu')}
@@ -596,7 +601,13 @@
 					{/if}
 				</div>
 			</div>
+			{:else}
+			<!-- The menu's (empty) middle track, so the controls stay at the end. -->
+			<span class="hidden md:block"></span>
+			{/if}
 			<div class="navctl">
+					<!-- English like the rest of the admin. -->
+					{#if adminFrame}<a href="/" class="whitespace-nowrap text-small font-semibold text-accent">View site</a>{/if}
 					<!-- Stands aside while the home hero's own search field is on
 					     screen (heroSearch): one search box at a time. -->
 					<button
@@ -652,7 +663,7 @@
 		{@render children()}
 	</main>
 
-	{#if siteChrome}
+	{#if siteChrome && !adminFrame}
 		<SiteFooter />
 	{/if}
 </div>
