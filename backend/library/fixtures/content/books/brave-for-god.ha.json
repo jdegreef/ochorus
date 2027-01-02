@@ -1,0 +1,144 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "ochorus-originals"
+  ],
+  "slug": "brave-for-god",
+  "language": "ha",
+  "title": "Jarumai Domin Allah",
+  "subtitle": "Mutum shida da suka bi Yesu zuwa cikin faɗin duniya",
+  "description": "Labarai shida na gaskiya game da bangaskiya, an ba da su a sauƙaƙe domin ƙananan masu karatu: yaron da aka kwashe a jirgin bayi, wanda daga baya ya ba mutanensa Littafi Mai Tsarki a harshensu; yarinyar masaƙa wadda ba ta jin tsoron kome; mutumin da ya yi adduʼa domin karin kumallo, ya kuma ciyar da marayu dubu goma; ʼyar aikin gida wadda ta ja-goranci yara ɗari a kan duwatsu; da sauransu. Mutane talakawa waɗanda suka dogara ga Allah, shi kuma ya ba su ƙarfin zuciya — daga Afirka da Asiya har zuwa iyakar duniya.",
+  "about_html": "",
+  "qa": [
+   {
+    "question": "Mene ne littafin Jarumai Domin Allah yake magana a kai?",
+    "answer": "Tarin labarai shida ne na gaskiya game da bangaskiya, domin ƙananan masu karatu. Kowanne game da mutum talaka ne da ya dogara ga Allah, Allah kuma ya ba shi ƙarfin zuciya: yaron da aka kwashe a jirgin bayi, yarinyar masaƙa marar tsoro, mutumin da ya ciyar da marayu dubu goma ta wurin adduʼa, ʼyar aikin gida da ta ceci yara ɗari, da sauransu."
+   },
+   {
+    "question": "Domin su wane ne aka rubuta wannan littafi?",
+    "answer": "Domin ƙananan masu karatu. An ba da labaran a sauƙaƙe, a taƙaice, domin yara su iya bin su, ana amfani da rayuwar mutane na gaske masu bangaskiya domin a nuna yadda dogara ga Allah yake. An yi shi domin a karanta wa yara ko yara su karanta da kansu, domin su sami jarumai na gaske na bangaskiya, ba na ƙage ba."
+   },
+   {
+    "question": "Labaran da suke cikin littafin gaskiya ne?",
+    "answer": "I — dukan labaran nan shida labarai ne na gaskiya na mutane na gaske waɗanda suka dogara ga Allah, shi kuma ya ba su ƙarfin zuciya. Littafin ya ɗauko daga rayuwar masu aikin bishara, da bayi, da masu bi daga sassan duniya, ya gabatar da ƙarfin zuciyarsu da bangaskiyarsu ta hanyar da yara za su gane, su kuma sami ƙwarin gwiwa."
+   },
+   {
+    "question": "Su wane ne waɗansu daga cikin mutanen da suke cikin labaran?",
+    "answer": "Daga cikinsu akwai yaron da aka kwashe a jirgin bayi, wanda ya girma ya ba mutanensa Nassosi a harshensu; yarinyar masaƙa marar tsoro; mutumin da ya ciyar da marayu dubu goma ta wurin amsoshin adduʼa; da ʼyar aikin gida wadda ta kai yara ɗari lafiya a kan duwatsu. Mutane ne talakawa, daga ƙasashe da yawa, waɗanda Allah ya ba su ƙarfin zuciya."
+   },
+   {
+    "question": "Mene ne babban darasin littafin?",
+    "answer": "Cewa Allah yana ɗaukar mutane talakawa masu dogara gare shi, ya mai da su jarumai. An zaɓi labaran ne domin a nuna wa yara cewa ƙarfin zuciya a rayuwar Kirista ba daga zama na musamman ko ƙarfin kai yake fitowa ba, sai daga dogara ga Allah — kuma ya yi amfani da mutane iri-iri, daga wurare da yawa, su yi manyan abubuwa domin sa."
+   },
+   {
+    "question": "Don me labaran suka fito daga ƙasashe dabam-dabam masu yawa?",
+    "answer": "Domin littafin yana tattara jarumansa daga Afirka, da Asiya, har zuwa iyakar duniya, domin ya nuna wa yara cewa bangaskiya da ƙarfin zuciya ba na wuri ɗaya ko mutane ɗaya ba ne. Allah ya ba masu bi talakawa ƙarfin zuciya a dukan duniya, kuma labaran suna taimaka wa yara su ga yadda bishara ta kai koʼina."
+   },
+   {
+    "question": "Ta yaya za a iya amfani da littafin nan tare da yara?",
+    "answer": "Ana iya karanta shi da babbar murya ga ƙananan yara, labari ɗaya a lokaci ɗaya, ko manyan yara su karanta shi da kansu. Gajerun labaransa na gaskiya sun dace da karatun iyali, da lokacin kwanciya barci, ko wurin koyarwa. Suna ba iyaye da malamai misalai na gaske na bangaskiya, yara kuma su sami jarumai da za su yi koyi da su."
+   },
+   {
+    "question": "Daga ina ne mai karatu zai fara?",
+    "answer": "Daga kowane ɗaya daga cikin labaran nan shida, domin kowanne yana tsaye da kansa — ɗaya kowane dare, ko ɗaya a zama ɗaya. An yi littafin domin a riƙa ɗiba daga cikinsa, saboda haka yaro ko iyali suna iya farawa da labarin da ya fi burge su, saʼan nan labaran gaskiya na mutane talakawa da aka ba ƙarfin zuciya su kai su ga sauran."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. An Ochorus Original, written for young readers, free to read and share. The stories are true; the telling is our own.",
+  "cover_url": "/covers/art/brave-for-god.jpg",
+  "pdf_url": "",
+  "cover_color": "#8a3f4a",
+  "series": [
+   "brave-for-god"
+  ],
+  "series_position": 1,
+  "sort_order": 71,
+  "is_published": true,
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god",
+   "ha"
+  ],
+  "order": 1,
+  "title": "Samuel Crowther: Yaron da Ya Fito daga Jirgin Bayi",
+  "summary": "Ajayi yana kimanin shekara goma sha biyu saʼad da mahara suka ƙone garinsu na Yarbawa, suka sayar da shi bauta. Bayan an cece shi daga jirgin bayi aka kai shi Freetown, ya shiga makaranta, ya zama Samuel Crowther, a shekara ta 1864 kuma ya zama Bishop na farko ɗan Afirka, yana ba mutanensa Littafi Mai Tsarki a harshensu.",
+  "body_html": "<p>Saʼad da Samuel Crowther yake yaro a Afirka, ba a kiransa Samuel ko kaɗan. Sunansa Ajayi, kuma yana zaune a wani gari da ake kira Osogun, a ƙasar Yarbawa, a inda yanzu ake kira Najeriya. Yana da uwa, da ʼyanʼuwa maza da mata, da gida wanda yake ƙauna.</p><p>Wata mummunar safiya saʼad da yake kimanin shekara goma sha biyu, sai mahara suka auka wa garin. Suka cinna wa gidaje wuta, suka ja mutane da igiyoyi domin a sayar da su bayi. Aka fizge Ajayi daga wurin mahaifiyarsa. Aka sayar da shi sau ɗaya, saʼan nan kuma aka sake sayar da shi, aka sake, har daga ƙarshe aka tura shi cikin wani jirgin ruwa cike maƙil da mutane, zai ƙetare teku. Ƙarƙashin bene duhu ne, da zafi, cike da mutane masu tsoro. Bai yi tsammani zai sake ganin gidansu, ko sararin sama ba.</p><p>Amma Allah bai manta da yaron nan da yake cikin duhu ba. A can cikin teku, sai wani jirgin ruwa na Biritaniya ya zo yana bin su. Matuƙansa suna farautar jiragen bayi suna ʼyantar da waɗanda aka kama. Suka kama jirgin da Ajayi yake ciki, suka kakkarya sarƙoƙin, suka kai mutanen da aka ʼyanta wani gari da ake kira Freetown, a ƙasar Saliyo, inda za su iya fara sabuwar rayuwa.</p><p>A Freetown, Ajayi ya yi wani abu da ba a taɓa barinsa ya yi ba: ya shiga makaranta. Sai ya zama ɗalibi mai ban mamaki. Ya shanye karatu da rubutu kamar yadda busasshiyar ƙasa take shanye ruwan sama. Saʼad da aka yi masa baftisma a matsayin Kirista, ya ɗauki sabon suna — Samuel Crowther — amma bai taɓa mantawa da Ajayi ba, ko da mutanensa, ko da harshen da suke magana.</p><p>Wannan abu na ƙarshe ya zama babban aikin rayuwarsa. Samuel ya ji labari mai daɗi na Yesu a Turanci. Amma mutanensa, Yarbawa, ba su iya karanta Turanci ba. Saboda haka Samuel ya zauna ya fara dogon aiki mai buƙatar haƙuri na fassara Littafi Mai Tsarki zuwa harshen Yarbanci, kalma bayan kalma, domin iyaye mata, da yara, da tsofaffi a ƙasarsu su iya karanta shi da kansu. Ya taimaka wajen rubuta harshen Yarbanci a karo na farko.</p><p>Samuel ya girma ya zama mai hidimar coci, saʼan nan a shekara ta 1864, wani abu ya faru wanda bai taɓa faruwa ba: aka naɗa shi bishop — bishop na farko ɗan Afirka a cocinsa. Yaron da aka sayar a cikin sarƙoƙi yanzu yana ja-gorar waɗansu cikin bin Yesu, kuma ya yi haka a matsayin ɗan Afirka, yana alfahari da mutanen da ya fito daga cikinsu.</p><p>Da Samuel Crowther zai iya girma da ɗacin rai saboda dukan abin da aka yi masa. Maimakon haka sai ya ba da ransa ga ba mutanensa kyauta mafi girma da aka taɓa ba shi: maganar Allah, a harshen gida.</p>",
+  "word_count": 464
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god",
+   "ha"
+  ],
+  "order": 2,
+  "title": "Mary Slessor: Yarinyar da Ba Ta Jin Tsoron Kome",
+  "body_html": "<p>Mary Slessor ta girma cikin talauci a birnin Dundee mai launin toka, a ƙasar Scotland. Iyalinsu ba su da kuɗi sosai har Mary ta fara aiki a masaƙar jute tun tana ʼyar shekara goma sha ɗaya kacal, tana kula da manyan injuna masu ƙara tun da sassafe, tana kuma zuwa makaranta rabin yini kawai. Tana da jan gashi da idanu shuɗaɗɗu masu haske, da kuma zafin rai wanda dole ta koyi yadda za ta danne shi.</p><p>A masaƙar, wani ya ba Mary labarai game da wani mai aikin bishara mai suna David Livingstone, wanda ya ratsa Afirka. Mary ta karanta su har kusan tana iya ganin koguna da dazuzzuka. Ta ƙudura a zuciyarta: wata rana ita ma za ta tafi.</p><p>Kuma ta tafi kuwa. Saʼad da ta girma, Mary ta hau jirgin ruwa zuwa Calabar, a inda yanzu ake kira Najeriya, domin ta gaya wa mutane game da Yesu. Amma Mary ba ta so ta zauna nesa da mutanen a cikin gida mai jin daɗi ba. Ta so ta zauna tare da su. Ta koyi harshensu, Efik, har ta iya dariya, da gardama, da adduʼa da shi. Ta ci abincinsu, ta kwana a ƙauyukansu, ta kuma yi tafiya ba takalmi cikin daji. Mutanen suka daina ɗaukar ta baƙuwa. Suka riƙa kiranta “Ma.”</p><p>A wannan wuri akwai wata alʼada mai zalunci da ban tsoro. Idan aka haifi tagwaye, mutane sun gaskata cewa jariran laʼanannu ne, kuma ɗaya daga cikinsu ɗan mugun ruhu ne. Saboda haka akan kai tagwayen cikin daji a bar su su mutu, a kuma kori mahaifiyarsu.</p><p>Mary ta ga wannan ƙarya ce, kuma mugunta ce. Saboda haka duk saʼad da ta ji labarin tagwaye, sai ta ruga — cikin daji, cikin duhu, cikin tsakiyar taron mutane masu fushi — ta ɗauki jariran ta kai su gida. Ta reni da yawa daga cikinsu kamar ʼyaʼyanta. Kaɗan-kaɗan, domin wata ƙaramar mace mai jan gashi ta ƙi jin tsoro, kisan tagwaye ya fara tsayawa.</p><p>Sarakuna suka amince da ita ƙwarai har suka riƙa roƙonta ta sasanta rigingimunsu. Macen da dā ta yi talauci har ba ta iya gama makaranta ba, yanzu ta zauna a matsayin alƙaliyar sulhu tsakanin ƙauyuka gaba ɗaya.</p><p>Mutane sun ce Mary Slessor ba ta jin tsoron kome. Wannan ba gaskiya ba ne sosai. Sau da yawa Mary tana jin tsoro. Amma tun da daɗewa ta yanke shawara cewa gara ta ji tsoro ta tafi, da ta zauna lafiya ta ƙi tafiya — domin ta gaskata cewa Allah yana tafiya tare da ita.</p>",
+  "word_count": 415
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god",
+   "ha"
+  ],
+  "order": 3,
+  "title": "Hudson Taylor: Mutumin da Ya Ƙi Zama Baƙo",
+  "body_html": "<p>Hudson Taylor saurayi ne daga Ingila wanda yake marmarin gaya wa mutanen China game da Yesu. A zamaninsa, China ita ce ƙasa mafi girma a duniya, kuma yawancin sassanta ba su taɓa jin labari mai daɗi ko sau ɗaya ba.</p><p>Saʼad da Hudson ya isa, ya lura da wani abu da ya dame shi. Masu aikin bishara da suke can suna sa tufafin Ingila, suna zama a gidajen irin na Ingila, suna kuma cin abincin Ingila. A idon mutanen China sun yi kama da baƙi daga wata ƙasa, kuma yana da wuya a amince da baƙo ko a gaskata shi.</p><p>Saboda haka Hudson ya yi wani abu da ya girgiza sauran masu aikin bishara. Ya ajiye kwat ɗinsa na Ingila. Ya sa irin tufafin da mutanen China suke sa. Ya bar gashinsa ya yi tsawo a baya, ya yi masa kitso, kamar yadda mazan China suke yi a lokacin. Waɗansu daga cikin abokansa suka yi masa dariya, suka ce ya wuce gona da iri. Amma yanzu, saʼad da Hudson ya bi ta cikin gari, mutane ba su ga baƙo ba. Sun ga mutumin da ya matso kusa, wanda ya mai da kansa ɗaya daga cikinsu domin su saurare shi.</p><p>Hudson ya so ya kai bishara, ba bakin teku na China kaɗai ba, amma har cikin babban yankin ciki, inda babu mai aikin bishara da ya taɓa zuwa. Don yin haka zai buƙaci maʼaikata da yawa da kuɗi mai yawa — amma kusan bai da kome. Saboda haka Hudson ya yanke wata shawara mai shiru amma mai ƙarfin hali. Ba zai taɓa roƙon kowane mutum kuɗi ba. Zai roƙi Allah kaɗai, cikin adduʼa, ya kuma dogara ga Allah ya aiko da abin da ake buƙata.</p><p>Hanyar rayuwa ce mai ban tsoro. Akwai lokatai da kusan babu kome a cikin kabad, babu kuma kome a aljihunsa. Amma sau da sau kuɗin ya zo — wani lokaci a daidai saʼar da ake buƙatarsa, daga mutanen da ba su san yadda buƙatar take da girma ba.</p><p>Hudson Taylor ya fara wata ƙungiyar aikin bishara wadda ta aika da maʼaikata ɗaruruwa zuwa can cikin ƙasar China, zuwa wuraren da suka jira shekaru ɗaruruwa kafin su ji sunan Yesu. Ya yi fiye da shekaru hamsin yana wannan aiki, kuma bai taɓa gajiya da ƙasar ko mutanenta ba.</p><p>Hudson ya koyi wani darasi da bai taɓa mantawa da shi ba: don ka kai wa mutane bishara, dole sai ka fara matsowa kusa da su. Ba zai tsaya daga nesa yana ihu ba. Zai matso kusa, ya zama aboki, kuma ba zai zama baƙo ba.</p>",
+  "word_count": 427
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god",
+   "ha"
+  ],
+  "order": 4,
+  "title": "George Müller: Mutumin da Ya Yi Adduʼa Domin Karin Kumallo",
+  "body_html": "<p>Saʼad da George Müller yake yaro a ƙasar Jamus, ba shi da kirki ko kaɗan. Yakan yi ƙarya, yakan yi sata, har daga wurin mahaifinsa ma, kuma aka sa shi a kurkuku kafin ya kai shekara goma sha shida. Ya yi kama da mutum na ƙarshe a duniya da zai zama jarumin bangaskiya.</p><p>Amma George ya sadu da Yesu, kuma kome ya juya. Ya ƙaura zuwa birnin Bristol, a Ingila, a can kuma ya ga wani abu da ya karya masa zuciya: yara marasa uwa ko uba, suna kwana a kan tituna, da yunwa, su kaɗai. George ya yanke shawara zai gina musu gida.</p><p>Saʼan nan ya yanke wata shawara mafi ban mamaki. Zai tafiyar da gidan ta hanyar da za ta nuna wa kowa yadda Allah yake na gaske. Ba zai taɓa roƙon mutum ko ɗaya kuɗi ba. Ba zai aika da wasiƙun bara ba, ko ya yi wa wani nuni cewa yana da rashi. Zai gaya wa Allah kaɗai abin da yake buƙata, ya kuma jira.</p><p>Wata shahararriyar safiya, yaran suka zauna a dogayen teburori, faranti da kofuna a gabansu — kuma babu abinci ko kaɗan a cikin gidan, babu kuma kuɗin saye. George ya tashi tsaye ya gode wa Allah saboda karin kumallon da suke shirin ci, ko da yake babu kome a wurin da za a ci.</p><p>Yana gama adduʼa ke nan, sai aka ƙwanƙwasa ƙofa. Wani mai tuyar burodi ne a waje. Ya ce bai iya barci ba da daddare, ya ji dole ne ya tashi ya toya wa yaran burodi, ga shi kuwa, har yanzu da ɗumi. Sai aka sake ƙwanƙwasa ƙofa. Mai sayar da madara ne: amalankensa ya lalace daidai a ƙofar gidan, kuma ba ya so madarar ta lalace — ko yaran za su so su sha? Yaran suka ci karin kumallo a safiyar nan kuwa.</p><p>Irin waɗannan abubuwa ba sau ɗaya kawai suka faru ba. A tsawon rayuwarsa George Müller ya kula da marayu fiye da dubu goma, ya kuma gina manyan gidaje domin a riƙa ba su ɗumi, da abinci, da ilimi. Kuma a cikin dukan wannan, bai roƙi kowa ba sai Allah.</p><p>George Müller ya so dukan duniya ta ga abu ɗaya mai sauƙi: cewa Allah yana ji, kuma Allah yana tanadi. Ya tabbatar da haka, ba da kalmomi na wayo ba, amma da yara dubu goma waɗanda suke kwanciya kowane dare da ƙoshi, domin wani mugun yaro daga Jamus ya koyi yin adduʼa.</p>",
+  "word_count": 405
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god",
+   "ha"
+  ],
+  "order": 5,
+  "title": "Gladys Aylward: ʼYar Aikin Gida da Ta Ja-goranci Yara Ɗari",
+  "body_html": "<p>Gladys Aylward wata ƙaramar mace ce daga London wadda take aiki a matsayin ʼyar aikin gida, tana share gidajen waɗansu mutane. Ta tabbata cewa Allah yana so ta tafi China. Amma saʼad da ta roƙi wata ƙungiyar aikin bishara ta aike ta, sai suka jarraba ta suka ce mata aʼa — ba ta da isasshen wayo, in ji su, kuma ta tsufa da yawa da za ta koyi harshen.</p><p>Gladys ba ta fid da zuciya ba. Ta yi ta ajiye albashinta, kobo bayan kobo, har ta sami kuɗin da ya isa kawai domin hanyar tafiya mafi araha, mafi tsawo, kuma mafi haɗari — ta jirgin ƙasa ta ratsa dukan Turai da Asiya. Ta isa wani gari da ake kira Yangcheng, can sama cikin duwatsu, kusan ba ta da kome sai Littafi Mai Tsarkinta da taurin kanta.</p><p>A can kuwa mutane suka zo suka ƙaunace ta. Ta koyi harshen kuwa. Ta buɗe masauki inda matafiya za su iya hutawa su kuma ji labarai game da Yesu. Har ma ta zama wata maʼaikaciyar gwamnati wadda aikinta shi ne ta zagaya ƙauyuka, kuma duk inda ta je takan tattara yaran da ba su da kowa da zai kula da su, har ta sami gida cike da yara.</p><p>Sai yaƙi ya zo. Sojoji suka kai wa ƙasar hari, kuma zama a can ba lafiya ba ne kuma. Gladys tana da yara kusan ɗari a hannunta, babu kuma rundunar soja da za ta kāre su — sai ita kaɗai. Saboda haka ta yi abu ɗaya tak da za ta iya yi. Ta tattara yaran ta kama hanya da ƙafa, ta bi ta kan duwatsu, domin ta kai su wurin tsira a wancan gefe.</p><p>Ya ɗauke su kusan makonni biyu. Suka hau hanyoyi masu tsauri, suka kuma ƙetare wani faffaɗan kogi mai gudu. Abinci kaɗan ne, ƙananan yara kuma suka gaji, Gladys kuwa ta ɗauki mafi ƙanƙanta, tana rera waƙa domin ta ƙarfafa su su ci gaba. Saʼad da suke jin tsoro, takan tuna musu da Allah wanda tun dā ya kai mutanensa lafiya ta cikin teku.</p><p>Kowane yaro guda ɗaya ya tsallake duwatsun nan da rai.</p><p>Masu wayo sun gaya wa Gladys Aylward cewa ba ta isa ba. Allah ya ɗauki ʼyar aikin gidan da suka ƙi, ya ba ta ƙarfin da ya isa ta ɗauki yara ɗari ta ratsa cikin yaƙi.</p>",
+  "word_count": 387
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god",
+   "ha"
+  ],
+  "order": 6,
+  "title": "Amy Carmichael: Uwar Waɗanda Aka Ceto",
+  "body_html": "<p>An haifi Amy Carmichael a ƙasar Ireland, da idanu ruwan ƙasa waɗanda ba ta so. Saʼad da take ƙaramar yarinya ta yi adduʼa Allah ya mai da su shuɗi, da safe kuwa ta ruga zuwa madubi — amma har yanzu ruwan ƙasa ne. Ta ji takaici a lokacin. Bayan shekaru da yawa ta gane: Allah yana da dalili na waɗannan idanu ruwan ƙasa, kuma zai yi amfani da su.</p><p>Amy ta girma ta tafi can nesa, zuwa kudancin Indiya, domin ta gaya wa mutane game da Yesu. A can ta gano wani asiri da ya cika ta da firgita. Ana karɓe ƙananan yara, waɗansu jarirai ne ma, daga iyalansu a ba da su su zauna a haikalin gumaka, inda ake yi musu mugayen abubuwa, kuma ba a taɓa barinsu su fita ba.</p><p>Amy ba za ta iya wuce wannan ta ƙyale ba. Ta fara, cikin shiru ƙwarai da kuma ƙarfin zuciya ƙwarai, ceton yaran. Wani lokaci akan kawo mata wani yaro mai tsoro a ɓoye da daddare. Wani lokaci kuma Amy da kanta takan shiga wuraren da bai kamata ta shiga ba. Domin ta ratsa cikin taron jamaʼa ba tare da an kama ta ba, takan sa saree mai sauƙi irin na matan Indiya, ta shafe fatarta farar da kofi ta yi duhu — yanzu kuwa idanunta ruwan ƙasa, waɗanda ta so su canja tun tana yarinya, suka taimaka mata ta yi kama da mutanen, ta wuce ba a gane ta ba. Allah ya riga ya sani.</p><p>Ɗaya bayan ɗaya, saʼan nan dozin-dozin, yaran da aka ceto suka zo suka zauna tare da Amy a wani wuri da ake kira Dohnavur. Ta mai da shi gida na gaske, cike da lambuna da waƙoƙi da kwanciyar hankali, inda yaron da bai taɓa sanin kome ba sai tsoro zai iya koyon dariya. Yaran ba su kira ta “malama” ko “uwargida” ba. Sun kira ta <em>Amma</em> — wato “uwa.”</p><p>Amy ba ta taɓa yin aure ba, kuma ba ta taɓa komawa gida Ireland ba. Ta ba da dukan ranta ga yaran Dohnavur da aka ceto. Kusa da ƙarshe, bayan ta faɗi, ta yi shekara ashirin ba ta iya fita daga ɗakinta ba — amma ko a lokacin ta ci gaba da rubutu, tana aika da kalmomin taʼaziyya da ƙarfafa ga mutane a dukan duniya.</p><p>Dā Amy Carmichael ta so idanu dabam da rayuwa mai sauƙi. Maimakon haka ta zama uwa ga yaran da babu wani da zai cece su — kuma ba za ta musanya su da kome ba.</p>",
+  "word_count": 416
+ }
+}
+]

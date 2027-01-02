@@ -632,6 +632,19 @@
   "series": [
    "brave-for-god"
   ],
+  "language": "ha",
+  "title": "Jarumai Domin Allah",
+  "description": "Labaran gaskiya na bangaskiya domin yara masu karatu: mutane na yau da kullum daga kowane sashe na duniya waɗanda suka dogara ga Allah, shi kuma ya ba su ƙarfin hali.",
+  "created_at": "2027-01-02T00:00:00Z",
+  "updated_at": "2027-01-02T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "brave-for-god"
+  ],
   "language": "hi",
   "title": "परमेश्वर के लिये साहसी",
   "description": "युवा पाठकों के लिये विश्वास की सच्ची कहानियाँ: संसार के हर कोने के साधारण लोग जिन्होंने परमेश्वर पर भरोसा रखा और साहसी बनाए गए।",
@@ -1812,6 +1825,19 @@
   "series": [
    "rooted"
   ],
+  "language": "ha",
+  "title": "Kafaffu – Kwana 30 tare da Allah ga Matasa",
+  "description": "Adduʼoʼin ibada na kwana talatin domin masu karatu ʼyan shekara 9 zuwa 12, littafi ɗaya bayan ɗaya: aya, maʼanarta, tambayar da za a yi tunani a kai, abin da za a gwada, da adduʼa.",
+  "created_at": "2027-01-02T00:00:00Z",
+  "updated_at": "2027-01-02T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "rooted"
+  ],
   "language": "hi",
   "title": "जड़ें जमाए — युवाओं के लिये परमेश्वर के साथ 30 दिन",
   "description": "9 से 12 वर्ष के पाठकों के लिये तीस-दिवसीय भक्ति-वार्ताएँ, एक बार में एक पुस्तक: एक वचन, उसका अर्थ, सोचने के लिये एक प्रश्न, करने के लिये एक बात, और एक प्रार्थना।",
@@ -2065,6 +2091,19 @@
   "description": "Des classiques chrétiens et des vies vraies racontés pour les adolescents, avec franchise et en mots simples : le pèlerin de Bunyan sur la route de la Cité céleste, le franc-parler de Spurgeon depuis la ferme, et les hommes et les femmes qui ont tout misé sur Dieu.",
   "created_at": "2026-10-08T00:00:00Z",
   "updated_at": "2026-10-08T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "straight-talk"
+  ],
+  "language": "ha",
+  "title": "Magana Kai Tsaye",
+  "description": "Littattafan Kirista na gargajiya da labaran rayukan gaskiya da aka sake bayyanawa domin matasa, da gaskiya kuma cikin kalmomi masu sauƙi: matafiyin Bunyan a kan hanyar zuwa Birnin Sama, maganar Spurgeon kai tsaye daga gona, da maza da matan da suka sa kome nasu ga Allah.",
+  "created_at": "2027-01-02T00:00:00Z",
+  "updated_at": "2027-01-02T00:00:00Z"
  }
 },
 {
