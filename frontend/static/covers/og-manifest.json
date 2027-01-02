@@ -28427,6 +28427,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ha/malachi": {
+			"ground": "b0b49a39403471c3b60f6d307e403fd7acc1bb8159916545a84868ae14f6629f",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/men-and-women-who-gave-everything-2": {
 			"ground": "11533bba6fedb15544273876ba499ef9683ca74aab9ac25e9163a71346b192ce",
 			"style": "originals",
@@ -29522,6 +29537,21 @@
 				313,
 				482
 			]
+		},
+		"ha/zechariah": {
+			"ground": "5a1379f7d927b66319413b9c2b84999359fd21f92d39dba15523e70e42da5b50",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ha/zephaniah": {
 			"ground": "13b554d0b1cfb7d893736279a7de3c4ed647e6425c8b6bcbc8d5092ec8185f96",
