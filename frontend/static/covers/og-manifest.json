@@ -19998,6 +19998,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fa/the-fundamental-doctrines-of-the-christian-faith": {
+			"ground": "042aa98db317326517533e65e673d50cb04eb6b0b036110bc5f6c1603fbe8d1e",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "10fd2734d87397aa0402ea3f3860bfbcb637a3d4729fe2b0f964ebef1a44df12",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/the-god-of-all-comfort": {
 			"ground": "60c0cd82298088e0c2b88c57d87843cb64d73fc65254bf7627d5ebb9d98c4986",
 			"style": "devotional",
