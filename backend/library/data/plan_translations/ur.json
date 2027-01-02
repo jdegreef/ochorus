@@ -103,5 +103,33 @@
     "note": [
       "Single-book LAUNCH plan backed by the ur edition of school-of-prayer (دعا کے مکتب میں مسیح کے ساتھ); the card phrase دعا کے مکتب matches the book title, and the quoted request is OWB-ur Luke 11:1 as the book's refrain has it. AI-written."
     ]
+  },
+  "school-of-prayer": {
+    "title": "دعا کی بنیادیں",
+    "description": "تین رہنماؤں کے ساتھ چار ہفتے، دعا کی بنیادیں رکھتے ہوئے: اینڈریو مرے اس بارے میں کہ خداوند خود ہمیں دعا کرنا کیسے سکھاتا ہے، ڈی ایل موڈی غالب آنے والی دعا پر، اور ہنا بوینزا دعا کو مسیحی زندگی کی روزانہ نبض کے طور پر۔",
+    "note": [
+      "Ships with book:school-of-prayer, book:prevailing-prayer and book:prayer-the-pulse-of-life -> ur (دعا کے مکتب میں مسیح کے ساتھ، غالب آنے والی دعا، دعا — زندگی کی نبض), which complete this plan's three source books in ur. AI-written."
+    ]
+  },
+  "family-devotions-talking-with-god": {
+    "title": "خاندانی عبادت: سارا دن خدا سے باتیں",
+    "description": "برادر لارنس کے ساتھ پانچ منٹ کی خاندانی عبادت کی بارہ راتیں، وہ اناڑی باورچی خانے کا مددگار جس نے دیگچیوں اور برتنوں کے بیچ خدا سے باتیں کرنا سیکھا۔ ایک مختصر باب بلند آواز سے پڑھیں: سردیوں کے ایک ننگے درخت نے اسے کیسے خدا کی طرف پھیرا، وہ ہر کام خدا کی محبت کے لیے کیسے کرتا تھا، اور جب اس سے غلطی ہو جاتی تو وہ کیا کرتا تھا۔ ہر باب ایک دعا اور مل کر بات کرنے کے لیے تین سوالوں پر ختم ہوتا ہے۔",
+    "note": [
+      "Ships with book:the-practice-of-the-presence-of-god-children -> ur (خدا کی حضوری کی مشق (بچوں کے لیے)), this plan's one source book. AI-written."
+    ]
+  },
+  "twelve-days-of-christmas": {
+    "title": "کرسمس کے بارہ دن",
+    "description": "کرسمس کے دن سے ظہور کے تہوار کی شام تک اتھاناسیس کے ساتھ بارہ دن، ہر روز چند حصے پڑھ کر پوری کتاب “تجسم کے بارے میں”: کلام نے دنیا کیوں بنائی، ہم موت میں کیسے گرے، خدا کو خود کیوں آنا پڑا، صلیب اور خالی قبر، نبیوں نے کیا پیش گوئی کی، اور ٹھٹھا کرنے والوں کو جواب۔ 25 دسمبر کو شروع کریں۔ روزانہ تقریباً دس منٹ۔",
+    "note": [
+      "Ships with book:on-the-incarnation -> ur (تجسم کے بارے میں), this plan's one source book. AI-written."
+    ]
+  },
+  "week-of-prayer-for-unity": {
+    "title": "مسیحی اتحاد کے لیے دعا کا ہفتہ",
+    "description": "اینڈریو مرے کے ساتھ دعا کے آٹھ دن، 18 سے 25 جنوری کے ہفتے کے لیے جب ہر جگہ کے مسیحی اُس اتحاد کے لیے دعا کرتے ہیں جس کی مسیح نے درخواست کی: وہ دعا جو اُس نے ہمیں مل کر کرنا سکھائی، دعا اور محبت، مل کر دعا کی قوت، کام کرنے والوں کے لیے دعا، وہ روح جو ہم میں دعا کرتا ہے، مسیح ہمارا شفیع اور سردار کاہن، اور شفاعت کی خدمت۔ روزانہ تقریباً دس منٹ۔",
+    "note": [
+      "Ships with book:school-of-prayer -> ur (دعا کے مکتب میں مسیح کے ساتھ), this plan's one source book. AI-written."
+    ]
   }
 }
