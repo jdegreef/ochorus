@@ -1,0 +1,1557 @@
+{
+ "kind": "book",
+ "slug": "confessions",
+ "language": "pa",
+ "note": [
+  "Quotes the Open Word Bible, Balanced edition (owb-pa, CC0), as Punjabi does for every work from its launch (2027-01-01). A `mined` row is a quotation whose words are OWB-pa's own; a `self_rendered` row is a verse the author adapts, re-persons, paraphrases or argues from another wording, rendered by the translator. Rows are measured from the text by script."
+ ],
+ "references": [
+  {
+   "reference": "Romans 10:14",
+   "chapter_order": 1,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 1
+  },
+  {
+   "reference": "Hebrews 2:10",
+   "chapter_order": 1,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 3
+  },
+  {
+   "reference": "Psalms 35:3",
+   "chapter_order": 1,
+   "status": "self_rendered",
+   "block_index": 9
+  },
+  {
+   "reference": "Psalms 102:2",
+   "chapter_order": 1,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 9
+  },
+  {
+   "reference": "Psalms 130:3",
+   "chapter_order": 1,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 10
+  },
+  {
+   "reference": "Psalms 51:5",
+   "chapter_order": 1,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 18
+  },
+  {
+   "reference": "Psalms 78:39",
+   "chapter_order": 1,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 32
+  },
+  {
+   "reference": "Psalms 5:2",
+   "chapter_order": 1,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 38
+  },
+  {
+   "reference": "Psalms 27:8",
+   "chapter_order": 1,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 56
+  },
+  {
+   "reference": "Psalms 86:15",
+   "chapter_order": 1,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 56
+  },
+  {
+   "reference": "Matthew 19:14",
+   "chapter_order": 1,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 58
+  },
+  {
+   "reference": "Lamentations 3:27",
+   "chapter_order": 2,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 4
+  },
+  {
+   "reference": "1 Corinthians 7:1",
+   "chapter_order": 2,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 4
+  },
+  {
+   "reference": "1 Corinthians 7:28",
+   "chapter_order": 2,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 4
+  },
+  {
+   "reference": "1 Corinthians 7:32",
+   "chapter_order": 2,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 4
+  },
+  {
+   "reference": "1 Corinthians 7:33",
+   "chapter_order": 2,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 4
+  },
+  {
+   "reference": "1 Corinthians 7:34",
+   "chapter_order": 2,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 4
+  },
+  {
+   "reference": "Matthew 19:12",
+   "chapter_order": 2,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 5
+  },
+  {
+   "reference": "1 Kings 3:7",
+   "chapter_order": 2,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 17
+  },
+  {
+   "reference": "Psalms 116:12",
+   "chapter_order": 2,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 21
+  },
+  {
+   "reference": "Colossians 2:8",
+   "chapter_order": 3,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 11
+  },
+  {
+   "reference": "Colossians 2:9",
+   "chapter_order": 3,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 11
+  },
+  {
+   "reference": "James 1:17",
+   "chapter_order": 3,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 15
+  },
+  {
+   "reference": "2 Kings 23:25",
+   "chapter_order": 3,
+   "status": "self_rendered",
+   "block_index": 22
+  },
+  {
+   "reference": "Psalms 41:4",
+   "chapter_order": 4,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 6
+  },
+  {
+   "reference": "Psalms 62:12",
+   "chapter_order": 4,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 6
+  },
+  {
+   "reference": "John 5:14",
+   "chapter_order": 4,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 6
+  },
+  {
+   "reference": "Romans 5:5",
+   "chapter_order": 4,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 10
+  },
+  {
+   "reference": "Psalms 19:5",
+   "chapter_order": 4,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 31
+  },
+  {
+   "reference": "John 1:10",
+   "chapter_order": 4,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 31
+  },
+  {
+   "reference": "John 1:9",
+   "chapter_order": 4,
+   "status": "self_rendered",
+   "block_index": 40
+  },
+  {
+   "reference": "James 1:17",
+   "chapter_order": 4,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 40
+  },
+  {
+   "reference": "Psalms 51:8",
+   "chapter_order": 4,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 42
+  },
+  {
+   "reference": "Psalms 35:10",
+   "chapter_order": 5,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 1
+  },
+  {
+   "reference": "Romans 1:21",
+   "chapter_order": 5,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 7
+  },
+  {
+   "reference": "Romans 1:23",
+   "chapter_order": 5,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 7
+  },
+  {
+   "reference": "Romans 1:25",
+   "chapter_order": 5,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 7
+  },
+  {
+   "reference": "1 Corinthians 1:30",
+   "chapter_order": 5,
+   "status": "self_rendered",
+   "block_index": 7
+  },
+  {
+   "reference": "Ephesians 4:14",
+   "chapter_order": 5,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 13
+  },
+  {
+   "reference": "Psalms 37:23",
+   "chapter_order": 5,
+   "status": "self_rendered",
+   "block_index": 19
+  },
+  {
+   "reference": "Psalms 142:5",
+   "chapter_order": 5,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 21
+  },
+  {
+   "reference": "Psalms 141:4",
+   "chapter_order": 5,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 27
+  },
+  {
+   "reference": "Psalms 46:2",
+   "chapter_order": 6,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 1
+  },
+  {
+   "reference": "Mark 2:11",
+   "chapter_order": 6,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 1
+  },
+  {
+   "reference": "Luke 7:14",
+   "chapter_order": 6,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 1
+  },
+  {
+   "reference": "2 Corinthians 3:6",
+   "chapter_order": 6,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 9
+  },
+  {
+   "reference": "Proverbs 9:8",
+   "chapter_order": 6,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 18
+  },
+  {
+   "reference": "Judges 18:15",
+   "chapter_order": 6,
+   "status": "self_rendered",
+   "block_index": 23
+  },
+  {
+   "reference": "Luke 16:11",
+   "chapter_order": 6,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 25
+  },
+  {
+   "reference": "Luke 16:12",
+   "chapter_order": 6,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 25
+  },
+  {
+   "reference": "Psalms 104:27",
+   "chapter_order": 6,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 26
+  },
+  {
+   "reference": "Psalms 69:14",
+   "chapter_order": 6,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 41
+  },
+  {
+   "reference": "John 1:1",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 21
+  },
+  {
+   "reference": "John 1:2",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 21
+  },
+  {
+   "reference": "John 1:3",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 21
+  },
+  {
+   "reference": "John 1:4",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 21
+  },
+  {
+   "reference": "John 1:5",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 21
+  },
+  {
+   "reference": "John 1:9",
+   "chapter_order": 7,
+   "status": "self_rendered",
+   "block_index": 21
+  },
+  {
+   "reference": "John 1:10",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 21
+  },
+  {
+   "reference": "John 1:11",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 21
+  },
+  {
+   "reference": "John 1:12",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 21
+  },
+  {
+   "reference": "Matthew 11:25",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 22
+  },
+  {
+   "reference": "Matthew 11:28",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 22
+  },
+  {
+   "reference": "Matthew 11:29",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 22
+  },
+  {
+   "reference": "John 1:13",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 22
+  },
+  {
+   "reference": "John 1:14",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 22
+  },
+  {
+   "reference": "Philippians 2:6",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 22
+  },
+  {
+   "reference": "Philippians 2:7",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 22
+  },
+  {
+   "reference": "Philippians 2:8",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 22
+  },
+  {
+   "reference": "Philippians 2:10",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 22
+  },
+  {
+   "reference": "Philippians 2:11",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 22
+  },
+  {
+   "reference": "1 Peter 1:21",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 22
+  },
+  {
+   "reference": "Acts 17:28",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 23
+  },
+  {
+   "reference": "Romans 1:25",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 23
+  },
+  {
+   "reference": "Exodus 3:14",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 25
+  },
+  {
+   "reference": "Psalms 148:9",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 31
+  },
+  {
+   "reference": "Psalms 148:10",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 31
+  },
+  {
+   "reference": "Psalms 148:11",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 31
+  },
+  {
+   "reference": "Romans 1:20",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 39
+  },
+  {
+   "reference": "John 14:6",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 41
+  },
+  {
+   "reference": "Romans 9:5",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 41
+  },
+  {
+   "reference": "1 Corinthians 11:19",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 43
+  },
+  {
+   "reference": "Daniel 9:5",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 47
+  },
+  {
+   "reference": "Romans 7:23",
+   "chapter_order": 7,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 47
+  },
+  {
+   "reference": "Psalms 116:17",
+   "chapter_order": 8,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 1
+  },
+  {
+   "reference": "Job 28:28",
+   "chapter_order": 8,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 2
+  },
+  {
+   "reference": "Matthew 19:12",
+   "chapter_order": 8,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 2
+  },
+  {
+   "reference": "Romans 1:21",
+   "chapter_order": 8,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 2
+  },
+  {
+   "reference": "1 Corinthians 1:27",
+   "chapter_order": 8,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 16
+  },
+  {
+   "reference": "1 Corinthians 1:28",
+   "chapter_order": 8,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 16
+  },
+  {
+   "reference": "Romans 7:23",
+   "chapter_order": 8,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 19
+  },
+  {
+   "reference": "Romans 7:24",
+   "chapter_order": 8,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 19
+  },
+  {
+   "reference": "Galatians 5:17",
+   "chapter_order": 8,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 19
+  },
+  {
+   "reference": "Ephesians 5:14",
+   "chapter_order": 8,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 19
+  },
+  {
+   "reference": "Ephesians 5:8",
+   "chapter_order": 8,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 34
+  },
+  {
+   "reference": "Psalms 79:5",
+   "chapter_order": 8,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 42
+  },
+  {
+   "reference": "Matthew 19:21",
+   "chapter_order": 8,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 43
+  },
+  {
+   "reference": "Luke 18:22",
+   "chapter_order": 8,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 43
+  },
+  {
+   "reference": "Romans 13:13",
+   "chapter_order": 8,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 43
+  },
+  {
+   "reference": "Romans 13:14",
+   "chapter_order": 8,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 43
+  },
+  {
+   "reference": "Romans 14:1",
+   "chapter_order": 8,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 44
+  },
+  {
+   "reference": "Psalms 35:3",
+   "chapter_order": 9,
+   "status": "self_rendered",
+   "block_index": 1
+  },
+  {
+   "reference": "Psalms 35:10",
+   "chapter_order": 9,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 1
+  },
+  {
+   "reference": "Psalms 116:16",
+   "chapter_order": 9,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 1
+  },
+  {
+   "reference": "Psalms 116:17",
+   "chapter_order": 9,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 1
+  },
+  {
+   "reference": "Philippians 2:27",
+   "chapter_order": 9,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 7
+  },
+  {
+   "reference": "Psalms 27:8",
+   "chapter_order": 9,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 8
+  },
+  {
+   "reference": "2 Peter 1:11",
+   "chapter_order": 9,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 10
+  },
+  {
+   "reference": "Psalms 4:2",
+   "chapter_order": 9,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 12
+  },
+  {
+   "reference": "John 7:39",
+   "chapter_order": 9,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 12
+  },
+  {
+   "reference": "Romans 2:5",
+   "chapter_order": 9,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 13
+  },
+  {
+   "reference": "1 Corinthians 15:54",
+   "chapter_order": 9,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 14
+  },
+  {
+   "reference": "1 Corinthians 2:9",
+   "chapter_order": 9,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 32
+  },
+  {
+   "reference": "Philippians 3:13",
+   "chapter_order": 9,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 32
+  },
+  {
+   "reference": "Psalms 101:1",
+   "chapter_order": 9,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 42
+  },
+  {
+   "reference": "Matthew 5:22",
+   "chapter_order": 9,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 54
+  },
+  {
+   "reference": "1 Corinthians 2:11",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 5
+  },
+  {
+   "reference": "Psalms 144:8",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 8
+  },
+  {
+   "reference": "1 Corinthians 10:13",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 11
+  },
+  {
+   "reference": "1 Corinthians 13:12",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 11
+  },
+  {
+   "reference": "Nehemiah 9:4",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 14
+  },
+  {
+   "reference": "Romans 1:20",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 15
+  },
+  {
+   "reference": "Galatians 5:17",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 55
+  },
+  {
+   "reference": "Job 7:20",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 66
+  },
+  {
+   "reference": "Ephesians 3:20",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 71
+  },
+  {
+   "reference": "Luke 21:34",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 75
+  },
+  {
+   "reference": "Philippians 4:11",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 75
+  },
+  {
+   "reference": "Philippians 4:13",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 75
+  },
+  {
+   "reference": "Romans 14:3",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 76
+  },
+  {
+   "reference": "1 Corinthians 8:8",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 76
+  },
+  {
+   "reference": "1 Timothy 4:4",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 76
+  },
+  {
+   "reference": "Titus 1:15",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 76
+  },
+  {
+   "reference": "Luke 5:8",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 77
+  },
+  {
+   "reference": "Psalms 25:15",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 85
+  },
+  {
+   "reference": "Psalms 40:17",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 98
+  },
+  {
+   "reference": "Romans 6:23",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 108
+  },
+  {
+   "reference": "John 1:14",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 111
+  },
+  {
+   "reference": "Psalms 119:18",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 112
+  },
+  {
+   "reference": "2 Corinthians 5:15",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 112
+  },
+  {
+   "reference": "Colossians 2:3",
+   "chapter_order": 10,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 112
+  },
+  {
+   "reference": "1 Chronicles 16:25",
+   "chapter_order": 11,
+   "status": "self_rendered",
+   "block_index": 1
+  },
+  {
+   "reference": "Psalms 86:1",
+   "chapter_order": 11,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 4
+  },
+  {
+   "reference": "Colossians 2:3",
+   "chapter_order": 11,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 5
+  },
+  {
+   "reference": "Matthew 3:17",
+   "chapter_order": 11,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 13
+  },
+  {
+   "reference": "Mark 9:7",
+   "chapter_order": 11,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 13
+  },
+  {
+   "reference": "John 3:29",
+   "chapter_order": 11,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 17
+  },
+  {
+   "reference": "Psalms 104:24",
+   "chapter_order": 11,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 19
+  },
+  {
+   "reference": "Psalms 2:7",
+   "chapter_order": 11,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 28
+  },
+  {
+   "reference": "Psalms 102:27",
+   "chapter_order": 11,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 28
+  },
+  {
+   "reference": "Psalms 39:5",
+   "chapter_order": 11,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 49
+  },
+  {
+   "reference": "Matthew 7:7",
+   "chapter_order": 12,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 1
+  },
+  {
+   "reference": "Matthew 7:8",
+   "chapter_order": 12,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 1
+  },
+  {
+   "reference": "Romans 8:31",
+   "chapter_order": 12,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 1
+  },
+  {
+   "reference": "Psalms 115:16",
+   "chapter_order": 12,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 3
+  },
+  {
+   "reference": "Genesis 1:2",
+   "chapter_order": 12,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 5
+  },
+  {
+   "reference": "Revelation 4:8",
+   "chapter_order": 12,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 13
+  },
+  {
+   "reference": "2 Corinthians 5:21",
+   "chapter_order": 12,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 33
+  },
+  {
+   "reference": "Psalms 119:176",
+   "chapter_order": 12,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 34
+  },
+  {
+   "reference": "1 Timothy 1:5",
+   "chapter_order": 12,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 43
+  },
+  {
+   "reference": "1 Timothy 1:8",
+   "chapter_order": 12,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 43
+  },
+  {
+   "reference": "Genesis 1:9",
+   "chapter_order": 12,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 51
+  },
+  {
+   "reference": "1 Corinthians 4:6",
+   "chapter_order": 12,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 58
+  },
+  {
+   "reference": "Genesis 1:3",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 6
+  },
+  {
+   "reference": "Romans 5:5",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 14
+  },
+  {
+   "reference": "Matthew 3:2",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 24
+  },
+  {
+   "reference": "Psalms 42:3",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 26
+  },
+  {
+   "reference": "Psalms 46:4",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 26
+  },
+  {
+   "reference": "Romans 8:23",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 26
+  },
+  {
+   "reference": "Romans 8:24",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 26
+  },
+  {
+   "reference": "Romans 12:2",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 26
+  },
+  {
+   "reference": "1 Corinthians 3:1",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 26
+  },
+  {
+   "reference": "2 Corinthians 11:3",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 26
+  },
+  {
+   "reference": "Galatians 3:1",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 26
+  },
+  {
+   "reference": "Philippians 3:13",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 26
+  },
+  {
+   "reference": "1 John 3:2",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 26
+  },
+  {
+   "reference": "Song of Songs 2:17",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 28
+  },
+  {
+   "reference": "1 Thessalonians 5:5",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 28
+  },
+  {
+   "reference": "Psalms 8:2",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 31
+  },
+  {
+   "reference": "Psalms 8:3",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 31
+  },
+  {
+   "reference": "Psalms 36:5",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 32
+  },
+  {
+   "reference": "Psalms 108:4",
+   "chapter_order": 13,
+   "status": "self_rendered",
+   "block_index": 32
+  },
+  {
+   "reference": "Genesis 1:9",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 36
+  },
+  {
+   "reference": "Genesis 1:14",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 39
+  },
+  {
+   "reference": "Genesis 1:15",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 39
+  },
+  {
+   "reference": "Psalms 85:11",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 39
+  },
+  {
+   "reference": "Psalms 102:27",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 39
+  },
+  {
+   "reference": "1 Corinthians 3:1",
+   "chapter_order": 13,
+   "status": "self_rendered",
+   "block_index": 39
+  },
+  {
+   "reference": "1 Corinthians 12:8",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 39
+  },
+  {
+   "reference": "1 Corinthians 12:10",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 39
+  },
+  {
+   "reference": "2 Corinthians 5:17",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 39
+  },
+  {
+   "reference": "Isaiah 1:17",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 41
+  },
+  {
+   "reference": "Isaiah 1:18",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 41
+  },
+  {
+   "reference": "Matthew 19:21",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 41
+  },
+  {
+   "reference": "Matthew 5:14",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 42
+  },
+  {
+   "reference": "Acts 2:3",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 42
+  },
+  {
+   "reference": "Genesis 1:20",
+   "chapter_order": 13,
+   "status": "self_rendered",
+   "block_index": 44
+  },
+  {
+   "reference": "Psalms 19:3",
+   "chapter_order": 13,
+   "status": "self_rendered",
+   "block_index": 44
+  },
+  {
+   "reference": "Psalms 19:4",
+   "chapter_order": 13,
+   "status": "self_rendered",
+   "block_index": 44
+  },
+  {
+   "reference": "1 Corinthians 14:22",
+   "chapter_order": 13,
+   "status": "self_rendered",
+   "block_index": 48
+  },
+  {
+   "reference": "Romans 1:20",
+   "chapter_order": 13,
+   "status": "self_rendered",
+   "block_index": 50
+  },
+  {
+   "reference": "Colossians 3:10",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 52
+  },
+  {
+   "reference": "Genesis 1:26",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 54
+  },
+  {
+   "reference": "1 Corinthians 2:14",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 54
+  },
+  {
+   "reference": "Galatians 3:28",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 54
+  },
+  {
+   "reference": "Ezekiel 38:20",
+   "chapter_order": 13,
+   "status": "self_rendered",
+   "block_index": 55
+  },
+  {
+   "reference": "Genesis 1:29",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 61
+  },
+  {
+   "reference": "1 Samuel 17:44",
+   "chapter_order": 13,
+   "status": "self_rendered",
+   "block_index": 61
+  },
+  {
+   "reference": "Isaiah 18:6",
+   "chapter_order": 13,
+   "status": "self_rendered",
+   "block_index": 61
+  },
+  {
+   "reference": "2 Timothy 4:16",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 61
+  },
+  {
+   "reference": "Philippians 4:10",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 63
+  },
+  {
+   "reference": "Philippians 4:11",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 63
+  },
+  {
+   "reference": "Philippians 4:12",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 63
+  },
+  {
+   "reference": "Philippians 4:13",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 63
+  },
+  {
+   "reference": "Psalms 4:1",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 64
+  },
+  {
+   "reference": "Philippians 4:14",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 64
+  },
+  {
+   "reference": "Philippians 4:15",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 64
+  },
+  {
+   "reference": "Philippians 4:16",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 64
+  },
+  {
+   "reference": "Matthew 10:41",
+   "chapter_order": 13,
+   "status": "self_rendered",
+   "block_index": 65
+  },
+  {
+   "reference": "Matthew 10:42",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 65
+  },
+  {
+   "reference": "Mark 9:41",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 65
+  },
+  {
+   "reference": "Philippians 4:17",
+   "chapter_order": 13,
+   "status": "self_rendered",
+   "block_index": 65
+  },
+  {
+   "reference": "Genesis 1:31",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 69
+  },
+  {
+   "reference": "1 Corinthians 2:11",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 75
+  },
+  {
+   "reference": "1 Corinthians 2:12",
+   "chapter_order": 13,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Punjabi",
+   "block_index": 75
+  }
+ ]
+}
