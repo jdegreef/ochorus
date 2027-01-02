@@ -759,7 +759,7 @@
 				{@render check(integrityDef('order_gaps'), a.integrity.order_gaps.total, a.integrity.order_gaps.total > 0, orderGaps)}
 			{/snippet}
 
-			<div class="grid gap-10">
+			<div class="grid grid-cols-1 gap-10">
 				{#if integrityTotal}
 					<!-- Integrity: real data defects. Loud, first, open when non-empty. -->
 					<section>
