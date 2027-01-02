@@ -46,7 +46,8 @@ const BIBLES = {
 	fa: 'owb-fa',
 	tl: 'owb-tl',
 	ha: 'owb-ha',
-	pa: 'owb-pa'
+	pa: 'owb-pa',
+	ur: 'owb-ur'
 };
 
 /** The verses, in KJV numbering (which OWB-ru keeps too). */
@@ -124,8 +125,8 @@ const OWB_BOOKS = {
  * here (Russian in the short forms its library cites: Иуды, 2 Коринфянам); Chinese
  * uses the full mainland names its translations cite (路加福音, 使徒行传);
  * Persian cites OWB-fa's own book names (لوقا, اعمال رسولان), and Tagalog
- * OWB-tl's (Lucas, Mga Gawa), Hausa OWB-ha's (Luka, Ayyukan Manzanni), and
- * Punjabi OWB-pa's (ਲੂਕਾ, ਰਸੂਲਾਂ ਦੇ ਕਰਤੱਬ).
+ * OWB-tl's (Lucas, Mga Gawa), Hausa OWB-ha's (Luka, Ayyukan Manzanni),
+ * Punjabi OWB-pa's (ਲੂਕਾ, ਰਸੂਲਾਂ ਦੇ ਕਰਤੱਬ), and Urdu OWB-ur's (لوقا, اعمال).
  */
 const OWB_BOOK_NAMES = {
 	'owb-am': {
@@ -217,6 +218,15 @@ const OWB_BOOK_NAMES = {
 		MAT: 'ਮੱਤੀ',
 		ACT: 'ਰਸੂਲਾਂ ਦੇ ਕਰਤੱਬ',
 		ROM: 'ਰੋਮੀਆਂ'
+	},
+	'owb-ur': {
+		LUK: 'لوقا',
+		LAM: 'نوحہ',
+		ISA: 'یسعیاہ',
+		JHN: 'یوحنا',
+		MAT: 'متی',
+		ACT: 'اعمال',
+		ROM: 'رومیوں'
 	}
 };
 const owbCache = {};
