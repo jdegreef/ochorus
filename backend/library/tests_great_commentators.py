@@ -1,5 +1,5 @@
-"""John with the Great Commentators: two editions of one book, built from one
-data file (`build_great_commentators`)."""
+"""The "… with the Great Commentators" books: two editions of each, built from
+one data file (`build_great_commentators`)."""
 
 import json
 import re
@@ -12,6 +12,7 @@ from .catena import passages
 from .contemporize import MODERN_LANGUAGE
 from .content_fixtures import BOOKS_DIR, SERMONS_DIR, render_rows
 from .management.commands.build_great_commentators import (
+    EDITORIAL,
     Command,
     cut_marks,
     verse_key_of,
@@ -19,20 +20,32 @@ from .management.commands.build_great_commentators import (
 from .models import Plan, PlanDay
 from .text import text_of
 
-CODE = "JHN"
-
 
 def words(text: str) -> str:
     """Letters and digits only: a comparison blind to typography."""
     return re.sub(r"\W+", "", text).lower()
 
 
-class GreatCommentatorsTests(SimpleTestCase):
+class CutMarkTests(SimpleTestCase):
+    def test_a_cut_sentence_is_marked(self):
+        self.assertEqual(cut_marks("for he is good,"), "… for he is good…")
+        self.assertEqual(cut_marks("He is good."), "He is good.")
+
+    def test_every_data_folder_is_tested(self):
+        tested = {c.code for c in BookTests.__subclasses__()}
+        self.assertEqual(tested, {p.name for p in EDITORIAL.iterdir() if p.is_dir()})
+
+
+class BookTests:
+    """The checks every book passes; a subclass names its data folder."""
+
+    code: str
+
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
         cls.build = Command()
-        cls.build.read(CODE)
+        cls.build.read(cls.code)
         cls.original = cls.build.rows("en")
         cls.modern = cls.build.rows(MODERN_LANGUAGE)
 
@@ -40,7 +53,7 @@ class GreatCommentatorsTests(SimpleTestCase):
         for rows in (self.original, self.modern):
             book = rows[0]["fields"]
             path = BOOKS_DIR / f"{book['slug']}.{book['language']}.json"
-            self.assertEqual(path.read_text("utf-8"), render_rows(rows), f"rerun build_great_commentators {CODE}")
+            self.assertEqual(path.read_text("utf-8"), render_rows(rows), f"rerun build_great_commentators {self.code}")
 
     def test_the_editions_match_paragraph_for_paragraph(self):
         for a, b in zip(self.original, self.modern, strict=True):
@@ -52,7 +65,8 @@ class GreatCommentatorsTests(SimpleTestCase):
         for chapter in self.build.data:
             body = self.original[chapter["chapter"] + 1]["fields"]["body_html"]
             expected = [v for p in chapter["passages"] for v in self.build.verses_of[verse_key_of(p["start"])]]
-            blocks = re.findall(r"<blockquote><p>(.*?)</p><p>— John [^<]*</p></blockquote>", body)
+            name = self.build.books[self.code][0]
+            blocks = re.findall(rf"<blockquote><p>(.*?)</p><p>— {name} [^<]*</p></blockquote>", body)
             self.assertEqual(
                 words(text_of(" ".join(blocks))),
                 words(" ".join(self.build.verses[v] for v in expected)),
@@ -68,25 +82,40 @@ class GreatCommentatorsTests(SimpleTestCase):
                 for e in p["excerpts"]:
                     self.assertTrue(first <= tuple(e["to"]) and tuple(e["from"]) <= last, e["source"])
 
-    def test_sermon_comments_are_the_sermons_own_words(self):
+    def assertFromLibrary(self, text: str, source: str) -> None:
+        # Digits are left out: Bunyan's paragraph numbers are not carried over.
+        # assertTrue, not assertIn, which would print the whole book on failure.
+        self.assertTrue(self.letters(text) in self.letters(self.library_text(source)), f"{source}: {text[:80]}")
+
+    @staticmethod
+    def letters(text: str) -> str:
+        return re.sub(r"\d", "", words(text))
+
+    def library_text(self, source: str) -> str:
+        """The words of one of this library's works: ``sermon:<slug>``,
+        ``book:<slug>`` or a bare book slug."""
+        kind, _, slug = source.rpartition(":")
+        folder = SERMONS_DIR if kind == "sermon" else BOOKS_DIR
+        rows = json.loads((folder / f"{slug}.en.json").read_text("utf-8"))
+        return " ".join(text_of(r["fields"].get("body_html", "")) for r in rows)
+
+    def test_comments_from_the_library_are_their_own_words(self):
         for chapter in self.build.data:
-            for e in (e for p in chapter["passages"] for e in p["excerpts"] if e["source"].startswith("sermon:")):
-                sermon = json.loads((SERMONS_DIR / f"{e['source'][7:]}.en.json").read_text("utf-8"))[0]["fields"]
-                self.assertIn(words(e["original"]), words(text_of(sermon["body_html"])), e["source"])
+            for e in (e for p in chapter["passages"] for e in p["excerpts"] if ":" in e["source"]):
+                self.assertFromLibrary(e["original"], e["source"])
 
     def test_prayers_are_their_books_own_words(self):
         for chapter in self.build.data:
-            source = chapter["prayer"]["source"]
-            if source.startswith("sermon:"):
-                rows = json.loads((SERMONS_DIR / f"{source[7:]}.en.json").read_text("utf-8"))
-            else:
-                rows = json.loads((BOOKS_DIR / f"{source}.en.json").read_text("utf-8"))[1:]
-            text = words(" ".join(text_of(r["fields"]["body_html"]) for r in rows))
-            self.assertIn(words(chapter["prayer"]["original"]), text, chapter["chapter"])
+            prayer = chapter["prayer"]
+            self.assertFromLibrary(prayer["original"], prayer["source"])
 
-    def test_a_cut_sentence_is_marked(self):
-        self.assertEqual(cut_marks("for he is good,"), "… for he is good…")
-        self.assertEqual(cut_marks("He is good."), "He is good.")
+
+class JohnTests(BookTests, SimpleTestCase):
+    code = "JHN"
+
+
+class RomansTests(BookTests, SimpleTestCase):
+    code = "ROM"
 
 
 class PlanDaysMoveTests(TestCase):

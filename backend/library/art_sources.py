@@ -155,6 +155,7 @@ ART_SOURCES: dict[str, str] = {
     "religious-experience-and-journal": "cma-117715@0.50",
     "revival-lectures": "cma-93014@0.50",
     "rise-up-men-of-god-2": "aic-185185@0.50~0.03",
+    "romans-with-the-great-commentators": "cma-152532@0.35",
     "samuel-ajayi-crowther-a-life": "wikidata-50868900@0.45",
     "school-of-prayer": "met-436329@0.55",
     "secret-power": "met-437078@0.50",
