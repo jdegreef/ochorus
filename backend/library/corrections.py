@@ -2881,6 +2881,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # ha
             ("<p>MAFI kyawun shaidar gaskiyar addinin",
              "<p>“… duk mai so, ya ɗibi ruwan rai ba tare da biya ba.”<br/> (Wahayin Yohanna 22:17)</p>"),
+            # ur
+            ("<p>مسیحیت کا سب سے اچھا ثبوت مسیح جیسی زندگی ",
+             "<p>“جو چاہے وہ آب حیات مفت لے”<br/> (مکاشفہ 22:17)</p>"),
         ],
     },
     "essentials-of-prayer": {
