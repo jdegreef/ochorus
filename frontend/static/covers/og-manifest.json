@@ -27916,6 +27916,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/daniel": {
+			"ground": "6a97cd5cad48421edc066aa3c9b9e4b5cac26fcc05038836c1d114e714b18abf",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/divine-healing": {
 			"ground": "95946e46e130daf048efc52554810e629be2ddf90b01bd1393f186de2364916d",
 			"style": "devotional",
@@ -28010,6 +28025,21 @@
 				173,
 				417
 			]
+		},
+		"ha/ezekiel": {
+			"ground": "16215110cc15817f5d5a26f88cee63789ece9d1d06edd3f72e855e252c639326",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ha/galatians": {
 			"ground": "b7d268f7afcbfa84ba19ea860acfd6e23cf893abb236b2cd372427ebceb920d7",
@@ -28187,6 +28217,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ha/hosea": {
+			"ground": "995b1ac57f530a2faca62b956cf13994277253042ad6f7124e5549009ab747b1",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/how-to-succeed-in-the-christian-life": {
 			"ground": "9e9577b01f411574cf435a57ecf8aa3e9673c3675dd879eeb64e89bed110b534",
 			"style": "revival",
@@ -28232,8 +28277,53 @@
 				480
 			]
 		},
+		"ha/isaiah": {
+			"ground": "d881a8a27dad71890a7a367e359b3938581337da5341827415857d06b8a33a94",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ha/james": {
 			"ground": "ccbd3f0100a2cdbaf88414c5ab138f7b8c9dc44384fec733218360690880a0b9",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/jeremiah": {
+			"ground": "1b79af709c5070477c4c56091b06bc9a13fc3509e9eda61f227839e3c0f9fd73",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/joel": {
+			"ground": "b90348d2f11f1c64f81d5d3dd72f37b29bb536ec57355a7617a68f75118e5370",
 			"style": "devotional",
 			"volume": null,
 			"script": "latin",
@@ -28264,6 +28354,21 @@
 		},
 		"ha/judges": {
 			"ground": "68e28851845d9c7c1ca20f81b101ed3794cb9b18ad9c413650a7363a663710a5",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ha/lamentations": {
+			"ground": "aa7a7aaf2826bfb293359c014790f9164df55136b7edad380727d6a41dda1546",
 			"style": "devotional",
 			"volume": null,
 			"script": "latin",
@@ -28798,6 +28903,21 @@
 			"bar": 0.04,
 			"caps": false,
 			"sitemark": null
+		},
+		"ha/song-of-songs": {
+			"ground": "e0c6f656ed529c7ee8e48eba7eb8f197d0b76d3867b27e29747b0631bb551722",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ha/talks-to-the-farmer-children": {
 			"ground": "586e59e0da008566eac2a8c3b28d03080c5d9b4e037ca9ccfc3e6676c58281a6",
