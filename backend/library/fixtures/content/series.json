@@ -1017,6 +1017,21 @@
   "series": [
    "daughters-of-the-king"
   ],
+  "language": "tl",
+  "title": "Mga Anak na Babae ng Hari – 30 Araw kasama ang Diyos para sa mga Batang Babae",
+  "description": "Mga debosyong pang-30 araw para sa mga batang babaeng 9 hanggang 12 taong gulang: kung sino ka bilang anak ng Hari, at ang matatapang na babae ng Bibliya at ng kasaysayan na nagtiwala sa Kaniya.",
+  "verse_text": "“Ako ay magiging Ama ninyo, at kayo ay magiging Aking mga anak na lalaki at babae,” ang sabi ng Panginoong Makapangyarihan sa Lahat.",
+  "verse_ref": "2 Corinto 6:18",
+  "created_at": "2027-01-02T00:00:00Z",
+  "updated_at": "2027-01-02T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "daughters-of-the-king"
+  ],
   "language": "uk",
   "title": "Доньки Царя – 30 днів з Богом для дівчат",
   "description": "Роздуми на 30 днів для дівчат від 9 до 12 років: хто ти як донька Царя, і відважні жінки Біблії та історії, які довіряли Йому.",
