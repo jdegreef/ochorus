@@ -72646,6 +72646,234 @@
 				559
 			]
 		},
+		"ur/confessions": {
+			"ground": "6392d5129ece72faabd86c95b175575e1ae36bee6a93de6b59f6aa971a50bb3d",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/rust",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"ur/epistles-of-ignatius": {
+			"ground": "30669c6b0b3b82494b4e1292dc78e667bfc58e1f58c021ddf149002de473d06c",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[208, 105, 392, 134]
+				],
+				"title": [
+					[174, 254, 426, 362],
+					[141, 374, 459, 482]
+				],
+				"subtitle": [
+					[147, 522, 453, 561]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				249,
+				558
+			]
+		},
+		"ur/on-loving-god": {
+			"ground": "e930ba98f860f87580c9b5f249c053e292f8246f60b92b9adc40790ca04f542f",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[234, 105, 366, 134]
+				],
+				"title": [
+					[127, 273, 473, 364],
+					[124, 374, 476, 465]
+				],
+				"subtitle": [
+					[231, 503, 369, 542]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				268,
+				539
+			]
+		},
+		"ur/on-the-incarnation": {
+			"ground": "b85b80bbf6aab05f3bbf2c17bc7f02f81e00a035bb3cc0c851795f0124a15f2b",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/indigo",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ur/pensees": {
+			"ground": "743de0496ced721769f5716fd836764c72930d15ac8bfb630841a687b42346ca",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.25,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[258, 105, 342, 134]
+				],
+				"title": [
+					[178, 316, 422, 431]
+				],
+				"subtitle": [
+					[160, 498, 440, 537]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				273,
+				534
+			]
+		},
+		"ur/the-imitation-of-christ": {
+			"ground": "7e593bdec31d8839c48186b6be40a4afbfcc5f8ffebbd83e2cf04d7e0cb89425",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[214, 105, 386, 134]
+				],
+				"title": [
+					[95, 294, 505, 398]
+				],
+				"subtitle": [
+					[139, 484, 461, 523]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				287,
+				520
+			]
+		},
+		"ur/the-practice-of-the-presence-of-god": {
+			"ground": "5f23e064749a4c8c65b789b57b0f3eea564d5f3318ea9e55a6735c95f441fc97",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[250, 105, 350, 134]
+				],
+				"title": [
+					[111, 280, 489, 365],
+					[207, 382, 393, 467]
+				],
+				"subtitle": [
+					[199, 531, 401, 570]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				240,
+				567
+			]
+		},
+		"ur/the-pursuit-of-god": {
+			"ground": "8f0544c39d03c202d94e1792461dd5776f16b1d27768714ab2cbecfb65b32807",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "77cf070aad85962913bc466e9ca68fe69b24e52c3bb43d1d2f2ecc0fe82a69a8",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[240, 105, 360, 134]
+				],
+				"title": [
+					[94, 247, 506, 353]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				185,
+				418
+			]
+		},
 		"vi/1-chronicles": {
 			"ground": "6064c724d3a8f3d67c0ffe186b75bb0244d4bb158b10efd70c6fd85f26446556",
 			"style": "devotional",
