@@ -1,0 +1,17 @@
+{
+ "kind": "bio",
+ "slug": "a-b-simpson",
+ "language": "ur",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Matthew 28:18",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 28:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Urdu"
+  }
+ ]
+}
