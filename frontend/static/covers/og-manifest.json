@@ -27411,6 +27411,21 @@
 				474
 			]
 		},
+		"ha/absolute-surrender": {
+			"ground": "7ee1dcafadb32164d65aa39738268e1aac95baa5e4b8db93df254b08024b09dc",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ha/all-of-grace": {
 			"ground": "867b71b3750c425df3930bf8827b99d6daf72bf408e3bca47c14cf55fc15add1",
 			"style": "revival",
@@ -27423,6 +27438,21 @@
 			"medallion": null,
 			"layout": "band/oxblood",
 			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ha/answers-to-prayer": {
+			"ground": "3bfd4cbb8bfb0cc7a4dd0b3e3961d6941561c03b5842da9f3530cf74fbfb8d01",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/oxblood",
+			"bar": 0.105,
 			"caps": false,
 			"sitemark": null
 		},
@@ -27456,6 +27486,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ha/necessity-of-prayer": {
+			"ground": "c58197b4a089f92270a0b3a1e90096c4432a6db5dca54bc61793aaba760ac212",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
+		},
 		"ha/orthodoxy": {
 			"ground": "cb82e3f3adcadc31280a80697602de5bf7fc55832a6622ef8348751be9b9b37b",
 			"style": "revival",
@@ -27486,6 +27531,97 @@
 				270,
 				525
 			]
+		},
+		"ha/power-through-prayer": {
+			"ground": "84b4b44c072f03e7bdf3c8770ede74ae0b8c3ce30a0f381dfc4464cd1c7b77e9",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
+		"ha/prayer-the-pulse-of-life": {
+			"ground": "7b1971a663bcd889563ca50b6a31ba810ea44fcafb85af7006b138838e1d5db6",
+			"style": "house",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[143, 102, 457, 131]
+				],
+				"title": [
+					[84, 344, 516, 415],
+					[76, 410, 524, 481]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				316,
+				478
+			]
+		},
+		"ha/prevailing-prayer": {
+			"ground": "e300480631a018627dbdd05624f99a44973895dd8260f26c99e8c76417997233",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ha/purpose-in-prayer": {
+			"ground": "d6ff03655e9d945a413c9c717ce81121a5faa9c75d66f8897ac6e9b5561abc56",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
+		"ha/the-inner-chamber": {
+			"ground": "a0c6d4f49dc6ddb99f024009526429a9cc1cf0761ef2c7ec5cac2bfdf7e5465a",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "311a2780181a68099e0b36e90573c8a136ad873f2e349e8274b5b4cb32bff0fd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"ha/the-way-to-god": {
 			"ground": "cb4d12f995c39b22d31c523a43e7c04b78f303bfc7696e75f0e34f7fe9ad0021",
