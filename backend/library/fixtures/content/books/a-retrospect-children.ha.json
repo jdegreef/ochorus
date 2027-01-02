@@ -1,0 +1,377 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "hudson-taylor"
+  ],
+  "slug": "a-retrospect-children",
+  "language": "ha",
+  "title": "Waiwaye (Na Yara)",
+  "subtitle": "",
+  "description": "Hudson Taylor ya bar Ingila domin ya kai labari mai daɗi na Yesu zuwa cikin ƙasar China, yana dogara ga Allah a kan kowane abin da yake bukata. Wannan bugu na yara yana sake ba da labarin gaskiya na rayuwarsa cikin gajerun surori da aka yi domin a karanta su da babbar murya: aya daga Littafi Mai Tsarki, wani abin ban shaʼawa ko adduʼar da aka amsa, abu ɗaya da yake nufi gare ka, da gajeriyar adduʼa.",
+  "qa": [
+   {
+    "question": "Mene ne labarin Waiwaye (Na Yara)?",
+    "answer": "Shi ne labarin rayuwar Hudson Taylor da shi kansa ya rubuta, aka kuma sake ba da shi domin yara. Taylor ya tashi a jirgin ruwa daga Ingila zuwa China domin ya gaya wa mutane game da Yesu, kuma ya dogara ga Allah ya tanada masa kowane abin da yake bukata a hanya. Kowane gajeren babi yana ba da labarin gaskiya guda ɗaya na wani abin ban shaʼawa ko adduʼar da aka amsa a rayuwarsa."
+   },
+   {
+    "question": "Wane ne Hudson Taylor?",
+    "answer": "Wani mutumin Ingila ne wanda ya zama mishan a China tun da daɗewa, ya kuma kafa ƙungiyar aikin bishara da ta aika maʼaikata da yawa har can cikin ƙasar domin su gaya wa mutane game da Yesu. An san shi saboda dogararsa ga Allah domin abincinsa, kuɗinsa, da lafiyarsa, da kuma saboda ya sa tufafin Sinawa domin ya kai ga mutanen da yake ƙauna."
+   },
+   {
+    "question": "Yaya aka tsara kowane babi?",
+    "answer": "Kowane babi gajere ne, an kuma yi shi domin a karanta shi da babbar murya. Yana farawa da aya daga Littafi Mai Tsarki, yana ba da labarin gaskiya daga rayuwar Hudson Taylor, yana nuna abu ɗaya mai sauƙi da yake nufi gare ka, yana kuma ƙarewa da gajeriyar adduʼa."
+   },
+   {
+    "question": "Don su wane ne wannan littafi?",
+    "answer": "Don yara ne — wani babba ya karanta musu da babbar murya, ko kuma babban yaro ya karanta shi da kansa. Cikakken tarihin rayuwar Hudson Taylor da ya rubuta da kansa, Waiwaye, akwai shi kuma domin manyan masu karatu."
+   },
+   {
+    "question": "Mene ne babban abin da littafin yake koyarwa?",
+    "answer": "Cewa za a iya dogara ga Allah ɗungum — domin kuɗi, domin lafiya, da kuma domin taimako — ga duk wanda yake bin sa. Rayuwar Hudson Taylor labarin gaskiya ne na roƙon Allah da kallon sa yana tanadi, domin yara su ma su koyi dogara gare shi."
+   },
+   {
+    "question": "Labaran nan gaskiya ne?",
+    "answer": "I. An sake ba da su a sauƙaƙe domin yara, amma sun fito ne daga labarin da Hudson Taylor shi kansa ya bayar game da rayuwarsa — tafiyar jirgin ruwa ta gaske, adduʼoʼin da aka amsa na gaske, da farkon aikinsa na gaske a China."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. An Ochorus retelling for young readers of Hudson Taylor’s A Retrospect, which is in the public domain. The telling is our own, free to read and share.",
+  "cover_url": "/covers/art/a-retrospect-children.jpg",
+  "pdf_url": "",
+  "cover_color": "",
+  "sort_order": 24,
+  "is_published": true,
+  "created_at": "2027-01-01T00:00:00Z",
+  "updated_at": "2027-01-01T00:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "ha"
+  ],
+  "order": 1,
+  "title": "Ƙaramin Littafi a cikin Kwando",
+  "summary": "Wata rana da yamma, saʼad da yake kimanin shekara goma sha biyar kuma ba shi da abin yi, Hudson Taylor ya ɗauki wata ƙaramar takardar bishara ya karanta kalmomin nan “aikin Almasihu da aka gama.” Ya gane cewa Yesu ya riga ya biya dukan kome, sai ya durƙusa ya ba da ransa gare shi.",
+  "body_html": "<blockquote>“An gama.” — daga Yohanna 19</blockquote> <p>Saʼad da Hudson Taylor yake kimanin shekara goma sha biyar, wata rana yana da doguwar yamma babu abin yi. Mamarsa tana can nesa, tana ziyartar abokai. Hudson ya shiga ɗakin littattafan babansa yana yawo, yana neman wani abu — kowane abu — da zai karanta, sai daga cikin wani ƙaramin kwando na takardu ya zaro ƙaramar takardar bishara.</p> <p>“Zan karanta ɓangaren labarin,” ya yi tunani, “in tsallake ɓangaren waʼazi da ke ƙarshe.”</p> <p>Amma da yake karantawa, wasu kalmomi suka yi tsalle suka kama idonsa: “aikin Almasihu da aka gama.” Sai kalmomin Yesu daga kan Gicciye suka zo a zuciyarsa: “An gama.” Nan da nan Hudson ya gane. Yesu ya riga ya biya dukan zunubansa — ɗungum, sau ɗaya tak har abada. Babu sauran abin da Hudson zai yi aiki ya samu ko ya ƙara. Abin da ya rage masa kawai shi ne ya ce na gode, ya kuma karɓa.</p> <p>Don haka a nan take, shi kaɗai a cikin wani tsohon ɗakin ajiya mai shiru inda ya je domin ya yi karatu, Hudson ya durƙusa ya ba da ransa ga Yesu.</p> <p>Ga labari mai daɗi da Hudson ya gano, kuma naka ne kai ma: saʼad da Yesu ya ce “An gama,” da gaske yake nufi. Ba sai ka zama nagari sosai don ka sami ƙaunar Allah ba. Yesu ya riga ya yi kome. Kai dai sai ka karɓa, kamar kyauta.</p> <p><em>Ya Yesu ƙaunatacce, na gode maka da ka gama aikin cetona a kan Gicciye. Na karɓi kyautarka da dukan zuciyata. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me Hudson ya samu a cikin ƙaramin kwando a ɗakin littattafan mahaifinsa?",
+    "answer": "Ƙaramar takardar bishara. Ya yi niyya ya karanta ɓangaren labarin, ya tsallake “ɓangaren waʼazi” da ke ƙarshe."
+   },
+   {
+    "question": "Waɗanne kalmomi daga kan Gicciye suka zo a zuciyar Hudson, kuma me ya gane?",
+    "answer": "“An gama.” Ya gane cewa Yesu ya riga ya biya dukan zunubansa, saboda haka babu sauran abin da zai yi aiki ya samu ko ya ƙara."
+   },
+   {
+    "question": "Ku tattauna tare: Kana ganin dole ne ka zama nagari sosai kafin Allah ya ƙaunace ka?",
+    "answer": "Abin da babin yake nufi: ba sai ka yi aiki don ka sami ƙaunar Allah ba. Yesu ya riga ya yi kome; mu dai karɓa kawai, kamar kyauta."
+   }
+  ],
+  "word_count": 256
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "ha"
+  ],
+  "order": 2,
+  "title": "Ƙofar Mama da Aka Kulle",
+  "body_html": "<blockquote>“Saʼad da mai adalci ya yi adduʼa, adduʼar nan tana aiki, tana kuma iya yin abu mai yawa.” — daga Yakubu 5</blockquote> <p>Ga ɓangaren da ke da ban mamaki. A daidai lokacin da Hudson yake karanta wannan ƙaramar takarda, wani abu yana faruwa can nesa ƙwarai.</p> <p>Mamarsa, wadda take ziyartar abokai mil da yawa daga gida, farat ɗaya ta ji cewa dole ne ta yi wa ɗanta adduʼa. Ta haura zuwa ɗakinta, ta juya mabuɗi a makulli don kada kowa ya dame ta, ta yi adduʼa — ta yi ta yi — har saʼoʼi. Ta ci gaba da adduʼa har sai da a can cikin zuciyarta ta tabbata cewa Allah ya ji, kuma Hudson yanzu yana lafiya a hannun Allah. Saʼan nan ta daina roƙo ta fara gode masa.</p> <p>Bayan mako biyu ta dawo gida. Hudson ya ruga zuwa gare ta, yana ɗokin faɗa mata labarinsa mai ban alʼajabi. Amma kafin ya yi magana, ta yi murmushi ta ce, “Na sani, ɗana. Mako biyu cur ke nan ina ta murna!” Allah kansa ne ya gaya mata, kuma ita ba ta gaya wa kowa ba.</p> <p>Daga baya Hudson ya sami ƙaramin littafin tarihin kullum na ʼyarʼuwarsa Amelia. A ciki ta rubuta cewa za ta yi wa ɗanʼuwanta adduʼa kowace rana har sai ya zo ga Allah. Kuma daidai wata ɗaya bayan haka ne ya zo.</p> <p>Wani, a wani wuri, wataƙila yana yi maka adduʼa a yanzu haka — kuma Allah yana jin kowace ɗaya daga cikin waɗannan adduʼoʼi. Kai ma za ka iya yi wa mutanen da kake ƙauna adduʼa haka. Allah yana sauraro da gaske.</p> <p><em>Ya Allah ƙaunatacce, na gode maka saboda mutanen da suke yi mini adduʼa. Ka taimake ni in riƙa yi wa mutanen da nake ƙauna adduʼa da aminci. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Me mamar Hudson ta yi saʼad da take can nesa tana ziyartar abokai?",
+    "answer": "Ta kulle kanta a ɗakinta ta yi adduʼa domin Hudson har saʼoʼi, har sai da ta tabbata Allah ya ji. Saʼan nan ta daina roƙo ta fara gode masa."
+   },
+   {
+    "question": "Me mamarsa ta ce saʼad da Hudson ya ruga ya faɗa mata labarinsa?",
+    "answer": "“Na sani, ɗana. Mako biyu cur ke nan ina ta murna!” Allah kansa ne ya gaya mata. (ʼYarʼuwarsa Amelia ma tana ta yi masa adduʼa kowace rana.)"
+   },
+   {
+    "question": "Ku tattauna tare: Wa za ka iya yi wa adduʼa, kamar yadda mamar Hudson da ʼyarʼuwarsa suka yi masa adduʼa?",
+    "answer": "Abin da babin yake nufi: wataƙila wani yana yi maka adduʼa a yanzu haka, kuma kai ma za ka iya yi wa mutanen da kake ƙauna adduʼa da aminci, domin Allah yana sauraro da gaske."
+   }
+  ],
+  "word_count": 293
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "ha"
+  ],
+  "order": 3,
+  "title": "Rabin Crown na Ƙarshe",
+  "body_html": "<blockquote>“Ka ba duk wanda ya roƙe ka.” — daga Matiyu 5</blockquote> <p>Hudson yana so ya zama mishan a ƙasar China mai nisa, inda zai bukaci dogara ga Allah a kan kome. Don haka ya yanke shawara ya fara koyon dogara ga Allah nan take.</p> <p>Wani dare tsabar kuɗi guda ɗaya kawai ta rage masa a duniya gaba ɗaya — rabin crown guda ɗaya. Da dare ya yi, wani matalaucin mutum ya roƙe shi ya zo ya yi wa matarsa adduʼa, wadda take rashin lafiya sosai. A cikin ɗakinsu mara kome, mai sanyi, Hudson ya sami yara masu jin yunwa da wata uwa da ƙaramin jariri sabon haihuwa, ba kuma abinci ko kaɗan.</p> <p>Hudson yana so ya taimaka — amma idan ya ba su kuɗinsa guda ɗayan nan, ba abin da zai rage masa! Ya yi ƙoƙari ya gaya musu game da Uba mai ƙauna a sama, amma kalmomin suka maƙale a bakinsa. Ta yaya zai yi magana game da kulawar Allah alhali yana riƙe da kuɗinsa na ƙarshe gam? Sai ya ja dogon numfashi ya ba iyalin nan matalauta dukan rabin crown ɗinsa. Nan da nan farin cikinsa ya dawo kamar ambaliya, ya kuma tafi gida yana waƙa.</p> <p>Washegari da safe, mai kawo wasiƙu ya kawo wata wasiƙa. A ciki akwai safar hannu guda biyu — kuma daga cikinsu sai ga wata tsabar kuɗi ta faɗo wadda darajarta ta ninka abin da Hudson ya bayar sau huɗu! “Abin alʼajabi!” Hudson ya yi dariya. Allah ya mayar masa da abin da ya fi wanda ya bayar nesa.</p> <p>Ba za ka taɓa fin Allah bayarwa ba. Saʼad da ka raba abin da kake da shi da wanda yake bukata, za ka iya dogara ga Ubanka mai ƙauna ya kula da kai.</p> <p><em>Ya Allah ƙaunatacce, ka taimake ni in riƙa bayarwa da farin ciki, ko da yake da wuya, in kuma dogara gare ka ka kula da ni. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Don me Hudson ya ba da tsabar kuɗinsa ta ƙarshe?",
+    "answer": "Wani iyali matalauci ba shi da abinci ko kaɗan. Ba zai iya yin magana game da kulawar Allah alhali yana riƙe da kuɗinsa na ƙarshe ba, saboda haka ya ba su dukan rabin crown ɗinsa."
+   },
+   {
+    "question": "Me ya zo ta gidan waya washegari da safe?",
+    "answer": "Wata wasiƙa da safar hannu guda biyu a ciki, kuma wata tsabar kuɗi ta faɗo wadda darajarta ta ninka kuɗin da Hudson ya bayar sau huɗu."
+   },
+   {
+    "question": "Ku tattauna tare: Akwai lokacin da yake yi maka wuya ka raba wani abu? Me zai iya taimaka maka?",
+    "answer": "Abin da babin yake nufi: ba za ka taɓa fin Allah bayarwa ba. Saʼad da ka raba abinka da mai bukata, za ka iya dogara ga Ubanka mai ƙauna ya kula da kai."
+   }
+  ],
+  "word_count": 316
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "ha"
+  ],
+  "order": 4,
+  "title": "Albashin da Aka Manta",
+  "body_html": "<blockquote>“Ubanku ya riga ya san abin da kuke buƙata tun kafin ku roƙe shi.” — daga Matiyu 6</blockquote> <p>Hudson yana aiki wurin wani likita mai yawan aiki, wanda yake biyan sa albashi. Amma Hudson yana so ya ƙara horar da dogararsa ga Allah. Don haka ya yi shiri: saʼad da lokacin biyan albashinsa ya yi, <em>ba</em> zai tuna wa likitan ba. A maimakon haka, zai roƙi Allah ya tuna masa.</p> <p>Ranar albashi ta zo ta wuce — kuma likitan, wanda yake mai yawan mantuwa, ya manta kawai. Hudson bai ce masa kome ba, amma ya gaya wa Allah dukan labarin, kuɗinsa kuma suka yi ta raguwa suna raguwa.</p> <p>Saʼan nan wata rana farat ɗaya likitan ya ce, “Af, Taylor — ashe lokacin albashinka bai sake yi ba?” Zuciyar Hudson ta yi tsalle! Amma sai likitan ya tuna cewa ya gama aika dukan kuɗinsa da ya rage zuwa banki. Kash! Hudson ya yi shiru ya ci gaba da adduʼa.</p> <p>Da daddare a wannan Asabar — wajen ƙarfe goma — likitan ya dawo cikin ɗakin yana dariya ƙasa-ƙasa. Ɗaya daga cikin mafi arzikin mutanen da yake yi musu magani ya zo a wannan lokaci mai ban mamaki domin ya biya bashinsa! Likitan ya miƙa wa Hudson kuɗin ya ce, “Gara ka karɓi waɗannan kawai.”</p> <p>Allah ne ya yi shi — a hankali yana tura waɗansu mutane, a daidai lokacin da ya dace, ba tare da Hudson ya roƙi kowa ba sai Allah.</p> <p>Ba kullum sai ka warware kome da kanka ba, ko ka riƙa damun mutane saboda abin da kake bukata. Ubanka na sama ya riga ya sani, kuma zai iya shirya abubuwa ta hanyoyin da ba za ka taɓa zato ba. Ka roƙe shi.</p> <p><em>Ya Allah ƙaunatacce, na gode maka da ka riga ka san abin da nake bukata. Ka taimake ni in fara kawo shi gare ka, in kuma dogara ga lokacinka. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Mene ne shirin Hudson saʼad da lokacin biyan albashinsa ya yi?",
+    "answer": "Ba zai tuna wa likitan nan mai mantuwa ba. A maimakon haka zai roƙi Allah ya tuna masa."
+   },
+   {
+    "question": "Ta yaya Hudson ya sami kuɗinsa daga ƙarshe?",
+    "answer": "Da daddare ranar Asabar wani mai arziki da likitan yake yi masa magani ya zo ya biya bashinsa, sai likitan ya miƙa wa Hudson kuɗin, yana cewa, “Gara ka karɓi waɗannan kawai.”"
+   },
+   {
+    "question": "Ku tattauna tare: Saʼad da kake bukatar wani abu, wa kake fara roƙa?",
+    "answer": "Abin da babin yake nufi: Ubanka na sama ya riga ya san abin da kake bukata, kuma zai iya shirya abubuwa ta hanyoyin da ba za ka taɓa zato ba. Ka fara kai masa, ka kuma dogara ga lokacinsa."
+   }
+  ],
+  "word_count": 313
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "ha"
+  ],
+  "order": 5,
+  "title": "“Ba Za Ka Mutu Ba”",
+  "body_html": "<blockquote>“Ba mutuwa zan yi ba; zan rayu in faɗi abin da UBANGIJI ya yi.” — daga Zabura 118</blockquote> <p>Saʼad da yake koyon aikin likita a London, Hudson matalauci ne sosai, kuma sau da yawa yana rayuwa a kan burodi mai ruwan ƙasa da ruwa kawai. Wata rana da yamma allura ta soki yatsansa, bai kuwa kula da shi ba. Amma washegari, saʼad da yake taimakawa a wani aikin likitanci mai wuya da haɗari, wannan ƙaramin rauni ya bar wata mummunar cuta ta shiga, sai Hudson ya kamu da rashin lafiya mai tsanani ƙwarai.</p> <p>Babban likitan ya dube shi da fuska mai nauyi ya ce, “Kai mataccen mutum ne.”</p> <p>Me kake tsammani tunanin farko na Hudson ya kasance? Ba tsoro domin kansa ba ne. Baƙin ciki ne cewa yanzu wataƙila ba zai taɓa kaiwa China ba! Amma saʼan nan wani tabbaci mai zurfi, mai natsuwa ya sauka a zuciyarsa: “Ina da aiki a China, ba kuwa zan mutu ba.”</p> <p>Ba shi da kuɗin hawan keken doki, saboda haka duk da raunin da yake da shi, ya yi tafiyarsa zuwa gida a hankali ta motar bas da kuma da ƙafa. Waɗansu mutane biyu da suka kamu da irin wannan cuta a lokaci ɗaya duk sun mutu. Amma Hudson ya rayu. Allah ya kiyaye shi — domin Allah yana da sauran aiki dominsa can nesa a China.</p> <p>Allah yana da shiri domin rayuwarka, kuma zai kula da kai har sai an gama shi. Kana lafiya a hannunsa.</p> <p><em>Ya Allah ƙaunatacce, na gode maka da raina yake a hannunka, kuma kana da kyawawan shirye-shirye domina. Ka taimake ni in dogara gare ka, kome ya zo. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ta yaya Hudson ya yi rashin lafiya haka?",
+    "answer": "Allura ta soki yatsansa, kuma washegari, saʼad da yake wani aikin likitanci mai haɗari, wannan ƙaramin rauni ya bar wata mummunar cuta ta shiga."
+   },
+   {
+    "question": "Mene ne tunanin farko na Hudson saʼad da likitan ya ce, “Kai mataccen mutum ne”?",
+    "answer": "Ba tsoro domin kansa ba ne, sai dai baƙin ciki cewa wataƙila ba zai taɓa kaiwa China ba. Saʼan nan ya ji natsuwa da tabbaci: “Ina da aiki a China, ba kuwa zan mutu ba.”"
+   },
+   {
+    "question": "Ku tattauna tare: Yaya kake ji da ka san cewa ranka yana hannun Allah?",
+    "answer": "Abin da babin yake nufi: Allah yana da shiri domin rayuwarka, kuma zai kula da kai har sai an gama shi. Kana lafiya a hannunsa."
+   }
+  ],
+  "word_count": 272
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "ha"
+  ],
+  "order": 6,
+  "title": "Hadari a Bakin Duwatsu",
+  "body_html": "<blockquote>“Ya mai da iska mai ƙarfin nan ʼyar iska mai laushi … Ya kuwa kai su tashar ruwan da suke marmarin kaiwa.” — daga Zabura 107</blockquote> <p>Daga ƙarshe babbar ranar ta zo. Hudson ya hau wani jirgin ruwa mai filafili da zai tafi China. Mamarsa ta zo domin ta yi masa bankwana, tana gyara ƙaramin gadonsa a jirgin, tana kuma yin adduʼa tare da shi karo na ƙarshe. Saʼad da jirgin ya fara tafiya, kukan baƙin cikinta “ya ratsa ni kamar wuƙa,” in ji Hudson. Amma yana tafiya inda Allah ya kira shi.</p> <p>Saʼan nan wahala ta auko. Wata iska mai ƙarfi ta taso ta kama jirgin har kwana goma sha biyu na hadari. Wani daren Lahadi iskar ta kora su kai tsaye zuwa wani gaɓa mai duwatsu — kusa da kusa, har jirgin ya kusa kaiwa inda za a iya taɓa duwatsun. Ya yi kamar ƙarshe ya zo.</p> <p>Kyaftin ɗin, wanda shi ma yana ƙaunar Allah, ya juya ga Hudson ya ce, “Ba za mu kai rabin saʼa da rai ba yanzu. Me ya faru da kiranka na bauta wa Ubangiji a China?” Hudson ya amsa cewa gara ya kasance a nan, yana biyayya ga Allah, da ya kasance a koʼina dabam — kuma har yanzu ya gaskata zai kai China.</p> <p>Bayan ʼyan mintuna kyaftin ɗin ya dawo da sauri yana ihu: “Iskar ta canja! Za mu iya fita daga mashigin tekun!” Kuma haka suka yi. Aka bar duwatsun a baya lafiya.</p> <p>Ko a tsakiyar hadari mai ban tsoro, za ka iya samun salama idan ka san kana inda Allah yake so ka kasance. Shi ne Ubangijin iska da raƙuman ruwa.</p> <p><em>Ya Allah ƙaunatacce, saʼad da rayuwa ta yi kamar hadari, ka taimake ni in kasance da salama, da sanin cewa kana tare da ni kuma kai ne kake iko. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Wane haɗari jirgin ruwan ya fuskanta a cikin hadarin?",
+    "answer": "Wata iska mai ƙarfi ta kama shi har kwana goma sha biyu, kuma wani daren Lahadi iskar ta kora shi har ya kusa faɗawa kan duwatsu."
+   },
+   {
+    "question": "Me Hudson ya gaya wa kyaftin saʼad da ya yi kamar ƙarshe ya zo?",
+    "answer": "Cewa gara ya kasance a wurin, yana biyayya ga Allah, da ya kasance a koʼina dabam, kuma har yanzu ya gaskata zai kai China. Ba da daɗewa ba iskar ta canja, suka fita daga mashigin teku."
+   },
+   {
+    "question": "Ku tattauna tare: Saʼad da kake jin tsoro, me yake taimaka maka ka ji salama?",
+    "answer": "Abin da babin yake nufi: ko a cikin hadari mai ban tsoro, za ka iya samun salama idan ka san kana inda Allah yake so ka kasance, domin shi ne Ubangijin iska da raƙuman ruwa."
+   }
+  ],
+  "word_count": 302
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "ha"
+  ],
+  "order": 7,
+  "title": "Adduʼa domin Iska",
+  "body_html": "<blockquote>“Ka kira gare ni, zan kuwa amsa maka.” — daga Irmiya 33</blockquote> <p>A cikin wannan doguwar tafiya, wani haɗari dabam ya zo — akasin hadari. Jirgin ya isa wani wuri inda <em>babu iska ko kaɗan.</em> Filafilan suka rataye ba ƙarfi, kuma wani ƙarfin ruwa mai ƙarfi yana jan jirgin a hankali zuwa ga duwatsu masu haɗari da ke ɓoye a ƙarƙashin ruwa, yayin da wuta take ci a wani gaɓa da ke kusa.</p> <p>Maʼaikatan jirgin suka gwada kome domin su juya jirgin, amma babu abin da ya yi amfani. Daga ƙarshe kyaftin ya ce da baƙin ciki, “Sai dai mu jira mu ga abin da zai faru.”</p> <p>“Aʼa,” in ji Hudson. “Akwai abu ɗaya da ba mu yi ba tukuna.” Ya nemi sauran mutanen da ke cikin jirgin waɗanda suke ƙaunar Allah — mutum huɗu ne kawai, har da shi kansa — ya roƙi kowannensu ya je ya yi adduʼa domin iska.</p> <p>Hudson ya yi gajeriyar adduʼa, ya kuma tabbata sosai cewa Allah zai amsa har ya haura kan bene ya roƙi wani jamiʼin jirgi mai fushi don Allah ya shirya filafilan. Jamiʼin ya yi baʼa, “Gara in <em>ga</em> iska da in ji labarinta!” Amma tun yana cikin magana — duba! — filafilin sama ya fara kaɗawa. Iska tana zuwa! Ba da daɗewa ba jirgin yana tafiya da sauri lafiya, nesa da duwatsun.</p> <p>Wani lokaci mukan gwada kome sai abu mafi muhimmanci. Saʼad da ba ka san abin da za ka yi kuma ba, ka tuna da kalmomin Hudson: “Akwai abu ɗaya da ba mu yi ba tukuna.” Ka yi adduʼa. Allah yana son amsawa.</p> <p><em>Ya Allah ƙaunatacce, ka taimake ni in fara yin adduʼa, ba a ƙarshe ba. Na gode maka da kake ji na, kana kuma amsawa a daidai lokacin da ya dace. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Mene ne ya faru ba daidai ba a wannan karo a cikin tafiyar?",
+    "answer": "Babu iska ko kaɗan, kuma wani ƙarfin ruwa mai ƙarfi yana jan jirgin zuwa ga duwatsu masu haɗari da ke ɓoye a ƙarƙashin ruwa."
+   },
+   {
+    "question": "Mene ne “abu ɗaya da ba mu yi ba tukuna”?",
+    "answer": "Adduʼa. Hudson ya roƙi mutane huɗu da ke cikin jirgin waɗanda suke ƙaunar Allah su yi adduʼa domin iska, kuma ba da daɗewa ba filafilin sama ya fara kaɗawa."
+   },
+   {
+    "question": "Ku tattauna tare: Kakan fara yin adduʼa ne ko kuwa a ƙarshe saʼad da matsala ta taso?",
+    "answer": "Abin da babin yake nufi: wani lokaci mukan gwada kome sai abu mafi muhimmanci. Saʼad da ba ka san abin da za ka yi kuma ba, ka yi adduʼa. Allah yana son amsawa."
+   }
+  ],
+  "word_count": 296
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "ha"
+  ],
+  "order": 8,
+  "title": "Sanya Tufafi Kamar Mutanen da Yake Ƙauna",
+  "body_html": "<blockquote>“Na zama kowane irin abu ga dukan mutane, domin ta wata hanya ko wata in ceci waɗansu.” — daga 1 Korintiyawa 9</blockquote> <p>Saʼad da Hudson ya isa China, yana so mutanen can su saurari labarinsa mai daɗi game da Yesu. Amma akwai matsala: ya yi kama da baƙo ƙwarai! A cikin tufafinsa na Ingila, taron mutane sukan bi shi, su nuna shi da yatsa, su yi dariya, har ma su riƙa kiran sa da munanan sunaye. Da wuya a ji shi saboda dukan wannan zolaya.</p> <p>Don haka Hudson ya yi wani abu na ƙarfin hali. Ya yanke shawara ya sa tufafi kamar yadda Sinawa suke sa tufafi, har ma aka aske masa gashi aka gyara shi irin nasu. Yanzu, saʼad da yake tafiya cikin gari, mutane ba sa kallon sa suna zolaya. Suna sauraronsa shiru, har ma suna gayyatarsa cikin gidajensu.</p> <p>Hudson yana da wani aboki, Malam Burns, wanda har yanzu yake sa tufafinsa na Ingila. Malam Burns ya lura cewa Hudson yana samun taron mutane masu natsuwa, masu sada zumunci, amma shi kuwa yara marasa ladabi masu zolaya suna bin sa. Bayan ya kalli haka har ʼyan makonni, Malam Burns shi ma ya sa tufafin Sinawa!</p> <p>Hudson bai canja tufafinsa domin dole ba. Ya yi haka saboda ƙauna — yana shirye ya bar jin daɗinsa da girman kansa domin mutane su saurara, su kuma zo su san Yesu.</p> <p>Haka ƙauna take yi. Takan fara tunanin waɗansu. Akwai wata hanya da za ka iya barin wani ƙaramin abu — nacewa kai ne daidai, zama na farko, jin daɗinka — domin ka taimaki wani ya ji an karɓe shi?</p> <p><em>Ya Allah ƙaunatacce, ka sa in kasance a shirye in bar jin daɗina saboda ƙauna, domin waɗansu su ga alherinka a cikina. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Don me mutane a China suka yi wa Hudson dariya da farko?",
+    "answer": "Ya yi kama da baƙo ƙwarai a cikin tufafinsa na Ingila har taron mutane suna bin sa, suna nuna shi da yatsa, suna dariya, suna kuma kiran sa da munanan sunaye."
+   },
+   {
+    "question": "Me ya canja saʼad da Hudson ya sa tufafi kamar Sinawa?",
+    "answer": "Mutane suka daina kallon sa da zolaya. Suka saurare shi shiru, suka kuma gayyace shi cikin gidajensu, kuma abokinsa Malam Burns ba da daɗewa ba shi ma ya sa tufafin Sinawa."
+   },
+   {
+    "question": "Ku tattauna tare: Za ka iya barin wani ƙaramin abu domin ka taimaki wani ya ji an karɓe shi?",
+    "answer": "Abin da babin yake nufi: Hudson ya yi haka saboda ƙauna. Ƙauna takan fara tunanin waɗansu, tana kuma shirye ta bar jin daɗi ko girman kai, kamar nacewa kai ne daidai ko kuwa kai ne na farko."
+   }
+  ],
+  "word_count": 291
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "ha"
+  ],
+  "order": 9,
+  "title": "Dare a kan Matakalar Haikali",
+  "body_html": "<blockquote>“Ba zan taɓa sakinka ba, ba kuma zan taɓa rabuwa da kai ko kaɗan ba.” — daga Ibraniyawa 13</blockquote> <p>Wata rana baran Hudson shi kansa ya gudu — ya kuma tafi da dukan kayan Hudson! Farat ɗaya Hudson ya zama kusan ba shi da kome, nesa da gida a wani baƙon wuri. Da ƙafafunsa suna ciwo, ga kuma gajiya, ya nemi wurin kwana a koʼina, amma ba wanda ya yarda ya sauke shi.</p> <p>Daga ƙarshe ya kwanta a kan matakalar dutse mai sanyi a gaban wani haikali da aka kulle, ya ɓoye ʼyan kuɗinsa kaɗan a ƙarƙashin kansa a matsayin matashin kai. A cikin duhu, wani mabaraci ya rarrafo kusa, yana so ya yi masa fashi. Hudson ya tambaye shi a hankali, “Me kake so?” — sai mutumin ya sulale ya tafi. Saʼan nan waɗansu mutane suka taru kewaye da ƙafafunsa, suna nuna kamar suna so su zauna tare da shi ne kawai don su ɗebe masa kewa.</p> <p>Hudson bai yarda da yaudararsu ba, kuma ba shi kaɗai ba ne. “Ina bauta wa Allah,” ya gaya musu. “Shi ne Ubana, kuma ina dogara gare shi.” Domin ya zauna a farke da lafiya, ya rera waƙoƙin yabo, ya faɗi ayoyin Littafi Mai Tsarki da babbar murya, ya kuma yi adduʼa — har mutanen suka gaji da shi ƙwarai suka tafi kafin safiya.</p> <p>Dukan wannan dare mai duhu, mai ban tsoro, Allah yana lura da Hudson, kamar yadda ya yi alkawari: “Ba zan taɓa sakinka ba, ba kuma zan taɓa rabuwa da kai ko kaɗan ba.”</p> <p>Saʼad da kake jin kaɗaici, ko abubuwa sun ɓaci kana kuma jin tsoro, ka tuna: Allah yana nan tare da kai, ko a cikin duhu. Ya yi alkawari ba zai taɓa rabuwa da kai ba.</p> <p><em>Ya Allah ƙaunatacce, na gode maka da ba ka taɓa rabuwa da ni, ko a lokutan duhu da tsoro. Ka taimake ni in dogara cewa kana kusa da ni kullum. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Don me Hudson ya kwana a kan matakalar haikali?",
+    "answer": "Baransa ya gudu da dukan kayansa, kuma ba wanda ya yarda ya sauke shi a gidansa a wannan dare."
+   },
+   {
+    "question": "Ta yaya Hudson ya tsira daga mutanen da suke so su yi masa fashi?",
+    "answer": "Ya zauna a farke yana rera waƙoƙin yabo, yana faɗin ayoyin Littafi Mai Tsarki da babbar murya, yana kuma yin adduʼa, har mutanen suka gaji suka tafi kafin safiya."
+   },
+   {
+    "question": "Ku tattauna tare: Me za ka iya tunawa saʼad da kake jin kaɗaici ko tsoro a cikin duhu?",
+    "answer": "Abin da babin yake nufi: Allah yana nan tare da kai, ko a cikin duhu. Ya yi alkawari, “Ba zan taɓa sakinka ba, ba kuma zan taɓa rabuwa da kai ko kaɗan ba.”"
+   }
+  ],
+  "word_count": 320
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "ha"
+  ],
+  "order": 10,
+  "title": "Yafe wa Ɓarawo",
+  "body_html": "<blockquote>“Ku yafe wa waɗansu, za a yafe muku.” — daga Luka 6</blockquote> <p>Ba da daɗewa ba Hudson ya gano wani abu mai ɓata rai: bawansa ne ya shirya ya saci dukan abin da yake da shi a China — kaya na kusan fam arbaʼin, kuɗi masu yawan gaske a lokacin.</p> <p>Da Hudson ya so, da ya sa a kama ɓarawon a hukunta shi. Da abin ya yi masa sauƙi, kuma babu wanda zai ga laifinsa. Amma wannan bawa mutum ne da Hudson ya daɗe yana yi masa adduʼa. Hudson kuma ya tuna da koyarwar Yesu — kalmomin da suka taɓa karantawa tare — cewa kada a rama mugunta da mugunta.</p> <p>Sai Hudson ya yi zaɓi mai ban mamaki. Ya ga cewa ran mutumin nan ya fi tarin kayan da aka sata daraja nesa ba kusa ba. Maimakon ya hukunta shi, Hudson ya rubuta wa ɓarawon wasiƙa mai alheri, yana roƙonsa ya tuba ya kuma dogara ga Ubangiji Yesu.</p> <p>Ga kuma ƙarshe mai daɗi: wani abokinsa a can Ingila, wanda ya yi farin ciki da jin yadda Hudson ya yafe wa ɓarawon, ya aika masa da kyauta — takardar kuɗi ta fam arbaʼin daidai, adadin da ya yi hasara. Wannan ce kyauta ta farko cikin kyautai masu yawa daga wannan aboki.</p> <p>Yafe wa wanda ya cuce ka yana ɗaya daga cikin abubuwa mafi wuya kuma mafi ƙarfin hali da za ka iya yi. Amma shi ne abin da Yesu ya yi mana, kuma Allah yana kula da waɗanda suke yafewa.</p> <p><em>Ya Allah ƙaunatacce, idan wani ya cuce ni, ka taimake ni in yafe masa kamar yadda Yesu yake yafe mini. Sauran kuma na bar maka. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Wane ne ya saci dukan abin da Hudson yake da shi a China?",
+    "answer": "Bawansa ne, mutumin da Hudson ya daɗe yana yi masa adduʼa. Kayan sun kai kusan fam arbaʼin."
+   },
+   {
+    "question": "Me Hudson ya yi maimakon ya sa a hukunta ɓarawon?",
+    "answer": "Ya rubuta wa ɓarawon wasiƙa mai alheri, yana roƙonsa ya tuba ya kuma dogara ga Ubangiji Yesu. Daga baya wani abokinsa ya aika masa da fam arbaʼin daidai."
+   },
+   {
+    "question": "Ku tattauna tare: Don me yafe wa wanda ya cuce ka yake da wuya haka?",
+    "answer": "Abin da babin yake nufi: yafewa yana ɗaya daga cikin abubuwa mafi wuya kuma mafi ƙarfin hali da za ka iya yi, amma shi ne abin da Yesu ya yi mana, kuma Allah yana kula da waɗanda suke yafewa."
+   }
+  ],
+  "word_count": 275
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "ha"
+  ],
+  "order": 11,
+  "title": "Sauran Kwabo Ɗaya, da Kofin Koko",
+  "body_html": "<blockquote>“UBANGIJI Zai Samar.” — daga Farawa 22</blockquote> <p>A birnin Ningpo, Hudson da abokinsa Malam Jones suna ba matalauta kusan sabaʼin abincin safe kowace rana. A bangonsu akwai ƙananan alluna biyu da suke tuna musu wane ne yake biyan dukan kuɗin. Ɗaya ya ce, “Har zuwa yanzu UBANGIJI ya taimake mu.” Ɗayan kuma ya ce, “UBANGIJI Zai Samar.”</p> <p>Wata safiya sai ya rage musu ƙaramin kwabo guda ɗaya tak — wanda bai kai ko sisi ba. Sai suka ƙudura su je su sayar da murhunsu na ƙarfe su sayi abinci. Amma da suka fita, sai suka tarar ruwa ya kwashe gadar kogin da dare! Ƙaramin jirgin ruwan ƙetarewa kuma kwabo biyu ne, su kuwa guda ɗaya kaɗai suke da shi. Sai suka koma gida hannu wofi.</p> <p>Da suka isa gida, sai suka sami ɗan ƙunshin koko. Suka kwaɓa shi da ruwan zafi suka sha, ya kuwa ba su ƙarfin da ya isa su ci gaba. Sai kuma — suna nan durƙushe suna adduʼa — wata wasiƙa ta iso daga Ingila. A ciki akwai kuɗi, wani aboki can nesa ne ya aiko, bai ma san yadda ake bukatarsu a safiyar nan ba.</p> <p>Allah bai aiko da su kwana ɗaya da wuri ba. Amma kuma bai bari su makara ko da minti ɗaya ba. “UBANGIJI Zai Samar” ya tabbata gaskiya sarai.</p> <p>Allah yana ba mu abin da muke bukata na yau, daidai lokacin da muke bukatarsa. Kai ma za ka iya dogara gare shi domin “abincinka na yau.”</p> <p><em>Ya Allah ƙaunatacce, na gode maka da kake ba ni ainihin abin da nake bukata, a kan lokaci. Ka taimake ni in dogara gare ka kowace rana. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Don me Hudson da Malam Jones ba su iya sayar da murhunsu ba?",
+    "answer": "Ruwa ya kwashe gadar da dare, jirgin ruwan ƙetarewa kuma kwabo biyu ne. Kwabo ɗaya kaɗai suke da shi, sai suka koma gida."
+   },
+   {
+    "question": "Me ya faru saʼad da suke durƙushe suna adduʼa?",
+    "answer": "Wata wasiƙa ta iso daga Ingila da kuɗi a ciki, wani aboki ne ya aiko, bai ma san yadda ake bukatarsu a safiyar nan ba."
+   },
+   {
+    "question": "Ku tattauna tare: Me “UBANGIJI Zai Samar” yake nufi ga iyalinmu a yau?",
+    "answer": "Abin da babin yake nufi: Allah yana ba mu abin da muke bukata na yau, daidai lokacin da muke bukatarsa, ba da wuri ba, ba kuma a makare ba. Za mu iya dogara gare shi kowace rana."
+   }
+  ],
+  "word_count": 273
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "ha"
+  ],
+  "order": 12,
+  "title": "Kalmomi Biyu a Bakin Teku",
+  "body_html": "<blockquote>“Ku yi adduʼa ga Ubangijin girbin, ku roƙe shi ya aika da maʼaikata cikin girbinsa.” — daga Matiyu 9</blockquote> <p>Bayan shekaru da yawa, Hudson ya komo Ingila, a gajiye kuma ba shi da lafiya. Wata rana yana tsaye yana kallon wani babban taswirar China. Ya yi tunanin miliyoyin miliyoyin mutane da suke zaune can cikin ƙasar, nesa da bakin teku, waɗanda ba su taɓa jin labarin Yesu ko sau ɗaya ba — zuciyarsa kuwa ta kusa tsagewa.</p> <p>Hudson ya san abin da ake bukata: ƙarin maʼaikata, masu yawa, su je su gaya wa mutanen nan labari mai daɗi. Amma yana jin tsoron roƙon Allah su — domin idan Allah ya aiko da su, Hudson ne zai ɗauki nauyin kula da su duka! Damuwar ta yi masa yawa.</p> <p>Wata ranar Lahadi, a wani gari mai suna Brighton, ya kasa zama shiru a cikin coci tare da mutane dubu masu jin daɗi. Sai ya fita shi kaɗai zuwa bakin teku mai yashi. A can, raƙuman ruwa suna ta zuwa, sai daga ƙarshe ya daina jin tsoro, ya danƙa wa Allah dukan wannan babban aiki.</p> <p>Sai ya yi adduʼa mai ƙarfin hali, takamaimai: ya roƙi Allah <strong>abokan aiki ashirin da huɗu</strong> su je sassan China da ba su da mishan ko ɗaya. Har ma ya rubuta adduʼarsa a gefen shafin Littafi Mai Tsarki da yake riƙe da shi. Sai ya koma gida, kuma a karo na farko cikin watanni, zuciyarsa ta cika da salama.</p> <p>Wannan adduʼa a bakin teku ita ce farkon wani babban aikin mishan da zai aika da maʼaikata ɗaruruwa zuwa China.</p> <p>Idan daga ƙarshe ka daina jin tsoro ka danƙa wa Allah damuwarka mafi girma, yakan ba ka salama — yana kuma iya yin fiye da abin da ka taɓa zato. Don haka kada ka ji tsoron roƙonsa manyan abubuwa.</p> <p><em>Ya Allah ƙaunatacce, ka taimake ni in daina jin tsoro in danƙa maka manyan damuwoyina. Na gode maka da kake iya yin manyan abubuwa. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Don me Hudson ya ji baƙin ciki sosai saʼad da yake kallon babban taswirar China?",
+    "answer": "Ya yi tunanin miliyoyin mutane can cikin ƙasar da ba su taɓa jin labarin Yesu ko sau ɗaya ba."
+   },
+   {
+    "question": "Me Hudson ya roƙa a bakin teku a Brighton?",
+    "answer": "Ya danƙa wa Allah dukan wannan babban aiki, ya kuma roƙi maʼaikata ashirin da huɗu domin sassan China da ba su da mishan. Ya rubuta adduʼar a gefen shafin Littafi Mai Tsarkinsa."
+   },
+   {
+    "question": "Ku tattauna tare: Wace babbar damuwa ce za ka iya danƙa wa Allah?",
+    "answer": "Abin da babin yake nufi: idan ka daina jin tsoro ka danƙa wa Allah damuwarka mafi girma, yakan ba ka salama, yana kuma iya yin fiye da abin da ka taɓa zato. Kada ka ji tsoron roƙonsa manyan abubuwa."
+   }
+  ],
+  "word_count": 325
+ }
+}
+]
